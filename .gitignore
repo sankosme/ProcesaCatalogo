@@ -1,9 +1,4 @@
-# Incluir solo archivos Python
-*
-!*.py
-!.gitignore
-
-# Excluir directorios
+# Python
 __pycache__/
 *.pyc
 *.pyo
@@ -14,10 +9,6 @@ __pycache__/
 *.egg-info/
 dist/
 build/
-.venv/
-venv/
-ENV/
-env/
 .pytest_cache/
 .coverage
 htmlcov/
@@ -25,3 +16,31 @@ htmlcov/
 .mypy_cache/
 .dmypy.json
 dmypy.json
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Output directories - archivos JSON generados
+salida_idml_json/*.json
+salida_pdf_json/*.json
+output/json_fase1/*.json
+output/json_fase2/*.json
+
+# Output reports
+output/reports/*.txt
+logs/*.log
+
+# Input data - archivos grandes binarios
+ficheros_idml/*.idml
+ficheros_indd/*.indd
+*.pdf
+
+# Temp files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+*~
