@@ -327,3 +327,59 @@ Validación:
   - 990 páginas JSON regeneradas correctamente
   - Verificado alineamiento correcto en módulos 1601, 2224, 2202
   - No se detectan concatenaciones ni desalineamientos
+
+R-FIX-03 Grupos de precio variables - NO asumir siempre 9 grupos (9 Feb 2026)
+Problema detectado:
+  La reconstrucción de tablas en extractor_fase2_idml_v2.py asumía que todas las
+  tablas tenían exactamente 9 grupos de precio o 12 columnas de datos, ignorando
+  las reglas R-IDML-05 ("por ejemplo 1..9") y R-IDML-GRP-01 ("cabecera 1..n").
+  
+Causa:
+  Implementación con lógica fija: if len(fila_datos) == 12
+  Fórmula incorrecta: n_grupos = len(fila_datos) - 3
+  No se respetaba que R-IDML-05 y R-IDML-GRP-01 especifican grupos VARIABLES.
+
+Solución implementada:
+  1. Detección dinámica de columna "Código" faltante:
+     - No asumir longitud fija de 12 columnas
+     - Verificar si segunda columna contiene valores de mano (I/D) en lugar de código
+     - Si str(fila_datos[1]) in ['I', 'D', 'I/D', 'I / D']: insertar columna vacía
+  
+  2. Cálculo dinámico de número de grupos:
+     - n_grupos = len(fila_datos) - 4  (4 columnas fijas: Descripción, Código, M, Ancho)
+     - Generar cabecera: range(1, n_grupos + 1) para crear [1, 2, ..., N]
+  
+  3. Validación con múltiples casos:
+     - Probado con 3, 5, 7 y 9 grupos de precio (test_grupos_variables.py)
+     - Todos los casos generan correctamente sus grupos sin asumir cantidad fija
+
+Reglas aplicadas correctamente:
+  - R-IDML-05: "una serie de columnas de grupos de precio (por ejemplo 1..9)"
+  - R-IDML-GRP-01: "grupos consecutivos empezando en 1" con cantidad variable 1..n
+
+Archivos modificados:
+  - src/core/extractor_fase2_idml_v2.py (método _reconstruir_tabla_para_modulo)
+
+Validación:
+  - Módulo 2203 ahora extrae correctamente los 9 grupos: [1,2,3,4,5,6,7,8,9]
+  - test_grupos_variables.py valida casos con 3, 5, 7 y 9 grupos exitosamente
+  - La solución es genérica y funciona con cualquier cantidad de grupos entre 1 y 9
+  
+R-IDML-LINK-01 Extracción de LinkResourceURI (vínculos) y deducción de plataformas sin EPS
+En IDML, la información de vínculos no depende de que el archivo (EPS) exista localmente.
+InDesign puede mostrar vínculos en el panel aunque el EPS esté “perdido”, porque el IDML guarda el registro del vínculo en los XML de Spreads (Spreads/Spread_*.xml) mediante elementos <Link ... LinkResourceURI="...">.
+
+Detalle clave para este proyecto (Fase 1):
+En los JSON “raw” generados en Fase 1, los LinkResourceURI ya aparecen capturados, aunque no con ese nombre literal.
+La extracción normaliza esos vínculos como graphics[].link_uri (URI tipo file://.../*.eps). Por tanto, esta regla se aplica en Fase 2 consumiendo directamente graphics[].link_uri de los JSON, sin necesidad de reabrir el IDML ni acceder al EPS.
+
+Regla operativa (aplicar en Fase 2 sobre JSON Fase 1):
+1) Leer todos los graphics[].link_uri de la página. Filtrar los que terminen en .eps (case-insensitive).
+2) No intentar abrir ni resolver la ruta. La ruta puede apuntar a NAS/red y ser inaccesible; aun así es evidencia válida.
+3) Obtener el nombre del recurso como basename del URI (ejemplo: "ABE_00_00_001.eps").
+4) Si el nombre sigue el patrón "<LETRAS>_*.eps", entonces:
+   plataformas_posibles = conjunto de letras iniciales antes del primer "_" (ejemplo: "ABE" -> {A,B,E}, "ABDEF" -> {A,B,D,E,F}).
+5) Para asociarlo a un bloque de mueble/configuración, seleccionar el EPS cuyo frame esté en la columna izquierda y dentro de la misma banda vertical (Y) del bloque (misma regla de agrupación por banda usada en Fase 2 para frames del bloque).
+6) Queda prohibido inferir plataforma interpretando el dibujo EPS; la deducción debe hacerse exclusivamente desde graphics[].link_uri (y el nombre del recurso) cuando exista.
+
+
