@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<idPkg:MasterSpread xmlns:idPkg="http://ns.adobe.com/AdobeInDesign/idml/1.0/packaging" DOMVersion="20.4">
+	<MasterSpread Self="u29756" ItemTransform="1 0 0 1 0 0" OverriddenPageItemProps="" Name="C-mod-esp" NamePrefix="C" BaseName="mod-esp" ShowMasterItems="true" PageCount="2" PrimaryTextFrame="n">
+		<Properties>
+			<PageColor type="enumeration">UseMasterColor</PageColor>
+		</Properties>
+		<Page Self="u29763" AppliedAlternateLayout="n" LayoutRule="Off" SnapshotBlendingMode="IgnoreLayoutSnapshots" OptionalPage="false" GeometricBounds="0 0 841.889763778 595.275590551" ItemTransform="1 0 0 1 -595.275590551 -420.944881889" Name="C" AppliedTrapPreset="TrapPreset/$ID/kDefaultTrapStyleName" OverrideList="" AppliedMaster="u1ae" MasterPageTransform="1 0 0 1 0 0" TabOrder="" GridStartingPoint="TopOutside" UseMasterGrid="true">
+			<Properties>
+				<PageColor type="enumeration">UseMasterColor</PageColor>
+			</Properties>
+			<MarginPreference ColumnCount="1" ColumnGutter="12" Top="28.34645669291339" Bottom="37.39464566929134" Left="56.69291338582678" Right="28.34645669291339" ColumnDirection="Horizontal" ColumnsPositions="0 510.2362204722599" />
+			<GridDataInformation FontStyle="Regular" PointSize="12" CharacterAki="0" LineAki="9" HorizontalScale="100" VerticalScale="100" LineAlignment="LeftOrTopLineJustify" GridAlignment="AlignEmCenter" CharacterAlignment="AlignEmCenter">
+				<Properties>
+					<AppliedFont type="string">Minion Pro</AppliedFont>
+				</Properties>
+			</GridDataInformation>
+			<Guide Self="u297a0" OverriddenPageItemProps="" Orientation="Vertical" Location="223.93700787397051" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="1" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u2979f" OverriddenPageItemProps="" Orientation="Vertical" Location="238.11023622038192" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="1" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u2979e" OverriddenPageItemProps="" Orientation="Vertical" Location="328.81889763770477" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="1" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u2979d" OverriddenPageItemProps="" Orientation="Vertical" Location="342.9921259841162" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="1" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u2979c" OverriddenPageItemProps="" Orientation="Vertical" Location="433.700787401439" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="1" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u2979b" OverriddenPageItemProps="" Orientation="Vertical" Location="447.8740157478505" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="1" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u2979a" OverriddenPageItemProps="" Orientation="Horizontal" Location="82.49594488188961" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="1" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u29799" OverriddenPageItemProps="" Orientation="Vertical" Location="104.88188976382486" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="1" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u29798" OverriddenPageItemProps="" Orientation="Horizontal" Location="55.42145669291341" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="1" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+		</Page>
+		<Page Self="u29764" AppliedAlternateLayout="n" LayoutRule="Off" SnapshotBlendingMode="IgnoreLayoutSnapshots" OptionalPage="false" GeometricBounds="0 0 841.889763778 595.275590551" ItemTransform="1 0 0 1 0 -420.944881889" Name="C" AppliedTrapPreset="TrapPreset/$ID/kDefaultTrapStyleName" OverrideList="" AppliedMaster="u1ae" MasterPageTransform="1 0 0 1 0 0" TabOrder="" GridStartingPoint="TopOutside" UseMasterGrid="true">
+			<Properties>
+				<PageColor type="enumeration">UseMasterColor</PageColor>
+			</Properties>
+			<MarginPreference ColumnCount="1" ColumnGutter="12" Top="28.34645669291339" Bottom="37.39464566929134" Left="56.69291338582678" Right="28.34645669291339" ColumnDirection="Horizontal" ColumnsPositions="0 510.2362204722599" />
+			<GridDataInformation FontStyle="Regular" PointSize="12" CharacterAki="0" LineAki="9" HorizontalScale="100" VerticalScale="100" LineAlignment="LeftOrTopLineJustify" GridAlignment="AlignEmCenter" CharacterAlignment="AlignEmCenter">
+				<Properties>
+					<AppliedFont type="string">Minion Pro</AppliedFont>
+				</Properties>
+			</GridDataInformation>
+			<Guide Self="u297ab" OverriddenPageItemProps="" Orientation="Vertical" Location="847.5590551178839" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="2" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u297aa" OverriddenPageItemProps="" Orientation="Vertical" Location="861.7322834642953" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="2" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u297a9" OverriddenPageItemProps="" Orientation="Vertical" Location="1057.3228346453525" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="2" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u297a8" OverriddenPageItemProps="" Orientation="Horizontal" Location="82.49594488188961" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="2" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u297a7" OverriddenPageItemProps="" Orientation="Vertical" Location="728.5039370077382" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="2" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u297a6" OverriddenPageItemProps="" Orientation="Vertical" Location="1071.496062991764" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="2" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u297a5" OverriddenPageItemProps="" Orientation="Vertical" Location="952.4409448816182" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="2" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u297a4" OverriddenPageItemProps="" Orientation="Vertical" Location="966.6141732280296" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="2" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+			<Guide Self="u297a3" OverriddenPageItemProps="" Orientation="Horizontal" Location="55.42094488188968" FitToPage="true" ViewThreshold="5" Locked="false" ItemLayer="u137" PageIndex="2" GuideType="Ruler" GuideZone="1">
+				<Properties>
+					<GuideColor type="enumeration">Cyan</GuideColor>
+				</Properties>
+			</Guide>
+		</Page>
+		<Polygon Self="u29767" ContentType="Unassigned" StoryTitle="$ID/" ParentInterfaceChangeCount="" TargetInterfaceChangeCount="" LastUpdatedInterfaceChangeCount="" OverriddenPageItemProps="" AllowOverrides="true" HorizontalLayoutConstraints="FlexibleDimension FixedDimension FlexibleDimension" VerticalLayoutConstraints="FlexibleDimension FixedDimension FlexibleDimension" FillColor="Color/Black" StrokeWeight="1" MiterLimit="10" GradientFillStart="0 0" GradientFillLength="0" GradientFillAngle="0" GradientStrokeStart="0 0" GradientStrokeLength="0" GradientStrokeAngle="0" ItemLayer="u12d" Locked="false" LocalDisplaySetting="Default" GradientFillHiliteLength="0" GradientFillHiliteAngle="0" GradientStrokeHiliteLength="0" GradientStrokeHiliteAngle="0" AppliedObjectStyle="ObjectStyle/$ID/[None]" Visible="true" Name="$ID/" ItemTransform="1 0 0 1 100.63021488170835 -688.6972176536225">
+			<Properties>
+				<PathGeometry>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="466.29891897637793 296.83684498014816" LeftDirection="466.29891897637793 296.83684498014816" RightDirection="465.7194112930524 296.5588706214213" />
+							<PathPointType Anchor="465.060624490534 296.33447590994547" LeftDirection="465.4817112762387 296.46730117864195" RightDirection="464.5196492662476 296.1769695008335" />
+							<PathPointType Anchor="463.4261353952108 296.1111799245902" LeftDirection="464.00668820826064 296.1111799245902" RightDirection="462.41159581386404 296.1111799245902" />
+							<PathPointType Anchor="461.2392952405235 296.6905971639972" LeftDirection="461.8719035533098 296.25626871867496" RightDirection="460.96196068877543 296.88823722448245" />
+							<PathPointType Anchor="460.593358173976 297.33702664743413" LeftDirection="460.737961250721 297.1126955816787" RightDirection="460.38238935972953 297.66642004869334" />
+							<PathPointType Anchor="460.25069296512646 298.54966185863327" LeftDirection="460.25069296512646 298.1141140952992" RightDirection="460.25069296512646 299.49868989504165" />
+							<PathPointType Anchor="462.26662761167046 300.9601664738991" LeftDirection="460.72468609335584 300.07707540382324" RightDirection="462.26662761167046 300.9601664738991" />
+							<PathPointType Anchor="463.6114147868397 301.7250138447991" LeftDirection="463.6114147868397 301.7250138447991" RightDirection="464.17740612901747 302.040954550631" />
+							<PathPointType Anchor="464.3750495392775 302.6596144013257" LeftDirection="464.3750495392775 302.29107218247196" RightDirection="464.3750495392775 303.1865239214041" />
+							<PathPointType Anchor="463.10965537564294 303.5293700180907" LeftDirection="463.8743788048769 303.5293700180907" RightDirection="462.7673519424671 303.5293700180907" />
+							<PathPointType Anchor="461.8574124277075 303.27925238624965" LeftDirection="462.29280610140273 303.43895289782796" RightDirection="461.5161507744814 303.1475559916466" />
+							<PathPointType Anchor="460.61971755154525 302.67410217715315" LeftDirection="461.2521449764945 303.0168310317232" RightDirection="460.61971755154525 302.67410217715315" />
+							<PathPointType Anchor="459.92129956386725 304.20142862819955" LeftDirection="459.92129956386725 304.20142862819955" RightDirection="460.17184261710247 304.31991351115784" />
+							<PathPointType Anchor="460.4874215472605 304.46616132730884" LeftDirection="460.36893331452745 304.41258168005777" RightDirection="461.39669110706853 304.88713087089695" />
+							<PathPointType Anchor="462.30669426754855 305.072463858922" LeftDirection="461.68711657857017 304.9797320443017" RightDirection="462.55680854961486 305.09705790519376" />
+							<PathPointType Anchor="463.08322565280383 305.12379245753584" LeftDirection="462.82026498454144 305.12379245753584" RightDirection="465.0071051392286 305.12379245753584" />
+							<PathPointType Anchor="466.1409201503766 302.6596144013257" LeftDirection="466.1409201503766 304.21598004974743" RightDirection="466.1409201503766 302.05440724605836" />
+							<PathPointType Anchor="465.5480736639655 301.10647458599567" LeftDirection="465.9170446539882 301.47374054066665" RightDirection="465.1394078430629 300.6967736846929" />
+							<PathPointType Anchor="462.9392891812357 299.43171784830884" LeftDirection="464.2694679886862 300.1440842980784" RightDirection="462.31953730397 299.10229429907685" />
+							<PathPointType Anchor="462.10856513994867 298.5093841669454" LeftDirection="462.10856513994867 298.8789916141721" RightDirection="462.10856513994867 298.0215028725702" />
+							<PathPointType Anchor="463.38692628167075 297.7066340946608" LeftDirection="462.6092928205201 297.7066340946608" RightDirection="463.9664440143204 297.7066340946608" />
+							<PathPointType Anchor="465.63958616057397 298.32520685121176" LeftDirection="464.7179592816844 297.9165678285072" RightDirection="465.63958616057397 298.32520685121176" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="459.23614668423016 300.6040452198473" LeftDirection="459.23614668423016 303.2535596138573" RightDirection="459.23614668423016 297.9165678285072" />
+							<PathPointType Anchor="454.62452182448453 296.09879245753586" LeftDirection="457.36506299776306 296.09879245753586" RightDirection="451.8699852922679 296.09879245753586" />
+							<PathPointType Anchor="449.9992667312495 300.6040452198473" LeftDirection="449.9992667312495 297.9165678285072" RightDirection="450.01210976767095 303.2535596138573" />
+							<PathPointType Anchor="454.62452182448453 305.12379245753584" LeftDirection="451.909623176977 305.12379245753584" RightDirection="457.3253648171083 305.12379245753584" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="457.4704569609679 300.6040452198473" LeftDirection="457.4704569609679 298.8522336134067" RightDirection="457.4704569609679 302.37150027440686" />
+							<PathPointType Anchor="454.62452182448453 303.67451910812116" LeftDirection="456.25797918918244 303.67451910812116" RightDirection="452.97762181368364 303.67451910812116" />
+							<PathPointType Anchor="451.7650201002321 300.6040452198473" LeftDirection="451.7650201002321 302.37150027440686" RightDirection="451.7650201002321 298.8522336134067" />
+							<PathPointType Anchor="454.62452182448453 297.53469350611743" LeftDirection="452.97762181368364 297.53469350611743" RightDirection="456.25797918918244 297.53469350611743" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="447.06443862201826 297.66642004869334" LeftDirection="447.06443862201826 297.66642004869334" RightDirection="447.06443862201826 297.66642004869334" />
+							<PathPointType Anchor="449.6744390729852 297.66642004869334" LeftDirection="449.6744390729852 297.66642004869334" RightDirection="449.6744390729852 297.66642004869334" />
+							<PathPointType Anchor="449.6744390729852 296.25626871867496" LeftDirection="449.6744390729852 296.25626871867496" RightDirection="449.6744390729852 296.25626871867496" />
+							<PathPointType Anchor="442.7954220249515 296.25626871867496" LeftDirection="442.7954220249515 296.25626871867496" RightDirection="442.7954220249515 296.25626871867496" />
+							<PathPointType Anchor="442.7954220249515 297.66642004869334" LeftDirection="442.7954220249515 297.66642004869334" RightDirection="442.7954220249515 297.66642004869334" />
+							<PathPointType Anchor="445.40481281691245 297.66642004869334" LeftDirection="445.40481281691245 297.66642004869334" RightDirection="445.40481281691245 297.66642004869334" />
+							<PathPointType Anchor="445.40481281691245 304.9540392719093" LeftDirection="445.40481281691245 304.9540392719093" RightDirection="445.40481281691245 304.9540392719093" />
+							<PathPointType Anchor="447.06443862201826 304.9540392719093" LeftDirection="447.06443862201826 304.9540392719093" RightDirection="447.06443862201826 304.9540392719093" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="440.0497992433654 305.0333753372732" LeftDirection="440.0497992433654 305.0333753372732" RightDirection="440.0497992433654 305.0333753372732" />
+							<PathPointType Anchor="441.78934062486815 305.0333753372732" LeftDirection="441.78934062486815 305.0333753372732" RightDirection="441.78934062486815 305.0333753372732" />
+							<PathPointType Anchor="441.78934062486815 296.25626871867496" LeftDirection="441.78934062486815 296.25626871867496" RightDirection="441.78934062486815 296.25626871867496" />
+							<PathPointType Anchor="440.22119716839796 296.25626871867496" LeftDirection="440.22119716839796 296.25626871867496" RightDirection="440.22119716839796 296.25626871867496" />
+							<PathPointType Anchor="440.22119716839796 302.71209532245626" LeftDirection="440.22119716839796 302.71209532245626" RightDirection="440.22119716839796 302.71209532245626" />
+							<PathPointType Anchor="440.1425344077604 302.55568093991525" LeftDirection="440.1425344077604 302.55568093991525" RightDirection="440.1425344077604 302.55568093991525" />
+							<PathPointType Anchor="440.0638347996006 302.33138002213263" LeftDirection="440.0638347996006 302.33138002213263" RightDirection="440.0497992433654 302.3044645819537" />
+							<PathPointType Anchor="439.98392257297843 302.1594394335893" LeftDirection="440.02355710791267 302.25204395676883" RightDirection="439.9443215357916 302.06664732302335" />
+							<PathPointType Anchor="439.8918339151116 301.97507118069444" LeftDirection="439.9051961666204 302.0019263249278" RightDirection="439.8918339151116 301.97507118069444" />
+							<PathPointType Anchor="436.2419360878813 296.25626871867496" LeftDirection="436.2419360878813 296.25626871867496" RightDirection="436.2419360878813 296.25626871867496" />
+							<PathPointType Anchor="434.33154279463145 296.25626871867496" LeftDirection="434.33154279463145 296.25626871867496" RightDirection="434.33154279463145 296.25626871867496" />
+							<PathPointType Anchor="434.33154279463145 304.9540392719093" LeftDirection="434.33154279463145 304.9540392719093" RightDirection="434.33154279463145 304.9540392719093" />
+							<PathPointType Anchor="435.9125359870725 304.9540392719093" LeftDirection="435.9125359870725 304.9540392719093" RightDirection="435.9125359870725 304.9540392719093" />
+							<PathPointType Anchor="435.9125359870725 298.5752909853052" LeftDirection="435.9125359870725 298.5752909853052" RightDirection="435.95166135624373 298.72153880145623" />
+							<PathPointType Anchor="436.0308433319687 298.8789916141721" LeftDirection="435.978419357009 298.7740532203343" RightDirection="436.04426587942316 298.8912618391099" />
+							<PathPointType Anchor="436.13583867197735 299.0621673472531" LeftDirection="436.0699887997884 298.9571686574697" RightDirection="436.2285704865976 299.24854211522785" />
+							<PathPointType Anchor="436.32063234626645 299.40492634979597" LeftDirection="436.29439021081373 299.36696335246575" RightDirection="436.32063234626645 299.40492634979597" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="431.6518904771255 304.9540392719093" LeftDirection="431.6518904771255 304.9540392719093" RightDirection="431.6518904771255 304.9540392719093" />
+							<PathPointType Anchor="433.39143520840304 304.9540392719093" LeftDirection="433.39143520840304 304.9540392719093" RightDirection="433.39143520840304 304.9540392719093" />
+							<PathPointType Anchor="430.2417491964314 296.25626871867496" LeftDirection="430.2417491964314 296.25626871867496" RightDirection="430.2417491964314 296.25626871867496" />
+							<PathPointType Anchor="428.7533270294223 296.25626871867496" LeftDirection="428.7533270294223 296.25626871867496" RightDirection="428.7533270294223 296.25626871867496" />
+							<PathPointType Anchor="425.6036376676759 304.9540392719093" LeftDirection="425.6036376676759 304.9540392719093" RightDirection="425.6036376676759 304.9540392719093" />
+							<PathPointType Anchor="427.34317569940396 304.9540392719093" LeftDirection="427.34317569940396 304.9540392719093" RightDirection="427.34317569940396 304.9540392719093" />
+							<PathPointType Anchor="428.0549391897171 302.8057985717563" LeftDirection="428.0549391897171 302.8057985717563" RightDirection="428.0549391897171 302.8057985717563" />
+							<PathPointType Anchor="430.9668648889292 302.8057985717563" LeftDirection="430.9668648889292 302.8057985717563" RightDirection="430.9668648889292 302.8057985717563" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="430.5186248290378 301.39568408926027" LeftDirection="430.5186248290378 301.39568408926027" RightDirection="430.5186248290378 301.39568408926027" />
+							<PathPointType Anchor="428.50269018249384 301.39568408926027" LeftDirection="428.50269018249384 301.39568408926027" RightDirection="428.50269018249384 301.39568408926027" />
+							<PathPointType Anchor="429.5047552026425 298.24596122976635" LeftDirection="429.5047552026425 298.24596122976635" RightDirection="429.5047552026425 298.24596122976635" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="424.540663693106 298.32520685121176" LeftDirection="423.6184238054357 297.9165678285072" RightDirection="424.540663693106 298.32520685121176" />
+							<PathPointType Anchor="425.1999898093605 296.83684498014816" LeftDirection="425.1999898093605 296.83684498014816" RightDirection="424.6199629109475 296.5588706214213" />
+							<PathPointType Anchor="423.96117945820384 296.33447590994547" LeftDirection="424.38269501507745 296.46730117864195" RightDirection="423.4207837449505 296.1769695008335" />
+							<PathPointType Anchor="422.32772879305554 296.1111799245902" LeftDirection="422.90720967818294 296.1111799245902" RightDirection="421.3128240862601 296.1111799245902" />
+							<PathPointType Anchor="420.139883705941 296.6905971639972" LeftDirection="420.7724283730068 296.25626871867496" RightDirection="419.86300807333464 296.88823722448245" />
+							<PathPointType Anchor="419.49455294862463 297.33702664743413" LeftDirection="419.6390990791987 297.1126955816787" RightDirection="419.28346354248686 297.66642004869334" />
+							<PathPointType Anchor="419.1517939460818 298.54966185863327" LeftDirection="419.1517939460818 298.1141140952992" RightDirection="419.1517939460818 299.49868989504165" />
+							<PathPointType Anchor="421.1676749962297 300.9601664738991" LeftDirection="419.62573347791505 300.07707540382324" RightDirection="421.1676749962297 300.9601664738991" />
+							<PathPointType Anchor="422.5119731042843 301.7250138447991" LeftDirection="422.5119731042843 301.7250138447991" RightDirection="423.0785774552427 302.040954550631" />
+							<PathPointType Anchor="423.27563130514534 302.6596144013257" LeftDirection="423.27563130514534 302.29107218247196" RightDirection="423.27563130514534 303.1865239214041" />
+							<PathPointType Anchor="422.0112119259653 303.5293700180907" LeftDirection="422.7760324986673 303.5293700180907" RightDirection="421.6684261252244 303.5293700180907" />
+							<PathPointType Anchor="420.75900582555226 303.27925238624965" LeftDirection="421.19443299699503 303.43895289782796" RightDirection="420.4162468230094 303.1475559916466" />
+							<PathPointType Anchor="419.52079508407724 302.67410217715315" LeftDirection="420.15276024010996 303.0168310317232" RightDirection="419.52079508407724 302.67410217715315" />
+							<PathPointType Anchor="418.82179758536614 304.20142862819955" LeftDirection="418.82179758536614 304.20142862819955" RightDirection="419.07249472824026 304.31991351115784" />
+							<PathPointType Anchor="419.3890082455557 304.46616132730884" LeftDirection="419.2700979412032 304.41258168005777" RightDirection="420.2978858817171 304.88713087089695" />
+							<PathPointType Anchor="421.20730618138924 305.072463858922" LeftDirection="420.5881874115528 304.9797320443017" RightDirection="421.4573936652574 305.09705790519376" />
+							<PathPointType Anchor="421.9849697905127 305.12379245753584" LeftDirection="421.72145975918994 305.12379245753584" RightDirection="423.90869183752386 305.12379245753584" />
+							<PathPointType Anchor="425.04202783088147 302.6596144013257" LeftDirection="425.04202783088147 304.21598004974743" RightDirection="425.04202783088147 302.05440724605836" />
+							<PathPointType Anchor="424.4485683356897 301.10647458599567" LeftDirection="424.81757282346 301.47374054066665" RightDirection="424.04048202582015 300.6967736846929" />
+							<PathPointType Anchor="421.8398207004822 299.43171784830884" LeftDirection="423.17069626108236 300.1440842980784" RightDirection="421.2201257693874 299.10229429907685" />
+							<PathPointType Anchor="421.00963932270594 298.5093841669454" LeftDirection="421.00963932270594 298.8789916141721" RightDirection="421.00963932270594 298.0215028725702" />
+							<PathPointType Anchor="422.2875783928085 297.7066340946608" LeftDirection="421.510427299223 297.7066340946608" RightDirection="422.8669956322155 297.7066340946608" />
+						</PathPointArray>
+					</GeometryPathType>
+				</PathGeometry>
+			</Properties>
+			<TextWrapPreference Inverse="false" ApplyToMasterPageOnly="false" TextWrapSide="BothSides" TextWrapMode="None">
+				<Properties>
+					<TextWrapOffset Top="0" Left="0" Bottom="0" Right="0" />
+				</Properties>
+			</TextWrapPreference>
+			<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+			<ObjectExportOption EpubType="$ID/" SizeType="DefaultSize" CustomSize="$ID/" PreserveAppearanceFromLayout="PreserveAppearanceDefault" AltTextSourceType="SourceXMLStructure" ActualTextSourceType="SourceXMLStructure" CustomAltText="$ID/" CustomActualText="$ID/" ApplyTagType="TagFromStructure" ImageConversionType="JPEG" ImageExportResolution="Ppi300" GIFOptionsPalette="AdaptivePalette" GIFOptionsInterlaced="true" JPEGOptionsQuality="High" JPEGOptionsFormat="BaselineEncoding" ImageAlignment="AlignLeft" ImageSpaceBefore="0" ImageSpaceAfter="0" UseImagePageBreak="false" ImagePageBreak="PageBreakBefore" CustomImageAlignment="false" SpaceUnit="CssPixel" CustomLayout="false" CustomLayoutType="AlignmentAndSpacing">
+				<Properties>
+					<AltMetadataProperty NamespacePrefix="$ID/" PropertyPath="$ID/" />
+					<ActualMetadataProperty NamespacePrefix="$ID/" PropertyPath="$ID/" />
+				</Properties>
+			</ObjectExportOption>
+		</Polygon>
+		<Polygon Self="u29768" ContentType="Unassigned" StoryTitle="$ID/" ParentInterfaceChangeCount="" TargetInterfaceChangeCount="" LastUpdatedInterfaceChangeCount="" OverriddenPageItemProps="" AllowOverrides="true" HorizontalLayoutConstraints="FlexibleDimension FixedDimension FlexibleDimension" VerticalLayoutConstraints="FlexibleDimension FixedDimension FlexibleDimension" FillColor="Color/Black" StrokeWeight="1" MiterLimit="10" GradientFillStart="0 0" GradientFillLength="0" GradientFillAngle="0" GradientStrokeStart="0 0" GradientStrokeLength="0" GradientStrokeAngle="0" ItemLayer="u12d" Locked="false" LocalDisplaySetting="Default" GradientFillHiliteLength="0" GradientFillHiliteAngle="0" GradientStrokeHiliteLength="0" GradientStrokeHiliteAngle="0" AppliedObjectStyle="ObjectStyle/$ID/[None]" Visible="true" Name="$ID/" ItemTransform="1 0 0 1 -522.9918323622051 -688.6972176536225">
+			<Properties>
+				<PathGeometry>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="466.29891897637793 296.83684498014816" LeftDirection="466.29891897637793 296.83684498014816" RightDirection="465.7194112930524 296.5588706214213" />
+							<PathPointType Anchor="465.060624490534 296.33447590994547" LeftDirection="465.4817112762387 296.46730117864195" RightDirection="464.5196492662476 296.1769695008335" />
+							<PathPointType Anchor="463.4261353952108 296.1111799245902" LeftDirection="464.00668820826064 296.1111799245902" RightDirection="462.41159581386404 296.1111799245902" />
+							<PathPointType Anchor="461.2392952405235 296.6905971639972" LeftDirection="461.8719035533098 296.25626871867496" RightDirection="460.96196068877543 296.88823722448245" />
+							<PathPointType Anchor="460.593358173976 297.33702664743413" LeftDirection="460.737961250721 297.1126955816787" RightDirection="460.38238935972953 297.66642004869334" />
+							<PathPointType Anchor="460.25069296512646 298.54966185863327" LeftDirection="460.25069296512646 298.1141140952992" RightDirection="460.25069296512646 299.49868989504165" />
+							<PathPointType Anchor="462.26662761167046 300.9601664738991" LeftDirection="460.72468609335584 300.07707540382324" RightDirection="462.26662761167046 300.9601664738991" />
+							<PathPointType Anchor="463.6114147868397 301.7250138447991" LeftDirection="463.6114147868397 301.7250138447991" RightDirection="464.17740612901747 302.040954550631" />
+							<PathPointType Anchor="464.3750495392775 302.6596144013257" LeftDirection="464.3750495392775 302.29107218247196" RightDirection="464.3750495392775 303.1865239214041" />
+							<PathPointType Anchor="463.10965537564294 303.5293700180907" LeftDirection="463.8743788048769 303.5293700180907" RightDirection="462.7673519424671 303.5293700180907" />
+							<PathPointType Anchor="461.8574124277075 303.27925238624965" LeftDirection="462.29280610140273 303.43895289782796" RightDirection="461.5161507744814 303.1475559916466" />
+							<PathPointType Anchor="460.61971755154525 302.67410217715315" LeftDirection="461.2521449764945 303.0168310317232" RightDirection="460.61971755154525 302.67410217715315" />
+							<PathPointType Anchor="459.92129956386725 304.20142862819955" LeftDirection="459.92129956386725 304.20142862819955" RightDirection="460.17184261710247 304.31991351115784" />
+							<PathPointType Anchor="460.4874215472605 304.46616132730884" LeftDirection="460.36893331452745 304.41258168005777" RightDirection="461.39669110706853 304.88713087089695" />
+							<PathPointType Anchor="462.30669426754855 305.072463858922" LeftDirection="461.68711657857017 304.9797320443017" RightDirection="462.55680854961486 305.09705790519376" />
+							<PathPointType Anchor="463.08322565280383 305.12379245753584" LeftDirection="462.82026498454144 305.12379245753584" RightDirection="465.0071051392286 305.12379245753584" />
+							<PathPointType Anchor="466.1409201503766 302.6596144013257" LeftDirection="466.1409201503766 304.21598004974743" RightDirection="466.1409201503766 302.05440724605836" />
+							<PathPointType Anchor="465.5480736639655 301.10647458599567" LeftDirection="465.9170446539882 301.47374054066665" RightDirection="465.1394078430629 300.6967736846929" />
+							<PathPointType Anchor="462.9392891812357 299.43171784830884" LeftDirection="464.2694679886862 300.1440842980784" RightDirection="462.31953730397 299.10229429907685" />
+							<PathPointType Anchor="462.10856513994867 298.5093841669454" LeftDirection="462.10856513994867 298.8789916141721" RightDirection="462.10856513994867 298.0215028725702" />
+							<PathPointType Anchor="463.38692628167075 297.7066340946608" LeftDirection="462.6092928205201 297.7066340946608" RightDirection="463.9664440143204 297.7066340946608" />
+							<PathPointType Anchor="465.63958616057397 298.32520685121176" LeftDirection="464.7179592816844 297.9165678285072" RightDirection="465.63958616057397 298.32520685121176" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="459.23614668423016 300.6040452198473" LeftDirection="459.23614668423016 303.2535596138573" RightDirection="459.23614668423016 297.9165678285072" />
+							<PathPointType Anchor="454.62452182448453 296.09879245753586" LeftDirection="457.36506299776306 296.09879245753586" RightDirection="451.8699852922679 296.09879245753586" />
+							<PathPointType Anchor="449.9992667312495 300.6040452198473" LeftDirection="449.9992667312495 297.9165678285072" RightDirection="450.01210976767095 303.2535596138573" />
+							<PathPointType Anchor="454.62452182448453 305.12379245753584" LeftDirection="451.909623176977 305.12379245753584" RightDirection="457.3253648171083 305.12379245753584" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="457.4704569609679 300.6040452198473" LeftDirection="457.4704569609679 298.8522336134067" RightDirection="457.4704569609679 302.37150027440686" />
+							<PathPointType Anchor="454.62452182448453 303.67451910812116" LeftDirection="456.25797918918244 303.67451910812116" RightDirection="452.97762181368364 303.67451910812116" />
+							<PathPointType Anchor="451.7650201002321 300.6040452198473" LeftDirection="451.7650201002321 302.37150027440686" RightDirection="451.7650201002321 298.8522336134067" />
+							<PathPointType Anchor="454.62452182448453 297.53469350611743" LeftDirection="452.97762181368364 297.53469350611743" RightDirection="456.25797918918244 297.53469350611743" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="447.06443862201826 297.66642004869334" LeftDirection="447.06443862201826 297.66642004869334" RightDirection="447.06443862201826 297.66642004869334" />
+							<PathPointType Anchor="449.6744390729852 297.66642004869334" LeftDirection="449.6744390729852 297.66642004869334" RightDirection="449.6744390729852 297.66642004869334" />
+							<PathPointType Anchor="449.6744390729852 296.25626871867496" LeftDirection="449.6744390729852 296.25626871867496" RightDirection="449.6744390729852 296.25626871867496" />
+							<PathPointType Anchor="442.7954220249515 296.25626871867496" LeftDirection="442.7954220249515 296.25626871867496" RightDirection="442.7954220249515 296.25626871867496" />
+							<PathPointType Anchor="442.7954220249515 297.66642004869334" LeftDirection="442.7954220249515 297.66642004869334" RightDirection="442.7954220249515 297.66642004869334" />
+							<PathPointType Anchor="445.40481281691245 297.66642004869334" LeftDirection="445.40481281691245 297.66642004869334" RightDirection="445.40481281691245 297.66642004869334" />
+							<PathPointType Anchor="445.40481281691245 304.9540392719093" LeftDirection="445.40481281691245 304.9540392719093" RightDirection="445.40481281691245 304.9540392719093" />
+							<PathPointType Anchor="447.06443862201826 304.9540392719093" LeftDirection="447.06443862201826 304.9540392719093" RightDirection="447.06443862201826 304.9540392719093" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="440.0497992433654 305.0333753372732" LeftDirection="440.0497992433654 305.0333753372732" RightDirection="440.0497992433654 305.0333753372732" />
+							<PathPointType Anchor="441.78934062486815 305.0333753372732" LeftDirection="441.78934062486815 305.0333753372732" RightDirection="441.78934062486815 305.0333753372732" />
+							<PathPointType Anchor="441.78934062486815 296.25626871867496" LeftDirection="441.78934062486815 296.25626871867496" RightDirection="441.78934062486815 296.25626871867496" />
+							<PathPointType Anchor="440.22119716839796 296.25626871867496" LeftDirection="440.22119716839796 296.25626871867496" RightDirection="440.22119716839796 296.25626871867496" />
+							<PathPointType Anchor="440.22119716839796 302.71209532245626" LeftDirection="440.22119716839796 302.71209532245626" RightDirection="440.22119716839796 302.71209532245626" />
+							<PathPointType Anchor="440.1425344077604 302.55568093991525" LeftDirection="440.1425344077604 302.55568093991525" RightDirection="440.1425344077604 302.55568093991525" />
+							<PathPointType Anchor="440.0638347996006 302.33138002213263" LeftDirection="440.0638347996006 302.33138002213263" RightDirection="440.0497992433654 302.3044645819537" />
+							<PathPointType Anchor="439.98392257297843 302.1594394335893" LeftDirection="440.02355710791267 302.25204395676883" RightDirection="439.9443215357916 302.06664732302335" />
+							<PathPointType Anchor="439.8918339151116 301.97507118069444" LeftDirection="439.9051961666204 302.0019263249278" RightDirection="439.8918339151116 301.97507118069444" />
+							<PathPointType Anchor="436.2419360878813 296.25626871867496" LeftDirection="436.2419360878813 296.25626871867496" RightDirection="436.2419360878813 296.25626871867496" />
+							<PathPointType Anchor="434.33154279463145 296.25626871867496" LeftDirection="434.33154279463145 296.25626871867496" RightDirection="434.33154279463145 296.25626871867496" />
+							<PathPointType Anchor="434.33154279463145 304.9540392719093" LeftDirection="434.33154279463145 304.9540392719093" RightDirection="434.33154279463145 304.9540392719093" />
+							<PathPointType Anchor="435.9125359870725 304.9540392719093" LeftDirection="435.9125359870725 304.9540392719093" RightDirection="435.9125359870725 304.9540392719093" />
+							<PathPointType Anchor="435.9125359870725 298.5752909853052" LeftDirection="435.9125359870725 298.5752909853052" RightDirection="435.95166135624373 298.72153880145623" />
+							<PathPointType Anchor="436.0308433319687 298.8789916141721" LeftDirection="435.978419357009 298.7740532203343" RightDirection="436.04426587942316 298.8912618391099" />
+							<PathPointType Anchor="436.13583867197735 299.0621673472531" LeftDirection="436.0699887997884 298.9571686574697" RightDirection="436.2285704865976 299.24854211522785" />
+							<PathPointType Anchor="436.32063234626645 299.40492634979597" LeftDirection="436.29439021081373 299.36696335246575" RightDirection="436.32063234626645 299.40492634979597" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="431.6518904771255 304.9540392719093" LeftDirection="431.6518904771255 304.9540392719093" RightDirection="431.6518904771255 304.9540392719093" />
+							<PathPointType Anchor="433.39143520840304 304.9540392719093" LeftDirection="433.39143520840304 304.9540392719093" RightDirection="433.39143520840304 304.9540392719093" />
+							<PathPointType Anchor="430.2417491964314 296.25626871867496" LeftDirection="430.2417491964314 296.25626871867496" RightDirection="430.2417491964314 296.25626871867496" />
+							<PathPointType Anchor="428.7533270294223 296.25626871867496" LeftDirection="428.7533270294223 296.25626871867496" RightDirection="428.7533270294223 296.25626871867496" />
+							<PathPointType Anchor="425.6036376676759 304.9540392719093" LeftDirection="425.6036376676759 304.9540392719093" RightDirection="425.6036376676759 304.9540392719093" />
+							<PathPointType Anchor="427.34317569940396 304.9540392719093" LeftDirection="427.34317569940396 304.9540392719093" RightDirection="427.34317569940396 304.9540392719093" />
+							<PathPointType Anchor="428.0549391897171 302.8057985717563" LeftDirection="428.0549391897171 302.8057985717563" RightDirection="428.0549391897171 302.8057985717563" />
+							<PathPointType Anchor="430.9668648889292 302.8057985717563" LeftDirection="430.9668648889292 302.8057985717563" RightDirection="430.9668648889292 302.8057985717563" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="430.5186248290378 301.39568408926027" LeftDirection="430.5186248290378 301.39568408926027" RightDirection="430.5186248290378 301.39568408926027" />
+							<PathPointType Anchor="428.50269018249384 301.39568408926027" LeftDirection="428.50269018249384 301.39568408926027" RightDirection="428.50269018249384 301.39568408926027" />
+							<PathPointType Anchor="429.5047552026425 298.24596122976635" LeftDirection="429.5047552026425 298.24596122976635" RightDirection="429.5047552026425 298.24596122976635" />
+						</PathPointArray>
+					</GeometryPathType>
+					<GeometryPathType PathOpen="false">
+						<PathPointArray>
+							<PathPointType Anchor="424.540663693106 298.32520685121176" LeftDirection="423.6184238054357 297.9165678285072" RightDirection="424.540663693106 298.32520685121176" />
+							<PathPointType Anchor="425.1999898093605 296.83684498014816" LeftDirection="425.1999898093605 296.83684498014816" RightDirection="424.6199629109475 296.5588706214213" />
+							<PathPointType Anchor="423.96117945820384 296.33447590994547" LeftDirection="424.38269501507745 296.46730117864195" RightDirection="423.4207837449505 296.1769695008335" />
+							<PathPointType Anchor="422.32772879305554 296.1111799245902" LeftDirection="422.90720967818294 296.1111799245902" RightDirection="421.3128240862601 296.1111799245902" />
+							<PathPointType Anchor="420.139883705941 296.6905971639972" LeftDirection="420.7724283730068 296.25626871867496" RightDirection="419.86300807333464 296.88823722448245" />
+							<PathPointType Anchor="419.49455294862463 297.33702664743413" LeftDirection="419.6390990791987 297.1126955816787" RightDirection="419.28346354248686 297.66642004869334" />
+							<PathPointType Anchor="419.1517939460818 298.54966185863327" LeftDirection="419.1517939460818 298.1141140952992" RightDirection="419.1517939460818 299.49868989504165" />
+							<PathPointType Anchor="421.1676749962297 300.9601664738991" LeftDirection="419.62573347791505 300.07707540382324" RightDirection="421.1676749962297 300.9601664738991" />
+							<PathPointType Anchor="422.5119731042843 301.7250138447991" LeftDirection="422.5119731042843 301.7250138447991" RightDirection="423.0785774552427 302.040954550631" />
+							<PathPointType Anchor="423.27563130514534 302.6596144013257" LeftDirection="423.27563130514534 302.29107218247196" RightDirection="423.27563130514534 303.1865239214041" />
+							<PathPointType Anchor="422.0112119259653 303.5293700180907" LeftDirection="422.7760324986673 303.5293700180907" RightDirection="421.6684261252244 303.5293700180907" />
+							<PathPointType Anchor="420.75900582555226 303.27925238624965" LeftDirection="421.19443299699503 303.43895289782796" RightDirection="420.4162468230094 303.1475559916466" />
+							<PathPointType Anchor="419.52079508407724 302.67410217715315" LeftDirection="420.15276024010996 303.0168310317232" RightDirection="419.52079508407724 302.67410217715315" />
+							<PathPointType Anchor="418.82179758536614 304.20142862819955" LeftDirection="418.82179758536614 304.20142862819955" RightDirection="419.07249472824026 304.31991351115784" />
+							<PathPointType Anchor="419.3890082455557 304.46616132730884" LeftDirection="419.2700979412032 304.41258168005777" RightDirection="420.2978858817171 304.88713087089695" />
+							<PathPointType Anchor="421.20730618138924 305.072463858922" LeftDirection="420.5881874115528 304.9797320443017" RightDirection="421.4573936652574 305.09705790519376" />
+							<PathPointType Anchor="421.9849697905127 305.12379245753584" LeftDirection="421.72145975918994 305.12379245753584" RightDirection="423.90869183752386 305.12379245753584" />
+							<PathPointType Anchor="425.04202783088147 302.6596144013257" LeftDirection="425.04202783088147 304.21598004974743" RightDirection="425.04202783088147 302.05440724605836" />
+							<PathPointType Anchor="424.4485683356897 301.10647458599567" LeftDirection="424.81757282346 301.47374054066665" RightDirection="424.04048202582015 300.6967736846929" />
+							<PathPointType Anchor="421.8398207004822 299.43171784830884" LeftDirection="423.17069626108236 300.1440842980784" RightDirection="421.2201257693874 299.10229429907685" />
+							<PathPointType Anchor="421.00963932270594 298.5093841669454" LeftDirection="421.00963932270594 298.8789916141721" RightDirection="421.00963932270594 298.0215028725702" />
+							<PathPointType Anchor="422.2875783928085 297.7066340946608" LeftDirection="421.510427299223 297.7066340946608" RightDirection="422.8669956322155 297.7066340946608" />
+						</PathPointArray>
+					</GeometryPathType>
+				</PathGeometry>
+			</Properties>
+			<TextWrapPreference Inverse="false" ApplyToMasterPageOnly="false" TextWrapSide="BothSides" TextWrapMode="None">
+				<Properties>
+					<TextWrapOffset Top="0" Left="0" Bottom="0" Right="0" />
+				</Properties>
+			</TextWrapPreference>
+			<InCopyExportOption IncludeGraphicProxies="true" IncludeAllResources="false" />
+			<ObjectExportOption EpubType="$ID/" SizeType="DefaultSize" CustomSize="$ID/" PreserveAppearanceFromLayout="PreserveAppearanceDefault" AltTextSourceType="SourceXMLStructure" ActualTextSourceType="SourceXMLStructure" CustomAltText="$ID/" CustomActualText="$ID/" ApplyTagType="TagFromStructure" ImageConversionType="JPEG" ImageExportResolution="Ppi300" GIFOptionsPalette="AdaptivePalette" GIFOptionsInterlaced="true" JPEGOptionsQuality="High" JPEGOptionsFormat="BaselineEncoding" ImageAlignment="AlignLeft" ImageSpaceBefore="0" ImageSpaceAfter="0" UseImagePageBreak="false" ImagePageBreak="PageBreakBefore" CustomImageAlignment="false" SpaceUnit="CssPixel" CustomLayout="false" CustomLayoutType="AlignmentAndSpacing">
+				<Properties>
+					<AltMetadataProperty NamespacePrefix="$ID/" PropertyPath="$ID/" />
+					<ActualMetadataProperty NamespacePrefix="$ID/" PropertyPath="$ID/" />
+				</Properties>
+			</ObjectExportOption>
+		</Polygon>
+	</MasterSpread>
+</idPkg:MasterSpread>

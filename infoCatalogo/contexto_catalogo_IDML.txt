@@ -63,6 +63,12 @@ R-IDML-04 Delimitación por página dentro de un spread
 En un spread con dos páginas, no se permite agrupar contenido cruzando páginas.
 Cada id_modulo se asocia a una única página del spread, determinada por la geometría del TextFrame que lo contiene (GeometricBounds e ItemTransform respecto a la Page). Solo se consideran candidatos frames contenidos en esa misma página.
 
+R-IDML-PAGE-01 Formato de numeración de páginas
+Las páginas del catálogo siguen el formato capítulo.página (ej: "1.20", "2.15").
+El capítulo se extrae del primer dígito del nombre del archivo IDML (ej: "1.2 Módulos..." → capítulo "1").
+La página corresponde al atributo Name del elemento <Page> en el XML del Spread.
+El campo page_number en JSON Fase 1 refleja esta composición (capítulo.página) para facilitar trazabilidad con el catálogo fuente.
+
 R-IDML-05 Firma de cabecera de especificaciones
 Una sección se considera especificaciones cuando contiene una cabecera de tabla con los campos semánticos Descripción, Código, M y una columna de dimensión que puede aparecer como Ancho, Ancho hasta o Alto hasta, junto con una serie de columnas de grupos de precio (por ejemplo 1..9).
 Señal primaria observada para cabecera: ParagraphStyle/Txt_10_cab_1_9.

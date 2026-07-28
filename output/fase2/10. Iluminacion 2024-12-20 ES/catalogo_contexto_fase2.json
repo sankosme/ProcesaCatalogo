@@ -1,0 +1,3804 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:29.039888",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json"
+    ],
+    "total_pages_input": 17,
+    "total_info_pages": 10,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "funcionamiento": 2,
+      "informacion_general": 2,
+      "limitaciones": 4,
+      "otros": 2
+    },
+    "by_page_type": {
+      "other": 10
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Especificaciones",
+      "texto_raw": "Especificaciones\n10.4\nInterruptor por radiofrecuencia\n230V - 550W máximo.\nIncluye interruptor y receptor.\nInterruptor apto para encastrar.\nIncluye una pila plana de 3V.\nDriver 20W\n20W máximo.\n100 - 240V.\nLa potencia del driver limita la longitud de tira LED, en función de su potencia, y la cantidad de focos que se pueden conectar.\nDispone de 4 contactos.\nDriver 40W\n40W máximo.\n100 - 240V.\nLa potencia del driver limita la longitud de tira LED, en función de su potencia, y la cantidad de focos que se pueden conectar.\nDispone de 4 contactos.\nDriver 90W\n90W máximo.\n100 - 240V.\nLa potencia del driver limita la longitud de tira LED, en función de su potencia, y la cantidad de focos que se pueden conectar.\nDispone de 6 contactos.\nCable de extensión\nPara prolongar la conexión entre la iluminación y el driver.\nLongitud 200 cm.\nLongitud máxima de cable desde el driver hasta la tira flexible o foco LED, de 10 m.\nLa combinación de  grandes longitudes de cable y tiras LED producen pérdidas de tensión en el cable y, por lo tanto, menor luminosidad.\nCable de extensión para interruptor\nPara prolongar la conexión entre el interruptor mecánico o el sensor de puerta por infrarrojo y el driver.\nLongitud 200 cm.\nLa longitud de cable entre el driver y el interruptor o sensor debe ser < 600 cm.\nDistribuidor 6 contactos\nCable de longitud 8 cm.\nPermite aumentar el número de contactos en cada driver.\nPotencia máxima total 120W.\nTipos de toma de corriente\nPor defecto, se suministra la toma de corriente tipo F.\nEn caso de necesitar otro tipo de toma, se debe indicar en la columna Observaciones.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Especificaciones",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.9768897595783
+          },
+          {
+            "index": 1,
+            "text": "10.4",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771577004
+          },
+          {
+            "index": 2,
+            "text": "Interruptor por radiofrecuencia",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.811025548121,
+            "y_pos": -320.6901538084655
+          },
+          {
+            "index": 3,
+            "text": "230V - 550W máximo. Incluye interruptor y receptor. Interruptor apto para encastrar. Incluye una pila plana de 3V.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819090265562,
+            "y_pos": -320.6901538084655
+          },
+          {
+            "index": 4,
+            "text": "Driver 20W",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110209052988,
+            "y_pos": -198.9104458538436
+          },
+          {
+            "index": 5,
+            "text": "20W máximo. 100 - 240V. La potencia del driver limita la longitud de tira LED, en función de su potencia, y la cantidad de focos que se pueden conectar. Dispone de 4 contactos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881862598334,
+            "y_pos": -198.9104458538436
+          },
+          {
+            "index": 6,
+            "text": "Driver 40W",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110209052988,
+            "y_pos": -130.993545219078
+          },
+          {
+            "index": 7,
+            "text": "40W máximo. 100 - 240V. La potencia del driver limita la longitud de tira LED, en función de su potencia, y la cantidad de focos que se pueden conectar. Dispone de 4 contactos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881862598334,
+            "y_pos": -130.993545219078
+          },
+          {
+            "index": 8,
+            "text": "Driver 90W",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110246936288,
+            "y_pos": -63.45405547298424
+          },
+          {
+            "index": 9,
+            "text": "90W máximo. 100 - 240V. La potencia del driver limita la longitud de tira LED, en función de su potencia, y la cantidad de focos que se pueden conectar. Dispone de 6 contactos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881900481634,
+            "y_pos": -63.45405547298424
+          },
+          {
+            "index": 10,
+            "text": "Cable de extensión",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81102512404874,
+            "y_pos": 6.280747374091163
+          },
+          {
+            "index": 11,
+            "text": "Para prolongar la conexión entre la iluminación y el driver. Longitud 200 cm. Longitud máxima de cable desde el driver hasta la tira flexible o foco LED, de 10 m. La combinación de  grandes longitudes de cable y tiras LED producen pérdidas de tensión en el cable y, por lo tanto, menor luminosidad.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819047858336,
+            "y_pos": 6.280747374091163
+          },
+          {
+            "index": 12,
+            "text": "Cable de extensión para interruptor",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81102083400975,
+            "y_pos": 84.48851044498451
+          },
+          {
+            "index": 13,
+            "text": "Para prolongar la conexión entre el interruptor mecánico o el sensor de puerta por infrarrojo y el driver. Longitud 200 cm. La longitud de cable entre el driver y el interruptor o sensor debe ser < 600 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818618854438,
+            "y_pos": 84.48851044498451
+          },
+          {
+            "index": 14,
+            "text": "Distribuidor 6 contactos",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110213030039,
+            "y_pos": 144.69630495716018
+          },
+          {
+            "index": 15,
+            "text": "Cable de longitud 8 cm. Permite aumentar el número de contactos en cada driver. Potencia máxima total 120W.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881866575385,
+            "y_pos": 144.69630495716018
+          },
+          {
+            "index": 16,
+            "text": "Tipos de toma de corriente",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110276955819,
+            "y_pos": 186.90412934146883
+          },
+          {
+            "index": 17,
+            "text": "Por defecto, se suministra la toma de corriente tipo F. En caso de necesitar otro tipo de toma, se debe indicar en la columna Observaciones.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819305011654,
+            "y_pos": 186.90412934146883
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-INT%20RF_00_00_001.eps",
+            "basename": "CAP10-INT%20RF_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              -338.74015471614837,
+              -399.9789387107901,
+              -235.38565489925384
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-DRIVER20_00_00_001.eps",
+            "basename": "CAP10-DRIVER20_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-DRIVER20",
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              -216.96044446245475,
+              -481.69133342514556,
+              -167.46874524370475
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-DRIVER40_00_00_001.eps",
+            "basename": "CAP10-DRIVER40_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-DRIVER40",
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              -149.04354410539912,
+              -481.69133342514556,
+              -99.9292443312292
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-DRIVER90_00_00_001.eps",
+            "basename": "CAP10-DRIVER90_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-DRIVER90",
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.92913402329,
+              -81.5040538872592,
+              -481.1834370018056,
+              -30.19445305718108
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-CABLE-EXTENS-ILUM_00_00_001.eps",
+            "basename": "CAP10-CABLE-EXTENS-ILUM_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-CABLE-EXTENS-ILUM",
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.92913402329,
+              -11.769253226890555,
+              -481.73723186264544,
+              5.288445976600656
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-CABLE-EXTENS-INTERRUPTOR_00_00_001.eps",
+            "basename": "CAP10-CABLE-EXTENS-INTERRUPTOR_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-CABLE-EXTENS-INTERRUPTOR",
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              66.438511410653,
+              -481.80653728256743,
+              87.92241148084344
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-DISTRIBUIDOR6_00_00_001.eps",
+            "basename": "CAP10-DISTRIBUIDOR6_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-DISTRIBUIDOR6",
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              126.64630463443757,
+              -481.7376362205557,
+              149.56040528141023
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/T/TI/TIPOS-ENCHUFE_00_00_001.eps",
+            "basename": "TIPOS-ENCHUFE_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "TIPOS-ENCHUFE",
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.92913402329,
+              168.85413065961507,
+              -407.26504100571185,
+              220.93723002484944
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.4",
+        "global_page_number": 1,
+        "spread_index": 16,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Opciones de instalación",
+      "texto_raw": "Opciones de instalación\n10.5\nConexión sin interruptor\nComponentes necesarios:\nIACD (cable de alimentación para driver 110 - 220V)\nIAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W)\nConexión con mando a distancia\nComponentes necesarios:\nIACD (cable de alimentación para driver 110 - 220V)\nIAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W)\nIAMR (mando a distancia con receptor)\nConexión con App\nComponentes necesarios:\nIACD (cable de alimentación para driver 110 - 220V)\nIAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W)\nIAR (Receptor)\nConexión con interruptor\npor radiofrecuencia\nComponentes necesarios:\nIAIR (interruptor por radiofrecuencia)\nIACD (cable de alimentación para driver 110 - 220V)\nIAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W)\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Opciones de instalación",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595783
+          },
+          {
+            "index": 1,
+            "text": "10.5",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.88744094259044
+          },
+          {
+            "index": 2,
+            "text": "Conexión sin interruptor",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110260503644,
+            "y_pos": -320.6901547161483
+          },
+          {
+            "index": 3,
+            "text": "Componentes necesarios: IACD (cable de alimentación para driver 110 - 220V) IAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13386069582975,
+            "y_pos": -320.6901547161483
+          },
+          {
+            "index": 4,
+            "text": "Conexión con mando a distancia",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110215325421,
+            "y_pos": -191.40257114562286
+          },
+          {
+            "index": 5,
+            "text": "Componentes necesarios: IACD (cable de alimentación para driver 110 - 220V) IAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W) IAMR (mando a distancia con receptor)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338561780075,
+            "y_pos": -191.40257114562286
+          },
+          {
+            "index": 6,
+            "text": "Conexión con App",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110215325421,
+            "y_pos": -39.05836338195098
+          },
+          {
+            "index": 7,
+            "text": "Componentes necesarios: IACD (cable de alimentación para driver 110 - 220V) IAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W) IAR (Receptor)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338561780075,
+            "y_pos": -39.05836338195098
+          },
+          {
+            "index": 8,
+            "text": "Conexión con interruptor por radiofrecuencia",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.81102252131166,
+            "y_pos": 113.28584432385907
+          },
+          {
+            "index": 9,
+            "text": "Componentes necesarios: IAIR (interruptor por radiofrecuencia) IACD (cable de alimentación para driver 110 - 220V) IAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385716677703,
+            "y_pos": 113.28584432385907
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-CONEXION_00_00_001.eps",
+            "basename": "CAP10-CONEXION_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-CONEXION",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              56.69291305541992,
+              -338.7401518355011,
+              181.0084114074707,
+              -227.8777555952667
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-CONEXIONMANDO_00_00_001.eps",
+            "basename": "CAP10-CONEXIONMANDO_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-CONEXIONMANDO",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              56.692913055419936,
+              -209.45257231868845,
+              158.9122123718262,
+              -75.5335659710322
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-CONEXIONAPP_00_00_001.eps",
+            "basename": "CAP10-CONEXIONAPP_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-CONEXIONAPP",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              56.69291305541992,
+              -57.10836455501567,
+              166.9122123718262,
+              76.81064179264058
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-CONEXIONRF_00_00_001.eps",
+            "basename": "CAP10-CONEXIONRF_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-CONEXIONRF",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              56.69291305541993,
+              95.23584320865564,
+              226.20861434936523,
+              213.99514344058923
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.5",
+        "global_page_number": 2,
+        "spread_index": 16,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Opciones de instalación",
+      "texto_raw": "Opciones de instalación\n10.6\nConexión con interruptor\nmecánico\nComponentes necesarios:\nIACD (cable de alimentación para driver 110 - 220V)\nIAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W)\nIAIM (interruptor mecánico, se incluye en V-M1 / V-M3)\n\nDisponible la regulación con mando (IAMR) o App (IAR). Se debe pedir aparte.\nConexión con sensor de puerta por infrarrojo\nComponentes necesarios:\nIACD (cable de alimentación para driver 110 - 220V)\nIAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W)\nIAIS (sensor, se incluye en V-8S / V-S1 / V-S3)\n\nDisponible la regulación con mando (IAMR) o App (IAR). Se debe pedir aparte.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Opciones de instalación",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.9768897595785
+          },
+          {
+            "index": 1,
+            "text": "10.6",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.8882677157698
+          },
+          {
+            "index": 2,
+            "text": "Conexión con interruptor mecánico",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110226845957,
+            "y_pos": -320.69015020812486
+          },
+          {
+            "index": 3,
+            "text": "Componentes necesarios: IACD (cable de alimentación para driver 110 - 220V) IAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W) IAIM (interruptor mecánico, se incluye en V-M1 / V-M3)  Disponible la regulación con mando (IAMR) o App (IAR). Se debe pedir aparte.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881880391303,
+            "y_pos": -320.69015020812486
+          },
+          {
+            "index": 4,
+            "text": "Conexión con sensor de puerta por infrarrojo",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110249836679,
+            "y_pos": -159.0383555245284
+          },
+          {
+            "index": 5,
+            "text": "Componentes necesarios: IACD (cable de alimentación para driver 110 - 220V) IAD20 / IAD40 / IAD90 (driver 20W / 40W / 90W) IAIS (sensor, se incluye en V-8S / V-S1 / V-S3)  Disponible la regulación con mando (IAMR) o App (IAR). Se debe pedir aparte.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819033820251,
+            "y_pos": -159.0383555245284
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-CONEXIONM_00_00_001.eps",
+            "basename": "CAP10-CONEXIONM_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-CONEXIONM",
+            "element_type": "Rectangle",
+            "assigned_page": "6",
+            "item_rect": [
+              -566.9291340232901,
+              -338.7401547161487,
+              -440.3138309837393,
+              -195.51356169857058
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-CONEXIONIR_00_00_001.eps",
+            "basename": "CAP10-CONEXIONIR_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-CONEXIONIR",
+            "element_type": "Rectangle",
+            "assigned_page": "6",
+            "item_rect": [
+              -566.9291340232901,
+              -177.08836028255496,
+              -442.61413158188384,
+              -24.91639664876584
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.6",
+        "global_page_number": 3,
+        "spread_index": 17,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Perfil de iluminación con canal para equipamiento",
+      "texto_raw": "Perfil de iluminación con canal para equipamiento\n10.10\nEspecificaciones\nPerfil\n(1) Perfil de aluminio con iluminación blanco neutro (4000K). Incluye remates laterales del mismo acabado que el perfil.\nOpcional V-LC luz blanco cálido (3000K) / V-LM luz multiblanco (2700-5000K).\n\n(2) Opcional panel decorativo correspondiente al color principal. Incluye embellecedores para remates laterales del mismo acabado que el panel.\n\nIncorpora un perfil difusor para facilitar la limpieza y mantener la zona protegida (IP20).\nNo apto para colocar en la zona de la placa de cocción.\n\nDispone de un canal en todo el ancho que permite colocar las utilidades disponibles.\n\nAncho mínimo 15 cm.\nAncho mínimo con variantes de tomas de corriente y / o interruptor / conmutador 40 cm.\nAncho mínimo del tramo con iluminación\nEl tramo de perfil libre entre las variantes incorpora iluminación.\nNo disponible iluminación en tramos de ancho ≤ 15 cm.\nConexión con bases de tomas de corriente en el perfil\nCada perfil dispone de una conexión específica para alimentación de la iluminación.\nLa iluminación deberá conectarse al circuito de iluminación de la vivienda, para ello se debe tener en cuenta la cantidad de tomas disponibles para su conexión.\nEl cable de alimentación debe ser de sección mínima 0,75 mm2.\n\nCada variante con toma de corriente dispone de una conexión específica e independiente para su alimentación.\nLas bases de tomas de corriente deberán conectarse al circuito de corriente de uso general o circuito de tomas de corriente de la vivienda.\nEl cable de alimentación debe ser de sección mínima 2,5 mm2.\n\nEs necesario tener en cuenta la cantidad de puntos disponibles en la vivienda para proyectar estas bases.\n\nLa potencia máxima admisible por cada variante es 3600W, excepto las tomas de corriente tipo A o B que es 1800W.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Perfil de iluminación con canal para equipamiento",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "10.10",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771577027
+          },
+          {
+            "index": 2,
+            "text": "Especificaciones",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 3,
+            "text": "Perfil",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.8110258249765,
+            "y_pos": -293.23995177425445
+          },
+          {
+            "index": 4,
+            "text": "(1) Perfil de aluminio con iluminación blanco neutro (4000K). Incluye remates laterales del mismo acabado que el perfil. Opcional V-LC luz blanco cálido (3000K) / V-LM luz multiblanco (2700-5000K).  (2) Opcional panel decorativo correspondiente al color principal. Incluye embellecedores para remates laterales del mismo acabado que el panel.  Incorpora un perfil difusor para facilitar la limpieza y mantener la zona protegida (IP20). No apto para colocar en la zona de la placa de cocción.  Dispone de un canal en todo el ancho que permite colocar las utilidades disponibles.  Ancho mínimo 15 cm. Ancho mínimo con variantes de tomas de corriente y / o interruptor / conmutador 40 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819117951115,
+            "y_pos": -293.23995177425445
+          },
+          {
+            "index": 5,
+            "text": "Ancho mínimo del tramo con iluminación",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.81102697243745,
+            "y_pos": -107.03221030162894
+          },
+          {
+            "index": 6,
+            "text": "El tramo de perfil libre entre las variantes incorpora iluminación. No disponible iluminación en tramos de ancho ≤ 15 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819232697207,
+            "y_pos": -107.03221030162894
+          },
+          {
+            "index": 7,
+            "text": "Conexión con bases de tomas de corriente en el perfil",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.81102474245694,
+            "y_pos": -55.11091582454651
+          },
+          {
+            "index": 8,
+            "text": "Cada perfil dispone de una conexión específica para alimentación de la iluminación. La iluminación deberá conectarse al circuito de iluminación de la vivienda, para ello se debe tener en cuenta la cantidad de tomas disponibles para su conexión. El cable de alimentación debe ser de sección mínima 0,75 mm2.  Cada variante con toma de corriente dispone de una conexión específica e independiente para su alimentación. Las bases de tomas de corriente deberán conectarse al circuito de corriente de uso general o circuito de tomas de corriente de la vivienda. El cable de alimentación debe ser de sección mínima 2,5 mm2.  Es necesario tener en cuenta la cantidad de puntos disponibles en la vivienda para proyectar estas bases.  La potencia máxima admisible por cada variante es 3600W, excepto las tomas de corriente tipo A o B que es 1800W.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819009699156,
+            "y_pos": -55.11091582454651
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515PERFIL_00_00_001.eps",
+            "basename": "CAP10-515PERFIL_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515PERFIL",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -566.9291340232901,
+              -311.2899483623591,
+              -390.874431264501,
+              -166.62384118462472
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515PERFIL2_00_00_001.eps",
+            "basename": "CAP10-515PERFIL2_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515PERFIL2",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -566.9291340232901,
+              -125.08221099056209,
+              -391.9730335594229,
+              -91.58610961116756
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-CONEXIONPERFIL-ENCHUFES_00_00_001.eps",
+            "basename": "CAP10-CONEXIONPERFIL-ENCHUFES_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-CONEXIONPERFIL-ENCHUFES",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -566.92913402329,
+              -73.16091478105733,
+              -391.97353709946185,
+              -21.828814866506548
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.10",
+        "global_page_number": 7,
+        "spread_index": 19,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "otros",
+      "page_type": "other",
+      "titulo": "Perfil de iluminación con canal para equipamiento",
+      "texto_raw": "Perfil de iluminación con canal para equipamiento\n10.11\nVariantes\n52\n2 Tomas de corriente e interruptor\nU2\n1 Toma de corriente, 1 toma con puerto USB tipo A+C e interruptor\n53\n3 Tomas de corriente\nU3\n2 Tomas de corriente y 1 toma con puerto USB tipo A+C\n54\n1 Toma de corriente e interruptor\n55\n2 Tomas de corriente\nU5\n1 Toma de corriente y 1 toma con puerto USB tipo A+C\n56\n1 Interruptor\n57\n1 Toma de corriente\n81\n2 Tomas de corriente y conmutador\nU1\n1 Toma de corriente, 1 toma con puerto USB tipo A+C y conmutador\n82\n1 Toma de corriente y conmutador\n83\n1 Conmutador\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Perfil de iluminación con canal para equipamiento",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "10.11",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425907
+          },
+          {
+            "index": 2,
+            "text": "Variantes",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 3,
+            "text": "52",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110161876935,
+            "y_pos": -293.2399507750177
+          },
+          {
+            "index": 4,
+            "text": "2 Tomas de corriente e interruptor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338508331589,
+            "y_pos": -293.2399507750177
+          },
+          {
+            "index": 5,
+            "text": "U2",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110200849103,
+            "y_pos": -243.37724272884344
+          },
+          {
+            "index": 6,
+            "text": "1 Toma de corriente, 1 toma con puerto USB tipo A+C e interruptor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338547303757,
+            "y_pos": -243.37724272884344
+          },
+          {
+            "index": 7,
+            "text": "53",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81101999335755,
+            "y_pos": -193.69374053157782
+          },
+          {
+            "index": 8,
+            "text": "3 Tomas de corriente",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338546388229,
+            "y_pos": -193.69374053157782
+          },
+          {
+            "index": 9,
+            "text": "U3",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81101676142396,
+            "y_pos": -144.08683703807907
+          },
+          {
+            "index": 10,
+            "text": "2 Tomas de corriente y 1 toma con puerto USB tipo A+C",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385140688933,
+            "y_pos": -144.08683703807907
+          },
+          {
+            "index": 11,
+            "text": "54",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110159801739,
+            "y_pos": -94.47843901790594
+          },
+          {
+            "index": 12,
+            "text": "1 Toma de corriente e interruptor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338506256393,
+            "y_pos": -94.47843901790594
+          },
+          {
+            "index": 13,
+            "text": "55",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81102939216123,
+            "y_pos": -46.9262233158492
+          },
+          {
+            "index": 14,
+            "text": "2 Tomas de corriente",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338640376266,
+            "y_pos": -46.9262233158492
+          },
+          {
+            "index": 15,
+            "text": "U5",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110196342267,
+            "y_pos": 3.128372505532468
+          },
+          {
+            "index": 16,
+            "text": "1 Toma de corriente y 1 toma con puerto USB tipo A+C",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385427969206,
+            "y_pos": 3.128372505532468
+          },
+          {
+            "index": 17,
+            "text": "56",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110321169537,
+            "y_pos": 52.584886131964765
+          },
+          {
+            "index": 18,
+            "text": "1 Interruptor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338667624191,
+            "y_pos": 52.584886131964765
+          },
+          {
+            "index": 19,
+            "text": "57",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81101365919005,
+            "y_pos": 103.32557818921549
+          },
+          {
+            "index": 20,
+            "text": "1 Toma de corriente",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13384830465543,
+            "y_pos": 103.32557818921549
+          },
+          {
+            "index": 21,
+            "text": "81",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110220391339,
+            "y_pos": 153.76985199771997
+          },
+          {
+            "index": 22,
+            "text": "2 Tomas de corriente y conmutador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385668459927,
+            "y_pos": 153.76985199771997
+          },
+          {
+            "index": 23,
+            "text": "U1",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81102163727843,
+            "y_pos": 203.93830930591497
+          },
+          {
+            "index": 24,
+            "text": "1 Toma de corriente, 1 toma con puerto USB tipo A+C y conmutador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338562827438,
+            "y_pos": 203.93830930591497
+          },
+          {
+            "index": 25,
+            "text": "82",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110159801739,
+            "y_pos": 253.79859955631372
+          },
+          {
+            "index": 26,
+            "text": "1 Toma de corriente y conmutador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338506256393,
+            "y_pos": 253.79859955631372
+          },
+          {
+            "index": 27,
+            "text": "83",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110321169537,
+            "y_pos": 301.3507857901679
+          },
+          {
+            "index": 28,
+            "text": "1 Conmutador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338667624191,
+            "y_pos": 301.3507857901679
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V52_00_00_001.eps",
+            "basename": "CAP10-515V52_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V52",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.692913055419936,
+              -311.28995177425327,
+              114.82041168212893,
+              -279.85245177425327
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V2U_00_00_001.eps",
+            "basename": "CAP10-515V2U_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V2U",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.692913055419936,
+              -261.42724211870495,
+              115.09631347656253,
+              -230.16894133745495
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V53_00_00_001.eps",
+            "basename": "CAP10-515V53_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V53",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541991,
+              -211.7437394072182,
+              115.13831329345702,
+              -180.56203965441057
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V3U_00_00_001.eps",
+            "basename": "CAP10-515V3U_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V3U",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541992,
+              -162.1368374554056,
+              115.36971282958987,
+              -130.95363661922397
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V54_00_00_001.eps",
+            "basename": "CAP10-515V54_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V54",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541995,
+              -112.52843842149969,
+              94.72811126708987,
+              -83.40143761278387
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V55_00_00_001.eps",
+            "basename": "CAP10-515V55_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V55",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541995,
+              -64.97622344173351,
+              98.53911209106448,
+              -33.34682318843761
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V5U_00_00_001.eps",
+            "basename": "CAP10-515V5U_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V5U",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541995,
+              -14.921627289235403,
+              98.53181457519534,
+              16.10967230182905
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V56_00_00_001.eps",
+            "basename": "CAP10-515V56_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V56",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541995,
+              34.53488495670376,
+              81.76911354064944,
+              66.85038330875454
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V57_00_00_001.eps",
+            "basename": "CAP10-515V57_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V57",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541995,
+              85.27557709537541,
+              81.4791126251221,
+              117.2946772845844
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V81_00_00_001.eps",
+            "basename": "CAP10-515V81_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V81",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541989,
+              135.71985284742118,
+              111.99231338500974,
+              167.4630531495452
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V8U_00_00_001.eps",
+            "basename": "CAP10-515V8U_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V8U",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541989,
+              185.8883090289694,
+              112.0304145812988,
+              217.3234095843893
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V82_00_00_001.eps",
+            "basename": "CAP10-515V82_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V82",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541995,
+              235.7486001527193,
+              94.72811126708987,
+              264.8756009614351
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515V83_00_00_001.eps",
+            "basename": "CAP10-515V83_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-515V83",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              56.69291305541995,
+              283.3007846149069,
+              81.76911354064944,
+              315.61628296695767
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.11",
+        "global_page_number": 8,
+        "spread_index": 19,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "otros",
+      "page_type": "other",
+      "titulo": "Perfil de iluminación con canal para equipamiento",
+      "texto_raw": "Perfil de iluminación con canal para equipamiento\n10.12\nEs necesario indicar, en la columna Observaciones, la distancia que hay desde el lateral izquierdo del perfil hasta el centro de la variante.\n\nLas variantes U1, U2, U3 y U5 solo están disponibles para 230V.\n\nLas variantes 81, U1, 82 y 83 con conmutador tienen que conectarse a otro conmutador.\nLas variantes 52, U2, 54, 81, U1 y 82 incluyen el interruptor o el conmutador colocado a la izquierda de las tomas de corriente. Opcionalmente se podrá pedir a la derecha indicándolo en la columna Observaciones. La posición de la toma con puerto USB no varía en ningún caso.\nIncremento según el tipo de\ntoma de corriente\nVariante\tF\tE\tB\tG\tF / L\tA\tJ\n\n52\t\t+130\t+132\t+146\t+139\t+175\t+158\t+149\nU2\t\t+195\t+196\t+141\t+137\t+173\t+153\t+147\n53\t\t+124\t+127\t+148\t+137\t+191\t+166\t+152\nU3\t\t+189\t+191\t+204\t+198\t+234\t+217\t+208\n54\t\t+102\t+103\t+109\t+107\t+125\t+115\t+112\n55\t\t+98\t+100\t+113\t+107\t+143\t+126\t+117\nU5\t\t+163\t+164\t+170\t+167\t+185\t+176\t+172\n56\t\t+67\t+67\t+68\t+67\t+67\t+68\t+67\n57\t\t+77\t+78\t+84\t+82\t+100\t+90\t+87\n81\t\t+140\t+142\t+156\t+149\t+185\t+168\t+159\nU1\t\t+205\t+206\t+212\t+210\t+228\t+219\t+215\n82\t\t+112\t+113\t+119\t+117\t+135\t+126\t+122\n83\t\t+77\t+77\t+78\t+77\t+77\t+78\t+77\t\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Perfil de iluminación con canal para equipamiento",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "10.12",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771577027
+          },
+          {
+            "index": 2,
+            "text": "Es necesario indicar, en la columna Observaciones, la distancia que hay desde el lateral izquierdo del perfil hasta el centro de la variante.  Las variantes U1, U2, U3 y U5 solo están disponibles para 230V.  Las variantes 81, U1, 82 y 83 con conmutador tienen que conectarse a otro conmutador.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 3,
+            "text": "Las variantes 52, U2, 54, 81, U1 y 82 incluyen el interruptor o el conmutador colocado a la izquierda de las tomas de corriente. Opcionalmente se podrá pedir a la derecha indicándolo en la columna Observaciones. La posición de la toma con puerto USB no varía en ningún caso.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -233.48237578624827
+          },
+          {
+            "index": 4,
+            "text": "Incremento según el tipo de toma de corriente",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -173.2745968555842
+          },
+          {
+            "index": 5,
+            "text": "Variante\tF\tE\tB\tG\tF / L\tA\tJ  52\t\t+130\t+132\t+146\t+139\t+175\t+158\t+149 U2\t\t+195\t+196\t+141\t+137\t+173\t+153\t+147 53\t\t+124\t+127\t+148\t+137\t+191\t+166\t+152 U3\t\t+189\t+191\t+204\t+198\t+234\t+217\t+208 54\t\t+102\t+103\t+109\t+107\t+125\t+115\t+112 55\t\t+98\t+100\t+113\t+107\t+143\t+126\t+117 U5\t\t+163\t+164\t+170\t+167\t+185\t+176\t+172 56\t\t+67\t+67\t+68\t+67\t+67\t+68\t+67 57\t\t+77\t+78\t+84\t+82\t+100\t+90\t+87 81\t\t+140\t+142\t+156\t+149\t+185\t+168\t+159 U1\t\t+205\t+206\t+212\t+210\t+228\t+219\t+215 82\t\t+112\t+113\t+119\t+117\t+135\t+126\t+122 83\t\t+77\t+77\t+78\t+77\t+77\t+78\t+77",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_8",
+            "x_pos": -154.4881891416042,
+            "y_pos": -173.2745968555842
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 5,
+            "columns": [
+              "Variante",
+              "F",
+              "E",
+              "B",
+              "G",
+              "F / L",
+              "A",
+              "J  52",
+              "",
+              "+130",
+              "+132",
+              "+146",
+              "+139",
+              "+175",
+              "+158",
+              "+149 U2",
+              "",
+              "+195",
+              "+196",
+              "+141",
+              "+137",
+              "+173",
+              "+153",
+              "+147 53",
+              "",
+              "+124",
+              "+127",
+              "+148",
+              "+137",
+              "+191",
+              "+166",
+              "+152 U3",
+              "",
+              "+189",
+              "+191",
+              "+204",
+              "+198",
+              "+234",
+              "+217",
+              "+208 54",
+              "",
+              "+102",
+              "+103",
+              "+109",
+              "+107",
+              "+125",
+              "+115",
+              "+112 55",
+              "",
+              "+98",
+              "+100",
+              "+113",
+              "+107",
+              "+143",
+              "+126",
+              "+117 U5",
+              "",
+              "+163",
+              "+164",
+              "+170",
+              "+167",
+              "+185",
+              "+176",
+              "+172 56",
+              "",
+              "+67",
+              "+67",
+              "+68",
+              "+67",
+              "+67",
+              "+68",
+              "+67 57",
+              "",
+              "+77",
+              "+78",
+              "+84",
+              "+82",
+              "+100",
+              "+90",
+              "+87 81",
+              "",
+              "+140",
+              "+142",
+              "+156",
+              "+149",
+              "+185",
+              "+168",
+              "+159 U1",
+              "",
+              "+205",
+              "+206",
+              "+212",
+              "+210",
+              "+228",
+              "+219",
+              "+215 82",
+              "",
+              "+112",
+              "+113",
+              "+119",
+              "+117",
+              "+135",
+              "+126",
+              "+122 83",
+              "",
+              "+77",
+              "+77",
+              "+78",
+              "+77",
+              "+77",
+              "+78",
+              "+77"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_8"
+          }
+        ],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.12",
+        "global_page_number": 9,
+        "spread_index": 20,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "informacion_general",
+      "page_type": "other",
+      "titulo": "Perfil de iluminación con canal para equipamiento",
+      "texto_raw": "Perfil de iluminación con canal para equipamiento\n10.13\nEjemplo de pedido\nX = 5 cm sin panel decorativo\nX = 6,3 cm con panel decorativo\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Perfil de iluminación con canal para equipamiento",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.4548031454034
+          },
+          {
+            "index": 1,
+            "text": "10.13",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425916
+          },
+          {
+            "index": 2,
+            "text": "Ejemplo de pedido",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.2952137712663
+          },
+          {
+            "index": 3,
+            "text": "X = 5 cm sin panel decorativo X = 6,3 cm con panel decorativo",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408134,
+            "y_pos": 10.459409641819775
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515%20EJEMPLO%20PEDIDO_00_00_001.eps",
+            "basename": "CAP10-515%20EJEMPLO%20PEDIDO_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "13",
+            "item_rect": [
+              56.69291305541991,
+              -311.2899517742537,
+              473.46000289916987,
+              -14.198154899253723
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-515HOJAPEDIDO_ES_00_001.eps",
+            "basename": "CAP10-515HOJAPEDIDO_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "13",
+            "item_rect": [
+              56.692913055419915,
+              27.501285103188366,
+              566.9288139343262,
+              55.7932849200829
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.13",
+        "global_page_number": 10,
+        "spread_index": 20,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "informacion_general",
+      "page_type": "other",
+      "titulo": "Perfil de iluminación con canal para equipamiento",
+      "texto_raw": "Perfil de iluminación con canal para equipamiento\n10.14\nColor principal\tGP\tA máx.\n\n000 Sin Panel\t1\t400\t\t\n\nEstratificados unicolor\t\n\n110 Blanco Innsbruk\t2\t400\n113 Gris Bruma\t2\t400\n118 Beige\t2\t400\n122 Blanco Perla\t2\t300\n125 Blanco Seff\t2\t400\n127 Cashmere\t2\t400\n128 Gris Arena\t2\t270\n182 Gris Visón\t2\t400\n188 Gris Antracita\t2\t270\n192 Grafeno\t2\t270\n\n130 Blanco Sapporo Seda\t2\t400\n131 Blanco Perla Seda\t2\t400\n132 Gris Visón Seda\t2\t400\n133 Gris Antracita Seda\t2\t400\n134 Negro Seda\t2\t400\n135 Gris Bruma Seda\t2\t400\n136 Beige Seda\t2\t400\n\n115 Blanco Ártico Brillo\t2\t270\n\nEstratificados madera\n\n141 Nogal Tierra H\t2\t255\n147 Roble Natural H\t2\t400\n149 Olmo Claro H\t2\t400\n163 Laricio Fumé H\t2\t400\n179 Roble Kairós H\t2\t400\nColor principal\tGP\tA máx.\n\nLaminados madera\n\n239 Roble Claro Sincro H\t2\t400\n241 Roble Café Sincro H\t2\t400\n286 Roble Rústico Sincro H\t2\t400\n\nLaminados pétreos\t\n\n223 Calacatta Oro\t2\t400\n246 Cuarcita Crema\t2\t400\n247 Mármol Emperador\t2\t400\n248 Cuarcita Gris\t2\t400\n249 Mármol Kobe Bronce\t2\t400\n250 Cuarcita Imperial\t2\t400\n266 Mármol Blanco\t2\t400\n267 Ceppo di Gré\t2\t400\n268 Terrazo Gris\t2\t400\n276 Mármol Basalto\t2\t400\n\nChapas\t\t\n\n449 Laricio Natural H\t3\t270\n451 Fresno Olivo H\t3\t270\n453 Roble Rústico H\t3\t270\n455 Roble Fumé H\t3\t270\n457 Nogal Americano H\t3\t270\n\nLacas SM\t3\t300\nColor auxiliar\n(Perfil)\n\n560 Acabado Acero\n565 Blanco\t\t\n564 Negro\t\t\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Perfil de iluminación con canal para equipamiento",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.45582676745255
+          },
+          {
+            "index": 1,
+            "text": "10.14",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.25228346380106
+          },
+          {
+            "index": 2,
+            "text": "Color principal\tGP\tA máx.  000 Sin Panel\t1\t400\t\t  Estratificados unicolor\t  110 Blanco Innsbruk\t2\t400 113 Gris Bruma\t2\t400 118 Beige\t2\t400 122 Blanco Perla\t2\t300 125 Blanco Seff\t2\t400 127 Cashmere\t2\t400 128 Gris Arena\t2\t270 182 Gris Visón\t2\t400 188 Gris Antracita\t2\t270 192 Grafeno\t2\t270  130 Blanco Sapporo Seda\t2\t400 131 Blanco Perla Seda\t2\t400 132 Gris Visón Seda\t2\t400 133 Gris Antracita Seda\t2\t400 134 Negro Seda\t2\t400 135 Gris Bruma Seda\t2\t400 136 Beige Seda\t2\t400  115 Blanco Ártico Brillo\t2\t270  Estratificados madera  141 Nogal Tierra H\t2\t255 147 Roble Natural H\t2\t400 149 Olmo Claro H\t2\t400 163 Laricio Fumé H\t2\t400 179 Roble Kairós H\t2\t400",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C",
+            "x_pos": -486.4251970154161,
+            "y_pos": -333.74499242106594
+          },
+          {
+            "index": 3,
+            "text": "Color principal\tGP\tA máx.  Laminados madera  239 Roble Claro Sincro H\t2\t400 241 Roble Café Sincro H\t2\t400 286 Roble Rústico Sincro H\t2\t400  Laminados pétreos\t  223 Calacatta Oro\t2\t400 246 Cuarcita Crema\t2\t400 247 Mármol Emperador\t2\t400 248 Cuarcita Gris\t2\t400 249 Mármol Kobe Bronce\t2\t400 250 Cuarcita Imperial\t2\t400 266 Mármol Blanco\t2\t400 267 Ceppo di Gré\t2\t400 268 Terrazo Gris\t2\t400 276 Mármol Basalto\t2\t400  Chapas\t\t  449 Laricio Natural H\t3\t270 451 Fresno Olivo H\t3\t270 453 Roble Rústico H\t3\t270 455 Roble Fumé H\t3\t270 457 Nogal Americano H\t3\t270  Lacas SM\t3\t300",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C",
+            "x_pos": -224.44669528589088,
+            "y_pos": -334.2276547161482
+          },
+          {
+            "index": 4,
+            "text": "Color auxiliar (Perfil)  560 Acabado Acero 565 Blanco\t\t 564 Negro",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C",
+            "x_pos": -486.4251970154161,
+            "y_pos": -12.054639027511257
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 2,
+            "columns": [
+              "Color principal",
+              "GP",
+              "A máx.  000 Sin Panel",
+              "1",
+              "400",
+              "",
+              "Estratificados unicolor",
+              "110 Blanco Innsbruk",
+              "2",
+              "400 113 Gris Bruma",
+              "2",
+              "400 118 Beige",
+              "2",
+              "400 122 Blanco Perla",
+              "2",
+              "300 125 Blanco Seff",
+              "2",
+              "400 127 Cashmere",
+              "2",
+              "400 128 Gris Arena",
+              "2",
+              "270 182 Gris Visón",
+              "2",
+              "400 188 Gris Antracita",
+              "2",
+              "270 192 Grafeno",
+              "2",
+              "270  130 Blanco Sapporo Seda",
+              "2",
+              "400 131 Blanco Perla Seda",
+              "2",
+              "400 132 Gris Visón Seda",
+              "2",
+              "400 133 Gris Antracita Seda",
+              "2",
+              "400 134 Negro Seda",
+              "2",
+              "400 135 Gris Bruma Seda",
+              "2",
+              "400 136 Beige Seda",
+              "2",
+              "400  115 Blanco Ártico Brillo",
+              "2",
+              "270  Estratificados madera  141 Nogal Tierra H",
+              "2",
+              "255 147 Roble Natural H",
+              "2",
+              "400 149 Olmo Claro H",
+              "2",
+              "400 163 Laricio Fumé H",
+              "2",
+              "400 179 Roble Kairós H",
+              "2",
+              "400"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "Color principal",
+              "GP",
+              "A máx.  Laminados madera  239 Roble Claro Sincro H",
+              "2",
+              "400 241 Roble Café Sincro H",
+              "2",
+              "400 286 Roble Rústico Sincro H",
+              "2",
+              "400  Laminados pétreos",
+              "223 Calacatta Oro",
+              "2",
+              "400 246 Cuarcita Crema",
+              "2",
+              "400 247 Mármol Emperador",
+              "2",
+              "400 248 Cuarcita Gris",
+              "2",
+              "400 249 Mármol Kobe Bronce",
+              "2",
+              "400 250 Cuarcita Imperial",
+              "2",
+              "400 266 Mármol Blanco",
+              "2",
+              "400 267 Ceppo di Gré",
+              "2",
+              "400 268 Terrazo Gris",
+              "2",
+              "400 276 Mármol Basalto",
+              "2",
+              "400  Chapas",
+              "",
+              "449 Laricio Natural H",
+              "3",
+              "270 451 Fresno Olivo H",
+              "3",
+              "270 453 Roble Rústico H",
+              "3",
+              "270 455 Roble Fumé H",
+              "3",
+              "270 457 Nogal Americano H",
+              "3",
+              "270  Lacas SM",
+              "3",
+              "300"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C"
+          },
+          {
+            "index": 4,
+            "columns": [
+              "Color auxiliar (Perfil)  560 Acabado Acero 565 Blanco",
+              "",
+              "564 Negro"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C"
+          }
+        ],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": {
+          "columns": [
+            "Color principal",
+            "GP",
+            "A máx."
+          ],
+          "groups": [
+            {
+              "nombre": "Sin grupo",
+              "rows": [
+                {
+                  "grupo": "Sin grupo",
+                  "label": "000 Sin Panel",
+                  "codigo_color": "000",
+                  "nombre_color": "Sin Panel",
+                  "gp": "1",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                }
+              ]
+            },
+            {
+              "nombre": "Estratificados unicolor",
+              "rows": [
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "110 Blanco Innsbruk",
+                  "codigo_color": "110",
+                  "nombre_color": "Blanco Innsbruk",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "113 Gris Bruma",
+                  "codigo_color": "113",
+                  "nombre_color": "Gris Bruma",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "118 Beige",
+                  "codigo_color": "118",
+                  "nombre_color": "Beige",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "122 Blanco Perla",
+                  "codigo_color": "122",
+                  "nombre_color": "Blanco Perla",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "300",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "125 Blanco Seff",
+                  "codigo_color": "125",
+                  "nombre_color": "Blanco Seff",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "127 Cashmere",
+                  "codigo_color": "127",
+                  "nombre_color": "Cashmere",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "128 Gris Arena",
+                  "codigo_color": "128",
+                  "nombre_color": "Gris Arena",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "270",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "182 Gris Visón",
+                  "codigo_color": "182",
+                  "nombre_color": "Gris Visón",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "188 Gris Antracita",
+                  "codigo_color": "188",
+                  "nombre_color": "Gris Antracita",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "270",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "192 Grafeno",
+                  "codigo_color": "192",
+                  "nombre_color": "Grafeno",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "270",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "130 Blanco Sapporo Seda",
+                  "codigo_color": "130",
+                  "nombre_color": "Blanco Sapporo Seda",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "131 Blanco Perla Seda",
+                  "codigo_color": "131",
+                  "nombre_color": "Blanco Perla Seda",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "132 Gris Visón Seda",
+                  "codigo_color": "132",
+                  "nombre_color": "Gris Visón Seda",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "133 Gris Antracita Seda",
+                  "codigo_color": "133",
+                  "nombre_color": "Gris Antracita Seda",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "134 Negro Seda",
+                  "codigo_color": "134",
+                  "nombre_color": "Negro Seda",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "135 Gris Bruma Seda",
+                  "codigo_color": "135",
+                  "nombre_color": "Gris Bruma Seda",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "136 Beige Seda",
+                  "codigo_color": "136",
+                  "nombre_color": "Beige Seda",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "115 Blanco Ártico Brillo",
+                  "codigo_color": "115",
+                  "nombre_color": "Blanco Ártico Brillo",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "270",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                }
+              ]
+            },
+            {
+              "nombre": "Estratificados madera",
+              "rows": [
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "141 Nogal Tierra H",
+                  "codigo_color": "141",
+                  "nombre_color": "Nogal Tierra H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "255",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "147 Roble Natural H",
+                  "codigo_color": "147",
+                  "nombre_color": "Roble Natural H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "149 Olmo Claro H",
+                  "codigo_color": "149",
+                  "nombre_color": "Olmo Claro H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "163 Laricio Fumé H",
+                  "codigo_color": "163",
+                  "nombre_color": "Laricio Fumé H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "179 Roble Kairós H",
+                  "codigo_color": "179",
+                  "nombre_color": "Roble Kairós H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                }
+              ]
+            },
+            {
+              "nombre": "Laminados madera",
+              "rows": [
+                {
+                  "grupo": "Laminados madera",
+                  "label": "239 Roble Claro Sincro H",
+                  "codigo_color": "239",
+                  "nombre_color": "Roble Claro Sincro H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados madera",
+                  "label": "241 Roble Café Sincro H",
+                  "codigo_color": "241",
+                  "nombre_color": "Roble Café Sincro H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados madera",
+                  "label": "286 Roble Rústico Sincro H",
+                  "codigo_color": "286",
+                  "nombre_color": "Roble Rústico Sincro H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                }
+              ]
+            },
+            {
+              "nombre": "Laminados pétreos",
+              "rows": [
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "223 Calacatta Oro",
+                  "codigo_color": "223",
+                  "nombre_color": "Calacatta Oro",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "246 Cuarcita Crema",
+                  "codigo_color": "246",
+                  "nombre_color": "Cuarcita Crema",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "247 Mármol Emperador",
+                  "codigo_color": "247",
+                  "nombre_color": "Mármol Emperador",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "248 Cuarcita Gris",
+                  "codigo_color": "248",
+                  "nombre_color": "Cuarcita Gris",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "249 Mármol Kobe Bronce",
+                  "codigo_color": "249",
+                  "nombre_color": "Mármol Kobe Bronce",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "250 Cuarcita Imperial",
+                  "codigo_color": "250",
+                  "nombre_color": "Cuarcita Imperial",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "266 Mármol Blanco",
+                  "codigo_color": "266",
+                  "nombre_color": "Mármol Blanco",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "267 Ceppo di Gré",
+                  "codigo_color": "267",
+                  "nombre_color": "Ceppo di Gré",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "268 Terrazo Gris",
+                  "codigo_color": "268",
+                  "nombre_color": "Terrazo Gris",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "276 Mármol Basalto",
+                  "codigo_color": "276",
+                  "nombre_color": "Mármol Basalto",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "400",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                }
+              ]
+            },
+            {
+              "nombre": "Chapas",
+              "rows": [
+                {
+                  "grupo": "Chapas",
+                  "label": "449 Laricio Natural H",
+                  "codigo_color": "449",
+                  "nombre_color": "Laricio Natural H",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "270",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "451 Fresno Olivo H",
+                  "codigo_color": "451",
+                  "nombre_color": "Fresno Olivo H",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "270",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "453 Roble Rústico H",
+                  "codigo_color": "453",
+                  "nombre_color": "Roble Rústico H",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "270",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "455 Roble Fumé H",
+                  "codigo_color": "455",
+                  "nombre_color": "Roble Fumé H",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "270",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "457 Nogal Americano H",
+                  "codigo_color": "457",
+                  "nombre_color": "Nogal Americano H",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "270",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "Lacas SM",
+                  "codigo_color": null,
+                  "nombre_color": "Lacas SM",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "300",
+                    "disponible": null
+                  },
+                  "grosor_1_8": {
+                    "simbolo": null,
+                    "disponible": null
+                  },
+                  "ancho_max_cm": null,
+                  "ancho_max_raw": null
+                }
+              ]
+            },
+            {
+              "nombre": "Color auxiliar",
+              "rows": []
+            },
+            {
+              "nombre": "(Perfil)",
+              "rows": []
+            }
+          ],
+          "rows": [
+            {
+              "grupo": "Sin grupo",
+              "label": "000 Sin Panel",
+              "codigo_color": "000",
+              "nombre_color": "Sin Panel",
+              "gp": "1",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "110 Blanco Innsbruk",
+              "codigo_color": "110",
+              "nombre_color": "Blanco Innsbruk",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "113 Gris Bruma",
+              "codigo_color": "113",
+              "nombre_color": "Gris Bruma",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "118 Beige",
+              "codigo_color": "118",
+              "nombre_color": "Beige",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "122 Blanco Perla",
+              "codigo_color": "122",
+              "nombre_color": "Blanco Perla",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "300",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "125 Blanco Seff",
+              "codigo_color": "125",
+              "nombre_color": "Blanco Seff",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "127 Cashmere",
+              "codigo_color": "127",
+              "nombre_color": "Cashmere",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "128 Gris Arena",
+              "codigo_color": "128",
+              "nombre_color": "Gris Arena",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "270",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "182 Gris Visón",
+              "codigo_color": "182",
+              "nombre_color": "Gris Visón",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "188 Gris Antracita",
+              "codigo_color": "188",
+              "nombre_color": "Gris Antracita",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "270",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "192 Grafeno",
+              "codigo_color": "192",
+              "nombre_color": "Grafeno",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "270",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "130 Blanco Sapporo Seda",
+              "codigo_color": "130",
+              "nombre_color": "Blanco Sapporo Seda",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "131 Blanco Perla Seda",
+              "codigo_color": "131",
+              "nombre_color": "Blanco Perla Seda",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "132 Gris Visón Seda",
+              "codigo_color": "132",
+              "nombre_color": "Gris Visón Seda",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "133 Gris Antracita Seda",
+              "codigo_color": "133",
+              "nombre_color": "Gris Antracita Seda",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "134 Negro Seda",
+              "codigo_color": "134",
+              "nombre_color": "Negro Seda",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "135 Gris Bruma Seda",
+              "codigo_color": "135",
+              "nombre_color": "Gris Bruma Seda",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "136 Beige Seda",
+              "codigo_color": "136",
+              "nombre_color": "Beige Seda",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "115 Blanco Ártico Brillo",
+              "codigo_color": "115",
+              "nombre_color": "Blanco Ártico Brillo",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "270",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "141 Nogal Tierra H",
+              "codigo_color": "141",
+              "nombre_color": "Nogal Tierra H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "255",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "147 Roble Natural H",
+              "codigo_color": "147",
+              "nombre_color": "Roble Natural H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "149 Olmo Claro H",
+              "codigo_color": "149",
+              "nombre_color": "Olmo Claro H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "163 Laricio Fumé H",
+              "codigo_color": "163",
+              "nombre_color": "Laricio Fumé H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "179 Roble Kairós H",
+              "codigo_color": "179",
+              "nombre_color": "Roble Kairós H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados madera",
+              "label": "239 Roble Claro Sincro H",
+              "codigo_color": "239",
+              "nombre_color": "Roble Claro Sincro H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados madera",
+              "label": "241 Roble Café Sincro H",
+              "codigo_color": "241",
+              "nombre_color": "Roble Café Sincro H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados madera",
+              "label": "286 Roble Rústico Sincro H",
+              "codigo_color": "286",
+              "nombre_color": "Roble Rústico Sincro H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "223 Calacatta Oro",
+              "codigo_color": "223",
+              "nombre_color": "Calacatta Oro",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "246 Cuarcita Crema",
+              "codigo_color": "246",
+              "nombre_color": "Cuarcita Crema",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "247 Mármol Emperador",
+              "codigo_color": "247",
+              "nombre_color": "Mármol Emperador",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "248 Cuarcita Gris",
+              "codigo_color": "248",
+              "nombre_color": "Cuarcita Gris",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "249 Mármol Kobe Bronce",
+              "codigo_color": "249",
+              "nombre_color": "Mármol Kobe Bronce",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "250 Cuarcita Imperial",
+              "codigo_color": "250",
+              "nombre_color": "Cuarcita Imperial",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "266 Mármol Blanco",
+              "codigo_color": "266",
+              "nombre_color": "Mármol Blanco",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "267 Ceppo di Gré",
+              "codigo_color": "267",
+              "nombre_color": "Ceppo di Gré",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "268 Terrazo Gris",
+              "codigo_color": "268",
+              "nombre_color": "Terrazo Gris",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "276 Mármol Basalto",
+              "codigo_color": "276",
+              "nombre_color": "Mármol Basalto",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "400",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Chapas",
+              "label": "449 Laricio Natural H",
+              "codigo_color": "449",
+              "nombre_color": "Laricio Natural H",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "270",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Chapas",
+              "label": "451 Fresno Olivo H",
+              "codigo_color": "451",
+              "nombre_color": "Fresno Olivo H",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "270",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Chapas",
+              "label": "453 Roble Rústico H",
+              "codigo_color": "453",
+              "nombre_color": "Roble Rústico H",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "270",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Chapas",
+              "label": "455 Roble Fumé H",
+              "codigo_color": "455",
+              "nombre_color": "Roble Fumé H",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "270",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Chapas",
+              "label": "457 Nogal Americano H",
+              "codigo_color": "457",
+              "nombre_color": "Nogal Americano H",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "270",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            },
+            {
+              "grupo": "Chapas",
+              "label": "Lacas SM",
+              "codigo_color": null,
+              "nombre_color": "Lacas SM",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "300",
+                "disponible": null
+              },
+              "grosor_1_8": {
+                "simbolo": null,
+                "disponible": null
+              },
+              "ancho_max_cm": null,
+              "ancho_max_raw": null
+            }
+          ],
+          "notes": []
+        }
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": true
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.14",
+        "global_page_number": 11,
+        "spread_index": 21,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Requisitos de seguridad",
+      "texto_raw": "Requisitos de seguridad\n\t\nEquipos eléctricos\n\t\nConexión necesaria\nBase de tomas de corriente\nCaja de conexión con puesta a tierra de protección\nInterruptor\nCaja de conexión con fuente de muy baja tensión\nIluminación\nToma de corriente bipolar de 16A con toma de tierra\n10.2\nImportante\nLas conexiones eléctricas deben ajustarse a la normativa vigente y solo pueden llevarse a cabo por personal cualificado.\nLos componentes eléctricos y electrónicos suministrados por Santos no son compatibles con otros sistemas del mercado.\nAntes de planificar la iluminación y tomas de corriente se debe conocer la instalación eléctrica, así como los puntos disponibles para las conexiones.\nTomas de corriente\nSe deben conectar al circuito de tomas de la vivienda.\nIluminación\nSe debe conectar al circuito de iluminación de la vivienda. Requiere un punto de conexión específico, no se puede conectar en la misma toma que un electrodoméstico.\nComponentes de iluminación (drivers, transformadores, etc.):\nNo pueden colocarse próximos a un electrodoméstico y han de conectarse con sus propias clavijas.\nSe debe prever un espacio para ubicarlos, que garantice su ventilación y accesibilidad.\nPara el óptimo funcionamiento la distancia máxima de las conexiones está definida por la longitud de los cables suministrados.\nh  Espacio entre muebles y techo: mínimo 6 cm para ubicar componentes necesarios para iluminación (drivers, transformadores, etc.)\nd  Distancia entre tomas de corriente y un foco de calor o un punto de agua: mínimo 50 cm.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Requisitos de seguridad",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.4558267674527
+          },
+          {
+            "index": 1,
+            "text": "Equipos eléctricos",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146286,
+            "y_pos": 135.98553803287496
+          },
+          {
+            "index": 2,
+            "text": "Conexión necesaria",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -325.9842481235886,
+            "y_pos": 135.98553803287496
+          },
+          {
+            "index": 3,
+            "text": "Base de tomas de corriente",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -495.7792378043413,
+            "y_pos": 162.53189654205937
+          },
+          {
+            "index": 4,
+            "text": "Caja de conexión con puesta a tierra de protección",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -299.9616292850236,
+            "y_pos": 162.53189756113284
+          },
+          {
+            "index": 5,
+            "text": "Interruptor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -495.77923154265295,
+            "y_pos": 183.3665533228516
+          },
+          {
+            "index": 6,
+            "text": "Caja de conexión con fuente de muy baja tensión",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -299.9615960421037,
+            "y_pos": 183.36655246018074
+          },
+          {
+            "index": 7,
+            "text": "Iluminación",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -495.7792353244523,
+            "y_pos": 204.2012082463135
+          },
+          {
+            "index": 8,
+            "text": "Toma de corriente bipolar de 16A con toma de tierra",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -299.9616294063309,
+            "y_pos": 204.20120908457034
+          },
+          {
+            "index": 9,
+            "text": "10.2",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.2522834638009
+          },
+          {
+            "index": 10,
+            "text": "Importante",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -323.29521377126633
+          },
+          {
+            "index": 11,
+            "text": "Las conexiones eléctricas deben ajustarse a la normativa vigente y solo pueden llevarse a cabo por personal cualificado. Los componentes eléctricos y electrónicos suministrados por Santos no son compatibles con otros sistemas del mercado.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -323.29521377126633
+          },
+          {
+            "index": 12,
+            "text": "Antes de planificar la iluminación y tomas de corriente se debe conocer la instalación eléctrica, así como los puntos disponibles para las conexiones.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -206.92913402342595,
+            "y_pos": -323.29521377126633
+          },
+          {
+            "index": 13,
+            "text": "Tomas de corriente",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -272.08740432302415
+          },
+          {
+            "index": 14,
+            "text": "Se deben conectar al circuito de tomas de la vivienda.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -272.08740432302415
+          },
+          {
+            "index": 15,
+            "text": "Iluminación",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -244.63720901052415
+          },
+          {
+            "index": 16,
+            "text": "Se debe conectar al circuito de iluminación de la vivienda. Requiere un punto de conexión específico, no se puede conectar en la misma toma que un electrodoméstico.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -244.63720901052415
+          },
+          {
+            "index": 17,
+            "text": "Componentes de iluminación (drivers, transformadores, etc.): No pueden colocarse próximos a un electrodoméstico y han de conectarse con sus propias clavijas. Se debe prever un espacio para ubicarlos, que garantice su ventilación y accesibilidad. Para el óptimo funcionamiento la distancia máxima de las conexiones está definida por la longitud de los cables suministrados.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -206.92913402342595,
+            "y_pos": -244.63720901052415
+          },
+          {
+            "index": 18,
+            "text": "h  Espacio entre muebles y techo: mínimo 6 cm para ubicar componentes necesarios para iluminación (drivers, transformadores, etc.) d  Distancia entre tomas de corriente y un foco de calor o un punto de agua: mínimo 50 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -521.5748033146286,
+            "y_pos": 105.59377853830398
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/P/PI/PIC-ENCHUFES_00_00_001.eps",
+            "basename": "PIC-ENCHUFES_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "PIC-ENCHUFES",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              137.4182162555312,
+              -549.6664348960928,
+              148.75711586795796
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/P/PI/PIC-CAJATT_00_00_001.eps",
+            "basename": "PIC-CAJATT_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "PIC-CAJATT",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -371.11152805100005,
+              137.4182162555312,
+              -360.3185278297476,
+              148.84211590610494
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/P/PI/PIC-INTERRUPTOR_00_00_001.eps",
+            "basename": "PIC-INTERRUPTOR_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "PIC-INTERRUPTOR",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.92913402329,
+              158.25287201725,
+              -555.5052343727162,
+              169.67677166782374
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/P/PI/PIC-CAJABT_00_00_001.eps",
+            "basename": "PIC-CAJABT_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "PIC-CAJABT",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -371.1114975334219,
+              158.25287201724996,
+              -359.6299978614859,
+              169.6762719424819
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/P/PI/PIC-ILUMINACION_00_00_001.eps",
+            "basename": "PIC-ILUMINACION_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "PIC-ILUMINACION",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.92913402329,
+              179.0875277789687,
+              -554.4178339363149,
+              190.62472775302876
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/P/PI/PIC-CONEXION16A_00_00_001.eps",
+            "basename": "PIC-CONEXION16A_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "PIC-CONEXION16A",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -371.11152805100005,
+              179.08752777896876,
+              -357.10662807236235,
+              190.5114274295425
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-REQUISITOSILUMINACION_00_00_001.eps",
+            "basename": "CAP10-REQUISITOSILUMINACION_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-REQUISITOSILUMINACION",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              -172.8743710247386,
+              -69.61852611313384,
+              80.9362216266286
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.2",
+        "global_page_number": 16,
+        "spread_index": 24,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Especificaciones",
+      "texto_raw": "Especificaciones\n10.3\nTira LED\nTira flexible con luz blanco neutro (4000K).\nOpcional V-LC luz blanco cálido (3000K).\nTensión: 24V\nPotencia: 10W/m\nAtenuable.\nIncluye cable principal de 200 cm para conectar al driver.\n\nIncluido en perfiles de iluminación excepto iluminación de persianas y V-IC (iluminación en costados).\nTira LED multiblanco\nTira flexible con luz multiblanco (2700 - 5000K)\nTensión: 24V\nPotencia: 15W/m\nAtenuable.\nIncluye cable principal de 200 cm para conectar al driver.\n\nIncluido en perfiles de iluminación pedidos con V-LM (iluminación multiblanco)\nTira LED V-IC (iluminación en costados)\nTira flexible con luz blanco neutro (4000K).\nOpcional V-LC luz blanco cálido (3000K).\nTensión: 24V\nPotencia: 6W/m\nAtenuable.\nIncluye cable principal de 200 cm para conectar al driver.\n\nIncluido en perfiles de iluminación V-IC (iluminación en costados).\nFoco LED\n(A) Foco empotrable.\nDisponible en blanco neutro (4000K), blanco cálido (3000K) o multiblanco (2700-5000K).\nTensión: 24V\nPotencia: 3,4W\nAtenuable.\nIncluye cable principal de 200 cm para conectar al driver.\n\n(B) Aro decorativo. Se debe pedir aparte.\n\nIncluido en V-FI (foco interior) y V-FE (foco exterior).\nInterruptor mecánico\nColor negro.\nIncluye cable de 200 cm para conexión al driver.\nIncluido en V-M1 (módulo con interruptor mecánico a la izquierda) y V-M3 (módulo con interruptor mecánico a la derecha).\nMando a distancia con receptor\nPermite el control de encendido y la regulación de la intensidad de \nla iluminación.\nEn la iluminación multiblanca permite regular la temperatura de color.\nIncluye interruptor y receptor.\nIncluye una pila plana de 3V.\n\nReceptor con 2 contactos\nPotencia máxima total 120W.\nPotencia máxima por contacto 120W.\nDisponible para la conexión de un único driver.\nReceptor para conexión con App\nPermite el control de encendido y la regulación de la intensidad a través de la App.\nEn la iluminación multiblanca permite regular la temperatura de color manualmente o a través de la App.\n\nReceptor con 2 contactos\nPotencia máxima total 120W.\nPotencia máxima por contacto 120W.\nSensor de puerta por infrarrojo\nIncluye cable de 200 cm para conexión al driver.\nIncluido en V-8S (módulo de apertura lateral con sensor de encendido), V-S1 (módulo con sensor de encendido en el costado izquierdo), V-S3 (módulo con sensor de encendido en el costado derecho).\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Especificaciones",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595782
+          },
+          {
+            "index": 1,
+            "text": "10.3",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425905
+          },
+          {
+            "index": 2,
+            "text": "Tira LED",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110258672589,
+            "y_pos": -320.6901539427424
+          },
+          {
+            "index": 3,
+            "text": "Tira flexible con luz blanco neutro (4000K). Opcional V-LC luz blanco cálido (3000K). Tensión: 24V Potencia: 10W/m Atenuable. Incluye cable principal de 200 cm para conectar al driver.  Incluido en perfiles de iluminación excepto iluminación de persianas y V-IC (iluminación en costados).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13386051272425,
+            "y_pos": -320.6901539427424
+          },
+          {
+            "index": 4,
+            "text": "Tira LED multiblanco",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110258672589,
+            "y_pos": -224.4824055296565
+          },
+          {
+            "index": 5,
+            "text": "Tira flexible con luz multiblanco (2700 - 5000K) Tensión: 24V Potencia: 15W/m Atenuable. Incluye cable principal de 200 cm para conectar al driver.  Incluido en perfiles de iluminación pedidos con V-LM (iluminación multiblanco)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13386051272425,
+            "y_pos": -224.4824055296565
+          },
+          {
+            "index": 6,
+            "text": "Tira LED V-IC (iluminación en costados)",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110223250226,
+            "y_pos": -137.2746426311873
+          },
+          {
+            "index": 7,
+            "text": "Tira flexible con luz blanco neutro (4000K). Opcional V-LC luz blanco cálido (3000K). Tensión: 24V Potencia: 6W/m Atenuable. Incluye cable principal de 200 cm para conectar al driver.  Incluido en perfiles de iluminación V-IC (iluminación en costados).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385697048795,
+            "y_pos": -137.2746426311873
+          },
+          {
+            "index": 8,
+            "text": "Foco LED",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110300279034,
+            "y_pos": -50.06684844173418
+          },
+          {
+            "index": 9,
+            "text": "(A) Foco empotrable. Disponible en blanco neutro (4000K), blanco cálido (3000K) o multiblanco (2700-5000K). Tensión: 24V Potencia: 3,4W Atenuable. Incluye cable principal de 200 cm para conectar al driver.  (B) Aro decorativo. Se debe pedir aparte.  Incluido en V-FI (foco interior) y V-FE (foco exterior).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338646733688,
+            "y_pos": -50.06684844173418
+          },
+          {
+            "index": 10,
+            "text": "Interruptor mecánico",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110147827863,
+            "y_pos": 64.1408847125627
+          },
+          {
+            "index": 11,
+            "text": "Color negro. Incluye cable de 200 cm para conexión al driver. Incluido en V-M1 (módulo con interruptor mecánico a la izquierda) y V-M3 (módulo con interruptor mecánico a la derecha).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13384942825166,
+            "y_pos": 64.1408847125627
+          },
+          {
+            "index": 12,
+            "text": "Mando a distancia con receptor",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110243941144,
+            "y_pos": 136.92646945300947
+          },
+          {
+            "index": 13,
+            "text": "Permite el control de encendido y la regulación de la intensidad de  la iluminación. En la iluminación multiblanca permite regular la temperatura de color. Incluye interruptor y receptor. Incluye una pila plana de 3V.  Receptor con 2 contactos Potencia máxima total 120W. Potencia máxima por contacto 120W. Disponible para la conexión de un único driver.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385903957976,
+            "y_pos": 136.92646945300947
+          },
+          {
+            "index": 14,
+            "text": "Receptor para conexión con App",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.81101976252256,
+            "y_pos": 251.13423188053133
+          },
+          {
+            "index": 15,
+            "text": "Permite el control de encendido y la regulación de la intensidad a través de la App. En la iluminación multiblanca permite regular la temperatura de color manualmente o a través de la App.  Receptor con 2 contactos Potencia máxima total 120W. Potencia máxima por contacto 120W.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385440798794,
+            "y_pos": 251.13423188053133
+          },
+          {
+            "index": 16,
+            "text": "Sensor de puerta por infrarrojo",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110218184308,
+            "y_pos": 338.34205680860026
+          },
+          {
+            "index": 17,
+            "text": "Incluye cable de 200 cm para conexión al driver. Incluido en V-8S (módulo de apertura lateral con sensor de encendido), V-S1 (módulo con sensor de encendido en el costado izquierdo), V-S3 (módulo con sensor de encendido en el costado derecho).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385646389617,
+            "y_pos": 338.34205680860026
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-TIRALED_00_00_001.eps",
+            "basename": "CAP10-TIRALED_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-TIRALED",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -338.7401547161484,
+              127.84241104125977,
+              -289.6990551678086
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-TIRALED_00_00_001.eps",
+            "basename": "CAP10-TIRALED_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-TIRALED",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -242.5324063030625,
+              127.84241104125977,
+              -193.49130675472264
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-TIRALED-V-IC_00_00_001.eps",
+            "basename": "CAP10-TIRALED-V-IC_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-TIRALED-V-IC",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -155.3246417036654,
+              127.75741195678711,
+              -106.92074155718103
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-FOCO%2BCARCASA_00_00_001.eps",
+            "basename": "CAP10-FOCO%2BCARCASA_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -68.11684713066757,
+              141.6012153625488,
+              -9.370745751273034
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-INT%20MECANICO_00_00_001.eps",
+            "basename": "CAP10-INT%20MECANICO_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541995,
+              46.0908861365441,
+              94.10991287231448,
+              100.45128729010855
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-MANDO_00_00_001.eps",
+            "basename": "CAP10-MANDO_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-MANDO",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              118.8764682086562,
+              180.4332160949707,
+              183.18027069889058
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-RECEPTORAPP_00_00_001.eps",
+            "basename": "CAP10-RECEPTORAPP_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP10-RECEPTORAPP",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              233.08423336042074,
+              195.9117088317871,
+              294.6790324021688
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP10-INT%20PUERTA%20IR_00_00_001.eps",
+            "basename": "CAP10-INT%20PUERTA%20IR_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              320.29205658756246,
+              154.55231094360352,
+              360.211555031166
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "page_number": "10.3",
+        "global_page_number": 17,
+        "spread_index": 24,
+        "page_index": 1
+      }
+    }
+  ]
+}

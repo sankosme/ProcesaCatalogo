@@ -1,0 +1,2385 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:29.777748",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json"
+    ],
+    "total_pages_input": 7,
+    "total_info_pages": 7,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "funcionamiento": 5,
+      "informacion_general": 1,
+      "otros": 1
+    },
+    "by_page_type": {
+      "other": 7
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Glosario",
+      "texto_raw": "Glosario\nTérmino\tDefinición\t\nGL.4\nMano\nCódigo que indica el sentido de apertura de los módulos o la posición de algún elemento del amueblamiento con relación al conjunto.\nMano I: izquierda; Mano D: derecha.\nMecanizado\nProceso de fabricación que comprende un conjunto de operaciones mecánicas en piezas mediante la eliminación de material (corte, ranurado, taladrado, etc.)\nMódulo\nMueble bajo, columna o alto que permite configurar un amueblamiento.\nNicho\nHueco que permite alojar uno o varios electrodomésticos.\nPanel\nPieza de tablero que permite recubrir una superficie vertical.\nParagolpes\nPieza de material plástico colocado en la puerta o frente, que amortigua el golpe al cerrar y mantiene la correcta separación con el cuerpo del módulo.\nParagolpes con muelle\nParagolpes con muelle interior que se usa en los sistemas de apertura asistida.\nPenínsula\nZona de módulos bajos unida a otros módulos o a la pared por uno de sus lados.\nPerfil\nElemento lineal de metal o plástico cuya sección transversal tiene diversas formas.\nPerfil gola\nPerfil con forma cóncava que permite la apertura en frentes y puertas sin tirador.\nPiso\nPieza de tablero colocada horizontalmente y fijada mediante clavijas a los costados del módulo.\nPiso platero\nPiso de gaveta en tablero contrachapado rechapado, mecanizado con taladros distribuidos uniformemente por toda la superficie.\nPivote\nPieza cilíndrica metálica que se inserta en el costado y sirve de apoyo al estante.\nPivote\nCilindro de madera que se inserta en los taladros mecanizados en el piso platero y que hace la función de separador.\nPlataforma\nConcepto que define la estética y la construcción de los módulos.\nPlegable\nSistema de apertura por el que dos puertas unidas entre sí mediante bisagras se abren hacia arriba, articulándose una sobre la otra.\nPletina\nPieza metálica de forma rectangular y espesor reducido.\nPortaprovisiones\nMódulo columna con estantes que se puede pedir por series de vitrina.\nPortaestante\nHerraje que permite la sujeción del estante al costado del módulo y evita el vuelco y el deslizamiento.\nPortaútiles\nMódulo columna con un hueco amplio para guardar útiles de limpieza.\nPuerta entera\nVariante que se aplica a algunos módulos columna con dos puertas y que las sustituye por una única puerta.\nPuertas unidas\nPuertas unidas mediante dos pivotes y arandelas que permiten mantener la correcta separación entre ellas.\nRebaje\nMecanizado de una pieza que no afecta a todo el espesor\nReceptor\nDispositivo electrónico que permite continuar o interrumpir el paso de la corriente eléctrica al recibir la señal de un sensor.\nRecorte\nMecanizado de una pieza que afecta a todo su espesor.\nRegleta\nPieza de tablero que sirve de soporte al frente de ajuste.\nRegulador\nHerraje que permite ajustar o nivelar.\nRetranqueo\nDesplazamiento con respecto al frontal o lateral del módulo.\nSensor\nDispositivo que emite una señal a un receptor electrónico que permite continuar o interrumpir el paso de la corriente eléctrica.\nSuperponible\nMódulo diseñado para colocar encima de módulos columna.\nTaladro\nVaciado cilíndrico que se hace con broca.\nTensor\nMecanismo que se emplea para tensar o evitar la curvatura de puertas o costados decorativos.\nTirador\nElemento de agarre de una puerta o frente. Puede ser de varios tipos:\nAsa: sobresale de la puerta y tiene dos o más puntos de anclaje.\nBarra: sobresale de la puerta y se coloca en todo el alto o ancho de la puerta.\nCazoleta: tirador en forma de pequeño receptáculo.\nDe encastrar: no sobresale de la puerta y se coloca embutido en la puerta.\nPestaña: sobresale de la puerta y se coloca en el canto de la puerta.\nPomo: sobresale de la puerta y tiene un único punto de anclaje.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Glosario",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -411.1417322834345,
+            "y_pos": -368.9768897595794
+          },
+          {
+            "index": 1,
+            "text": "Término\tDefinición",
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp",
+            "x_pos": -392.3622047244246,
+            "y_pos": -314.304803145405
+          },
+          {
+            "index": 2,
+            "text": "GL.4",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118106615,
+            "y_pos": 322.88744094259033
+          },
+          {
+            "index": 3,
+            "text": "Mano",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -295.7991505388445
+          },
+          {
+            "index": 4,
+            "text": "Código que indica el sentido de apertura de los módulos o la posición de algún elemento del amueblamiento con relación al conjunto. Mano I: izquierda; Mano D: derecha.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -295.7991505388445
+          },
+          {
+            "index": 5,
+            "text": "Mecanizado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -271.80394179861014
+          },
+          {
+            "index": 6,
+            "text": "Proceso de fabricación que comprende un conjunto de operaciones mecánicas en piezas mediante la eliminación de material (corte, ranurado, taladrado, etc.)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -271.80394179861014
+          },
+          {
+            "index": 7,
+            "text": "Módulo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -247.80871779958682
+          },
+          {
+            "index": 8,
+            "text": "Mueble bajo, columna o alto que permite configurar un amueblamiento.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -247.80871779958682
+          },
+          {
+            "index": 9,
+            "text": "Nicho",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -229.57112319509463
+          },
+          {
+            "index": 10,
+            "text": "Hueco que permite alojar uno o varios electrodomésticos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -229.57112319509463
+          },
+          {
+            "index": 11,
+            "text": "Panel",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -211.33352859060244
+          },
+          {
+            "index": 12,
+            "text": "Pieza de tablero que permite recubrir una superficie vertical.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -211.33352859060244
+          },
+          {
+            "index": 13,
+            "text": "Paragolpes",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -193.09593398611014
+          },
+          {
+            "index": 14,
+            "text": "Pieza de material plástico colocado en la puerta o frente, que amortigua el golpe al cerrar y mantiene la correcta separación con el cuerpo del módulo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -193.09593398611014
+          },
+          {
+            "index": 15,
+            "text": "Paragolpes con muelle",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -169.10070998708682
+          },
+          {
+            "index": 16,
+            "text": "Paragolpes con muelle interior que se usa en los sistemas de apertura asistida.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -169.10070998708682
+          },
+          {
+            "index": 17,
+            "text": "Península",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -150.86311538259463
+          },
+          {
+            "index": 18,
+            "text": "Zona de módulos bajos unida a otros módulos o a la pared por uno de sus lados.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -150.86311538259463
+          },
+          {
+            "index": 19,
+            "text": "Perfil",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -132.62549026052432
+          },
+          {
+            "index": 20,
+            "text": "Elemento lineal de metal o plástico cuya sección transversal tiene diversas formas.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -132.62549026052432
+          },
+          {
+            "index": 21,
+            "text": "Perfil gola",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -114.38788039724307
+          },
+          {
+            "index": 22,
+            "text": "Perfil con forma cóncava que permite la apertura en frentes y puertas sin tirador.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -114.38788039724307
+          },
+          {
+            "index": 23,
+            "text": "Piso",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -96.15030105153994
+          },
+          {
+            "index": 24,
+            "text": "Pieza de tablero colocada horizontalmente y fijada mediante clavijas a los costados del módulo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -96.15030105153994
+          },
+          {
+            "index": 25,
+            "text": "Piso platero",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -77.91269118825869
+          },
+          {
+            "index": 26,
+            "text": "Piso de gaveta en tablero contrachapado rechapado, mecanizado con taladros distribuidos uniformemente por toda la superficie.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -77.91269118825869
+          },
+          {
+            "index": 27,
+            "text": "Pivote",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -59.67508132497744
+          },
+          {
+            "index": 28,
+            "text": "Pieza cilíndrica metálica que se inserta en el costado y sirve de apoyo al estante.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -59.67508132497744
+          },
+          {
+            "index": 29,
+            "text": "Pivote",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -41.437501979274316
+          },
+          {
+            "index": 30,
+            "text": "Cilindro de madera que se inserta en los taladros mecanizados en el piso platero y que hace la función de separador.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -41.437501979274316
+          },
+          {
+            "index": 31,
+            "text": "Plataforma",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -23.199892115993066
+          },
+          {
+            "index": 32,
+            "text": "Concepto que define la estética y la construcción de los módulos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -23.199892115993066
+          },
+          {
+            "index": 33,
+            "text": "Plegable",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -4.962282252711816
+          },
+          {
+            "index": 34,
+            "text": "Sistema de apertura por el que dos puertas unidas entre sí mediante bisagras se abren hacia arriba, articulándose una sobre la otra.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -4.962282252711816
+          },
+          {
+            "index": 35,
+            "text": "Pletina",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 13.275327610569434
+          },
+          {
+            "index": 36,
+            "text": "Pieza metálica de forma rectangular y espesor reducido.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 13.275327610569434
+          },
+          {
+            "index": 37,
+            "text": "Portaprovisiones",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 31.51290695627256
+          },
+          {
+            "index": 38,
+            "text": "Módulo columna con estantes que se puede pedir por series de vitrina.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 31.51290695627256
+          },
+          {
+            "index": 39,
+            "text": "Portaestante",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 49.750486301975684
+          },
+          {
+            "index": 40,
+            "text": "Herraje que permite la sujeción del estante al costado del módulo y evita el vuelco y el deslizamiento.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 49.750486301975684
+          },
+          {
+            "index": 41,
+            "text": "Portaútiles",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 67.98809616525693
+          },
+          {
+            "index": 42,
+            "text": "Módulo columna con un hueco amplio para guardar útiles de limpieza.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 67.98809616525693
+          },
+          {
+            "index": 43,
+            "text": "Puerta entera",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 86.22570602853818
+          },
+          {
+            "index": 44,
+            "text": "Variante que se aplica a algunos módulos columna con dos puertas y que las sustituye por una única puerta.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 86.22570602853818
+          },
+          {
+            "index": 45,
+            "text": "Puertas unidas",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 104.46331589181943
+          },
+          {
+            "index": 46,
+            "text": "Puertas unidas mediante dos pivotes y arandelas que permiten mantener la correcta separación entre ellas.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 104.46331589181943
+          },
+          {
+            "index": 47,
+            "text": "Rebaje",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 122.70098679025693
+          },
+          {
+            "index": 48,
+            "text": "Mecanizado de una pieza que no afecta a todo el espesor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 122.70098679025693
+          },
+          {
+            "index": 49,
+            "text": "Receptor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 140.93859665353824
+          },
+          {
+            "index": 50,
+            "text": "Dispositivo electrónico que permite continuar o interrumpir el paso de la corriente eléctrica al recibir la señal de un sensor.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 140.93859665353824
+          },
+          {
+            "index": 51,
+            "text": "Recorte",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 159.1762065168195
+          },
+          {
+            "index": 52,
+            "text": "Mecanizado de una pieza que afecta a todo su espesor.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 159.1762065168195
+          },
+          {
+            "index": 53,
+            "text": "Regleta",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 177.41381638010074
+          },
+          {
+            "index": 54,
+            "text": "Pieza de tablero que sirve de soporte al frente de ajuste.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 177.41381638010074
+          },
+          {
+            "index": 55,
+            "text": "Regulador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 195.651426243382
+          },
+          {
+            "index": 56,
+            "text": "Herraje que permite ajustar o nivelar.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 195.651426243382
+          },
+          {
+            "index": 57,
+            "text": "Retranqueo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 213.88903610666324
+          },
+          {
+            "index": 58,
+            "text": "Desplazamiento con respecto al frontal o lateral del módulo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 213.88903610666324
+          },
+          {
+            "index": 59,
+            "text": "Sensor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 232.1266459699445
+          },
+          {
+            "index": 60,
+            "text": "Dispositivo que emite una señal a un receptor electrónico que permite continuar o interrumpir el paso de la corriente eléctrica.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 232.1266459699445
+          },
+          {
+            "index": 61,
+            "text": "Superponible",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 250.36425583322574
+          },
+          {
+            "index": 62,
+            "text": "Módulo diseñado para colocar encima de módulos columna.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 250.36425583322574
+          },
+          {
+            "index": 63,
+            "text": "Taladro",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 268.601865696507
+          },
+          {
+            "index": 64,
+            "text": "Vaciado cilíndrico que se hace con broca.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 268.601865696507
+          },
+          {
+            "index": 65,
+            "text": "Tensor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 286.83947555978824
+          },
+          {
+            "index": 66,
+            "text": "Mecanismo que se emplea para tensar o evitar la curvatura de puertas o costados decorativos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 286.83947555978824
+          },
+          {
+            "index": 67,
+            "text": "Tirador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 305.0770854230695
+          },
+          {
+            "index": 68,
+            "text": "Elemento de agarre de una puerta o frente. Puede ser de varios tipos: Asa: sobresale de la puerta y tiene dos o más puntos de anclaje. Barra: sobresale de la puerta y se coloca en todo el alto o ancho de la puerta. Cazoleta: tirador en forma de pequeño receptáculo. De encastrar: no sobresale de la puerta y se coloca embutido en la puerta. Pestaña: sobresale de la puerta y se coloca en el canto de la puerta. Pomo: sobresale de la puerta y tiene un único punto de anclaje.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 305.0770854230695
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Término",
+              "Definición"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp"
+          }
+        ],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "13. Glosario 2024-12-18 ES.idml",
+        "page_number": "13.4",
+        "global_page_number": 1,
+        "spread_index": 16,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Glosario",
+      "texto_raw": "Glosario\nTérmino\tDefinición\t\nGL.5\nToma de corriente\nDispositivo de un sistema eléctrico desde el que se puede alimentar un aparato eléctrico.\nTransformador\nDispositivo electromagnético estático que permite, partiendo de una tensión alterna conectada a su entrada, obtener una tensión continua menor en la salida.\nTravesaño\nPieza de madera colocada horizontalmente y que conforma la estructura del módulo.\nUtilidades\nConjunto de elementos y accesorios que pueden colocarse en un módulo o perfil.\nVeta\nDiseño o franja de ciertas piedras y maderas.\nVidrio templado\nVidrio con tratamiento térmico que le confiere unas características de resistencia muy elevadas. Cuando se rompe, se desintegra en fragmentos muy pequeños.\nZócalo\nPieza de aluminio o tablero que hace de cierre entre los módulos y el suelo.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Glosario",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 212.12598425181787,
+            "y_pos": -368.9768897595783
+          },
+          {
+            "index": 1,
+            "text": "Término\tDefinición",
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp",
+            "x_pos": 231.2598425194889,
+            "y_pos": -314.3053149564288
+          },
+          {
+            "index": 2,
+            "text": "GL.5",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346,
+            "y_pos": 322.6776985397834
+          },
+          {
+            "index": 3,
+            "text": "Toma de corriente",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -295.79915053884463
+          },
+          {
+            "index": 4,
+            "text": "Dispositivo de un sistema eléctrico desde el que se puede alimentar un aparato eléctrico.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -295.79915053884463
+          },
+          {
+            "index": 5,
+            "text": "Transformador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -277.5615559343523
+          },
+          {
+            "index": 6,
+            "text": "Dispositivo electromagnético estático que permite, partiendo de una tensión alterna conectada a su entrada, obtener una tensión continua menor en la salida.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -277.5615559343523
+          },
+          {
+            "index": 7,
+            "text": "Travesaño",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -253.566331935329
+          },
+          {
+            "index": 8,
+            "text": "Pieza de madera colocada horizontalmente y que conforma la estructura del módulo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -253.566331935329
+          },
+          {
+            "index": 9,
+            "text": "Utilidades",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -235.32873733083682
+          },
+          {
+            "index": 10,
+            "text": "Conjunto de elementos y accesorios que pueden colocarse en un módulo o perfil.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -235.32873733083682
+          },
+          {
+            "index": 11,
+            "text": "Veta",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -217.0911579851337
+          },
+          {
+            "index": 12,
+            "text": "Diseño o franja de ciertas piedras y maderas.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -217.0911579851337
+          },
+          {
+            "index": 13,
+            "text": "Vidrio templado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -198.85357863943045
+          },
+          {
+            "index": 14,
+            "text": "Vidrio con tratamiento térmico que le confiere unas características de resistencia muy elevadas. Cuando se rompe, se desintegra en fragmentos muy pequeños.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -198.85357863943045
+          },
+          {
+            "index": 15,
+            "text": "Zócalo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -174.85835464040713
+          },
+          {
+            "index": 16,
+            "text": "Pieza de aluminio o tablero que hace de cierre entre los módulos y el suelo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -174.85835464040713
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Término",
+              "Definición"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp"
+          }
+        ],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "13. Glosario 2024-12-18 ES.idml",
+        "page_number": "13.5",
+        "global_page_number": 2,
+        "spread_index": 16,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "informacion_general",
+      "page_type": "other",
+      "titulo": "Glosario materiales",
+      "texto_raw": "Glosario materiales\nTérmino\tDefinición\t\nGL.6\nCanto polimérico\nPlástico. Compuesto químico sintético, formado por polimerización.\nEstratificado\nRecubrimiento a base de papel impregnado con resinas de melamina. Puede ser de un color liso o bien impreso con un diseño de madera u otro material. Mediante un proceso de prensado con calor se consigue adherir el papel al tablero sin ningún otro adhesivo que la propia resina fundida. Los platos de la prensa pueden llevar un grabado superficial que le dará a la superficie una textura. La propiedad más importante de este recubrimiento es la resistencia al desgaste superficial.\nLaminado (HPL)\nLámina constituida por un conjunto de hojas de papel impregnadas con resinas termoendurecibles, unidas por la acción del calor y presión. La última capa de papel es decorativa, va impregnada con resinas de melamina y es la que aporta el verdadero valor estético del laminado. Se logra un producto de características físicas y mecánicas de alta resistencia, químicamente inerte y cuya superficie está aprobada para el contacto con alimentos.\nLaminado compacto\nLaminado de alta presión de gran espesor, autoportante y con papel decorativo por ambas caras.\nLaminado LAH\nLaminado con acabado supermate y antihuella, de tacto muy suave y agradable.\nMadera Arce\nMadera de arce duro americano procedente del este de Estados Unidos o Canadá, de color crema y con un veteado muy fino de color marrón rojizo. Es una madera de textura muy fina, muy apreciada para el mobiliario y decoración.\nMadera Acacia\nMadera de acacia negra, muy apreciada por su veteado decorativo y contrastado, variando en color y tonalidades del marrón claro a marrón oscuro pasando por matices rojizos.\nLa madera de duramen contrasta con la de albura de color blanco rosáceo. Es dura, de textura fina y grano recto.\nMadera Fresno Olivo\nMadera de fresno europeo procedente de ejemplares seleccionados que tienen el corazón con vetas oscuras contrastadas de color marrón grisáceo similares a la madera de olivo. El contraste entre el color blanquecino amarillo propio del fresno y las vetas oscuras permite obtener una estética única. Se trata de una madera de textura gruesa con poros muy marcados.\nMadera Haya\nMadera procedente de Europa de tonalidad blanca o marrón pálido, de grano recto, textura fina y peso medio. Es una madera dura muy utilizada en carpintería interior y mobiliario.\nMadera Nogal Americano\nMadera procedente del noreste de Estados Unidos o Canadá, de color marrón grisáceo a marrón violáceo con albura blanco amarillenta o marrón claro. Es una madera de textura fina muy valiosa y apreciada por su estética en la decoración y mobiliario de calidad. El nogal se oxida rápidamente por su exposición a la luz solar, volviéndose más claro y transformándose en un tono más cálido y contrastado.\nMadera Roble\nMadera de roble europeo, de color pardo amarillento, de grano recto y textura gruesa. Es densa y muy resistente a la humedad y la putrefacción. El roble es una madera muy utilizada en mobiliario y decoración.\nMadera Roble Fumé\nMadera de roble europeo que ha sido tratada para dotarla de un tono ahumado cuya coloración varía de marrón claro a negro.\nMadera Roble Rústico\nMadera de roble europeo que presenta pequeños nudos, brotes o imperfecciones, de color pardo amarillento y de textura gruesa con poros muy marcados.\nTablero aglomerado\nTablero formado por partículas en forma de pequeñas astillas de madera, aglomeradas entre sí por un adhesivo y presión a temperatura adecuada.\nTablero alistonado\nTablero formado por listones de madera maciza, unidos entre sí por un adhesivo, siendo el grosor y el ancho de los listontes iguales dentro del mismo tablero.\nTablero estratificado\nTablero aglomerado o MDF con un recubrimiento a base de papel impregnado con resinas de melamina. Estas resinas son incoloras e inodoras, resistentes a la humedad, a los agentes químicos, a la abrasión y al calor. El papel puede ser unicolor o bien impreso con un diseño de madera u otro material.\nTablero marino\nTablero formado por chapas de madera desenrollada en el que se han empleado colas de fenol formaldehído para unir las chapas, lo que le confiere gran resistencia a la humedad, al calor seco, al vapor y al ataque de microorganismos.\nTablero MDF\nTablero de fibra de densidad media, formado por fibras de madera (madera descompuesta hasta sus elementos fibrilares básicos) aglomeradas entre sí mediante resinas y prensadas en caliente.\nTablero rechapado\nTablero recubierto por ambas caras con finas chapas de madera natural unidas al tablero mediante un adhesivo.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Glosario materiales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -411.1417322834345,
+            "y_pos": -368.97688975957965
+          },
+          {
+            "index": 1,
+            "text": "Término\tDefinición",
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp",
+            "x_pos": -392.3622047244246,
+            "y_pos": -314.30480314540523
+          },
+          {
+            "index": 2,
+            "text": "GL.6",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118106615,
+            "y_pos": 322.8874409425901
+          },
+          {
+            "index": 3,
+            "text": "Canto polimérico",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -295.7991505388444
+          },
+          {
+            "index": 4,
+            "text": "Plástico. Compuesto químico sintético, formado por polimerización.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -295.7991505388444
+          },
+          {
+            "index": 5,
+            "text": "Estratificado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -277.56155593435255
+          },
+          {
+            "index": 6,
+            "text": "Recubrimiento a base de papel impregnado con resinas de melamina. Puede ser de un color liso o bien impreso con un diseño de madera u otro material. Mediante un proceso de prensado con calor se consigue adherir el papel al tablero sin ningún otro adhesivo que la propia resina fundida. Los platos de la prensa pueden llevar un grabado superficial que le dará a la superficie una textura. La propiedad más importante de este recubrimiento es la resistencia al desgaste superficial.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -277.56155593435255
+          },
+          {
+            "index": 7,
+            "text": "Laminado (HPL)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -235.56636245290724
+          },
+          {
+            "index": 8,
+            "text": "Lámina constituida por un conjunto de hojas de papel impregnadas con resinas termoendurecibles, unidas por la acción del calor y presión. La última capa de papel es decorativa, va impregnada con resinas de melamina y es la que aporta el verdadero valor estético del laminado. Se logra un producto de características físicas y mecánicas de alta resistencia, químicamente inerte y cuya superficie está aprobada para el contacto con alimentos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -235.56636245290724
+          },
+          {
+            "index": 9,
+            "text": "Laminado compacto",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -193.5711689714616
+          },
+          {
+            "index": 10,
+            "text": "Laminado de alta presión de gran espesor, autoportante y con papel decorativo por ambas caras.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -193.5711689714616
+          },
+          {
+            "index": 11,
+            "text": "Laminado LAH",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -175.3335743669694
+          },
+          {
+            "index": 12,
+            "text": "Laminado con acabado supermate y antihuella, de tacto muy suave y agradable.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -175.3335743669694
+          },
+          {
+            "index": 13,
+            "text": "Madera Arce",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -157.09599502126662
+          },
+          {
+            "index": 14,
+            "text": "Madera de arce duro americano procedente del este de Estados Unidos o Canadá, de color crema y con un veteado muy fino de color marrón rojizo. Es una madera de textura muy fina, muy apreciada para el mobiliario y decoración.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -157.09599502126662
+          },
+          {
+            "index": 15,
+            "text": "Madera Acacia",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -133.1008015398213
+          },
+          {
+            "index": 16,
+            "text": "Madera de acacia negra, muy apreciada por su veteado decorativo y contrastado, variando en color y tonalidades del marrón claro a marrón oscuro pasando por matices rojizos. La madera de duramen contrasta con la de albura de color blanco rosáceo. Es dura, de textura fina y grano recto.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -133.1008015398213
+          },
+          {
+            "index": 17,
+            "text": "Madera Fresno Olivo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -100.10559279958693
+          },
+          {
+            "index": 18,
+            "text": "Madera de fresno europeo procedente de ejemplares seleccionados que tienen el corazón con vetas oscuras contrastadas de color marrón grisáceo similares a la madera de olivo. El contraste entre el color blanquecino amarillo propio del fresno y las vetas oscuras permite obtener una estética única. Se trata de una madera de textura gruesa con poros muy marcados.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -100.10559279958693
+          },
+          {
+            "index": 19,
+            "text": "Madera Haya",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -67.11038405935255
+          },
+          {
+            "index": 20,
+            "text": "Madera procedente de Europa de tonalidad blanca o marrón pálido, de grano recto, textura fina y peso medio. Es una madera dura muy utilizada en carpintería interior y mobiliario.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -67.11038405935255
+          },
+          {
+            "index": 21,
+            "text": "Madera Nogal Americano",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -43.11517531911818
+          },
+          {
+            "index": 22,
+            "text": "Madera procedente del noreste de Estados Unidos o Canadá, de color marrón grisáceo a marrón violáceo con albura blanco amarillenta o marrón claro. Es una madera de textura fina muy valiosa y apreciada por su estética en la decoración y mobiliario de calidad. El nogal se oxida rápidamente por su exposición a la luz solar, volviéndose más claro y transformándose en un tono más cálido y contrastado.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -43.11517531911818
+          },
+          {
+            "index": 23,
+            "text": "Madera Roble",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -10.11993606130568
+          },
+          {
+            "index": 24,
+            "text": "Madera de roble europeo, de color pardo amarillento, de grano recto y textura gruesa. Es densa y muy resistente a la humedad y la putrefacción. El roble es una madera muy utilizada en mobiliario y decoración.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -10.11993606130568
+          },
+          {
+            "index": 25,
+            "text": "Madera Roble Fumé",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 13.875272678929036
+          },
+          {
+            "index": 26,
+            "text": "Madera de roble europeo que ha sido tratada para dotarla de un tono ahumado cuya coloración varía de marrón claro a negro.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 13.875272678929036
+          },
+          {
+            "index": 27,
+            "text": "Madera Roble Rústico",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 32.11285202463182
+          },
+          {
+            "index": 28,
+            "text": "Madera de roble europeo que presenta pequeños nudos, brotes o imperfecciones, de color pardo amarillento y de textura gruesa con poros muy marcados.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 32.11285202463182
+          },
+          {
+            "index": 29,
+            "text": "Tablero aglomerado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 56.108060764866536
+          },
+          {
+            "index": 30,
+            "text": "Tablero formado por partículas en forma de pequeñas astillas de madera, aglomeradas entre sí por un adhesivo y presión a temperatura adecuada.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 56.108060764866536
+          },
+          {
+            "index": 31,
+            "text": "Tablero alistonado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 74.34567062814745
+          },
+          {
+            "index": 32,
+            "text": "Tablero formado por listones de madera maciza, unidos entre sí por un adhesivo, siendo el grosor y el ancho de los listontes iguales dentro del mismo tablero.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 74.34567062814745
+          },
+          {
+            "index": 33,
+            "text": "Tablero estratificado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 98.34090988595995
+          },
+          {
+            "index": 34,
+            "text": "Tablero aglomerado o MDF con un recubrimiento a base de papel impregnado con resinas de melamina. Estas resinas son incoloras e inodoras, resistentes a la humedad, a los agentes químicos, a la abrasión y al calor. El papel puede ser unicolor o bien impreso con un diseño de madera u otro material.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 98.34090988595995
+          },
+          {
+            "index": 35,
+            "text": "Tablero marino",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 131.33611862619432
+          },
+          {
+            "index": 36,
+            "text": "Tablero formado por chapas de madera desenrollada en el que se han empleado colas de fenol formaldehído para unir las chapas, lo que le confiere gran resistencia a la humedad, al calor seco, al vapor y al ataque de microorganismos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 131.33611862619432
+          },
+          {
+            "index": 37,
+            "text": "Tablero MDF",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 155.3312968488505
+          },
+          {
+            "index": 38,
+            "text": "Tablero de fibra de densidad media, formado por fibras de madera (madera descompuesta hasta sus elementos fibrilares básicos) aglomeradas entre sí mediante resinas y prensadas en caliente.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 155.3312968488505
+          },
+          {
+            "index": 39,
+            "text": "Tablero rechapado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 179.32647507150722
+          },
+          {
+            "index": 40,
+            "text": "Tablero recubierto por ambas caras con finas chapas de madera natural unidas al tablero mediante un adhesivo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 179.32647507150722
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Término",
+              "Definición"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp"
+          }
+        ],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "13. Glosario 2024-12-18 ES.idml",
+        "page_number": "13.6",
+        "global_page_number": 3,
+        "spread_index": 17,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "otros",
+      "page_type": "other",
+      "titulo": "GL.7",
+      "texto_raw": "GL.7\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "GL.7",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425902
+          }
+        ],
+        "table_rows": [],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "13. Glosario 2024-12-18 ES.idml",
+        "page_number": "13.7",
+        "global_page_number": 4,
+        "spread_index": 17,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "GL.8",
+      "texto_raw": "GL.8\n\nEsta publicación es propiedad exclusiva de Santos Cocina y Baño S.L.U. y su reproducción total o parcial está totalmente prohibida y queda amparada bajo la legislación vigente. El uso, copia, reproducción o venta de esta publicación, sólo podrá realizarse con autorización expresa y por escrito del titular.\n\nEl presente catálogo no constituye en ningún caso, una oferta contractual. Santos no se hace responsable de eventuales errores tipográficos, cromáticos o de imprenta, especialmente cuando afecten a la reproducción de los colores de los modelos.\n\nDurante su vigencia, Santos se reserva la posibilidad de realizar cambios en las características y especificaciones técnicas de los productos, en su diseño, así como en las recomendaciones técnicas y de diseño reflejadas en este documento. Dichas modificaciones, que responderán a circunstancias de mercado que así lo requieran o aconsejen, podrán ser realizadas sin previo aviso, si bien se procurará ponerlas en conocimiento del usuario cuando sea necesario o conveniente.\n\nSantos se reserva la posibilidad de cancelar algún artículo sin necesidad de previo aviso, y debido a circunstancias de mercado que así lo requieran o aconsejen. No obstante, se procurará poner esta circunstancia de manifiesto al usuario del documento cuando sea necesario o conveniente.\nLos precios facilitados a través de este documento y/o sus anexos son orientativos. Santos se reserva la posibilidad de modificar los precios de los artículos reflejados en este documento durante su vigencia, sin necesidad de previo aviso y en función de circunstancias de mercado que así lo obliguen o aconsejen. En cualquier caso, estos cambios se pondrán de manifiesto al usuario de este documento cuando sea necesario o aconsejable para el desarrollo de su actividad.\n\nLas sucesivas versiones de este documento invalidan las anteriores. Santos procurará poner de forma inmediata las nuevas ediciones a disposición de sus usuarios.\n\nEn caso de duda o de divergencia entre las diferentes versiones idiomáticas de este documento, prevalecerá la española, que constituirá la de referencia.\n\n\n\n© Santos Cocina y Baño S.L.U.\nCamporrapado s/n\nBoqueixón - A Coruña\nImpreso en España\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "GL.8",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.2522834638006
+          },
+          {
+            "index": 1,
+            "text": "Esta publicación es propiedad exclusiva de Santos Cocina y Baño S.L.U. y su reproducción total o parcial está totalmente prohibida y queda amparada bajo la legislación vigente. El uso, copia, reproducción o venta de esta publicación, sólo podrá realizarse con autorización expresa y por escrito del titular.  El presente catálogo no constituye en ningún caso, una oferta contractual. Santos no se hace responsable de eventuales errores tipográficos, cromáticos o de imprenta, especialmente cuando afecten a la reproducción de los colores de los modelos.  Durante su vigencia, Santos se reserva la posibilidad de realizar cambios en las características y especificaciones técnicas de los productos, en su diseño, así como en las recomendaciones técnicas y de diseño reflejadas en este documento. Dichas modificaciones, que responderán a circunstancias de mercado que así lo requieran o aconsejen, podrán ser realizadas sin previo aviso, si bien se procurará ponerlas en conocimiento del usuario cuando sea necesario o conveniente.  Santos se reserva la posibilidad de cancelar algún artículo sin necesidad de previo aviso, y debido a circunstancias de mercado que así lo requieran o aconsejen. No obstante, se procurará poner esta circunstancia de manifiesto al usuario del documento cuando sea necesario o conveniente. Los precios facilitados a través de este documento y/o sus anexos son orientativos. Santos se reserva la posibilidad de modificar los precios de los artículos reflejados en este documento durante su vigencia, sin necesidad de previo aviso y en función de circunstancias de mercado que así lo obliguen o aconsejen. En cualquier caso, estos cambios se pondrán de manifiesto al usuario de este documento cuando sea necesario o aconsejable para el desarrollo de su actividad.  Las sucesivas versiones de este documento invalidan las anteriores. Santos procurará poner de forma inmediata las nuevas ediciones a disposición de sus usuarios.  En caso de duda o de divergencia entre las diferentes versiones idiomáticas de este documento, prevalecerá la española, que constituirá la de referencia.    © Santos Cocina y Baño S.L.U. Camporrapado s/n Boqueixón - A Coruña Impreso en España",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102662868744,
+            "y_pos": -320.6901547161485
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CE/CERTIFICACIONES-2022_00_00_001.eps",
+            "basename": "CERTIFICACIONES-2022_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CERTIFICACIONES-2022",
+            "element_type": "Rectangle",
+            "assigned_page": "8",
+            "item_rect": [
+              -566.9291340232901,
+              -338.7401525214333,
+              -426.54822887192296,
+              -233.35975091010516
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "13. Glosario 2024-12-18 ES.idml",
+        "page_number": "13.8",
+        "global_page_number": 5,
+        "spread_index": 18,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Glosario",
+      "texto_raw": "Glosario\nTérmino\tDefinición\t\nGL.2\nAbatible\nSistema de apertura mediante el que la puerta del mueble se abre pasando de una posición vertical a una posición horizontal.\nAcabado\nAspecto superficial de un objeto en los detalles finales de su elaboración, especialmente en lo que se refiere a material, color, textura y brillo.\nAltillo\nHueco que queda en la parte superior del módulo después de colocar el electrodoméstico.\nAmortiguador “soft”\nDispositivo embutido en el costado que sirve para compensar y disminuir el efecto de choque de una puerta o frente.\nBalda\nPieza de tablero fijada horizontalmente a un panel o pared.\nBalda de recubrimiento\nPieza de tablero que se utiliza como tapa superior o inferior de uno o varios módulos.\nBaldera baja\nLateral de cajón metálico de alto inferior al lateral del cajón estándar.\nBarrote\nBarra que se coloca de forma vertical en un módulo y que sirve de apoyo o refuerzo.\nBasculante\nSistema de apertura mediante el que la puerta se eleva desplazándose por encima del mueble. Es necesario tener en cuenta la zona de giro de la puerta que se adentrará sobre el módulo al abrirse.\nBastidor\nArmazón perimetral que sirve para fijar o soportar algún elemento.\nBrazo de bisagra\nParte de la bisagra que sujeta la puerta al costado o piso\nCajeado\nHueco que se realiza en un módulo para salvar algún obstáculo.\nCajón\nExtraíble sin guardacuerpo con lateral de alto 8,2 o 8,5 cm.\nCajón HGA\nCajón de gama alta, de lateral más fino, de estética más recta y con mayor capacidad de almacenamiento.\nCajón interior\nCajón colocado en el interior de una gaveta.\nCajonero\nMódulo con cajones y /o gavetas.\nCampana de encimera\nAparato de extracción de humos que se instala en un módulo bajo mediante un recorte realizado en la encimera.\nCampana integrable\nAparato de extracción de humos que se fija a la pared e incluye herrajes para colocarle una puerta decorativa.\nCampana integrada\nAparato de extracción de humos que se instala entre los costados de un módulo alto, quedando totalmente oculto detrás de la puerta.\nCampana telescópica\nAparato de extracción de humos que se instala entre los costados de un módulo alto, quedando a la vista un frontal de alto 3-4 cm que se desliza hacia delante para que funcione. También se denomina “campana extraíble”, “campana escamoteable” o “campana extraplana”.\nCanto\nElemento lineal que se aplica para cubrir los bordes de una pieza de tablero estratificado, laminado o rechapado mediante un proceso de mecanizado, encolado y repasado.\nCantonera\nPieza que une dos tramos de zócalo que forman un ángulo de 90º.\nCazoleta\nParte de la bisagra insertada en la puerta.\nChaflán\nPlano inclinado que corta una esquina.\nChapa\nHoja o lámina fina de metal, madera u otro material.\nCIC\nColor Interior Cuerpo. Variante opcional que permite modificar el color estándar del módulo por un color alternativo.\nCierre amortiguado\nCierre suave y silencioso.\nClavija\nConector eléctrico.\nClavija\nPieza cilindrica de madera que, alojada en taladros, y mediante un aporte de cola, sirve de unión entre los diferentes elementos estructurales del cuerpo (pisos, travesaños y costados).\nCódigo\nConjunto de números y/o letras que permite identificar series, módulos o elementos.\nCola tipo D3\nAdhesivo en base acuosa de acetato de polivinilo (PVA) de alta resistencia a la humedad. Clasificada D3 según norma EN 204.\nColgador\nHerraje que permite la regulación y sujeción de los módulos altos a la pared.\nColor auxiliar\nColor de algún elemento secundario.\nColor principal\nColor de la superficie de un elemento.\nConmutador\nDispositivo que permite o interrumpe el paso de la corriente eléctrica. Controla el encendido y apagado de luces desde dos puntos diferentes.\nCopete\nTira estrecha que se instala en la parte superior de la encimera y que funciona como tapajuntas.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Glosario",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -411.1417322834345,
+            "y_pos": -368.97688975957936
+          },
+          {
+            "index": 1,
+            "text": "Término\tDefinición",
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp",
+            "x_pos": -392.3622047244246,
+            "y_pos": -314.30480314540495
+          },
+          {
+            "index": 2,
+            "text": "GL.2",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118106615,
+            "y_pos": 322.8874409425904
+          },
+          {
+            "index": 3,
+            "text": "Abatible",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -295.7991505388446
+          },
+          {
+            "index": 4,
+            "text": "Sistema de apertura mediante el que la puerta del mueble se abre pasando de una posición vertical a una posición horizontal.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -295.7991505388446
+          },
+          {
+            "index": 5,
+            "text": "Acabado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -277.5615559343524
+          },
+          {
+            "index": 6,
+            "text": "Aspecto superficial de un objeto en los detalles finales de su elaboración, especialmente en lo que se refiere a material, color, textura y brillo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -277.5615559343524
+          },
+          {
+            "index": 7,
+            "text": "Altillo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -259.3239613298602
+          },
+          {
+            "index": 8,
+            "text": "Hueco que queda en la parte superior del módulo después de colocar el electrodoméstico.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -259.3239613298602
+          },
+          {
+            "index": 9,
+            "text": "Amortiguador “soft”",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -241.086366725368
+          },
+          {
+            "index": 10,
+            "text": "Dispositivo embutido en el costado que sirve para compensar y disminuir el efecto de choque de una puerta o frente.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -241.086366725368
+          },
+          {
+            "index": 11,
+            "text": "Balda",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -222.84877212087582
+          },
+          {
+            "index": 12,
+            "text": "Pieza de tablero fijada horizontalmente a un panel o pared.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -222.84877212087582
+          },
+          {
+            "index": 13,
+            "text": "Balda de recubrimiento",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -204.6111927751727
+          },
+          {
+            "index": 14,
+            "text": "Pieza de tablero que se utiliza como tapa superior o inferior de uno o varios módulos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -204.6111927751727
+          },
+          {
+            "index": 15,
+            "text": "Baldera baja",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -186.3735981706805
+          },
+          {
+            "index": 16,
+            "text": "Lateral de cajón metálico de alto inferior al lateral del cajón estándar.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -186.3735981706805
+          },
+          {
+            "index": 17,
+            "text": "Barrote",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -168.13600356618832
+          },
+          {
+            "index": 18,
+            "text": "Barra que se coloca de forma vertical en un módulo y que sirve de apoyo o refuerzo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -168.13600356618832
+          },
+          {
+            "index": 19,
+            "text": "Basculante",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -149.89840896169602
+          },
+          {
+            "index": 20,
+            "text": "Sistema de apertura mediante el que la puerta se eleva desplazándose por encima del mueble. Es necesario tener en cuenta la zona de giro de la puerta que se adentrará sobre el módulo al abrirse.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -149.89840896169602
+          },
+          {
+            "index": 21,
+            "text": "Bastidor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -125.90320022146176
+          },
+          {
+            "index": 22,
+            "text": "Armazón perimetral que sirve para fijar o soportar algún elemento.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -125.90320022146176
+          },
+          {
+            "index": 23,
+            "text": "Brazo de bisagra",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -107.66559035818051
+          },
+          {
+            "index": 24,
+            "text": "Parte de la bisagra que sujeta la puerta al costado o piso",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -107.66559035818051
+          },
+          {
+            "index": 25,
+            "text": "Cajeado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -89.42798049489926
+          },
+          {
+            "index": 26,
+            "text": "Hueco que se realiza en un módulo para salvar algún obstáculo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -89.42798049489926
+          },
+          {
+            "index": 27,
+            "text": "Cajón",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -71.19040114919613
+          },
+          {
+            "index": 28,
+            "text": "Extraíble sin guardacuerpo con lateral de alto 8,2 o 8,5 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -71.19040114919613
+          },
+          {
+            "index": 29,
+            "text": "Cajón HGA",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -52.952791285914884
+          },
+          {
+            "index": 30,
+            "text": "Cajón de gama alta, de lateral más fino, de estética más recta y con mayor capacidad de almacenamiento.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -52.952791285914884
+          },
+          {
+            "index": 31,
+            "text": "Cajón interior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -34.715181422633634
+          },
+          {
+            "index": 32,
+            "text": "Cajón colocado en el interior de una gaveta.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -34.715181422633634
+          },
+          {
+            "index": 33,
+            "text": "Cajonero",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -16.47760207693051
+          },
+          {
+            "index": 34,
+            "text": "Módulo con cajones y /o gavetas.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": -16.47760207693051
+          },
+          {
+            "index": 35,
+            "text": "Campana de encimera",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 1.7600077863507408
+          },
+          {
+            "index": 36,
+            "text": "Aparato de extracción de humos que se instala en un módulo bajo mediante un recorte realizado en la encimera.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 1.7600077863507408
+          },
+          {
+            "index": 37,
+            "text": "Campana integrable",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 19.99761764963199
+          },
+          {
+            "index": 38,
+            "text": "Aparato de extracción de humos que se fija a la pared e incluye herrajes para colocarle una puerta decorativa.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 19.99761764963199
+          },
+          {
+            "index": 39,
+            "text": "Campana integrada",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 38.23522751291324
+          },
+          {
+            "index": 40,
+            "text": "Aparato de extracción de humos que se instala entre los costados de un módulo alto, quedando totalmente oculto detrás de la puerta.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 38.23522751291324
+          },
+          {
+            "index": 41,
+            "text": "Campana telescópica",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 56.47280685861648
+          },
+          {
+            "index": 42,
+            "text": "Aparato de extracción de humos que se instala entre los costados de un módulo alto, quedando a la vista un frontal de alto 3-4 cm que se desliza hacia delante para que funcione. También se denomina “campana extraíble”, “campana escamoteable” o “campana extraplana”.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 56.47280685861648
+          },
+          {
+            "index": 43,
+            "text": "Canto",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 80.46804611642898
+          },
+          {
+            "index": 44,
+            "text": "Elemento lineal que se aplica para cubrir los bordes de una pieza de tablero estratificado, laminado o rechapado mediante un proceso de mecanizado, encolado y repasado.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 80.46804611642898
+          },
+          {
+            "index": 45,
+            "text": "Cantonera",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 104.46325485666324
+          },
+          {
+            "index": 46,
+            "text": "Pieza que une dos tramos de zócalo que forman un ángulo de 90º.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 104.46325485666324
+          },
+          {
+            "index": 47,
+            "text": "Cazoleta",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 122.70086471994443
+          },
+          {
+            "index": 48,
+            "text": "Parte de la bisagra insertada en la puerta.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 122.70086471994443
+          },
+          {
+            "index": 49,
+            "text": "Chaflán",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 140.93847458322574
+          },
+          {
+            "index": 50,
+            "text": "Plano inclinado que corta una esquina.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 140.93847458322574
+          },
+          {
+            "index": 51,
+            "text": "Chapa",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 159.176084446507
+          },
+          {
+            "index": 52,
+            "text": "Hoja o lámina fina de metal, madera u otro material.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 159.176084446507
+          },
+          {
+            "index": 53,
+            "text": "CIC",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 177.41369430978824
+          },
+          {
+            "index": 54,
+            "text": "Color Interior Cuerpo. Variante opcional que permite modificar el color estándar del módulo por un color alternativo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 177.41369430978824
+          },
+          {
+            "index": 55,
+            "text": "Cierre amortiguado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 195.6513041730695
+          },
+          {
+            "index": 56,
+            "text": "Cierre suave y silencioso.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 195.6513041730695
+          },
+          {
+            "index": 57,
+            "text": "Clavija",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 213.88891403635074
+          },
+          {
+            "index": 58,
+            "text": "Conector eléctrico.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 213.88891403635074
+          },
+          {
+            "index": 59,
+            "text": "Clavija",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 232.126523899632
+          },
+          {
+            "index": 60,
+            "text": "Pieza cilindrica de madera que, alojada en taladros, y mediante un aporte de cola, sirve de unión entre los diferentes elementos estructurales del cuerpo (pisos, travesaños y costados).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 232.126523899632
+          },
+          {
+            "index": 61,
+            "text": "Código",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 256.12170212228824
+          },
+          {
+            "index": 62,
+            "text": "Conjunto de números y/o letras que permite identificar series, módulos o elementos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 256.12170212228824
+          },
+          {
+            "index": 63,
+            "text": "Cola tipo D3",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 274.3593119855695
+          },
+          {
+            "index": 64,
+            "text": "Adhesivo en base acuosa de acetato de polivinilo (PVA) de alta resistencia a la humedad. Clasificada D3 según norma EN 204.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 274.3593119855695
+          },
+          {
+            "index": 65,
+            "text": "Colgador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 292.596982884007
+          },
+          {
+            "index": 66,
+            "text": "Herraje que permite la regulación y sujeción de los módulos altos a la pared.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 292.596982884007
+          },
+          {
+            "index": 67,
+            "text": "Color auxiliar",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 310.83459274728824
+          },
+          {
+            "index": 68,
+            "text": "Color de algún elemento secundario.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 310.83459274728824
+          },
+          {
+            "index": 69,
+            "text": "Color principal",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 329.07226364572574
+          },
+          {
+            "index": 70,
+            "text": "Color de la superficie de un elemento.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 329.07226364572574
+          },
+          {
+            "index": 71,
+            "text": "Conmutador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 347.30993454416324
+          },
+          {
+            "index": 72,
+            "text": "Dispositivo que permite o interrumpe el paso de la corriente eléctrica. Controla el encendido y apagado de luces desde dos puntos diferentes.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 347.30993454416324
+          },
+          {
+            "index": 73,
+            "text": "Copete",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 365.5475444074445
+          },
+          {
+            "index": 74,
+            "text": "Tira estrecha que se instala en la parte superior de la encimera y que funciona como tapajuntas.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267716535434,
+            "y_pos": 365.5475444074445
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Término",
+              "Definición"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp"
+          }
+        ],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "13. Glosario 2024-12-18 ES.idml",
+        "page_number": "13.2",
+        "global_page_number": 6,
+        "spread_index": 19,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Glosario",
+      "texto_raw": "Glosario\nTérmino\tDefinición\t\nGL.3\nCornisa\nMoldura decorativa que se instala en la parte superior del mobiliario.\nCostado\nCada uno de los lados de un mueble.\nCostado decorativo\nPieza decorativa adosada al costado de uno o varios módulos.\nCostado visto (CV)\nCostado de 1,8 cm con la cara exterior, interior y el canto del color elegido, diferente al estándar del cuerpo.\nCremallera de estantes\nConjunto de taladros alineados que se realiza en la parte interior de los costados de algunos módulos para posicionar los estantes.\nCubreluces\nMoldura decorativa que se instala en la parte inferior de los módulos altos.\nCuerpo\nConjunto de piezas que conforman el módulo sin incluir los frentes.\nDriver\nDispositivo que convierte la corriente alterna entrante a corriente continua de baja tensión requerida por los LED y los protege de las fluctuaciones de la tensión de línea.\nElevable\nSistema de apertura que hace que la puerta se eleve en paralelo al frontal del mueble y permite dejarla en cualquier posición.\nEncastrar\nEncajar un elemento en otro de manera que ambos queden ajustados.\nEncimera\nSuperficie plana, de material resistente que se coloca sobre los muebles bajos y se usa como zona de trabajo. Puede instalarse enrasada o con vuelo.\nEscamoteable\nSistema que combina la apertura lateral con el desplazamiento paralelo al costado para ocultar la puerta.\nEstante\nPieza de tablero o vidrio colocada horizontalmente en el interior de un módulo y que se puede extraer.\nEstante con travesaño\nEstante regruesado en la parte frontal para darle resistencia y evitar la flexión.\nEstante regulable\nEstante cuya posición en alto se puede variar.\nExcéntrica\nHerraje de unión suministrado con los módulos desmontados que facilita y asegura su montaje.\nExpulsor\nMecanismo que permite la apertura de una puerta o frente mediante la aplicación de una presión previa.\nFalso escuadro\nAdaptación de un módulo en rincón para instalarlo entre paredes con un ángulo distinto a 90º.\nFrente / Frente extraíble\nPuerta de módulo con herrajes extraíbles o para lavavajillas.\nGalleta\nPequeña pieza de madera con forma ovalada que se utiliza como pieza de unión entre encimeras.\nGaveta\nExtraíble con guardacuerpo o con lateral de alto 17,7 cm.\nGaveta interior\nGaveta colocada en el interior de otra gaveta o de un módulo de apertura lateral.\nGrapa\nPinza utilizada para unir mediante presión el zócalo a las patas de un mueble.\nGrosor\nEspesor de un elemento.\nGrupo filtrante\nAparato de extracción de humos que se encastra en un módulo alto a través de un recorte en el piso inferior, quedando totalmente oculto detrás de la puerta. También se denomina “grupo de encastre” o “módulo de integración”.\nGuardacuerpo\nVarilla para gaveta estándar que sirve de unión entre el frente y la trasera, permitiendo regular la inclinación del frente.\nInglete\nUnión de dos piezas con corte a 45º.\nInstalador\nPersona cualificada para realizar el montaje de cocinas.\nIntegrable\nTipo de electrodoméstico sobre el que se coloca una puerta o frente.\nInterruptor\nDispositivo que permite continuar o interrumpir el paso de la corriente eléctrica. Controla el encendido y apagado de luces desde un único punto.\nInterruptor mecánico\nInterruptor que se activa mediante una tecla.\nInterruptor por radiofrecuencia\nInterruptor que se activa mediante ondas electromagnéticas.\nIsla\nZona de muebles bajos independiente y claramente diferenciada del resto del amueblamiento.\nLacado\nAplicación de resina de poliuretano con pigmentos sobre tablero MDF. El acabado puede ser brillante (HG) o mate (SM).\nLED\nDiodo Emisor de Luz. Se trata de un material semiconductor capaz de emitir una radiación electromagnética en forma de luz.\nListón\nPieza estrecha de tablero.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Glosario",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 212.12598425181787,
+            "y_pos": -368.9768897595782
+          },
+          {
+            "index": 1,
+            "text": "Término\tDefinición",
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp",
+            "x_pos": 231.2598425194889,
+            "y_pos": -314.30531495642873
+          },
+          {
+            "index": 2,
+            "text": "GL.3",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346,
+            "y_pos": 322.6776985397835
+          },
+          {
+            "index": 3,
+            "text": "Cornisa",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -295.7991505388446
+          },
+          {
+            "index": 4,
+            "text": "Moldura decorativa que se instala en la parte superior del mobiliario.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -295.7991505388446
+          },
+          {
+            "index": 5,
+            "text": "Costado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -277.5615559343524
+          },
+          {
+            "index": 6,
+            "text": "Cada uno de los lados de un mueble.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -277.5615559343524
+          },
+          {
+            "index": 7,
+            "text": "Costado decorativo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -259.3239613298602
+          },
+          {
+            "index": 8,
+            "text": "Pieza decorativa adosada al costado de uno o varios módulos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -259.3239613298602
+          },
+          {
+            "index": 9,
+            "text": "Costado visto (CV)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -241.086366725368
+          },
+          {
+            "index": 10,
+            "text": "Costado de 1,8 cm con la cara exterior, interior y el canto del color elegido, diferente al estándar del cuerpo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -241.086366725368
+          },
+          {
+            "index": 11,
+            "text": "Cremallera de estantes",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -222.84877212087582
+          },
+          {
+            "index": 12,
+            "text": "Conjunto de taladros alineados que se realiza en la parte interior de los costados de algunos módulos para posicionar los estantes.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -222.84877212087582
+          },
+          {
+            "index": 13,
+            "text": "Cubreluces",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -204.6111927751727
+          },
+          {
+            "index": 14,
+            "text": "Moldura decorativa que se instala en la parte inferior de los módulos altos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -204.6111927751727
+          },
+          {
+            "index": 15,
+            "text": "Cuerpo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -186.3735981706805
+          },
+          {
+            "index": 16,
+            "text": "Conjunto de piezas que conforman el módulo sin incluir los frentes.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -186.3735981706805
+          },
+          {
+            "index": 17,
+            "text": "Driver",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -168.1360035661882
+          },
+          {
+            "index": 18,
+            "text": "Dispositivo que convierte la corriente alterna entrante a corriente continua de baja tensión requerida por los LED y los protege de las fluctuaciones de la tensión de línea.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -168.1360035661882
+          },
+          {
+            "index": 19,
+            "text": "Elevable",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -144.14077956716488
+          },
+          {
+            "index": 20,
+            "text": "Sistema de apertura que hace que la puerta se eleve en paralelo al frontal del mueble y permite dejarla en cualquier posición.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -144.14077956716488
+          },
+          {
+            "index": 21,
+            "text": "Encastrar",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -125.90320022146176
+          },
+          {
+            "index": 22,
+            "text": "Encajar un elemento en otro de manera que ambos queden ajustados.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -125.90320022146176
+          },
+          {
+            "index": 23,
+            "text": "Encimera",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -107.6655903581804
+          },
+          {
+            "index": 24,
+            "text": "Superficie plana, de material resistente que se coloca sobre los muebles bajos y se usa como zona de trabajo. Puede instalarse enrasada o con vuelo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -107.6655903581804
+          },
+          {
+            "index": 25,
+            "text": "Escamoteable",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -83.67035110036801
+          },
+          {
+            "index": 26,
+            "text": "Sistema que combina la apertura lateral con el desplazamiento paralelo al costado para ocultar la puerta.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -83.67035110036801
+          },
+          {
+            "index": 27,
+            "text": "Estante",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -65.43274123708676
+          },
+          {
+            "index": 28,
+            "text": "Pieza de tablero o vidrio colocada horizontalmente en el interior de un módulo y que se puede extraer.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -65.43274123708676
+          },
+          {
+            "index": 29,
+            "text": "Estante con travesaño",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -47.19513137380551
+          },
+          {
+            "index": 30,
+            "text": "Estante regruesado en la parte frontal para darle resistencia y evitar la flexión.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -47.19513137380551
+          },
+          {
+            "index": 31,
+            "text": "Estante regulable",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -28.957552028102384
+          },
+          {
+            "index": 32,
+            "text": "Estante cuya posición en alto se puede variar.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -28.957552028102384
+          },
+          {
+            "index": 33,
+            "text": "Excéntrica",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": -10.719942164821134
+          },
+          {
+            "index": 34,
+            "text": "Herraje de unión suministrado con los módulos desmontados que facilita y asegura su montaje.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": -10.719942164821134
+          },
+          {
+            "index": 35,
+            "text": "Expulsor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 7.517667698460116
+          },
+          {
+            "index": 36,
+            "text": "Mecanismo que permite la apertura de una puerta o frente mediante la aplicación de una presión previa.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 7.517667698460116
+          },
+          {
+            "index": 37,
+            "text": "Falso escuadro",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 25.755277561741366
+          },
+          {
+            "index": 38,
+            "text": "Adaptación de un módulo en rincón para instalarlo entre paredes con un ángulo distinto a 90º.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 25.755277561741366
+          },
+          {
+            "index": 39,
+            "text": "Frente / Frente extraíble",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 43.99285690744449
+          },
+          {
+            "index": 40,
+            "text": "Puerta de módulo con herrajes extraíbles o para lavavajillas.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 43.99285690744449
+          },
+          {
+            "index": 41,
+            "text": "Galleta",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 62.230436253147616
+          },
+          {
+            "index": 42,
+            "text": "Pequeña pieza de madera con forma ovalada que se utiliza como pieza de unión entre encimeras.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 62.230436253147616
+          },
+          {
+            "index": 43,
+            "text": "Gaveta",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 80.46804611642887
+          },
+          {
+            "index": 44,
+            "text": "Extraíble con guardacuerpo o con lateral de alto 17,7 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 80.46804611642887
+          },
+          {
+            "index": 45,
+            "text": "Gaveta interior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 98.70565597971012
+          },
+          {
+            "index": 46,
+            "text": "Gaveta colocada en el interior de otra gaveta o de un módulo de apertura lateral.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 98.70565597971012
+          },
+          {
+            "index": 47,
+            "text": "Grapa",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 116.94323532541318
+          },
+          {
+            "index": 48,
+            "text": "Pinza utilizada para unir mediante presión el zócalo a las patas de un mueble.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 116.94323532541318
+          },
+          {
+            "index": 49,
+            "text": "Grosor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 135.1808451886945
+          },
+          {
+            "index": 50,
+            "text": "Espesor de un elemento.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 135.1808451886945
+          },
+          {
+            "index": 51,
+            "text": "Grupo filtrante",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 153.41845505197574
+          },
+          {
+            "index": 52,
+            "text": "Aparato de extracción de humos que se encastra en un módulo alto a través de un recorte en el piso inferior, quedando totalmente oculto detrás de la puerta. También se denomina “grupo de encastre” o “módulo de integración”.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 153.41845505197574
+          },
+          {
+            "index": 53,
+            "text": "Guardacuerpo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 177.413633274632
+          },
+          {
+            "index": 54,
+            "text": "Varilla para gaveta estándar que sirve de unión entre el frente y la trasera, permitiendo regular la inclinación del frente.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 177.413633274632
+          },
+          {
+            "index": 55,
+            "text": "Inglete",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 195.65124313791324
+          },
+          {
+            "index": 56,
+            "text": "Unión de dos piezas con corte a 45º.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 195.65124313791324
+          },
+          {
+            "index": 57,
+            "text": "Instalador",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 213.8888530011945
+          },
+          {
+            "index": 58,
+            "text": "Persona cualificada para realizar el montaje de cocinas.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 213.8888530011945
+          },
+          {
+            "index": 59,
+            "text": "Integrable",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 232.12646286447574
+          },
+          {
+            "index": 60,
+            "text": "Tipo de electrodoméstico sobre el que se coloca una puerta o frente.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 232.12646286447574
+          },
+          {
+            "index": 61,
+            "text": "Interruptor",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 250.364072727757
+          },
+          {
+            "index": 62,
+            "text": "Dispositivo que permite continuar o interrumpir el paso de la corriente eléctrica. Controla el encendido y apagado de luces desde un único punto.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 250.364072727757
+          },
+          {
+            "index": 63,
+            "text": "Interruptor mecánico",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 268.60168259103824
+          },
+          {
+            "index": 64,
+            "text": "Interruptor que se activa mediante una tecla.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 268.60168259103824
+          },
+          {
+            "index": 65,
+            "text": "Interruptor por radiofrecuencia",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 286.8392924543195
+          },
+          {
+            "index": 66,
+            "text": "Interruptor que se activa mediante ondas electromagnéticas.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 286.8392924543195
+          },
+          {
+            "index": 67,
+            "text": "Isla",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 310.83447067697574
+          },
+          {
+            "index": 68,
+            "text": "Zona de muebles bajos independiente y claramente diferenciada del resto del amueblamiento.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 310.83447067697574
+          },
+          {
+            "index": 69,
+            "text": "Lacado",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 329.072080540257
+          },
+          {
+            "index": 70,
+            "text": "Aplicación de resina de poliuretano con pigmentos sobre tablero MDF. El acabado puede ser brillante (HG) o mate (SM).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 329.072080540257
+          },
+          {
+            "index": 71,
+            "text": "LED",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 347.3097514386945
+          },
+          {
+            "index": 72,
+            "text": "Diodo Emisor de Luz. Se trata de un material semiconductor capaz de emitir una radiación electromagnética en forma de luz.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 347.3097514386945
+          },
+          {
+            "index": 73,
+            "text": "Listón",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408126,
+            "y_pos": 365.54736130197574
+          },
+          {
+            "index": 74,
+            "text": "Pieza estrecha de tablero.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 187.7952754251666,
+            "y_pos": 365.54736130197574
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Término",
+              "Definición"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp"
+          }
+        ],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "13. Glosario 2024-12-18 ES.idml",
+        "page_number": "13.3",
+        "global_page_number": 7,
+        "spread_index": 19,
+        "page_index": 1
+      }
+    }
+  ]
+}

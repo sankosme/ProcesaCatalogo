@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-03-23T11:46:40",
+  "url": "http://127.0.0.1:7862",
+  "scenario": "tracking-referencia",
+  "barcode": "",
+  "reference": "26-11-415-2",
+  "viewport": {
+    "width": 1840,
+    "height": 960
+  },
+  "shots": [
+    "artifacts\\tmp\\ui-tracking-referencia\\20260323_114634\\full-page.png",
+    "artifacts\\tmp\\ui-tracking-referencia\\20260323_114634\\reference-topbar.png",
+    "artifacts\\tmp\\ui-tracking-referencia\\20260323_114634\\reference-modal.png",
+    "artifacts\\tmp\\ui-tracking-referencia\\20260323_114634\\reference-doors.png",
+    "artifacts\\tmp\\ui-tracking-referencia\\20260323_114634\\reference-pieces.png"
+  ]
+}

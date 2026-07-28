@@ -10,6 +10,42 @@ from typing import Dict, List, Any
 from datetime import datetime
 
 
+def _normalize_text(value: Any) -> str:
+    """Normaliza texto para comparaciones de QA."""
+    text = "" if value is None else str(value)
+    return " ".join(text.lower().split())
+
+
+def _as_text_list(value: Any) -> List[str]:
+    """Convierte valor arbitrario a lista de strings."""
+    if value is None:
+        return []
+    if isinstance(value, list):
+        return [str(v) for v in value if v is not None]
+    return [str(value)]
+
+
+def _config_signature(config: Dict) -> tuple:
+    """
+    Firma estable de configuración para detectar duplicados reales.
+
+    Nota: dos configuraciones del mismo módulo con diferencias de componentes
+    (ej. "1 Puerta" vs "2 Puertas") NO se consideran duplicadas.
+    """
+    componentes = tuple(_normalize_text(x) for x in _as_text_list(config.get('componentes')))
+    descripcion = tuple(_normalize_text(x) for x in _as_text_list(config.get('descripcion')))
+    frente = tuple(
+        _normalize_text(x)
+        for x in _as_text_list(config.get('texto_clasificado', {}).get('frente_puerta'))
+    )
+    referencias = tuple(
+        _normalize_text(v.get('referencia'))
+        for v in config.get('variantes', [])
+        if isinstance(v, dict)
+    )
+    return componentes, descripcion, frente, referencias
+
+
 def generate_qa_report(output_data: Dict, warnings: List[str], output_file: str) -> Dict:
     """
     Genera informe QA completo.
@@ -18,8 +54,8 @@ def generate_qa_report(output_data: Dict, warnings: List[str], output_file: str)
     - Total módulos, configuraciones, variantes
     - Módulos sin plataforma (INFO)
     - Módulos sin EPS vinculado (WARNING)
-    - Variantes con precios nulos (INFO)
-    - Módulos con configuraciones duplicadas (INFO)
+    - Variantes con precios nulos (omitido por decisión funcional)
+    - Módulos con configuraciones realmente duplicadas (INFO)
     - Páginas omitidas
     
     Args:
@@ -58,44 +94,48 @@ def generate_qa_report(output_data: Dict, warnings: List[str], output_file: str)
                     'config_index': config.get('config_index')
                 })
     
-    # Precios nulos (INFO - "-" en catálogo)
+    # Precios nulos: suprimidos por regla de negocio (valor "-" esperado)
     precios_nulos = []
-    for m in modules:
-        for config in m.get('configuraciones', []):
-            for variante in config.get('variantes', []):
-                ref = variante.get('referencia')
-                precios = variante.get('precios', {})
-                for grupo, precio in precios.items():
-                    if precio is None:
-                        precios_nulos.append({
-                            'id_modulo': m['id_modulo'],
-                            'config_index': config.get('config_index'),
-                            'referencia': ref,
-                            'grupo': grupo
-                        })
-    
-    # Módulos con múltiples configuraciones (INFO)
+
+    # Módulos con configuraciones realmente duplicadas (misma firma)
     modules_duplicados = []
     for m in modules:
         configs = m.get('configuraciones', [])
-        if len(configs) > 1:
+        if len(configs) < 2:
+            continue
+
+        signatures: Dict[tuple, List[int]] = {}
+        for idx, config in enumerate(configs):
+            sig = _config_signature(config)
+            signatures.setdefault(sig, []).append(idx)
+
+        duplicate_groups = [idxs for idxs in signatures.values() if len(idxs) > 1]
+        if duplicate_groups:
+            duplicate_indices = sorted({idx for group in duplicate_groups for idx in group})
             modules_duplicados.append({
                 'id_modulo': m['id_modulo'],
-                'num_configuraciones': len(configs),
-                'descripciones': [c.get('componentes', c.get('descripcion', [])) for c in configs]
+                'num_configuraciones': len(duplicate_indices),
+                'config_indices': duplicate_indices,
+                'descripciones': [
+                    configs[idx].get('componentes', configs[idx].get('descripcion', []))
+                    for idx in duplicate_indices
+                ]
             })
     
     # Variantes incompletas (sin dimensión o sin precios)
     variantes_incompletas = []
     for m in modules:
         for config in m.get('configuraciones', []):
+            dimension_expected = config.get('dimension_type', '__missing__') is not None
             for variante in config.get('variantes', []):
                 issues = []
                 
                 # Sin dimensión
-                if (variante.get('ancho_cm') is None and 
+                if (dimension_expected and
+                    variante.get('ancho_cm') is None and 
                     variante.get('ancho_hasta_cm') is None and 
-                    variante.get('alto_hasta_cm') is None):
+                    variante.get('alto_hasta_cm') is None and
+                    variante.get('pr_hasta_cm') is None):
                     issues.append('sin_dimension')
                 
                 # Sin precios
@@ -183,8 +223,8 @@ def print_qa_summary(report: Dict):
     
     print("\n--- Información ---")
     print(f"Módulos sin plataforma: {summary.get('modules_sin_plataforma', 0)} (esperado)")
-    print(f"Precios nulos ('-'): {summary.get('precios_nulos', 0)}")
-    print(f"Módulos con múltiples configs: {summary.get('modules_duplicados', 0)}")
+    print("Precios nulos ('-'): suprimido por regla de negocio")
+    print(f"Módulos con configs potencialmente duplicadas: {summary.get('modules_duplicados', 0)}")
     
     print("\n--- Advertencias ---")
     print(f"Módulos sin EPS: {summary.get('modules_sin_eps', 0)}")

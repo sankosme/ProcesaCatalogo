@@ -1,0 +1,2113 @@
+{
+  "source_idml": "C2.Módulación 2025-09-18 ES.idml",
+  "spread_index": 29,
+  "page_index": 1,
+  "page_number": "57",
+  "text": {
+    "raw": "Altos H90\nDescripción\tCódigo\tM\tAncho\t1\t2\t3\t4\t5\nAlto de servicio Pr 35\n 2 Puertas H90 2 Estantes regulables\n Puerta PA..90\nA 80 90\t\t80\t139\t156\t162\t-\t336\nA 90 90\t\t90\t139\t156\t162\t-\t336\n3301\t\nAlto escurreplatos Pr 35\n 1 Puerta H90 1 Estante regulable 1 Parrilla escurreplatos 1 Parrilla escurrevasos 1 Bandeja recoge-agua\n Puerta PA..90\nA 45 90 ES\tI / D\t45\t114\t123\t126\t-\t-\nA 50 90 ES\tI / D\t50\t137\t148\t153\t-\t-\nA 60 90 ES\tI / D\t60\t137\t148\t153\t-\t-\n3310\t\nAlto escurreplatos Pr 35\n 2 Puertas H90 1 Estante regulable 1 Parrilla escurreplatos 1 Parrilla escurrevasos 1 Bandeja recoge-agua\n Puerta PA..90\nA 80 90 ES\t\t80\t192\t209\t216\t-\t-\nA 90 90 ES\t\t90\t192\t209\t216\t-\t-\n3310\t\nAlto cubrehueco Pr 35\n 1 Puerta H90\n Desmontado  Puerta PA..90\nA 30 90 H\tI / D\t30\t59\t67\t70\t-\t-\nA 40 90 H\tI / D\t40\t67\t76\t80\t-\t-\nA 45 90 H\tI / D\t45\t67\t76\t80\t-\t-\nA 50 90 H\tI / D\t50\t81\t92\t97\t-\t-\nA 60 90 H\tI / D\t60\t81\t92\t97\t-\t-\n3315\t\nAlto portamicroondas Pr 35\n 1 Puerta abatible H45 1 Estante regulable 1 Rejilla ajustable H7,7 Nicho H43,1\n Puerta PAM..45\nAM 60 90\t\t60\t137\t147\t151\t-\t-\n3330\t\nAlto de servicio en esquina Pr 35\n 1 Puerta H90 1 Frente de ajuste a 90º 2 Estantes regulables\n Puerta PA..90\nAE 73 90\tI / D\t73\t117\t129\t133\t-\t-\nAE 83 90\tI / D\t83\t122\t135\t139\t-\t-\nAE 88 90\tI / D\t88\t122\t135\t139\t-\t-\nAE 93 90\tI / D\t93\t132\t147\t153\t-\t-\n3321\t\nAlto de servicio en rincón Pr 35\n 2 Puertas H90 2 Estantes regulables\n Puerta PAR..90\nAR 68 90\tI / D\t68\t152\t170\t176\t-\t-\n3320\t\nC.57\n",
+    "paragraphs": [
+      {
+        "text": "Altos H90",
+        "paragraph_style": "ParagraphStyle/Enc_14",
+        "character_styles": [],
+        "x_pos": 212.1259842518177,
+        "y_pos": -368.97688975957607
+      },
+      {
+        "text": "Descripción\tCódigo\tM\tAncho\t1\t2\t3\t4\t5",
+        "paragraph_style": "ParagraphStyle/Txt_10_cab_1_5_C",
+        "character_styles": [],
+        "x_pos": 212.12598425181767,
+        "y_pos": -314.30531495642657
+      },
+      {
+        "text": "Alto de servicio Pr 35",
+        "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -288.6083451545671
+      },
+      {
+        "text": " 2 Puertas H90 2 Estantes regulables",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -288.6083451545671
+      },
+      {
+        "text": " Puerta PA..90",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -288.6083451545671
+      },
+      {
+        "text": "A 80 90\t\t80\t139\t156\t162\t-\t336",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": -297.6333464048536
+      },
+      {
+        "text": "A 90 90\t\t90\t139\t156\t162\t-\t336",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": -288.6083467863233
+      },
+      {
+        "text": "3301\t",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": -288.6083467863233
+      },
+      {
+        "text": "Alto escurreplatos Pr 35",
+        "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -210.72606671218426
+      },
+      {
+        "text": " 1 Puerta H90 1 Estante regulable 1 Parrilla escurreplatos 1 Parrilla escurrevasos 1 Bandeja recoge-agua",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -210.72606671218426
+      },
+      {
+        "text": " Puerta PA..90",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -210.72606671218426
+      },
+      {
+        "text": "A 45 90 ES\tI / D\t45\t114\t123\t126\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": -219.7510679624708
+      },
+      {
+        "text": "A 50 90 ES\tI / D\t50\t137\t148\t153\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": -210.72606834394054
+      },
+      {
+        "text": "A 60 90 ES\tI / D\t60\t137\t148\t153\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": -201.70106681806158
+      },
+      {
+        "text": "3310\t",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": -201.70106681806158
+      },
+      {
+        "text": "Alto escurreplatos Pr 35",
+        "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -113.72399151687176
+      },
+      {
+        "text": " 2 Puertas H90 1 Estante regulable 1 Parrilla escurreplatos 1 Parrilla escurrevasos 1 Bandeja recoge-agua",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -113.72399151687176
+      },
+      {
+        "text": " Puerta PA..90",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -113.72399151687176
+      },
+      {
+        "text": "A 80 90 ES\t\t80\t192\t209\t216\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": -122.74899276715831
+      },
+      {
+        "text": "A 90 90 ES\t\t90\t192\t209\t216\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": -113.72399314862798
+      },
+      {
+        "text": "3310\t",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": -113.72399314862798
+      },
+      {
+        "text": "Alto cubrehueco Pr 35",
+        "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -16.721916321559263
+      },
+      {
+        "text": " 1 Puerta H90",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -16.721916321559263
+      },
+      {
+        "text": " Desmontado  Puerta PA..90",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": -16.721916321559263
+      },
+      {
+        "text": "A 30 90 H\tI / D\t30\t59\t67\t70\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": -25.746917571845813
+      },
+      {
+        "text": "A 40 90 H\tI / D\t40\t67\t76\t80\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": -16.72191795331554
+      },
+      {
+        "text": "A 45 90 H\tI / D\t45\t67\t76\t80\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": -7.6969164274366335
+      },
+      {
+        "text": "A 50 90 H\tI / D\t50\t81\t92\t97\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": 1.3280850984422727
+      },
+      {
+        "text": "A 60 90 H\tI / D\t60\t81\t92\t97\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": 10.353086624321236
+      },
+      {
+        "text": "3315\t",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": 10.353086624321236
+      },
+      {
+        "text": "Alto portamicroondas Pr 35",
+        "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+        "character_styles": [],
+        "x_pos": 187.7952759282657,
+        "y_pos": 62.28003680344074
+      },
+      {
+        "text": " 1 Puerta abatible H45 1 Estante regulable 1 Rejilla ajustable H7,7 Nicho H43,1",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": 187.7952759282657,
+        "y_pos": 62.28003680344074
+      },
+      {
+        "text": " Puerta PAM..45",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": 187.7952759282657,
+        "y_pos": 62.28003680344074
+      },
+      {
+        "text": "AM 60 90\t\t60\t137\t147\t151\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 386.2204731090659,
+        "y_pos": 53.255035553154244
+      },
+      {
+        "text": "3330\t",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+        "character_styles": [],
+        "x_pos": 386.2204731090659,
+        "y_pos": 53.255035553154244
+      },
+      {
+        "text": "Alto de servicio en esquina Pr 35",
+        "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": 150.2821119987533
+      },
+      {
+        "text": " 1 Puerta H90 1 Frente de ajuste a 90º 2 Estantes regulables",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": 150.2821119987533
+      },
+      {
+        "text": " Puerta PA..90",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": 150.2821119987533
+      },
+      {
+        "text": "AE 73 90\tI / D\t73\t117\t129\t133\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": 141.25711074846674
+      },
+      {
+        "text": "AE 83 90\tI / D\t83\t122\t135\t139\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": 150.28211036699702
+      },
+      {
+        "text": "AE 88 90\tI / D\t88\t122\t135\t139\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 369.2126067462997,
+        "y_pos": 159.30711189287592
+      },
+      {
+        "text": "AE 93 90\tI / D\t93\t132\t147\t153\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": 168.3321134187549
+      },
+      {
+        "text": "3321\t",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": 168.3321134187549
+      },
+      {
+        "text": "Alto de servicio en rincón Pr 35",
+        "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": 238.28412615890954
+      },
+      {
+        "text": " 2 Puertas H90 2 Estantes regulables",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": 238.28412615890954
+      },
+      {
+        "text": " Puerta PAR..90",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": 187.79527769404328,
+        "y_pos": 238.28412615890954
+      },
+      {
+        "text": "AR 68 90\tI / D\t68\t152\t170\t176\t-\t-",
+        "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": 229.25912490862305
+      },
+      {
+        "text": "3320\t",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+        "character_styles": [],
+        "x_pos": 386.2204748748435,
+        "y_pos": 229.25912490862305
+      },
+      {
+        "text": "C.57",
+        "paragraph_style": "ParagraphStyle/Txt_7_Der",
+        "character_styles": [],
+        "x_pos": 577.4173228346001,
+        "y_pos": 322.8882677157718
+      }
+    ]
+  },
+  "graphics": [
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/3301C-2P_00_00_001.eps",
+      "geometric_bounds": [
+        -353.5389451005477,
+        74.90023314110314,
+        -302.65904702925866,
+        118.5643337880758
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -18.20731210912892 50.87203586042085",
+      "transform_chain": [
+        "1 0 0 1 -18.20731210912892 50.87203586042085",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -18.20731210912892,
+      "y_pos": 50.87203586042085,
+      "item_rect": [
+        56.69292103197422,
+        -302.66690924012687,
+        100.35702167894688,
+        -251.7870111688378
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u16138a",
+      "parent_chain": [
+        "u16138a"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 2221.6249902924756,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CS/CS_00_00_001.eps",
+      "geometric_bounds": [
+        337.96324441227745,
+        153.65967916503666,
+        344.9261445740206,
+        168.93607877746342
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -96.96676610961674 -649.2073358960038",
+      "transform_chain": [
+        "1 0 0 1 -96.96676610961674 -649.2073358960038",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -96.96676610961674,
+      "y_pos": -649.2073358960038,
+      "item_rect": [
+        56.69291305541992,
+        -311.2440914837263,
+        71.96931266784668,
+        -304.28119132198316
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u1613aa",
+      "parent_chain": [
+        "u1613aa"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 106.36804533221948,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/3310C_00_00_001.eps",
+      "geometric_bounds": [
+        -352.3323964097518,
+        77.39683424583947,
+        -303.86559572005456,
+        116.06773268333947
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -20.703917109128923 127.54776530280367",
+      "transform_chain": [
+        "1 0 0 1 -20.703917109128923 127.54776530280367",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -20.703917109128923,
+      "y_pos": 127.54776530280367,
+      "item_rect": [
+        56.69291713671055,
+        -224.78463110694815,
+        95.36381557421055,
+        -176.3178304172509
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u1613f6",
+      "parent_chain": [
+        "u1613f6"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 1874.254727061838,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CS/CS_00_00_001.eps",
+      "geometric_bounds": [
+        337.96324441227745,
+        153.65967916503666,
+        344.9261445740206,
+        168.93607877746342
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -96.96676610961674 -571.325057453621",
+      "transform_chain": [
+        "1 0 0 1 -96.96676610961674 -571.325057453621",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -96.96676610961674,
+      "y_pos": -571.325057453621,
+      "item_rect": [
+        56.69291305541992,
+        -233.3618130413435,
+        71.96931266784668,
+        -226.39891287960035
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u161414",
+      "parent_chain": [
+        "u161414"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 106.36804533221948,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/3310C-2P_00_00_001.eps",
+      "geometric_bounds": [
+        -353.62854661727135,
+        75.64728438011682,
+        -302.569445512535,
+        117.81728254906213
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -18.954371109128914 225.84599049811618",
+      "transform_chain": [
+        "1 0 0 1 -18.954371109128914 225.84599049811618",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -18.954371109128914,
+      "y_pos": 225.84599049811618,
+      "item_rect": [
+        56.6929132709879,
+        -127.78255611915517,
+        98.86291143993321,
+        -76.72345501441885
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u161477",
+      "parent_chain": [
+        "u161477"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 2153.1622000947245,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CS/CS_00_00_001.eps",
+      "geometric_bounds": [
+        337.96324441227745,
+        153.65967916503666,
+        344.9261445740206,
+        168.93607877746342
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -96.96676610961674 -474.3229822583085",
+      "transform_chain": [
+        "1 0 0 1 -96.96676610961674 -474.3229822583085",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -96.96676610961674,
+      "y_pos": -474.3229822583085,
+      "item_rect": [
+        56.69291305541992,
+        -136.35973784603107,
+        71.96931266784668,
+        -129.3968376842879
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u161497",
+      "parent_chain": [
+        "u161497"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 106.36804533221948,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/3315C_00_00_001.eps",
+      "geometric_bounds": [
+        -352.33509530806725,
+        76.59943281761682,
+        -303.8628968217391,
+        116.86513411156211
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -19.906517109128913 321.5546136934287",
+      "transform_chain": [
+        "1 0 0 1 -19.906517109128913 321.5546136934287",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -19.906517109128913,
+      "y_pos": 321.5546136934287,
+      "item_rect": [
+        56.6929157084879,
+        -30.780481614638575,
+        96.9586170024332,
+        17.69171687168955
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u1614e4",
+      "parent_chain": [
+        "u1614e4"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 1951.7670653113157,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CS/CS_00_00_001.eps",
+      "geometric_bounds": [
+        337.96324441227745,
+        153.65967916503666,
+        344.9261445740206,
+        168.93607877746342
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -96.96676610961674 -377.320907062996",
+      "transform_chain": [
+        "1 0 0 1 -96.96676610961674 -377.320907062996",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -96.96676610961674,
+      "y_pos": -377.320907062996,
+      "item_rect": [
+        56.69291305541992,
+        -39.35766265071857,
+        71.96931266784668,
+        -32.3947624889754
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u161502",
+      "parent_chain": [
+        "u161502"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 106.36804533221948,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/3330C_00_00_001.eps",
+      "geometric_bounds": [
+        -352.32534684920506,
+        76.28693281761682,
+        -303.87264528060155,
+        117.17763411156213
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -19.59401887490651 400.5468198184286",
+      "transform_chain": [
+        "1 0 0 1 -19.59401887490651 400.5468198184286",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -19.59401887490651,
+      "y_pos": 400.5468198184286,
+      "item_rect": [
+        56.692913942710305,
+        48.221472969223555,
+        97.58361523665562,
+        96.67417453782707
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u161594",
+      "parent_chain": [
+        "u161594"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 1981.2649467264418,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/C/C_00_00_001.eps",
+      "geometric_bounds": [
+        337.96324441227745,
+        158.07277893081425,
+        344.9261445740206,
+        164.52297901168583
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -101.37986587539433 -298.318953937996",
+      "transform_chain": [
+        "1 0 0 1 -101.37986587539433 -298.318953937996",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -101.37986587539433,
+      "y_pos": -298.318953937996,
+      "item_rect": [
+        56.69291305541992,
+        39.64429047428143,
+        63.143113136291504,
+        46.6071906360246
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u1615b4",
+      "parent_chain": [
+        "u1615b4"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 44.91209918637651,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/3321C_00_00_001.eps",
+      "geometric_bounds": [
+        -352.33534517073815,
+        76.76888357750451,
+        -303.86264695906823,
+        116.69568335167443
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -20.075966109128913 488.5588940137412",
+      "transform_chain": [
+        "1 0 0 1 -20.075966109128913 488.5588940137412",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -20.075966109128913,
+      "y_pos": 488.5588940137412,
+      "item_rect": [
+        56.6929174683756,
+        136.22354884300307,
+        96.61971724254552,
+        184.696247054673
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u161611",
+      "parent_chain": [
+        "u161611"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 1935.3597160111094,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CS/CS_00_00_001.eps",
+      "geometric_bounds": [
+        337.96324441227745,
+        153.65967916503666,
+        344.9261445740206,
+        168.93607877746342
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -96.96676610961674 -210.31687874268346",
+      "transform_chain": [
+        "1 0 0 1 -96.96676610961674 -210.31687874268346",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -96.96676610961674,
+      "y_pos": -210.31687874268346,
+      "item_rect": [
+        56.69291305541992,
+        127.64636566959399,
+        71.96931266784668,
+        134.60926583133715
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u161634",
+      "parent_chain": [
+        "u161634"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 106.36804533221948,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/3320C_00_00_001.eps",
+      "geometric_bounds": [
+        -352.33509530806725,
+        77.94418417564904,
+        -303.8628968217391,
+        115.5203827535299
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -21.251265109128923 576.5606561738975",
+      "transform_chain": [
+        "1 0 0 1 -21.251265109128923 576.5606561738975",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -21.251265109128923,
+      "y_pos": 576.5606561738975,
+      "item_rect": [
+        56.69291906652012,
+        224.2255608658303,
+        94.26911764440098,
+        272.6977593521584
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u1616b0",
+      "parent_chain": [
+        "u1616b0"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 1821.4009558287216,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CS/CS_00_00_001.eps",
+      "geometric_bounds": [
+        337.96324441227745,
+        153.65967916503666,
+        344.9261445740206,
+        168.93607877746342
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -96.96676610961674 -122.3148645825272",
+      "transform_chain": [
+        "1 0 0 1 -96.96676610961674 -122.3148645825272",
+        "1 0 0 1 0 14544.566929112469"
+      ],
+      "x_pos": -96.96676610961674,
+      "y_pos": -122.3148645825272,
+      "item_rect": [
+        56.69291305541992,
+        215.64837982975024,
+        71.96931266784668,
+        222.6112799914934
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u1616ce",
+      "parent_chain": [
+        "u1616ce"
+      ],
+      "from_master": false,
+      "assigned_page": "57",
+      "assigned_page_index": 1,
+      "overlap_area": 106.36804533221948,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    }
+  ],
+  "styles": {
+    "paragraph_styles": {
+      "ParagraphStyle/$ID/[No paragraph style]": {
+        "Name": "$ID/[No paragraph style]",
+        "Self": "ParagraphStyle/$ID/[No paragraph style]",
+        "FontStyle": "Regular",
+        "PointSize": "12",
+        "Justification": "LeftAlign",
+        "Leading": "Auto",
+        "TabList": "\n\t\t\t\t",
+        "AppliedFont": "Minion Pro",
+        "RuleAboveColor": "Text Color",
+        "RuleBelowColor": "Text Color",
+        "RuleAboveType": "StrokeStyle/$ID/Solid",
+        "RuleBelowType": "StrokeStyle/$ID/Solid",
+        "BalanceRaggedLines": "NoBalancing",
+        "RuleAboveGapColor": "Swatch/None",
+        "RuleBelowGapColor": "Swatch/None",
+        "UnderlineColor": "Text Color",
+        "UnderlineGapColor": "Swatch/None",
+        "UnderlineType": "StrokeStyle/$ID/Solid",
+        "StrikeThroughColor": "Text Color",
+        "StrikeThroughGapColor": "Swatch/None",
+        "StrikeThroughType": "StrokeStyle/$ID/Solid",
+        "SpanSplitColumnCount": "All",
+        "ParagraphShadingColor": "Color/C=100 M=0 Y=0 K=0",
+        "ParagraphBorderColor": "Color/Black",
+        "ParagraphBorderGapColor": "Swatch/None",
+        "ParagraphBorderType": "StrokeStyle/$ID/Solid",
+        "Mojikumi": "Nothing",
+        "KinsokuSet": "Nothing",
+        "RubyFont": "$ID/",
+        "RubyFontStyle": "Nothing",
+        "RubyFill": "Text Color",
+        "RubyStroke": "Text Color",
+        "KentenFont": "$ID/",
+        "KentenFontStyle": "Nothing",
+        "KentenFillColor": "Text Color",
+        "KentenStrokeColor": "Text Color",
+        "BulletChar": "",
+        "NumberingFormat": "1, 2, 3, 4...",
+        "BulletsFont": "$ID/",
+        "BulletsFontStyle": "Nothing",
+        "AppliedNumberingList": "NumberingList/$ID/[Default]",
+        "NumberingRestartPolicies": "",
+        "BulletsCharacterStyle": "CharacterStyle/$ID/[No character style]",
+        "NumberingCharacterStyle": "CharacterStyle/$ID/[No character style]",
+        "SameParaStyleSpacing": "SetIgnore"
+      },
+      "ParagraphStyle/$ID/NormalParagraphStyle": {
+        "Name": "$ID/NormalParagraphStyle",
+        "Self": "ParagraphStyle/$ID/NormalParagraphStyle",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing"
+      },
+      "ParagraphStyle/Enc_10_der": {
+        "Name": "Enc_10_der",
+        "Self": "ParagraphStyle/Enc_10_der",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Enc_14": {
+        "Name": "Enc_14",
+        "Self": "ParagraphStyle/Enc_14",
+        "PointSize": "14",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Enc_14_gris70": {
+        "Name": "Enc_14_gris70",
+        "Self": "ParagraphStyle/Enc_14_gris70",
+        "PointSize": "14",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Enc_14_MC": {
+        "Name": "Enc_14_MC",
+        "Self": "ParagraphStyle/Enc_14_MC",
+        "PointSize": "14",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Ind_10": {
+        "Name": "Ind_10",
+        "Self": "ParagraphStyle/Ind_10",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Tit _12": {
+        "Name": "Tit _12",
+        "Self": "ParagraphStyle/Tit _12",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Tit_8": {
+        "Name": "Tit_8",
+        "Self": "ParagraphStyle/Tit_8",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt _10_Der": {
+        "Name": "Txt _10_Der",
+        "Self": "ParagraphStyle/Txt _10_Der",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_6_Cen_cota": {
+        "Name": "Txt_6_Cen_cota",
+        "Self": "ParagraphStyle/Txt_6_Cen_cota",
+        "PointSize": "6",
+        "Justification": "CenterAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "7",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_6_Izq": {
+        "Name": "Txt_6_Izq",
+        "Self": "ParagraphStyle/Txt_6_Izq",
+        "PointSize": "6",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "7",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_6_Izq_cota": {
+        "Name": "Txt_6_Izq_cota",
+        "Self": "ParagraphStyle/Txt_6_Izq_cota",
+        "PointSize": "6",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "7",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_6_Leyenda Gráficos": {
+        "Name": "Txt_6_Leyenda Gráficos",
+        "Self": "ParagraphStyle/Txt_6_Leyenda Gráficos",
+        "PointSize": "6",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "7",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Der": {
+        "Name": "Txt_7_Der",
+        "Self": "ParagraphStyle/Txt_7_Der",
+        "PointSize": "7",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Izq": {
+        "Name": "Txt_7_Izq",
+        "Self": "ParagraphStyle/Txt_7_Izq",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Izq_Salto antes": {
+        "Name": "Txt_7_Izq_Salto antes",
+        "Self": "ParagraphStyle/Txt_7_Izq_Salto antes",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Izq_var": {
+        "Name": "Txt_7_Izq_var",
+        "Self": "ParagraphStyle/Txt_7_Izq_var",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Jus": {
+        "Name": "Txt_7_Jus",
+        "Self": "ParagraphStyle/Txt_7_Jus",
+        "PointSize": "7",
+        "Justification": "LeftJustified",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_matriz_3tab": {
+        "Name": "Txt_7_matriz_3tab",
+        "Self": "ParagraphStyle/Txt_7_matriz_3tab",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_tabla_matriz": {
+        "Name": "Txt_7_tabla_matriz",
+        "Self": "ParagraphStyle/Txt_7_tabla_matriz",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_acabados": {
+        "Name": "Txt_8_acabados",
+        "Self": "ParagraphStyle/Txt_8_acabados",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Der": {
+        "Name": "Txt_8_Der",
+        "Self": "ParagraphStyle/Txt_8_Der",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9": {
+        "Name": "Txt_8_Der_tab_0_9",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9_ANTIGUO": {
+        "Name": "Txt_8_Der_tab_0_9_ANTIGUO",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9_ANTIGUO",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9_numerico_Mano": {
+        "Name": "Txt_8_Der_tab_0_9_numerico_Mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9_numerico_Mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9_sin_mano": {
+        "Name": "Txt_8_Der_tab_0_9_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9_sin_mano_ANTIGUO": {
+        "Name": "Txt_8_Der_tab_0_9_sin_mano_ANTIGUO",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9_sin_mano_ANTIGUO",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_3": {
+        "Name": "Txt_8_Der_tab_1_3",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_3",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_3_2medidas_SM": {
+        "Name": "Txt_8_Der_tab_1_3_2medidas_SM",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_3_2medidas_SM",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_3_sin_mano": {
+        "Name": "Txt_8_Der_tab_1_3_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_3_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_5": {
+        "Name": "Txt_8_Der_tab_1_5",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_5",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_5_C": {
+        "Name": "Txt_8_Der_tab_1_5_C",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_5_numerico": {
+        "Name": "Txt_8_Der_tab_1_5_numerico",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_5_numerico",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_5_sin_mano": {
+        "Name": "Txt_8_Der_tab_1_5_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_5_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_9": {
+        "Name": "Txt_8_Der_tab_1_9",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_9",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_9_numerico": {
+        "Name": "Txt_8_Der_tab_1_9_numerico",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_9_numerico",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_9_numerico_series_2_lineas": {
+        "Name": "Txt_8_Der_tab_1_9_numerico_series_2_lineas",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_9_numerico_series_2_lineas",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_9_sin_mano": {
+        "Name": "Txt_8_Der_tab_1_9_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_9_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_precio": {
+        "Name": "Txt_8_Der_tab_precio",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_precio",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_Precio_medidas": {
+        "Name": "Txt_8_Der_tab_Precio_medidas",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_Precio_medidas_numerico": {
+        "Name": "Txt_8_Der_tab_Precio_medidas_numerico",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas_numerico",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_precio_numerico": {
+        "Name": "Txt_8_Der_tab_precio_numerico",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_precio_numerico",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_precio_sin_mano": {
+        "Name": "Txt_8_Der_tab_precio_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_precio_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_Tiradores": {
+        "Name": "Txt_8_Der_Tiradores",
+        "Self": "ParagraphStyle/Txt_8_Der_Tiradores",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_esp": {
+        "Name": "Txt_8_esp",
+        "Self": "ParagraphStyle/Txt_8_esp",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_espec_tit": {
+        "Name": "Txt_8_espec_tit",
+        "Self": "ParagraphStyle/Txt_8_espec_tit",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t",
+        "SpanSplitColumnCount": "2"
+      },
+      "ParagraphStyle/Txt_8_Izq": {
+        "Name": "Txt_8_Izq",
+        "Self": "ParagraphStyle/Txt_8_Izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_2tab_cod": {
+        "Name": "Txt_8_Izq_2tab_cod",
+        "Self": "ParagraphStyle/Txt_8_Izq_2tab_cod",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_C1_esp": {
+        "Name": "Txt_8_Izq_C1_esp",
+        "Self": "ParagraphStyle/Txt_8_Izq_C1_esp",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_indice": {
+        "Name": "Txt_8_Izq_indice",
+        "Self": "ParagraphStyle/Txt_8_Izq_indice",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_indice_variantes": {
+        "Name": "Txt_8_Izq_indice_variantes",
+        "Self": "ParagraphStyle/Txt_8_Izq_indice_variantes",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_Inf_cab_dib": {
+        "Name": "Txt_8_Izq_Inf_cab_dib",
+        "Self": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_Matriz_series": {
+        "Name": "Txt_8_Izq_Matriz_series",
+        "Self": "ParagraphStyle/Txt_8_Izq_Matriz_series",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Izq_numerico_gris": {
+        "Name": "Txt_8_Izq_numerico_gris",
+        "Self": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Izq_tab_colores": {
+        "Name": "Txt_8_Izq_tab_colores",
+        "Self": "ParagraphStyle/Txt_8_Izq_tab_colores",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_Var": {
+        "Name": "Txt_8_Izq_Var",
+        "Self": "ParagraphStyle/Txt_8_Izq_Var",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_var_incomp": {
+        "Name": "Txt_8_Izq_var_incomp",
+        "Self": "ParagraphStyle/Txt_8_Izq_var_incomp",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "18",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_Vertical": {
+        "Name": "Txt_8_Izq_Vertical",
+        "Self": "ParagraphStyle/Txt_8_Izq_Vertical",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "24",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Jus": {
+        "Name": "Txt_8_Jus",
+        "Self": "ParagraphStyle/Txt_8_Jus",
+        "PointSize": "8",
+        "Justification": "LeftJustified",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Jus_Salto": {
+        "Name": "Txt_8_Jus_Salto",
+        "Self": "ParagraphStyle/Txt_8_Jus_Salto",
+        "PointSize": "8",
+        "Justification": "LeftJustified",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Listado_Viñeta": {
+        "Name": "Txt_8_Listado_Viñeta",
+        "Self": "ParagraphStyle/Txt_8_Listado_Viñeta",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tabla_contenidos": {
+        "Name": "Txt_8_tabla_contenidos",
+        "Self": "ParagraphStyle/Txt_8_tabla_contenidos",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_acabados_2C": {
+        "Name": "Txt_8_tablas_acabados_2C",
+        "Self": "ParagraphStyle/Txt_8_tablas_acabados_2C",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_asignación_color_5tab": {
+        "Name": "Txt_8_tablas_asignación_color_5tab",
+        "Self": "ParagraphStyle/Txt_8_tablas_asignación_color_5tab",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "11",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_asignación_var_9": {
+        "Name": "Txt_8_tablas_asignación_var_9",
+        "Self": "ParagraphStyle/Txt_8_tablas_asignación_var_9",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_asignación_var_22": {
+        "Name": "Txt_8_tablas_asignación_var_22",
+        "Self": "ParagraphStyle/Txt_8_tablas_asignación_var_22",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_2": {
+        "Name": "Txt_8_tablas_inf_2",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_2",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_2 _izq": {
+        "Name": "Txt_8_tablas_inf_2 _izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_2_Var": {
+        "Name": "Txt_8_tablas_inf_2_Var",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_2_Var",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_3": {
+        "Name": "Txt_8_tablas_inf_3",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_3",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_3_acabados": {
+        "Name": "Txt_8_tablas_inf_3_acabados",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_3_acabados",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_3_C1": {
+        "Name": "Txt_8_tablas_inf_3_C1",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_3_C1",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_3_izq": {
+        "Name": "Txt_8_tablas_inf_3_izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_3_izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_4": {
+        "Name": "Txt_8_tablas_inf_4",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_4",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_4_C1": {
+        "Name": "Txt_8_tablas_inf_4_C1",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_4_C1",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_4_C3": {
+        "Name": "Txt_8_tablas_inf_4_C3",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_4_C3",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_4_izq": {
+        "Name": "Txt_8_tablas_inf_4_izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_5_izq": {
+        "Name": "Txt_8_tablas_inf_5_izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_5_izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_5_izq_campanas": {
+        "Name": "Txt_8_tablas_inf_5_izq_campanas",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_5_izq_campanas",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_6_izq": {
+        "Name": "Txt_8_tablas_inf_6_izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_6_izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_6_max_C1": {
+        "Name": "Txt_8_tablas_inf_6_max_C1",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_8": {
+        "Name": "Txt_8_tablas_inf_8",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_8",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_8_max_C2": {
+        "Name": "Txt_8_tablas_inf_8_max_C2",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_8_max_C2",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_Plat_2": {
+        "Name": "Txt_8_tablas_Plat_2",
+        "Self": "ParagraphStyle/Txt_8_tablas_Plat_2",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_3": {
+        "Name": "Txt_8_tablas_var_3",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_3",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_4": {
+        "Name": "Txt_8_tablas_var_4",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_4",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_6": {
+        "Name": "Txt_8_tablas_var_6",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_6",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_11": {
+        "Name": "Txt_8_tablas_var_11",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_11",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_11_V74": {
+        "Name": "Txt_8_tablas_var_11_V74",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_11_V74",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_acabados_titulo": {
+        "Name": "Txt_9_acabados_titulo",
+        "Self": "ParagraphStyle/Txt_9_acabados_titulo",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_Der": {
+        "Name": "Txt_9_Der",
+        "Self": "ParagraphStyle/Txt_9_Der",
+        "PointSize": "9",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_Izq": {
+        "Name": "Txt_9_Izq",
+        "Self": "ParagraphStyle/Txt_9_Izq",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_Izq_Salto": {
+        "Name": "Txt_9_Izq_Salto",
+        "Self": "ParagraphStyle/Txt_9_Izq_Salto",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_Var": {
+        "Name": "Txt_9_Var",
+        "Self": "ParagraphStyle/Txt_9_Var",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_9_Var_Enc": {
+        "Name": "Txt_9_Var_Enc",
+        "Self": "ParagraphStyle/Txt_9_Var_Enc",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_0_9": {
+        "Name": "Txt_10_cab_0_9",
+        "Self": "ParagraphStyle/Txt_10_cab_0_9",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_1_5": {
+        "Name": "Txt_10_cab_1_5",
+        "Self": "ParagraphStyle/Txt_10_cab_1_5",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_1_5_C": {
+        "Name": "Txt_10_cab_1_5_C",
+        "Self": "ParagraphStyle/Txt_10_cab_1_5_C",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_1_9": {
+        "Name": "Txt_10_cab_1_9",
+        "Self": "ParagraphStyle/Txt_10_cab_1_9",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_esp": {
+        "Name": "Txt_10_cab_esp",
+        "Self": "ParagraphStyle/Txt_10_cab_esp",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_Precio_medida": {
+        "Name": "Txt_10_cab_Precio_medida",
+        "Self": "ParagraphStyle/Txt_10_cab_Precio_medida",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_precios2_0_9": {
+        "Name": "Txt_10_cab_precios2_0_9",
+        "Self": "ParagraphStyle/Txt_10_cab_precios2_0_9",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_precios2_1_9": {
+        "Name": "Txt_10_cab_precios2_1_9",
+        "Self": "ParagraphStyle/Txt_10_cab_precios2_1_9",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab2_1_5": {
+        "Name": "Txt_10_cab2_1_5",
+        "Self": "ParagraphStyle/Txt_10_cab2_1_5",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_Izq": {
+        "Name": "Txt_10_Izq",
+        "Self": "ParagraphStyle/Txt_10_Izq",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "12",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_Izq_cab_tab_colores": {
+        "Name": "Txt_10_Izq_cab_tab_colores",
+        "Self": "ParagraphStyle/Txt_10_Izq_cab_tab_colores",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_Izq_indice": {
+        "Name": "Txt_10_Izq_indice",
+        "Self": "ParagraphStyle/Txt_10_Izq_indice",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_10_Izq_indice_variantes": {
+        "Name": "Txt_10_Izq_indice_variantes",
+        "Self": "ParagraphStyle/Txt_10_Izq_indice_variantes",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_Izq_Interlineado_9": {
+        "Name": "Txt_10_Izq_Interlineado_9",
+        "Self": "ParagraphStyle/Txt_10_Izq_Interlineado_9",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Texto - 7%3aTxt - 7 - Izq": {
+        "Name": "Texto - 7:Txt - 7 - Izq",
+        "Self": "ParagraphStyle/Texto - 7%3aTxt - 7 - Izq",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "ParagraphShadingColor": "Color/Black"
+      }
+    },
+    "character_styles": {
+      "CharacterStyle/$ID/[No character style]": {
+        "Name": "$ID/[No character style]",
+        "Self": "CharacterStyle/$ID/[No character style]"
+      },
+      "CharacterStyle/Txt_8_negro70": {
+        "Name": "Txt_8_negro70",
+        "Self": "CharacterStyle/Txt_8_negro70",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing"
+      },
+      "CharacterStyle/Txt_10": {
+        "Name": "Txt_10",
+        "Self": "CharacterStyle/Txt_10",
+        "FontStyle": "Regular",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_9": {
+        "Name": "Txt_9",
+        "Self": "CharacterStyle/Txt_9",
+        "FontStyle": "Regular",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_14": {
+        "Name": "Txt_14",
+        "Self": "CharacterStyle/Txt_14",
+        "FontStyle": "Regular",
+        "PointSize": "14",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_12": {
+        "Name": "Txt_12",
+        "Self": "CharacterStyle/Txt_12",
+        "FontStyle": "Regular",
+        "PointSize": "12",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_7": {
+        "Name": "Txt_7",
+        "Self": "CharacterStyle/Txt_7",
+        "FontStyle": "Regular",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_6": {
+        "Name": "Txt_6",
+        "Self": "CharacterStyle/Txt_6",
+        "FontStyle": "Regular",
+        "PointSize": "6",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_8": {
+        "Name": "Txt_8",
+        "Self": "CharacterStyle/Txt_8",
+        "FontStyle": "Regular",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      }
+    }
+  },
+  "global_page_number": 28
+}

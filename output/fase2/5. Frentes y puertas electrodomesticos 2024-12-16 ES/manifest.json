@@ -1,0 +1,21 @@
+{
+  "phase": "fase2",
+  "generated_at": "2026-03-03T11:03:32.636494",
+  "input_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1_rebuild\\5. Frentes y puertas electrodomesticos 2024-12-16 ES",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase2_rebuild\\5. Frentes y puertas electrodomesticos 2024-12-16 ES",
+  "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+  "if_exists_policy": "overwrite",
+  "stats": {
+    "total_modules": 107,
+    "total_configurations": 107,
+    "total_variantes": 334,
+    "total_pages_processed": 25,
+    "warnings_total": 9,
+    "qa_status": "OK"
+  },
+  "files": {
+    "modules": "catalogo_fase2.json",
+    "context": "catalogo_contexto_fase2.json",
+    "qa_report": "fase2_qa_report.json"
+  }
+}

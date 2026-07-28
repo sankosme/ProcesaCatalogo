@@ -1,0 +1,21 @@
+{
+  "phase": "fase2",
+  "generated_at": "2026-03-03T11:03:35.884214",
+  "input_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1_rebuild\\Indice contenido_ES",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase2_rebuild\\Indice contenido_ES",
+  "source_idml": "Indice contenido_ES.idml",
+  "if_exists_policy": "overwrite",
+  "stats": {
+    "total_modules": 0,
+    "total_configurations": 0,
+    "total_variantes": 0,
+    "total_pages_processed": 4,
+    "warnings_total": 4,
+    "qa_status": "OK"
+  },
+  "files": {
+    "modules": "catalogo_fase2.json",
+    "context": "catalogo_contexto_fase2.json",
+    "qa_report": "fase2_qa_report.json"
+  }
+}

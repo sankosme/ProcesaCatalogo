@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-03-03T11:03:31.548371",
+  "fase2_version": "1.0.0",
+  "summary": {
+    "total_modules": 30,
+    "total_configurations": 36,
+    "total_variantes": 150,
+    "modules_sin_plataforma": 0,
+    "modules_sin_eps": 0,
+    "precios_nulos": 0,
+    "modules_duplicados": 0,
+    "variantes_incompletas": 0
+  },
+  "details": {
+    "modules_sin_plataforma": [],
+    "modules_sin_eps": [],
+    "precios_nulos": [],
+    "modules_duplicados": [],
+    "variantes_incompletas": []
+  },
+  "warnings": {
+    "INFO": [
+      "INFO: Página 3.48 (global 9) clasificada como 'other', omitida"
+    ],
+    "WARNING": [],
+    "ERROR": []
+  },
+  "status": "OK"
+}

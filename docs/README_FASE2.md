@@ -4,8 +4,11 @@
 
 Fase 2 procesa los JSON "raw" generados por Fase 1 (página por página con texto, posiciones y gráficos) y realiza la interpretación semántica para extraer la estructura completa de los módulos del catálogo.
 
-**Entrada**: JSON de Fase 1 en `output/json_fase1/page_*.json`  
-**Salida**: JSON consolidado `output/json_fase2/catalogo_fase2.json` + informe QA
+**Entrada**: lotes de Fase 1 en `output/fase1/<idml_stem>/page_*.json`  
+**Salida**: `output/fase2/<idml_stem>/catalogo_fase2.json` + `catalogo_contexto_fase2.json` + informe QA
+
+Estado operativo y seguimiento incremental:
+- `docs/ESTADO_PROCESAMIENTO_IDML.md`
 
 ## Restricciones
 

@@ -1,0 +1,5304 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:34.836190",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json"
+    ],
+    "total_modules": 48,
+    "total_configurations": 48,
+    "total_variantes": 119,
+    "total_pages_processed": 15,
+    "phase2_version": "1.0.0"
+  },
+  "sections": [
+    {
+      "titulo": "Zócalo aluminio",
+      "plataformas": null,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "titulo": "Zócalo lacado",
+      "plataformas": null,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "titulo": "Zócalo estratificado",
+      "plataformas": null,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "titulo": "Zócalo para pata H2",
+      "plataformas": null,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "titulo": "Accesorios para zócalos",
+      "plataformas": null,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "titulo": "Perfiles gola",
+      "plataformas": null,
+      "pages": [
+        8
+      ]
+    },
+    {
+      "titulo": "Perfiles gola con lámina decorativa",
+      "plataformas": null,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "titulo": "Accesorios para perfiles gola",
+      "plataformas": null,
+      "pages": [
+        10
+      ]
+    },
+    {
+      "titulo": "Ajuste a techo",
+      "plataformas": null,
+      "pages": [
+        12
+      ]
+    },
+    {
+      "titulo": "Cornisa rústica lacada H3,5",
+      "plataformas": null,
+      "pages": [
+        13
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id_modulo": 5106,
+      "titulo_seccion": "Zócalo aluminio",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo aluminio H6"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Aluminio",
+            "560 Acabado Acero 1",
+            "564 Negro 1",
+            "565 Blanco 1",
+            "566 Blanco Ártico Brillo 1",
+            "Lacas SM 2"
+          ],
+          "descripcion": "Opcional V-74 (mecanizado\npara ventilación)",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo aluminio H6",
+              "Opcional V-74 (mecanizado para ventilación)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo aluminio H6",
+                "texto_normalizado": "zócalo aluminio h6",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Opcional V-74 (mecanizado para ventilación)",
+                "texto_normalizado": "opcional v-74 (mecanizado para ventilación)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Zócalo aluminio H6",
+                "Opcional V-74 (mecanizado para ventilación)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZA 200 6",
+              "mano": null,
+              "precios": {
+                "1": 18,
+                "2": 32,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 400 6",
+              "mano": null,
+              "precios": {
+                "1": 34,
+                "2": 62,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/251-5106_00_00_001.eps",
+          "codigos_numericos": [
+            "251-5106"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Aluminio",
+                "items": [
+                  {
+                    "color": "Acabado Acero",
+                    "gp": 1,
+                    "codigo_color": "560"
+                  },
+                  {
+                    "color": "Negro",
+                    "gp": 1,
+                    "codigo_color": "564"
+                  },
+                  {
+                    "color": "Blanco",
+                    "gp": 1,
+                    "codigo_color": "565"
+                  },
+                  {
+                    "color": "Blanco Ártico Brillo",
+                    "gp": 1,
+                    "codigo_color": "566"
+                  },
+                  {
+                    "color": "Lacas SM",
+                    "gp": 2
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Aluminio",
+              "560 Acabado Acero 1",
+              "564 Negro 1",
+              "565 Blanco 1",
+              "566 Blanco Ártico Brillo 1",
+              "Lacas SM 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.4"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "251-5106"
+      }
+    },
+    {
+      "id_modulo": 5108,
+      "titulo_seccion": "Zócalo aluminio",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo aluminio H8"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Opcional V-74 (mecanizado\npara ventilación)",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo aluminio H8",
+              "Opcional V-74 (mecanizado para ventilación)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo aluminio H8",
+                "texto_normalizado": "zócalo aluminio h8",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Opcional V-74 (mecanizado para ventilación)",
+                "texto_normalizado": "opcional v-74 (mecanizado para ventilación)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Zócalo aluminio H8",
+                "Opcional V-74 (mecanizado para ventilación)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZA 200 8",
+              "mano": null,
+              "precios": {
+                "1": 20,
+                "2": 34,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 400 8",
+              "mano": null,
+              "precios": {
+                "1": 38,
+                "2": 66,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/251-5108_00_00_001.eps",
+          "codigos_numericos": [
+            "251-5108"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.4"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "251-5108"
+      }
+    },
+    {
+      "id_modulo": 5110,
+      "titulo_seccion": "Zócalo aluminio",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo aluminio H10"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Opcional V-74 (mecanizado\npara ventilación)",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo aluminio H10",
+              "Opcional V-74 (mecanizado para ventilación)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo aluminio H10",
+                "texto_normalizado": "zócalo aluminio h10",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Opcional V-74 (mecanizado para ventilación)",
+                "texto_normalizado": "opcional v-74 (mecanizado para ventilación)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Zócalo aluminio H10",
+                "Opcional V-74 (mecanizado para ventilación)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZA 200 10",
+              "mano": null,
+              "precios": {
+                "1": 22,
+                "2": 36,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 400 10",
+              "mano": null,
+              "precios": {
+                "1": 42,
+                "2": 70,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/251-5110_00_00_001.eps",
+          "codigos_numericos": [
+            "251-5110"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.4"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "251-5110"
+      }
+    },
+    {
+      "id_modulo": 5112,
+      "titulo_seccion": "Zócalo aluminio",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo aluminio H12"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Opcional V-74 (mecanizado\npara ventilación)",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo aluminio H12",
+              "Opcional V-74 (mecanizado para ventilación)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo aluminio H12",
+                "texto_normalizado": "zócalo aluminio h12",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Opcional V-74 (mecanizado para ventilación)",
+                "texto_normalizado": "opcional v-74 (mecanizado para ventilación)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Zócalo aluminio H12",
+                "Opcional V-74 (mecanizado para ventilación)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZA 200 12",
+              "mano": null,
+              "precios": {
+                "1": 24,
+                "2": 38,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 400 12",
+              "mano": null,
+              "precios": {
+                "1": 46,
+                "2": 74,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/251-5112_00_00_001.eps",
+          "codigos_numericos": [
+            "251-5112"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.4"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "251-5112"
+      }
+    },
+    {
+      "id_modulo": 5168,
+      "titulo_seccion": "Zócalo aluminio",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cantonera aluminio a 90º"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cantonera aluminio a 90º"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cantonera aluminio a 90º",
+                "texto_normalizado": "cantonera aluminio a 90º",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cantonera aluminio a 90º"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZA 6 C",
+              "mano": null,
+              "precios": {
+                "1": 1,
+                "2": 6,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 8 C",
+              "mano": null,
+              "precios": {
+                "1": 1,
+                "2": 8,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 10 C",
+              "mano": null,
+              "precios": {
+                "1": 2,
+                "2": 8,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 12 C",
+              "mano": null,
+              "precios": {
+                "1": 2,
+                "2": 8,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/251-5168_00_00_001.eps",
+          "codigos_numericos": [
+            "251-5168"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.4"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "251-5168"
+      }
+    },
+    {
+      "id_modulo": 5106,
+      "titulo_seccion": "Zócalo lacado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo lacado MDF hidrófugo H6"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Lacas SM 2 HG 4"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo lacado MDF hidrófugo H6"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo lacado MDF hidrófugo H6",
+                "texto_normalizado": "zócalo lacado mdf hidrófugo h6",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo lacado MDF hidrófugo H6"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZL 180 6",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 22,
+                "3": null,
+                "4": 24,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZL 360 6",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 42,
+                "3": null,
+                "4": 46,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/250-5106_00_00_001.eps",
+          "codigos_numericos": [
+            "250-5106"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": null,
+                "items": [
+                  {
+                    "color": "Lacas SM 2 HG",
+                    "gp": 4
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Lacas SM 2 HG 4"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.5"
+        ],
+        "global_page_numbers": [
+          2
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "250-5106"
+      }
+    },
+    {
+      "id_modulo": 5108,
+      "titulo_seccion": "Zócalo lacado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo lacado MDF hidrófugo H8"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo lacado MDF hidrófugo H8"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo lacado MDF hidrófugo H8",
+                "texto_normalizado": "zócalo lacado mdf hidrófugo h8",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo lacado MDF hidrófugo H8"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZL 180 8",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 23,
+                "3": null,
+                "4": 25,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZL 360 8",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 43,
+                "3": null,
+                "4": 47,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/250-5108_00_00_001.eps",
+          "codigos_numericos": [
+            "250-5108"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.5"
+        ],
+        "global_page_numbers": [
+          2
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "250-5108"
+      }
+    },
+    {
+      "id_modulo": 5110,
+      "titulo_seccion": "Zócalo lacado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo lacado MDF hidrófugo H10"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo lacado MDF hidrófugo H10"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo lacado MDF hidrófugo H10",
+                "texto_normalizado": "zócalo lacado mdf hidrófugo h10",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo lacado MDF hidrófugo H10"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZL 180 10",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 24,
+                "3": null,
+                "4": 26,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZL 360 10",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 44,
+                "3": null,
+                "4": 48,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/250-5110_00_00_001.eps",
+          "codigos_numericos": [
+            "250-5110"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.5"
+        ],
+        "global_page_numbers": [
+          2
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "250-5110"
+      }
+    },
+    {
+      "id_modulo": 5112,
+      "titulo_seccion": "Zócalo lacado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo lacado MDF hidrófugo H12"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo lacado MDF hidrófugo H12"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo lacado MDF hidrófugo H12",
+                "texto_normalizado": "zócalo lacado mdf hidrófugo h12",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo lacado MDF hidrófugo H12"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZL 180 12",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 25,
+                "3": null,
+                "4": 27,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZL 360 12",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 45,
+                "3": null,
+                "4": 49,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/250-5112_00_00_001.eps",
+          "codigos_numericos": [
+            "250-5112"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.5"
+        ],
+        "global_page_numbers": [
+          2
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "250-5112"
+      }
+    },
+    {
+      "id_modulo": 5168,
+      "titulo_seccion": "Zócalo lacado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cantonera lacada a 90º"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cantonera lacada a 90º"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cantonera lacada a 90º",
+                "texto_normalizado": "cantonera lacada a 90º",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cantonera lacada a 90º"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZL 6 C",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 6,
+                "3": null,
+                "4": 10,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZL 8 C",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 8,
+                "3": null,
+                "4": 10,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZL 10 C",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 8,
+                "3": null,
+                "4": 10,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZL 12 C",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 8,
+                "3": null,
+                "4": 10,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/250-5168_00_00_001.eps",
+          "codigos_numericos": [
+            "250-5168"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.5"
+        ],
+        "global_page_numbers": [
+          2
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "250-5168"
+      }
+    },
+    {
+      "id_modulo": 5106,
+      "titulo_seccion": "Zócalo estratificado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo estratificado MDF hidrófugo H6"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Estratificado",
+            "125 Blanco Seff 1",
+            "185 Negro 1",
+            "190 Aluminio 1"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo estratificado MDF hidrófugo H6"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo estratificado MDF hidrófugo H6",
+                "texto_normalizado": "zócalo estratificado mdf hidrófugo h6",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo estratificado MDF hidrófugo H6"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZE 180 6",
+              "mano": null,
+              "precios": {
+                "1": 9,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZE 360 6",
+              "mano": null,
+              "precios": {
+                "1": 18,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/254-5106_00_00_001.eps",
+          "codigos_numericos": [
+            "254-5106"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Estratificado",
+                "items": [
+                  {
+                    "color": "Blanco Seff",
+                    "gp": 1,
+                    "codigo_color": "125"
+                  },
+                  {
+                    "color": "Negro",
+                    "gp": 1,
+                    "codigo_color": "185"
+                  },
+                  {
+                    "color": "Aluminio",
+                    "gp": 1,
+                    "codigo_color": "190"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Estratificado",
+              "125 Blanco Seff 1",
+              "185 Negro 1",
+              "190 Aluminio 1"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.6"
+        ],
+        "global_page_numbers": [
+          3
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "254-5106"
+      }
+    },
+    {
+      "id_modulo": 5108,
+      "titulo_seccion": "Zócalo estratificado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo estratificado MDF hidrófugo H8"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo estratificado MDF hidrófugo H8"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo estratificado MDF hidrófugo H8",
+                "texto_normalizado": "zócalo estratificado mdf hidrófugo h8",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo estratificado MDF hidrófugo H8"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZE 180 8",
+              "mano": null,
+              "precios": {
+                "1": 10,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZE 360 8",
+              "mano": null,
+              "precios": {
+                "1": 21,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/254-5108_00_00_001.eps",
+          "codigos_numericos": [
+            "254-5108"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.6"
+        ],
+        "global_page_numbers": [
+          3
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "254-5108"
+      }
+    },
+    {
+      "id_modulo": 5110,
+      "titulo_seccion": "Zócalo estratificado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo estratificado MDF hidrófugo H10"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo estratificado MDF hidrófugo H10"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo estratificado MDF hidrófugo H10",
+                "texto_normalizado": "zócalo estratificado mdf hidrófugo h10",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo estratificado MDF hidrófugo H10"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZE 180 10",
+              "mano": null,
+              "precios": {
+                "1": 12,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZE 360 10",
+              "mano": null,
+              "precios": {
+                "1": 23,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/254-5110_00_00_001.eps",
+          "codigos_numericos": [
+            "254-5110"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.6"
+        ],
+        "global_page_numbers": [
+          3
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "254-5110"
+      }
+    },
+    {
+      "id_modulo": 5112,
+      "titulo_seccion": "Zócalo estratificado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo estratificado MDF hidrófugo H12"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo estratificado MDF hidrófugo H12"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo estratificado MDF hidrófugo H12",
+                "texto_normalizado": "zócalo estratificado mdf hidrófugo h12",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo estratificado MDF hidrófugo H12"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZE 180 12",
+              "mano": null,
+              "precios": {
+                "1": 13,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZE 360 12",
+              "mano": null,
+              "precios": {
+                "1": 26,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/254-5112_00_00_001.eps",
+          "codigos_numericos": [
+            "254-5112"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.6"
+        ],
+        "global_page_numbers": [
+          3
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "254-5112"
+      }
+    },
+    {
+      "id_modulo": 5168,
+      "titulo_seccion": "Zócalo estratificado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cantonera aluminio a 90º"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Aluminio",
+            "560 Acabado Acero 1",
+            "564 Negro 1",
+            "565 Blanco 1",
+            "566 Blanco Ártico Brillo 1",
+            "Lacas SM 2"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cantonera aluminio a 90º"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cantonera aluminio a 90º",
+                "texto_normalizado": "cantonera aluminio a 90º",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cantonera aluminio a 90º"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZA 6 C",
+              "mano": null,
+              "precios": {
+                "1": 1,
+                "2": 6,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 8 C",
+              "mano": null,
+              "precios": {
+                "1": 1,
+                "2": 8,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 10 C",
+              "mano": null,
+              "precios": {
+                "1": 2,
+                "2": 8,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZA 12 C",
+              "mano": null,
+              "precios": {
+                "1": 2,
+                "2": 8,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/251-5168_00_00_001.eps",
+          "codigos_numericos": [
+            "251-5168"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Aluminio",
+                "items": [
+                  {
+                    "color": "Acabado Acero",
+                    "gp": 1,
+                    "codigo_color": "560"
+                  },
+                  {
+                    "color": "Negro",
+                    "gp": 1,
+                    "codigo_color": "564"
+                  },
+                  {
+                    "color": "Blanco",
+                    "gp": 1,
+                    "codigo_color": "565"
+                  },
+                  {
+                    "color": "Blanco Ártico Brillo",
+                    "gp": 1,
+                    "codigo_color": "566"
+                  },
+                  {
+                    "color": "Lacas SM",
+                    "gp": 2
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Aluminio",
+              "560 Acabado Acero 1",
+              "564 Negro 1",
+              "565 Blanco 1",
+              "566 Blanco Ártico Brillo 1",
+              "Lacas SM 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.6"
+        ],
+        "global_page_numbers": [
+          3
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "251-5168"
+      }
+    },
+    {
+      "id_modulo": 5102,
+      "titulo_seccion": "Zócalo para pata H2",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo tablero marino laminado H2"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Laminados",
+            "092 Grafeno 2"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Zócalo tablero marino laminado H2"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo tablero marino laminado H2",
+                "texto_normalizado": "zócalo tablero marino laminado h2",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo tablero marino laminado H2"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZTM 60 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 10,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTM 120 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 13,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTM 245 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 18,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/20/202-5102_00_00_001.eps",
+          "codigos_numericos": [
+            "202-5102"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Laminados",
+                "items": [
+                  {
+                    "color": "Grafeno",
+                    "gp": 2,
+                    "codigo_color": "092"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Laminados",
+              "092 Grafeno 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.7"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "202-5102"
+      }
+    },
+    {
+      "id_modulo": 5104,
+      "titulo_seccion": "Zócalo para pata H2",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Zócalo tablero marino laminado H4"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Aluminio",
+            "564 Negro 3"
+          ],
+          "descripcion": "Ancho mínimo 60 cm",
+          "texto_clasificado": {
+            "restricciones": [
+              "Ancho mínimo 60 cm"
+            ],
+            "otros": [
+              "Zócalo tablero marino laminado H4"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Zócalo tablero marino laminado H4",
+                "texto_normalizado": "zócalo tablero marino laminado h4",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho mínimo 60 cm",
+                "texto_normalizado": "ancho mínimo 60 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Zócalo tablero marino laminado H4"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZTM 60 4",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 11,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTM 120 4",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 15,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTM 245 4",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 22,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/20/202-5104_00_00_001.eps",
+          "codigos_numericos": [
+            "202-5104"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Aluminio",
+                "items": [
+                  {
+                    "color": "Negro",
+                    "gp": 3,
+                    "codigo_color": "564"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Aluminio",
+              "564 Negro 3"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.7"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "202-5104"
+      }
+    },
+    {
+      "id_modulo": 5143,
+      "titulo_seccion": "Zócalo para pata H2",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil H2 lateral"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil H2 lateral"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil H2 lateral",
+                "texto_normalizado": "perfil h2 lateral",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil H2 lateral"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZTML 45 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 6,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTML 60 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 7,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTML 70 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 8,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/20/202-5143_00_00_001.eps",
+          "codigos_numericos": [
+            "202-5143"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.7"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "202-5143"
+      }
+    },
+    {
+      "id_modulo": 5142,
+      "titulo_seccion": "Zócalo para pata H2",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil H2 con ventilación"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil H2 con ventilación"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil H2 con ventilación",
+                "texto_normalizado": "perfil h2 con ventilación",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil H2 con ventilación"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "ZTMV 60 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 17,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTMV 70 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 18,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTMV 80 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 20,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTMV 90 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 20,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTMV 100 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 21,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTMV 105 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 21,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "ZTMV 120 2",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 21,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/20/202-5142_00_00_001.eps",
+          "codigos_numericos": [
+            "202-5142"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.7"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "202-5142"
+      }
+    },
+    {
+      "id_modulo": 8523,
+      "titulo_seccion": "Accesorios para zócalos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Presionador / tirador para zócalo H6"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Bolsa de 25 unidades",
+          "texto_clasificado": {
+            "otros": [
+              "Presionador / tirador para zócalo H6",
+              "Bolsa de 25 unidades"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Presionador / tirador para zócalo H6",
+                "texto_normalizado": "presionador / tirador para zócalo h6",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Bolsa de 25 unidades",
+                "texto_normalizado": "bolsa de 25 unidades",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Presionador / tirador para zócalo H6",
+                "Bolsa de 25 unidades"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "Z P6",
+              "mano": null,
+              "precios": {
+                "1": 11
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/101-8523_00_00_001.eps",
+          "codigos_numericos": [
+            "101-8523"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.8"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "101-8523"
+      }
+    },
+    {
+      "id_modulo": 8544,
+      "titulo_seccion": "Accesorios para zócalos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Presionador / tirador para zócalo H8 / H10 / H12"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Bolsa de 25 unidades",
+          "texto_clasificado": {
+            "otros": [
+              "Presionador / tirador para zócalo H8 / H10 / H12",
+              "Bolsa de 25 unidades"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Presionador / tirador para zócalo H8 / H10 / H12",
+                "texto_normalizado": "presionador / tirador para zócalo h8 / h10 / h12",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Bolsa de 25 unidades",
+                "texto_normalizado": "bolsa de 25 unidades",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Presionador / tirador para zócalo H8 / H10 / H12",
+                "Bolsa de 25 unidades"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "Z P",
+              "mano": null,
+              "precios": {
+                "1": 11
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/101-8544_00_00_001.eps",
+          "codigos_numericos": [
+            "101-8544"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.8"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "101-8544"
+      }
+    },
+    {
+      "id_modulo": 8400,
+      "titulo_seccion": "Accesorios para zócalos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Grapas para zócalo aluminio H8 / H10 / H12"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Bolsa de 25 unidades",
+          "texto_clasificado": {
+            "otros": [
+              "Grapas para zócalo aluminio H8 / H10 / H12",
+              "Bolsa de 25 unidades"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Grapas para zócalo aluminio H8 / H10 / H12",
+                "texto_normalizado": "grapas para zócalo aluminio h8 / h10 / h12",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Bolsa de 25 unidades",
+                "texto_normalizado": "bolsa de 25 unidades",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Grapas para zócalo aluminio H8 / H10 / H12",
+                "Bolsa de 25 unidades"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "Z GA",
+              "mano": null,
+              "precios": {
+                "1": 5
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/101-8400_00_00_001.eps",
+          "codigos_numericos": [
+            "101-8400"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.8"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "101-8400"
+      }
+    },
+    {
+      "id_modulo": 8401,
+      "titulo_seccion": "Accesorios para zócalos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Grapas para zócalo lacado / estratificado H8 / H10 / H12"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Bolsa de 25 unidades",
+          "texto_clasificado": {
+            "otros": [
+              "Grapas para zócalo lacado / estratificado H8 / H10 / H12",
+              "Bolsa de 25 unidades"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Grapas para zócalo lacado / estratificado H8 / H10 / H12",
+                "texto_normalizado": "grapas para zócalo lacado / estratificado h8 / h10 / h12",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Bolsa de 25 unidades",
+                "texto_normalizado": "bolsa de 25 unidades",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Grapas para zócalo lacado / estratificado H8 / H10 / H12",
+                "Bolsa de 25 unidades"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "Z GLE",
+              "mano": null,
+              "precios": {
+                "1": 10
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/101-8401_00_00_001.eps",
+          "codigos_numericos": [
+            "101-8401"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.8"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "101-8401"
+      }
+    },
+    {
+      "id_modulo": 8559,
+      "titulo_seccion": "Accesorios para zócalos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Tornillos para zócalo lacado / estratificado"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Bolsa de 100 unidades",
+          "texto_clasificado": {
+            "otros": [
+              "Tornillos para zócalo lacado / estratificado",
+              "Bolsa de 100 unidades"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Tornillos para zócalo lacado / estratificado",
+                "texto_normalizado": "tornillos para zócalo lacado / estratificado",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Bolsa de 100 unidades",
+                "texto_normalizado": "bolsa de 100 unidades",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Tornillos para zócalo lacado / estratificado",
+                "Bolsa de 100 unidades"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "Z TLE",
+              "mano": null,
+              "precios": {
+                "1": 2
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/101-8559_00_00_001.eps",
+          "codigos_numericos": [
+            "101-8559"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.8"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "101-8559"
+      }
+    },
+    {
+      "id_modulo": 8402,
+      "titulo_seccion": "Accesorios para zócalos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Pieza de unión para zócalo aluminio"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Pieza de unión para zócalo aluminio"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Pieza de unión para zócalo aluminio",
+                "texto_normalizado": "pieza de unión para zócalo aluminio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Pieza de unión para zócalo aluminio"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "Z PU 6",
+              "mano": null,
+              "precios": {
+                "1": 3
+              }
+            },
+            {
+              "referencia": "Z PU 8",
+              "mano": null,
+              "precios": {
+                "1": 3
+              }
+            },
+            {
+              "referencia": "Z PU 10",
+              "mano": null,
+              "precios": {
+                "1": 3
+              }
+            },
+            {
+              "referencia": "Z PU 12",
+              "mano": null,
+              "precios": {
+                "1": 3
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/101-8402_00_00_001.eps",
+          "codigos_numericos": [
+            "101-8402"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.8"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "101-8402"
+      }
+    },
+    {
+      "id_modulo": 5166,
+      "titulo_seccion": "Perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola superior",
+            "Incluye 2 remates laterales"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Aluminio",
+            "560 Acabado Acero 1",
+            "564 Negro 1",
+            "565 Blanco 1",
+            "566 Blanco Ártico Brillo 1",
+            "Lacas SM 2"
+          ],
+          "descripcion": "Opcional V-59 (recorte para\nventilación)",
+          "texto_clasificado": {
+            "observaciones": [
+              "Incluye 2 remates laterales"
+            ],
+            "otros": [
+              "Perfil gola superior",
+              "Opcional V-59 (recorte para ventilación)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola superior",
+                "texto_normalizado": "perfil gola superior",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Incluye 2 remates laterales",
+                "texto_normalizado": "incluye 2 remates laterales",
+                "categoria": "observaciones",
+                "regla_activada": "R6_observaciones",
+                "score_confianza": 0.7,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Opcional V-59 (recorte para ventilación)",
+                "texto_normalizado": "opcional v-59 (recorte para ventilación)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "observaciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Perfil gola superior",
+                "Opcional V-59 (recorte para ventilación)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GS 200",
+              "mano": null,
+              "precios": {
+                "1": 44,
+                "2": 58,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GS 400",
+              "mano": null,
+              "precios": {
+                "1": 71,
+                "2": 99,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5166_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5166"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Aluminio",
+                "items": [
+                  {
+                    "color": "Acabado Acero",
+                    "gp": 1,
+                    "codigo_color": "560"
+                  },
+                  {
+                    "color": "Negro",
+                    "gp": 1,
+                    "codigo_color": "564"
+                  },
+                  {
+                    "color": "Blanco",
+                    "gp": 1,
+                    "codigo_color": "565"
+                  },
+                  {
+                    "color": "Blanco Ártico Brillo",
+                    "gp": 1,
+                    "codigo_color": "566"
+                  },
+                  {
+                    "color": "Lacas SM",
+                    "gp": 2
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Aluminio",
+              "560 Acabado Acero 1",
+              "564 Negro 1",
+              "565 Blanco 1",
+              "566 Blanco Ártico Brillo 1",
+              "Lacas SM 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.11"
+        ],
+        "global_page_numbers": [
+          8
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5166"
+      }
+    },
+    {
+      "id_modulo": 5167,
+      "titulo_seccion": "Perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola intermedio",
+            "Incluye 2 remates laterales"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "observaciones": [
+              "Incluye 2 remates laterales"
+            ],
+            "otros": [
+              "Perfil gola intermedio"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola intermedio",
+                "texto_normalizado": "perfil gola intermedio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Incluye 2 remates laterales",
+                "texto_normalizado": "incluye 2 remates laterales",
+                "categoria": "observaciones",
+                "regla_activada": "R6_observaciones",
+                "score_confianza": 0.7,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "observaciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola intermedio"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GM 200",
+              "mano": null,
+              "precios": {
+                "1": 56,
+                "2": 70,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GM 400",
+              "mano": null,
+              "precios": {
+                "1": 88,
+                "2": 116,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5167_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5167"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.11"
+        ],
+        "global_page_numbers": [
+          8
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5167"
+      }
+    },
+    {
+      "id_modulo": 5172,
+      "titulo_seccion": "Perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola simple para módulos columna"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil gola simple para módulos columna"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola simple para módulos columna",
+                "texto_normalizado": "perfil gola simple para módulos columna",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola simple para módulos columna"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GV 150",
+              "mano": null,
+              "precios": {
+                "1": 32,
+                "2": 43,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GV 204",
+              "mano": null,
+              "precios": {
+                "1": 48,
+                "2": 62,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GV 222",
+              "mano": null,
+              "precios": {
+                "1": 54,
+                "2": 70,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GV 300",
+              "mano": null,
+              "precios": {
+                "1": 65,
+                "2": 86,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5172_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5172"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.11"
+        ],
+        "global_page_numbers": [
+          8
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5172"
+      }
+    },
+    {
+      "id_modulo": 5173,
+      "titulo_seccion": "Perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola doble para módulos columna"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil gola doble para módulos columna"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola doble para módulos columna",
+                "texto_normalizado": "perfil gola doble para módulos columna",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola doble para módulos columna"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GVD 150",
+              "mano": null,
+              "precios": {
+                "1": 34,
+                "2": 45,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVD 204",
+              "mano": null,
+              "precios": {
+                "1": 52,
+                "2": 66,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVD 222",
+              "mano": null,
+              "precios": {
+                "1": 58,
+                "2": 74,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVD 300",
+              "mano": null,
+              "precios": {
+                "1": 69,
+                "2": 90,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5173_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5173"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.11"
+        ],
+        "global_page_numbers": [
+          8
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5173"
+      }
+    },
+    {
+      "id_modulo": 5174,
+      "titulo_seccion": "Perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola simple para módulos columna con V-22 (CIC)"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil gola simple para módulos columna con V-22 (CIC)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola simple para módulos columna con V-22 (CIC)",
+                "texto_normalizado": "perfil gola simple para módulos columna con v-22 (cic)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola simple para módulos columna con V-22 (CIC)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GV 150 CIC",
+              "mano": null,
+              "precios": {
+                "1": 32,
+                "2": 43,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GV 204 CIC",
+              "mano": null,
+              "precios": {
+                "1": 48,
+                "2": 62,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GV 222 CIC",
+              "mano": null,
+              "precios": {
+                "1": 54,
+                "2": 70,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GV 300 CIC",
+              "mano": null,
+              "precios": {
+                "1": 65,
+                "2": 86,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5174_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5174"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.11"
+        ],
+        "global_page_numbers": [
+          8
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5174"
+      }
+    },
+    {
+      "id_modulo": 5175,
+      "titulo_seccion": "Perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola doble para módulos columna con V-22 (CIC)"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil gola doble para módulos columna con V-22 (CIC)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola doble para módulos columna con V-22 (CIC)",
+                "texto_normalizado": "perfil gola doble para módulos columna con v-22 (cic)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola doble para módulos columna con V-22 (CIC)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GVD 150 CIC",
+              "mano": null,
+              "precios": {
+                "1": 34,
+                "2": 45,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVD 204 CIC",
+              "mano": null,
+              "precios": {
+                "1": 52,
+                "2": 66,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVD 222 CIC",
+              "mano": null,
+              "precios": {
+                "1": 58,
+                "2": 74,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVD 300 CIC",
+              "mano": null,
+              "precios": {
+                "1": 69,
+                "2": 90,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5175_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5175"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.11"
+        ],
+        "global_page_numbers": [
+          8
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5175"
+      }
+    },
+    {
+      "id_modulo": 5168,
+      "titulo_seccion": "Perfiles gola con lámina decorativa",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola superior con lámina decorativa",
+            "Incluye 2 remates laterales"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Estratificados madera",
+            "141 Nogal Tierra H 1",
+            "147 Roble Natural H 1",
+            "149 Olmo Claro H 1",
+            "163 Laricio Fumé H 1",
+            "179 Roble Kairós H 1"
+          ],
+          "descripcion": "Opcional V-59 (recorte para\nventilación)",
+          "texto_clasificado": {
+            "observaciones": [
+              "Incluye 2 remates laterales"
+            ],
+            "otros": [
+              "Perfil gola superior con lámina decorativa",
+              "Opcional V-59 (recorte para ventilación)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola superior con lámina decorativa",
+                "texto_normalizado": "perfil gola superior con lámina decorativa",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Incluye 2 remates laterales",
+                "texto_normalizado": "incluye 2 remates laterales",
+                "categoria": "observaciones",
+                "regla_activada": "R6_observaciones",
+                "score_confianza": 0.7,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Opcional V-59 (recorte para ventilación)",
+                "texto_normalizado": "opcional v-59 (recorte para ventilación)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 5,
+              "n_lineas_limpias": 5,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "observaciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Perfil gola superior con lámina decorativa",
+                "Opcional V-59 (recorte para ventilación)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GSL 200",
+              "mano": null,
+              "precios": {
+                "1": 57,
+                "2": 59,
+                "3": 64,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GSL 400",
+              "mano": null,
+              "precios": {
+                "1": 98,
+                "2": 101,
+                "3": 110,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5168_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5168"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Estratificados madera",
+                "items": [
+                  {
+                    "color": "Nogal Tierra H",
+                    "gp": 1,
+                    "codigo_color": "141"
+                  },
+                  {
+                    "color": "Roble Natural H",
+                    "gp": 1,
+                    "codigo_color": "147"
+                  },
+                  {
+                    "color": "Olmo Claro H",
+                    "gp": 1,
+                    "codigo_color": "149"
+                  },
+                  {
+                    "color": "Laricio Fumé H",
+                    "gp": 1,
+                    "codigo_color": "163"
+                  },
+                  {
+                    "color": "Roble Kairós H",
+                    "gp": 1,
+                    "codigo_color": "179"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Estratificados madera",
+              "141 Nogal Tierra H 1",
+              "147 Roble Natural H 1",
+              "149 Olmo Claro H 1",
+              "163 Laricio Fumé H 1",
+              "179 Roble Kairós H 1"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.12"
+        ],
+        "global_page_numbers": [
+          9
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5168"
+      }
+    },
+    {
+      "id_modulo": 5169,
+      "titulo_seccion": "Perfiles gola con lámina decorativa",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola intermedio con lámina decorativa",
+            "Incluye 2 remates laterales"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Laminados madera",
+            "239 Roble Claro Sincro H 2",
+            "241 Roble Café Sincro H 2",
+            "286 Roble Rústico Sincro H 2"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "observaciones": [
+              "Incluye 2 remates laterales"
+            ],
+            "otros": [
+              "Perfil gola intermedio con lámina decorativa"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola intermedio con lámina decorativa",
+                "texto_normalizado": "perfil gola intermedio con lámina decorativa",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Incluye 2 remates laterales",
+                "texto_normalizado": "incluye 2 remates laterales",
+                "categoria": "observaciones",
+                "regla_activada": "R6_observaciones",
+                "score_confianza": 0.7,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "observaciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola intermedio con lámina decorativa"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GML 200",
+              "mano": null,
+              "precios": {
+                "1": 70,
+                "2": 72,
+                "3": 77,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GML 400",
+              "mano": null,
+              "precios": {
+                "1": 116,
+                "2": 120,
+                "3": 131,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5169_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5169"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Laminados madera",
+                "items": [
+                  {
+                    "color": "Roble Claro Sincro H",
+                    "gp": 2,
+                    "codigo_color": "239"
+                  },
+                  {
+                    "color": "Roble Café Sincro H",
+                    "gp": 2,
+                    "codigo_color": "241"
+                  },
+                  {
+                    "color": "Roble Rústico Sincro H",
+                    "gp": 2,
+                    "codigo_color": "286"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Laminados madera",
+              "239 Roble Claro Sincro H 2",
+              "241 Roble Café Sincro H 2",
+              "286 Roble Rústico Sincro H 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.12"
+        ],
+        "global_page_numbers": [
+          9
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5169"
+      }
+    },
+    {
+      "id_modulo": 5176,
+      "titulo_seccion": "Perfiles gola con lámina decorativa",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola simple con lámina decorativa para módulos columna"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Laminados pétreos",
+            "223 Calacatta Oro 1",
+            "246 Cuarcita Crema 1",
+            "247 Mármol Emperador 1",
+            "248 Cuarcita Gris 1",
+            "249 Mármol Kobe Bronce 1",
+            "250 Cuarcita Imperial 1",
+            "266 Mármol Blanco 1",
+            "267 Ceppo di Gré 1",
+            "268 Terrazo Gris 1",
+            "276 Mármol Basalto 1"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil gola simple con lámina decorativa para módulos columna"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola simple con lámina decorativa para módulos columna",
+                "texto_normalizado": "perfil gola simple con lámina decorativa para módulos columna",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola simple con lámina decorativa para módulos columna"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GVL 150",
+              "mano": null,
+              "precios": {
+                "1": 53,
+                "2": 56,
+                "3": 57,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVL 204",
+              "mano": null,
+              "precios": {
+                "1": 77,
+                "2": 80,
+                "3": 82,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVL 222",
+              "mano": null,
+              "precios": {
+                "1": 85,
+                "2": 89,
+                "3": 91,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVL 300",
+              "mano": null,
+              "precios": {
+                "1": 107,
+                "2": 112,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5176_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5176"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Laminados pétreos",
+                "items": [
+                  {
+                    "color": "Calacatta Oro",
+                    "gp": 1,
+                    "codigo_color": "223"
+                  },
+                  {
+                    "color": "Cuarcita Crema",
+                    "gp": 1,
+                    "codigo_color": "246"
+                  },
+                  {
+                    "color": "Mármol Emperador",
+                    "gp": 1,
+                    "codigo_color": "247"
+                  },
+                  {
+                    "color": "Cuarcita Gris",
+                    "gp": 1,
+                    "codigo_color": "248"
+                  },
+                  {
+                    "color": "Mármol Kobe Bronce",
+                    "gp": 1,
+                    "codigo_color": "249"
+                  },
+                  {
+                    "color": "Cuarcita Imperial",
+                    "gp": 1,
+                    "codigo_color": "250"
+                  },
+                  {
+                    "color": "Mármol Blanco",
+                    "gp": 1,
+                    "codigo_color": "266"
+                  },
+                  {
+                    "color": "Ceppo di Gré",
+                    "gp": 1,
+                    "codigo_color": "267"
+                  },
+                  {
+                    "color": "Terrazo Gris",
+                    "gp": 1,
+                    "codigo_color": "268"
+                  },
+                  {
+                    "color": "Mármol Basalto",
+                    "gp": 1,
+                    "codigo_color": "276"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Laminados pétreos",
+              "223 Calacatta Oro 1",
+              "246 Cuarcita Crema 1",
+              "247 Mármol Emperador 1",
+              "248 Cuarcita Gris 1",
+              "249 Mármol Kobe Bronce 1",
+              "250 Cuarcita Imperial 1",
+              "266 Mármol Blanco 1",
+              "267 Ceppo di Gré 1",
+              "268 Terrazo Gris 1",
+              "276 Mármol Basalto 1"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.12"
+        ],
+        "global_page_numbers": [
+          9
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5176"
+      }
+    },
+    {
+      "id_modulo": 5177,
+      "titulo_seccion": "Perfiles gola con lámina decorativa",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola doble con lámina decorativa para módulos columna"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Chapa Natural",
+            "451 Fresno Olivo H 3",
+            "453 Roble Rústico H 3",
+            "455 Roble Fumé H 3",
+            "457 Nogal Americano H 3"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil gola doble con lámina decorativa para módulos columna"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola doble con lámina decorativa para módulos columna",
+                "texto_normalizado": "perfil gola doble con lámina decorativa para módulos columna",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola doble con lámina decorativa para módulos columna"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GVDL 150",
+              "mano": null,
+              "precios": {
+                "1": 56,
+                "2": 59,
+                "3": 61,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVDL 204",
+              "mano": null,
+              "precios": {
+                "1": 81,
+                "2": 86,
+                "3": 88,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVDL 222",
+              "mano": null,
+              "precios": {
+                "1": 90,
+                "2": 95,
+                "3": 98,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVDL 300",
+              "mano": null,
+              "precios": {
+                "1": 112,
+                "2": 118,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5177_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5177"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Chapa Natural",
+                "items": [
+                  {
+                    "color": "Fresno Olivo H",
+                    "gp": 3,
+                    "codigo_color": "451"
+                  },
+                  {
+                    "color": "Roble Rústico H",
+                    "gp": 3,
+                    "codigo_color": "453"
+                  },
+                  {
+                    "color": "Roble Fumé H",
+                    "gp": 3,
+                    "codigo_color": "455"
+                  },
+                  {
+                    "color": "Nogal Americano H",
+                    "gp": 3,
+                    "codigo_color": "457"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Chapa Natural",
+              "451 Fresno Olivo H 3",
+              "453 Roble Rústico H 3",
+              "455 Roble Fumé H 3",
+              "457 Nogal Americano H 3"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.12"
+        ],
+        "global_page_numbers": [
+          9
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5177"
+      }
+    },
+    {
+      "id_modulo": 5178,
+      "titulo_seccion": "Perfiles gola con lámina decorativa",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola simple con lámina decorativa para módulos columna con V-22 (CIC)"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil gola simple con lámina decorativa para módulos columna con V-22 (CIC)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola simple con lámina decorativa para módulos columna con V-22 (CIC)",
+                "texto_normalizado": "perfil gola simple con lámina decorativa para módulos columna con v-22 (cic)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola simple con lámina decorativa para módulos columna con V-22 (CIC)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GVL 150 CIC",
+              "mano": null,
+              "precios": {
+                "1": 53,
+                "2": 56,
+                "3": 57,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVL 204 CIC",
+              "mano": null,
+              "precios": {
+                "1": 77,
+                "2": 80,
+                "3": 82,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVL 222 CIC",
+              "mano": null,
+              "precios": {
+                "1": 85,
+                "2": 89,
+                "3": 91,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVL 300 CIC",
+              "mano": null,
+              "precios": {
+                "1": 107,
+                "2": 112,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5178_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5178"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.12"
+        ],
+        "global_page_numbers": [
+          9
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5178"
+      }
+    },
+    {
+      "id_modulo": 5179,
+      "titulo_seccion": "Perfiles gola con lámina decorativa",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil gola doble con lámina decorativa para módulos columna con V-22 (CIC)"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil gola doble con lámina decorativa para módulos columna con V-22 (CIC)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil gola doble con lámina decorativa para módulos columna con V-22 (CIC)",
+                "texto_normalizado": "perfil gola doble con lámina decorativa para módulos columna con v-22 (cic)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil gola doble con lámina decorativa para módulos columna con V-22 (CIC)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GVDL 150 CIC",
+              "mano": null,
+              "precios": {
+                "1": 56,
+                "2": 59,
+                "3": 61,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVDL 204 CIC",
+              "mano": null,
+              "precios": {
+                "1": 81,
+                "2": 86,
+                "3": 88,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVDL 222 CIC",
+              "mano": null,
+              "precios": {
+                "1": 90,
+                "2": 95,
+                "3": 98,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "GVDL 300 CIC",
+              "mano": null,
+              "precios": {
+                "1": 112,
+                "2": 118,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5179_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5179"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.12"
+        ],
+        "global_page_numbers": [
+          9
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5179"
+      }
+    },
+    {
+      "id_modulo": 5161,
+      "titulo_seccion": "Accesorios para perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Remate lateral perfil gola superior"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Aluminio",
+            "564 Negro 1",
+            "565 Blanco 1",
+            "566 Blanco Ártico Brillo 1"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Remate lateral perfil gola superior"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Remate lateral perfil gola superior",
+                "texto_normalizado": "remate lateral perfil gola superior",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Remate lateral perfil gola superior"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GS R",
+              "mano": "I / D",
+              "precios": {
+                "1": 3,
+                "2": 4,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5161_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5161"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Aluminio",
+                "items": [
+                  {
+                    "color": "Negro",
+                    "gp": 1,
+                    "codigo_color": "564"
+                  },
+                  {
+                    "color": "Blanco",
+                    "gp": 1,
+                    "codigo_color": "565"
+                  },
+                  {
+                    "color": "Blanco Ártico Brillo",
+                    "gp": 1,
+                    "codigo_color": "566"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Aluminio",
+              "564 Negro 1",
+              "565 Blanco 1",
+              "566 Blanco Ártico Brillo 1"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.13"
+        ],
+        "global_page_numbers": [
+          10
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5161"
+      }
+    },
+    {
+      "id_modulo": 5162,
+      "titulo_seccion": "Accesorios para perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Remate lateral perfil gola intermedio"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Acero",
+            "576 Inox 1",
+            "Lacas SM 2"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Remate lateral perfil gola intermedio"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Remate lateral perfil gola intermedio",
+                "texto_normalizado": "remate lateral perfil gola intermedio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Remate lateral perfil gola intermedio"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GM R",
+              "mano": null,
+              "precios": {
+                "1": 3,
+                "2": 4,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5162_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5162"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Acero",
+                "items": [
+                  {
+                    "color": "Inox",
+                    "gp": 1,
+                    "codigo_color": "576"
+                  },
+                  {
+                    "color": "Lacas SM",
+                    "gp": 2
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Acero",
+              "576 Inox 1",
+              "Lacas SM 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.13"
+        ],
+        "global_page_numbers": [
+          10
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5162"
+      }
+    },
+    {
+      "id_modulo": 5154,
+      "titulo_seccion": "Accesorios para perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Escuadra para sujeción perfil gola en esquina interior a 90º"
+          ],
+          "contexto_compartido": [
+            "Color principal 000"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Escuadra para sujeción perfil gola en esquina interior a 90º"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Escuadra para sujeción perfil gola en esquina interior a 90º",
+                "texto_normalizado": "escuadra para sujeción perfil gola en esquina interior a 90º",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Escuadra para sujeción perfil gola en esquina interior a 90º"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "GR 90",
+              "mano": null,
+              "precios": {
+                "1": 3
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5154_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5154"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.13"
+        ],
+        "global_page_numbers": [
+          10
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5154"
+      }
+    },
+    {
+      "id_modulo": 5128,
+      "titulo_seccion": "Accesorios para perfiles gola",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil de aluminio cubrehueco"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil de aluminio cubrehueco"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil de aluminio cubrehueco",
+                "texto_normalizado": "perfil de aluminio cubrehueco",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil de aluminio cubrehueco"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "G H 31",
+              "mano": null,
+              "precios": {
+                "1": 4
+              }
+            },
+            {
+              "referencia": "G H 41",
+              "mano": null,
+              "precios": {
+                "1": 5
+              }
+            },
+            {
+              "referencia": "G H 56",
+              "mano": null,
+              "precios": {
+                "1": 5
+              }
+            },
+            {
+              "referencia": "G H 61",
+              "mano": null,
+              "precios": {
+                "1": 6
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/243-5128_00_00_001.eps",
+          "codigos_numericos": [
+            "243-5128"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.13"
+        ],
+        "global_page_numbers": [
+          10
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "243-5128"
+      }
+    },
+    {
+      "id_modulo": 5120,
+      "titulo_seccion": "Ajuste a techo",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Ajuste a techo 1,3 cm",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Opcional V-22 (CIC)",
+          "texto_clasificado": {
+            "otros": [
+              "Ajuste a techo 1,3 cm",
+              "Ancho variable",
+              "Opcional V-22 (CIC)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Ajuste a techo 1,3 cm",
+                "texto_normalizado": "ajuste a techo 1,3 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Opcional V-22 (CIC)",
+                "texto_normalizado": "opcional v-22 (cic)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Ajuste a techo 1,3 cm",
+                "Ancho variable",
+                "Opcional V-22 (CIC)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "alto_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "AT 13 30",
+              "mano": null,
+              "precios": {
+                "1": 0.37,
+                "2": 0.4,
+                "3": 0.43,
+                "4": 0.56,
+                "5": 0.66,
+                "6": 0.68,
+                "7": 0.73,
+                "8": 0.89,
+                "9": null
+              },
+              "alto_hasta_cm": 30
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/27/270-5120_00_00_001.eps",
+          "codigos_numericos": [
+            "270-5120"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "270-5120"
+      }
+    },
+    {
+      "id_modulo": 5129,
+      "titulo_seccion": "Ajuste a techo",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Ajuste a techo 1,8 cm",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Opcional V-22 (CIC)",
+          "texto_clasificado": {
+            "otros": [
+              "Ajuste a techo 1,8 cm",
+              "Ancho variable",
+              "Opcional V-22 (CIC)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Ajuste a techo 1,8 cm",
+                "texto_normalizado": "ajuste a techo 1,8 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Opcional V-22 (CIC)",
+                "texto_normalizado": "opcional v-22 (cic)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Ajuste a techo 1,8 cm",
+                "Ancho variable",
+                "Opcional V-22 (CIC)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "alto_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "AT 18 30",
+              "mano": null,
+              "precios": {
+                "1": 0.37,
+                "2": 0.4,
+                "3": 0.43,
+                "4": null,
+                "5": 0.66,
+                "6": 0.68,
+                "7": 0.73,
+                "8": 0.89,
+                "9": null
+              },
+              "alto_hasta_cm": 30
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/27/270-5129_00_00_001.eps",
+          "codigos_numericos": [
+            "270-5129"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "270-5129"
+      }
+    },
+    {
+      "id_modulo": 5119,
+      "titulo_seccion": "Ajuste a techo",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Regleta 1,6 cm",
+            "Hasta ancho 275 cm"
+          ],
+          "contexto_compartido": [
+            "Color principal",
+            "122 Blanco Perla",
+            "092 Grafeno"
+          ],
+          "descripcion": "Opcional V-22 (CIC)",
+          "texto_clasificado": {
+            "restricciones": [
+              "Hasta ancho 275 cm"
+            ],
+            "otros": [
+              "Regleta 1,6 cm",
+              "Opcional V-22 (CIC)"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Regleta 1,6 cm",
+                "texto_normalizado": "regleta 1,6 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Hasta ancho 275 cm",
+                "texto_normalizado": "hasta ancho 275 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Opcional V-22 (CIC)",
+                "texto_normalizado": "opcional v-22 (cic)",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Regleta 1,6 cm",
+                "Opcional V-22 (CIC)"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "AT R",
+              "mano": null,
+              "precios": {
+                "1": 0.15
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/27/270-5119_00_00_001.eps",
+          "codigos_numericos": [
+            "270-5119"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "270-5119"
+      }
+    },
+    {
+      "id_modulo": 5125,
+      "titulo_seccion": "Cornisa rústica lacada H3,5",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cornisa - cubreluces H2,5"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Lacas SM 2 HG 3"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cornisa - cubreluces H2,5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cornisa - cubreluces H2,5",
+                "texto_normalizado": "cornisa - cubreluces h2,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cornisa - cubreluces H2,5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "CO25 150",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 36,
+                "3": 40,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "CO25 300",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 60,
+                "3": 66,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/16/160-5125_00_00_001.eps",
+          "codigos_numericos": [
+            "160-5125"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": null,
+                "items": [
+                  {
+                    "color": "Lacas SM 2 HG",
+                    "gp": 3
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Lacas SM 2 HG 3"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "160-5125"
+      }
+    },
+    {
+      "id_modulo": 5125,
+      "titulo_seccion": "Cornisa rústica lacada H3,5",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cornisa rústica H3,5"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cornisa rústica H3,5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cornisa rústica H3,5",
+                "texto_normalizado": "cornisa rústica h3,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cornisa rústica H3,5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "CO35 150",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 46,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "CO35 300",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 77,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/18/182-5125_00_00_001.eps",
+          "codigos_numericos": [
+            "182-5125"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "182-5125"
+      }
+    },
+    {
+      "id_modulo": 5127,
+      "titulo_seccion": "Cornisa rústica lacada H3,5",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cubreluces rústico H4,1"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cubreluces rústico H4,1"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cubreluces rústico H4,1",
+                "texto_normalizado": "cubreluces rústico h4,1",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cubreluces rústico H4,1"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "CO41 150",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 50,
+                "3": 55,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "CO41 300",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 83,
+                "3": 91,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/230-5127_00_00_001.eps",
+          "codigos_numericos": [
+            "230-5127"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "230-5127"
+      }
+    },
+    {
+      "id_modulo": 5125,
+      "titulo_seccion": "Cornisa rústica lacada H3,5",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cornisa rústica H6,9"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cornisa rústica H6,9"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cornisa rústica H6,9",
+                "texto_normalizado": "cornisa rústica h6,9",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cornisa rústica H6,9"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "CO69 150",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 72,
+                "3": 79,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "CO69 300",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 120,
+                "3": 132,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/19/190-5125_00_00_001.eps",
+          "codigos_numericos": [
+            "190-5125"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "9.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "9. Elementos lineales 2025-01-20 ES.idml",
+        "module_code_full": "190-5125"
+      }
+    }
+  ]
+}

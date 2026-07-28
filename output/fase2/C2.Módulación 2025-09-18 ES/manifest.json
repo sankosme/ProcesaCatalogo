@@ -1,0 +1,21 @@
+{
+  "phase": "fase2",
+  "generated_at": "2026-03-03T11:03:35.705126",
+  "input_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1_rebuild\\C2.Módulación 2025-09-18 ES",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase2_rebuild\\C2.Módulación 2025-09-18 ES",
+  "source_idml": "C2.Módulación 2025-09-18 ES.idml",
+  "if_exists_policy": "overwrite",
+  "stats": {
+    "total_modules": 215,
+    "total_configurations": 226,
+    "total_variantes": 678,
+    "total_pages_processed": 52,
+    "warnings_total": 12,
+    "qa_status": "OK"
+  },
+  "files": {
+    "modules": "catalogo_fase2.json",
+    "context": "catalogo_contexto_fase2.json",
+    "qa_report": "fase2_qa_report.json"
+  }
+}

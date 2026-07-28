@@ -1,0 +1,574 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:30.953975",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json",
+      "page_18.json",
+      "page_19.json",
+      "page_20.json",
+      "page_21.json",
+      "page_22.json",
+      "page_23.json",
+      "page_24.json",
+      "page_25.json",
+      "page_26.json",
+      "page_27.json",
+      "page_28.json",
+      "page_29.json"
+    ],
+    "total_pages_input": 29,
+    "total_info_pages": 3,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "croquis": 3
+    },
+    "by_page_type": {
+      "other": 3
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Alzados plataformas módulos columna H204 para H84",
+      "texto_raw": "Alzados plataformas módulos columna H204 para H84\n2.68\nPlataforma A\nPlataforma B\nPlataforma D\nPlataforma E\nPlataforma F\n* SAA-M en gaveta y tirador vertical en puerta\nF  Frente fijo\nN  Nicho electrodoméstico\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Alzados plataformas módulos columna H204 para H84",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.4558267674528
+          },
+          {
+            "index": 1,
+            "text": "2.68",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.25228346380084
+          },
+          {
+            "index": 2,
+            "text": "Plataforma A",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -323.2952137712663
+          },
+          {
+            "index": 3,
+            "text": "Plataforma B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -202.12391706309467
+          },
+          {
+            "index": 4,
+            "text": "Plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -84.95260646641503
+          },
+          {
+            "index": 5,
+            "text": "Plataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 35.86856095204399
+          },
+          {
+            "index": 6,
+            "text": "Plataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 156.8904399152571
+          },
+          {
+            "index": 7,
+            "text": "* SAA-M en gaveta y tirador vertical en puerta F  Frente fijo N  Nicho electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 276.79614059885085
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATA-H204-84_00_00_001.eps",
+            "basename": "CAP2-PLATA-H204-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATA-H204-84",
+            "element_type": "Rectangle",
+            "assigned_page": "68",
+            "item_rect": [
+              -461.33850562622524,
+              -338.74015325830464,
+              -126.49860084106899,
+              -235.9940518789101
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATB-H204-84_00_00_001.eps",
+            "basename": "CAP2-PLATB-H204-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATB-H204-84",
+            "element_type": "Rectangle",
+            "assigned_page": "68",
+            "item_rect": [
+              -461.3385171799364,
+              -217.56885955013104,
+              -126.33262728735838,
+              -118.8227581707365
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATD-H204-84_00_00_001.eps",
+            "basename": "CAP2-PLATD-H204-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATD-H204-84",
+            "element_type": "Rectangle",
+            "assigned_page": "68",
+            "item_rect": [
+              -461.33851675122537,
+              -100.39754912532817,
+              -152.18220571606912,
+              1.9984545978163624
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATE-H204-84_00_00_001.eps",
+            "basename": "CAP2-PLATE-H204-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATE-H204-84",
+            "element_type": "Rectangle",
+            "assigned_page": "68",
+            "item_rect": [
+              -461.33850916626443,
+              20.42361786685933,
+              -179.56009730103005,
+              123.02032044254292
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATF-H204-84_00_00_001.eps",
+            "basename": "CAP2-PLATF-H204-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATF-H204-84",
+            "element_type": "Rectangle",
+            "assigned_page": "68",
+            "item_rect": [
+              -461.33851335181134,
+              141.4455004841252,
+              -126.55772111548322,
+              242.92599975170333
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.3 Módulos H204 2024-12-13 ES.idml",
+        "page_number": "2.68",
+        "global_page_number": 1,
+        "spread_index": 16,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Alzados plataformas módulos columna H204 para H78",
+      "texto_raw": "Alzados plataformas módulos columna H204 para H78\n2.69\nPlataforma A\nPlataforma B\nPlataforma D\nPlataforma E\nPlataforma F\n* SAA-M en gaveta y tirador vertical en puerta\nF  Frente fijo\nN  Nicho electrodoméstico\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Alzados plataformas módulos columna H204 para H78",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.4548031454045
+          },
+          {
+            "index": 1,
+            "text": "2.69",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.88744094259044
+          },
+          {
+            "index": 2,
+            "text": "Plataforma A",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.2952137712663
+          },
+          {
+            "index": 3,
+            "text": "Plataforma B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -207.1190205339616
+          },
+          {
+            "index": 4,
+            "text": "Plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -91.2143250779854
+          },
+          {
+            "index": 5,
+            "text": "Plataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 24.96087613246192
+          },
+          {
+            "index": 6,
+            "text": "Plataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 140.93786580946772
+          },
+          {
+            "index": 7,
+            "text": "* SAA-M en gaveta y tirador vertical en puerta F  Frente fijo N  Nicho electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 256.8015727277571
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATA-H204-78_00_00_001.eps",
+            "basename": "CAP2-PLATA-H204-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATA-H204-78",
+            "element_type": "Rectangle",
+            "assigned_page": "69",
+            "item_rect": [
+              162.28354145248466,
+              -338.740152293949,
+              497.12344623764085,
+              -240.9891528432654
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATB-H204-78_00_00_001.eps",
+            "basename": "CAP2-PLATB-H204-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATB-H204-78",
+            "element_type": "Rectangle",
+            "assigned_page": "69",
+            "item_rect": [
+              162.2835422581487,
+              -222.56395923975174,
+              497.6180454319768,
+              -125.08445942285721
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATD-H204-78_00_00_001.eps",
+            "basename": "CAP2-PLATD-H204-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATD-H204-78",
+            "element_type": "Rectangle",
+            "assigned_page": "69",
+            "item_rect": [
+              162.28353386557058,
+              -106.65926787532999,
+              470.2079418245549,
+              -8.909267875329988
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATE-H204-78_00_00_001.eps",
+            "basename": "CAP2-PLATE-H204-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATE-H204-78",
+            "element_type": "Rectangle",
+            "assigned_page": "69",
+            "item_rect": [
+              162.28353033627366,
+              9.515933540687456,
+              445.6976233538518,
+              107.06773712955464
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATF-H204-78_00_00_001.eps",
+            "basename": "CAP2-PLATF-H204-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATF-H204-78",
+            "element_type": "Rectangle",
+            "assigned_page": "69",
+            "item_rect": [
+              162.28353431185963,
+              125.4929232867812,
+              497.1239273782659,
+              222.9314227374648
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.3 Módulos H204 2024-12-13 ES.idml",
+        "page_number": "2.69",
+        "global_page_number": 2,
+        "spread_index": 16,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Alzados plataformas módulos columna H204 comunes para H84 y H78",
+      "texto_raw": "Alzados plataformas módulos columna H204 comunes para H84 y H78\n2.67\nPlataforma A\nPlataforma B\nPlataforma D\nPlataforma E\nPlataforma F\nF  Frente fijo\nN  Nicho electrodoméstico\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Alzados plataformas módulos columna H204 comunes para H84 y H78",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.45480314540447
+          },
+          {
+            "index": 1,
+            "text": "2.67",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425905
+          },
+          {
+            "index": 2,
+            "text": "Plataforma A",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.29521377126645
+          },
+          {
+            "index": 3,
+            "text": "Plataforma B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -206.95692641775082
+          },
+          {
+            "index": 4,
+            "text": "Plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -90.76800735036801
+          },
+          {
+            "index": 5,
+            "text": "Plataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 25.420868165420984
+          },
+          {
+            "index": 6,
+            "text": "Plataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 141.73773134901484
+          },
+          {
+            "index": 7,
+            "text": "F  Frente fijo N  Nicho electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 257.87292282541335
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATA-H204-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATA-H204-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATA-H204-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "67",
+            "item_rect": [
+              162.2835345706486,
+              -338.74015316675377,
+              471.1551471194768,
+              -240.8270519704647
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATB-H204-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATB-H204-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATB-H204-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "67",
+            "item_rect": [
+              162.2835345706486,
+              -222.40186541138246,
+              471.1551471194768,
+              -124.63816301880433
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATD-H204-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATD-H204-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATD-H204-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "67",
+            "item_rect": [
+              162.28353786557062,
+              -106.21294634399965,
+              470.7704458245549,
+              -8.449243951421522
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATE-H204-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATE-H204-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATE-H204-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "67",
+            "item_rect": [
+              162.28353759994565,
+              9.975924995765581,
+              472.3998400901799,
+              107.86762574039449
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATF-H204-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATF-H204-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATF-H204-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "67",
+            "item_rect": [
+              162.28354209506267,
+              126.29278900943746,
+              471.4007295950627,
+              224.0027880939101
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.3 Módulos H204 2024-12-13 ES.idml",
+        "page_number": "2.67",
+        "global_page_number": 29,
+        "spread_index": 30,
+        "page_index": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+Public Shared Sub ProcesaNuevo(Optional pasa As Boolean = False)
+
+
+
+
+    Dim hora = DateTime.Now.Hour
+
+    If hora <> 22 And hora <> 11 And hora <> 15 And pasa = False Then Return
+
+    log.Info($"Se inicia el proceso...")
+
+    Dim lstCajonesNormales As New List(Of String) From {"D500", "D501", "D502", "D503", "D504", "D505", "D510", "D511", "D512", "D513", "D514", "D515", "D520", "D521", "D522", "D523", "D524", "D525", "D530", "D531", "D532", "D533", "D534", "D535"}
+    Dim lstCajonesHGABlanco As New List(Of String) From {"D000", "D001", "D002", "D003", "D004", "D005", "D025", "D026", "D027", "D028", "D029", "D030"}
+    Dim lstCajonesHGANegros As New List(Of String) From {"D010", "D011", "D012", "D013", "D014", "D015", "D036", "D037", "D038", "D039", "D040", "D041"}
+    Dim lstAltura As New List(Of Integer) From {660, 780, 840, 1500, 2040, 2220, 1440, 1380, 1260, 1200, 1140, 1080, 1020, 960, 900, 840, 780, 660, 600, 540, 480}
+
+    Dim listadoDatos As New ConcurrentBag(Of ApiTotales.PuntosXCocina)
+
+    Try
+        Using db As New ApiTotales.Conexion
+            '    Using db2 As New ApiTotales.C2018.Conexion2018
+
+            Using db3 As New TotalesPruebas
+
+
+
+                '***vista cabpedidos+lineaspedido+punto+clientes+moduloscol2011+facturas_2+portes+ vLineasPedidos_20semanas(para coller solas as ultimas 
+                'excluidos modulos 997 e 996,colección>18,cantidad lineas pedido>0
+                'Fago un sqlInicio xa que os group das medidas a veces da error de tiempo de respuesta del servidor.
+                Dim sqlInicio = (From t In db3.VistaMlago_PuntosXcocina
+                                 Where t.modulo <> 9996 And t.modulo <> 9997
+                                 Group By t.año, t.ref1, t.ref2, t.numfac, t.fecfac, t.tp, t.Tipologia, t.cclie, t.Agente, t.ncomer, t.serieCocina, t.neto, t.tarifa, t.ValorPunto, t.Portes Into Group
+                                 Select New With {año, ref1, ref2, numfac, fecfac, tp, Tipologia, cclie, Agente, ncomer, serieCocina, neto, tarifa, ValorPunto, Portes, Group}).ToList
+
+
+                Dim sqlGrupo = (From t In sqlInicio
+                                Select New With {.portes = t.Portes, t.ValorPunto, t.tarifa, .netoFactura = t.neto, .codcli = t.cclie,
+                                                            .agente = t.Agente, t.ncomer, t.serieCocina, t.año, t.ref1, t.ref2, .numFactura = t.numfac, .fechaFact = t.fecfac,
+                                                            .tpCabPedidos = t.tp, .tipologiaCabPedidos = t.Tipologia, .agrupacion = t.Group,
+                                                            .Num660 = t.Group.Where(Function(x) x.m1 = 660 And x.tipoMueble = "bajos").Count(),
+                                                            .Num780 = t.Group.Where(Function(x) x.m1 = 780 And x.tipoMueble = "bajos").Count(),
+                                                            .Num840 = t.Group.Where(Function(x) x.m1 = 840 And x.tipoMueble = "bajos").Count(),
+                                                            .Num1500 = t.Group.Where(Function(x) x.m1 = 1500 And x.tipoMueble = "columnas").Count(),
+                                                            .Num2040 = t.Group.Where(Function(x) x.m1 = 2040 And x.tipoMueble = "columnas").Count(),
+                                                            .Num2220 = t.Group.Where(Function(x) x.m1 = 2220 And x.tipoMueble = "columnas").Count(),
+                                                            .NumH1440_altos = t.Group.Where(Function(x) x.m1 = 1440 And x.tipoMueble = "altos").Count(),
+                                                            .NumH1380_altos = t.Group.Where(Function(x) x.m1 = 1380 And x.tipoMueble = "altos").Count(),
+                                                            .NumH1260_altos = t.Group.Where(Function(x) x.m1 = 1260 And x.tipoMueble = "altos").Count(),
+                                                            .NumH1200_altos = t.Group.Where(Function(x) x.m1 = 1200 And x.tipoMueble = "altos").Count(),
+                                                            .NumH1140_altos = t.Group.Where(Function(x) x.m1 = 1140 And x.tipoMueble = "altos").Count(),
+                                                            .NumH1080_altos = t.Group.Where(Function(x) x.m1 = 1080 And x.tipoMueble = "altos").Count(),
+                                                            .NumH1020_altos = t.Group.Where(Function(x) x.m1 = 1020 And x.tipoMueble = "altos").Count(),
+                                                            .NumH960_altos = t.Group.Where(Function(x) x.m1 = 960 And x.tipoMueble = "altos").Count(),
+                                                            .NumH900_altos = t.Group.Where(Function(x) x.m1 = 900 And x.tipoMueble = "altos").Count(),
+                                                            .NumH840_altos = t.Group.Where(Function(x) x.m1 = 840 And x.tipoMueble = "altos").Count(),
+                                                            .NumH780_altos = t.Group.Where(Function(x) x.m1 = 780 And x.tipoMueble = "altos").Count(),
+                                                            .NumH660_altos = t.Group.Where(Function(x) x.m1 = 660 And x.tipoMueble = "altos").Count(),
+                                                            .NumH600_altos = t.Group.Where(Function(x) x.m1 = 600 And x.tipoMueble = "altos").Count(),
+                                                            .NumH540_altos = t.Group.Where(Function(x) x.m1 = 540 And x.tipoMueble = "altos").Count(),
+                                                            .NumH480_altos = t.Group.Where(Function(x) x.m1 = 480 And x.tipoMueble = "altos").Count()
+                                                             }).ToList()
+
+
+                'sqlGrupo.RemoveAll(Function(x) x.año = 24 And x.ref1 = 2 And x.ref2 >= 6700 And x.ref2 <= 6932)
+
+                'Dim mira = (From t In sqlGrupo Where t.año = 24 And t.ref1 = 2 And t.ref2 = 6744 Select t.año, t.ref1, t.ref2, t.numFactura, t.fechaFact).ToList()
+                'Dim mira = (From t In sqlGrupo Where t.año = 23 And t.ref1 = 14 And t.ref2 = 250 Select t).ToList()
+
+
+
+                Dim anomax = sqlGrupo.Max(Function(x) x.año)
+                Dim semanamax = sqlGrupo.Where(Function(x) x.año = anomax).Max(Function(x) x.ref1)
+                Dim anomin = sqlGrupo.Min(Function(x) x.año)
+                Dim semanamin = sqlGrupo.Where(Function(x) x.año = anomin).Min(Function(x) x.ref1)
+
+
+
+                log.Info($"Rango semanas: desde {anomin}-{semanamin} a {anomax}-{semanamax}")
+
+
+                'vista con anulado=0 e campo totaprecio calculado ca suma de todos os campos que empezan por pre
+                Dim sqlEncimeras = (From t In db3.vEncimeras_20semanas Group By t.año, t.ref1, t.ref2 Into Group
+                                    Select New With {año, ref1, ref2,
+                                                        .PuntosSinCargo = Group.Where(Function(x) x.cargo = False).Sum(Function(x) x.totalPrecio),
+                                                        .PuntosConCargo = Group.Where(Function(x) x.cargo = True).Sum(Function(x) x.totalPrecio)}).ToArray
+
+                'en plazo-->horas<28. Non temos en conta os cambios inferiores a 10 minutos.
+                Dim sqlCambios = (From t In db3.View_CambiosPedidos_20semanas Group By t.año, t.ref1, t.ref2 Into Group
+                                  Select New With {año, ref1, ref2,
+                                                    .cambiosEnPlazo = Group.Where(Function(x) x.enPlazo = 1).Count,
+                                                    .cambiosFueraPlazo = Group.Where(Function(x) x.enPlazo = 0).Count}).ToArray()
+
+
+                Dim sqlDespieceCajones = (From t In db3.view_despiece
+                                          Let normales = If(lstCajonesNormales.Contains(t.codpie), True, False)
+                                          Let hgablancos = If(lstCajonesHGABlanco.Contains(t.codpie), True, False)
+                                          Let hganegros = If(lstCajonesHGANegros.Contains(t.codpie), True, False)
+                                          Join z In db3.v_LineasPedido_20semanas On t.año Equals z.año And t.ref1 Equals z.ref1
+                                          Where normales = True Or hgablancos = True Or hganegros = True
+                                          Group By t.año, t.ref1, t.ref2 Into Group
+                                          Select New With {año, ref1, ref2,
+                                             .normales = Group.Where(Function(x) x.normales).Count,
+                                             .hgablancos = Group.Where(Function(x) x.hgablancos).Count,
+                                             .hganegros = Group.Where(Function(x) x.hganegros).Count}
+                                             ).ToArray
+
+
+
+                Parallel.ForEach(sqlGrupo, Sub(cocina)
+
+                                               Try
+
+                                                   Dim reg As New ApiTotales.PuntosXCocina
+
+                                                   reg.año = cocina.año
+                                                   reg.ref1 = cocina.ref1
+                                                   reg.ref2 = cocina.ref2
+                                                   reg.fecha = cocina.fechaFact
+                                                   reg.TipoCocina = cocina.tpCabPedidos
+
+
+
+                                                   If reg.ref2 >= 2000 And reg.ref2 <= 3000 Then
+                                                       reg.totalpuntos = 0
+                                                       reg.TotalPtosSCargo = 0
+
+                                                       If reg.TipoCocina.ToLower = "kit" Then
+                                                           reg.TotalEurosKit = (From t In cocina.agrupacion Where t.cargo = True Select t.valor * -1).ToList.Sum
+                                                       Else
+                                                           reg.TotalEurosKit = (From t In cocina.agrupacion Where t.cargo = True Select ((t.valor / 100.0) * -1) * t.ValorPunto).ToList.Sum
+
+                                                       End If
+
+                                                   Else
+
+                                                       reg.totalpuntos = Convert.ToInt32((From t In cocina.agrupacion Where t.cargo = True Select t.valor * t.cantidad).ToList.Sum)
+                                                       reg.TotalEurosKit = 0
+                                                       reg.TotalPtosSCargo = Convert.ToInt32((From t In cocina.agrupacion Where t.cargo = False Select t.valor * t.cantidad).ToList.Sum)
+
+                                                   End If
+
+
+
+
+                                                   'If reg.TipoCocina.ToLower = "kit" Then
+                                                   '    reg.totalpuntos = 0
+                                                   '    reg.TotalEurosKit = Convert.ToInt32((From t In cocina.agrupacion Let Cant = If(t.ref2 >= 2000 And t.ref2 <= 2999, t.valor * -1, t.cantidad) Where t.cargo = True Select t.ValorPunto * Cant).ToList.Sum)
+                                                   '    reg.TotalPtosSCargo = 0
+                                                   'Else
+                                                   '    reg.totalpuntos = Convert.ToInt32((From t In cocina.agrupacion Where t.cargo = True Select t.valor * t.cantidad).ToList.Sum)
+                                                   '    reg.TotalEurosKit = 0
+                                                   '    reg.TotalPtosSCargo = Convert.ToInt32((From t In cocina.agrupacion Where t.cargo = False Select t.valor * t.cantidad).ToList.Sum)
+                                                   'End If
+
+                                                   reg.Tipologia = If(String.IsNullOrEmpty(cocina.tipologiaCabPedidos), reg.TipoCocina, cocina.tipologiaCabPedidos)
+                                                   reg.NumLineas = cocina.agrupacion.Count
+                                                   reg.NumMuebles = cocina.agrupacion.Where(Function(x) x.modulo >= 1000 And x.modulo <= 3999).Count
+                                                   reg.cclie = cocina.codcli
+                                                   reg.Agente = cocina.agente
+                                                   reg.ncomer = cocina.ncomer
+                                                   reg.Serie = cocina.serieCocina
+
+                                                   reg.LineasConCargo = cocina.agrupacion.Where(Function(x) x.cargo = True).Count
+                                                   reg.NumFac = cocina.numFactura
+                                                   If Not IsNothing(reg.NumFac) Then
+                                                       reg.TotalEuros = cocina.netoFactura / 100.0
+                                                   Else
+                                                       reg.NumFac = 0
+                                                       reg.TotalEuros = 0
+                                                   End If
+
+                                                   reg.Tarifa = cocina.tarifa
+                                                   reg.Valor = cocina.ValorPunto 'da tabla dbo.Puntos
+                                                   reg.Portes = cocina.portes
+                                                   'If reg.ref2 > 1999 And reg.ref2 < 3000 Then reg.totalpuntos = reg.totalpuntos * -1
+
+
+                                                   '**PUNTOS ENCIMERAS*******************************************************************************
+                                                   Dim encimera = (From t In sqlEncimeras Where t.año = cocina.año And t.ref1 = cocina.ref1 And t.ref2 = cocina.ref2 Select t).FirstOrDefault()
+
+                                                   If Not IsNothing(encimera) Then
+                                                       reg.TotalPtosSCargo += IIf(Not IsNothing(encimera?.PuntosSinCargo), encimera.PuntosSinCargo, 0)
+                                                       reg.totalpuntos += IIf(Not IsNothing(encimera?.PuntosConCargo), encimera.PuntosConCargo, 0)
+                                                   End If
+                                                   '**************************************************************************************************
+
+                                                   '*****INFO DE LOS CAMBIOS REALIZADOS****************************************************************
+                                                   Dim cambio = (From t In sqlCambios Where t.año = cocina.año And t.ref1 = cocina.ref1 And t.ref2 = cocina.ref2 Select t).FirstOrDefault
+                                                   If Not IsNothing(cambio) Then
+                                                       reg.CambiosEnPlazo = cambio.cambiosEnPlazo
+                                                       reg.CambiosFueraPlazo = cambio.cambiosFueraPlazo
+                                                   End If
+                                                   '********************************************************************************************************
+
+
+                                                   '****INFO ALTURAS***
+                                                   reg.NumH660 = cocina.Num660
+                                                   reg.NumH780 = cocina.Num780
+                                                   reg.NumH840 = cocina.Num840
+                                                   reg.NumH1500 = cocina.Num1500
+                                                   reg.NumH2040 = cocina.Num2040
+                                                   reg.NumH2220 = cocina.Num2220
+
+                                                   reg.NumH1440_altos = cocina.NumH1440_altos
+                                                   reg.NumH1380_altos = cocina.NumH1380_altos
+                                                   reg.NumH1260_altos = cocina.NumH1260_altos
+                                                   reg.NumH1200_altos = cocina.NumH1200_altos
+                                                   reg.NumH1140_altos = cocina.NumH1140_altos
+                                                   reg.NumH1080_altos = cocina.NumH1080_altos
+                                                   reg.NumH1020_altos = cocina.NumH1020_altos
+
+                                                   reg.NumH960_altos = cocina.NumH960_altos
+                                                   reg.NumH900_altos = cocina.NumH900_altos
+                                                   reg.NumH840_altos = cocina.NumH840_altos
+                                                   reg.NumH780_altos = cocina.NumH780_altos
+                                                   reg.NumH660_altos = cocina.NumH660_altos
+                                                   reg.NumH600_altos = cocina.NumH600_altos
+                                                   reg.NumH540_altos = cocina.NumH540_altos
+                                                   reg.NumH480_altos = cocina.NumH480_altos
+
+
+
+                                                   '****INFO CAJONES***
+
+                                                   Dim sqlCajones = (From t In sqlDespieceCajones Where t.año = cocina.año And t.ref1 = cocina.ref1 And t.ref2 = cocina.ref2 Select t).FirstOrDefault
+                                                   If Not IsNothing(sqlCajones) Then
+                                                       reg.NumCajones = sqlCajones.normales
+                                                       reg.NumHGABlancos = sqlCajones.hgablancos
+                                                       reg.NumHGANegros = sqlCajones.hganegros
+                                                   End If
+
+
+
+                                                   '***INFO APERTURAS*****************************************************************************************
+
+
+
+
+                                                   reg.Abatibles = cocina.agrupacion.Where(Function(x) x.Abatible And x.modulo > 3000 And x.modulo < 4000).Count 'Solo dos muebles altos, Sergio¡¡
+                                                   reg.Laterales = cocina.agrupacion.Where(Function(x) x.Lateral And x.modulo > 3000 And x.modulo < 4000).Count
+                                                   reg.Plegables = (From t In cocina.agrupacion Where (t.Plegable_aba Or t.Plegable_Lat) And t.modulo > 3000 And t.modulo < 4000 Select t).Count 'cocina.agrupacion.Where(Function(x) (x.Plegable_aba Or x.Plegable_Lat) And x.modulo > 3000 And x.modulo < 4000).Count
+                                                   reg.Elevables = cocina.agrupacion.Where(Function(x) x.Elevable And x.modulo > 3000 And x.modulo < 4000).Count
+
+                                                   reg.Escamoteables = cocina.agrupacion.Where(Function(x) x.TipoModulo = "ESCA").Count
+                                                   reg.Coplanares = cocina.agrupacion.Where(Function(x) x.TipoModulo = "COP").Count
+                                                   reg.Persiana = cocina.agrupacion.Where(Function(x) x.serieModulo = "325").Count
+                                                   reg.Panelacion365 = cocina.agrupacion.Where(Function(x) x.serieModulo = "365").Count
+                                                   reg.Panelacion363 = cocina.agrupacion.Where(Function(x) x.serieModulo = "363").Count
+                                                   reg.Panelacion335 = cocina.agrupacion.Where(Function(x) x.serieModulo = "335").Count
+                                                   reg.RailIluminacion = cocina.agrupacion.Where(Function(x) x.serieModulo = "515").Count
+
+                                                   reg.VitrinasMarco = cocina.agrupacion.Where(Function(x) x.serieModulo = "A960").Count
+                                                   reg.VitrinasNoir = cocina.agrupacion.Where(Function(x) x.serieModulo = "A930" Or x.serieModulo = "D931").Count
+                                                   reg.Living = cocina.agrupacion.Where(Function(x) x.Living = "True").Count
+                                                   '*****************************************************************************************************                                                       
+
+                                                   listadoDatos.Add(reg)
+
+                                               Catch ex As Exception
+                                                   log.Warn(ex.Message)
+                                               End Try
+
+                                           End Sub)
+
+
+
+                'For Each cocina In sqlGrupo
+
+                'Next
+
+
+
+                If anomin = anomax Then
+                    db.Database.ExecuteSqlCommand("DELETE FROM PuntosXCocina where año={0} and ref1>={1} and ref1<={2}", anomax, semanamin, semanamax)
+
+                Else
+                    db.Database.ExecuteSqlCommand("DELETE FROM PuntosXCocina where (año={0} and ref1>={1}) or (año={2} and ref1<={3})", anomin, semanamin, anomax, semanamax)
+                End If
+
+
+
+
+                db.PuntosXCocina.AddRange(listadoDatos)
+                db.SaveChanges()
+
+                ProcesaIncidencias(anomin)
+
+
+                ''Actualización de códigos clientes*********************
+                '23054 actualizar a 23058
+                '23057 actualizar a 23052
+
+                db.Database.ExecuteSqlCommand("UPDATE PuntosXCocina SET cclie=23058 where cclie=23054")
+                db.Database.ExecuteSqlCommand("UPDATE PuntosXCocina SET cclie=23057 where cclie=23052")
+                db.Database.ExecuteSqlCommand("UPDATE PuntosXCocina SET cclie=21144 where cclie=21079")
+                db.Database.ExecuteSqlCommand("UPDATE PuntosXCocina SET cclie=21147 where cclie=21084")
+                db.Database.ExecuteSqlCommand("UPDATE PuntosXCocina SET cclie=23059 where cclie=23041") 'A garcía
+                db.Database.ExecuteSqlCommand("UPDATE PuntosXCocina SET cclie=22141 where cclie=22035") 'Lider
+                db.Database.ExecuteSqlCommand("UPDATE PuntosXCocina SET cclie=22142 where cclie=22092") 'Galval
+                System.Threading.Thread.Sleep(10000)
+
+
+
+                log.Info($"Procesados {listadoDatos.Count}")
+
+
+
+
+            End Using
+        End Using
+
+    Catch ex As Exception
+        log.Error(ex.Message And ex.StackTrace And ex.InnerException.Message)
+    End Try
+
+
+
+
+
+End Sub

@@ -1,0 +1,47 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scripts", "scripts", "{C4AD9936-F0DF-1090-6077-3D4A6324E662}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "artifacts", "artifacts", "{99116B1D-F007-E82B-443C-F02EDF2152BC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "apisantos_barcode_cli", "apisantos_barcode_cli", "{6AFBB795-E042-40AA-E785-42028D3D6997}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiSantosBarcodeCli", "scripts\apisantos_barcode_cli\ApiSantosBarcodeCli.csproj", "{6AEB6038-6194-4B8D-1CED-CBCFA002334F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tmp", "tmp", "{3DF86D47-E75F-508E-799A-BD7D7B622CC9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "apisantos_probe", "apisantos_probe", "{994EDA23-C9FF-C2C0-5548-E0D883445E85}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiSantosProbe", "artifacts\tmp\apisantos_probe\ApiSantosProbe.csproj", "{48894223-39BA-D3DB-2B1A-BF15FE528717}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6AEB6038-6194-4B8D-1CED-CBCFA002334F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AEB6038-6194-4B8D-1CED-CBCFA002334F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AEB6038-6194-4B8D-1CED-CBCFA002334F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AEB6038-6194-4B8D-1CED-CBCFA002334F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48894223-39BA-D3DB-2B1A-BF15FE528717}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48894223-39BA-D3DB-2B1A-BF15FE528717}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48894223-39BA-D3DB-2B1A-BF15FE528717}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48894223-39BA-D3DB-2B1A-BF15FE528717}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6AFBB795-E042-40AA-E785-42028D3D6997} = {C4AD9936-F0DF-1090-6077-3D4A6324E662}
+		{6AEB6038-6194-4B8D-1CED-CBCFA002334F} = {6AFBB795-E042-40AA-E785-42028D3D6997}
+		{3DF86D47-E75F-508E-799A-BD7D7B622CC9} = {99116B1D-F007-E82B-443C-F02EDF2152BC}
+		{994EDA23-C9FF-C2C0-5548-E0D883445E85} = {3DF86D47-E75F-508E-799A-BD7D7B622CC9}
+		{48894223-39BA-D3DB-2B1A-BF15FE528717} = {994EDA23-C9FF-C2C0-5548-E0D883445E85}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AC1FBD76-4372-4375-BE1B-7844E3A70FD6}
+	EndGlobalSection
+EndGlobal

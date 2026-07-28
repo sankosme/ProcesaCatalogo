@@ -1,0 +1,21 @@
+{
+  "phase": "fase2",
+  "generated_at": "2026-03-04T12:34:21.263303",
+  "input_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1\\Dossier_Coleccion2025",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase2\\Dossier_Coleccion2025",
+  "source_idml": "Dossier_Coleccion2025.idml",
+  "if_exists_policy": "backup",
+  "stats": {
+    "total_modules": 0,
+    "total_configurations": 0,
+    "total_variantes": 0,
+    "total_pages_processed": 37,
+    "warnings_total": 37,
+    "qa_status": "OK"
+  },
+  "files": {
+    "modules": "catalogo_fase2.json",
+    "context": "catalogo_contexto_fase2.json",
+    "qa_report": "fase2_qa_report.json"
+  }
+}

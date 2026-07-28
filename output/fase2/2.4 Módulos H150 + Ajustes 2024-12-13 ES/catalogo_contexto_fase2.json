@@ -1,0 +1,870 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:31.154731",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json",
+      "page_18.json",
+      "page_19.json"
+    ],
+    "total_pages_input": 19,
+    "total_info_pages": 4,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "croquis": 1,
+      "informacion_general": 2,
+      "limitaciones": 1
+    },
+    "by_page_type": {
+      "other": 4
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "informacion_general",
+      "page_type": "other",
+      "titulo": "Portaprovisiones vitrina",
+      "texto_raw": "Portaprovisiones vitrina\n2.103\nCaracterísticas\nCuerpo estratificado de 1,8 cm\nObligatorio V-22 (CIC)\nPortaprovisiones vitrina\nH variable\nEl módulo incluye un piso fijo y un número variable de estantes regulables en función de la altura:\n\t\nH\tNº estantes\n\n< 235\t5\n< 265\t6\n≤ 275\t7\n\nOpcional\n\nV-8E (Iluminación en estantes): la variante afecta a los estantes y al piso fijo.\n\nV-71 / V-72 (Estantes de vidrio): solo disponible para módulos de Pr 35. La variante afecta a los estantes y al piso fijo.\nPortaprovisiones vitrina\nH222 / H204\nEl módulo incluye un piso fijo y estantes colocados en posición fija y repartidos uniformemente.\nNo se permiten reducciones en altura (V-RY).\n\nOpcional\n\nV-8E (Iluminación en estantes): la variante afecta a los estantes y al piso fijo.\n\nV-71 / V-72 (Estantes de vidrio): solo disponible para módulos de Pr 35. La variante afecta a los estantes y al piso fijo.\nPortaprovisiones vitrina con estantes con travesaño\nEl módulo incluye un piso fijo y estantes con travesaño colocados en posición fija y repartidos uniformemente.\nNo se permiten reducciones en altura (V-RY).\n\nOpcional\n\nV-8E (Iluminación en estantes): la variante solo afecta a los estantes, el piso fijo no incopora iluminación.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Portaprovisiones vitrina",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595785
+          },
+          {
+            "index": 1,
+            "text": "2.103",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425902
+          },
+          {
+            "index": 2,
+            "text": "Características",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 3,
+            "text": "Cuerpo estratificado de 1,8 cm Obligatorio V-22 (CIC)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338579371058,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 4,
+            "text": "Portaprovisiones vitrina H variable",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81102230256164,
+            "y_pos": -287.4823371304863
+          },
+          {
+            "index": 5,
+            "text": "El módulo incluye un piso fijo y un número variable de estantes regulables en función de la altura:",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.133856948027,
+            "y_pos": -287.4823371304863
+          },
+          {
+            "index": 6,
+            "text": "H\tNº estantes  < 235\t5 < 265\t6 ≤ 275\t7  Opcional  V-8E (Iluminación en estantes): la variante afecta a los estantes y al piso fijo.  V-71 / V-72 (Estantes de vidrio): solo disponible para módulos de Pr 35. La variante afecta a los estantes y al piso fijo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": 469.133856948027,
+            "y_pos": -287.4823371304863
+          },
+          {
+            "index": 7,
+            "text": "Portaprovisiones vitrina H222 / H204",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110224724835,
+            "y_pos": -128.27455107845321
+          },
+          {
+            "index": 8,
+            "text": "El módulo incluye un piso fijo y estantes colocados en posición fija y repartidos uniformemente. No se permiten reducciones en altura (V-RY).  Opcional  V-8E (Iluminación en estantes): la variante afecta a los estantes y al piso fijo.  V-71 / V-72 (Estantes de vidrio): solo disponible para módulos de Pr 35. La variante afecta a los estantes y al piso fijo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338571179489,
+            "y_pos": -128.27455107845321
+          },
+          {
+            "index": 9,
+            "text": "Portaprovisiones vitrina con estantes con travesaño",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110256485089,
+            "y_pos": 9.523759295783236
+          },
+          {
+            "index": 10,
+            "text": "El módulo incluye un piso fijo y estantes con travesaño colocados en posición fija y repartidos uniformemente. No se permiten reducciones en altura (V-RY).  Opcional  V-8E (Iluminación en estantes): la variante solo afecta a los estantes, el piso fijo no incopora iluminación.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338602939743,
+            "y_pos": 9.523759295783236
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 6,
+            "columns": [
+              "H",
+              "Nº estantes  < 235",
+              "5 < 265",
+              "6 ≤ 275",
+              "7  Opcional  V-8E (Iluminación en estantes): la variante afecta a los estantes y al piso fijo.  V-71 / V-72 (Estantes de vidrio): solo disponible para módulos de Pr 35. La variante afecta a los estantes y al piso fijo."
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-VITRINAS-HVAR_00_00_001.eps",
+            "basename": "CAP2-VITRINAS-HVAR_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-VITRINAS-HVAR",
+            "element_type": "Rectangle",
+            "assigned_page": "103",
+            "item_rect": [
+              56.69291305541992,
+              -305.532337638512,
+              120.91271591186522,
+              -173.36824462093387
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-VITRINAS-H222-204_00_00_001.eps",
+            "basename": "CAP2-VITRINAS-H222-204_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-VITRINAS-H222-204",
+            "element_type": "Rectangle",
+            "assigned_page": "103",
+            "item_rect": [
+              56.69291305541992,
+              -146.32454821807022,
+              171.79351425170896,
+              -26.9514479373085
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-VITRINAS-ESTANTE-TRAVES_00_00_001.eps",
+            "basename": "CAP2-VITRINAS-ESTANTE-TRAVES_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-VITRINAS-ESTANTE-TRAVES",
+            "element_type": "Rectangle",
+            "assigned_page": "103",
+            "item_rect": [
+              56.69291305541992,
+              -8.526241752281067,
+              171.73401260375974,
+              110.51385834537518
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.4 Módulos H150 + Ajustes 2024-12-13 ES.idml",
+        "page_number": "2.103",
+        "global_page_number": 4,
+        "spread_index": 17,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "informacion_general",
+      "page_type": "other",
+      "titulo": "Utilidades para interior de módulos",
+      "texto_raw": "Utilidades para interior de módulos\n2.113\nSoporte botellero\nFabricado en tablero HDF de color Grafeno para colocar en estante.\n\t\n\t\nAncho módulo\tAncho botellero\tNº Botellas\n\n45\t41,1\t4\n50\t46,1\t5\n60\t56,1\t6\n70*\t60,7\t6\n80\t76,1\t8\n90\t86,1\t9\n100\t96,1\t10\n120*\t105,2\t11\n120\t116,1\t12\n130*\t115,2\t12\n\n* Escamoteables de servicio\nSoporte para copas\nFabricado en chapa metálica lacada en color Negro.\nPara estantes estándar\nPr módulo\tPr soporte copas\n\n60\t46*\n45\t31\n35\t26\n\n* En módulos escamoteables el soporte para copas es de profundidad 31 cm.\nPara estantes con travesaño\nPr módulo\tPr soporte copas\n\n60\t42\n45\t27\n35\t24\nAccesorios para portaútiles\nAccesorios metálicos en acabado Gris Antracita.\n\nSoporte para escobas metálico efecto inox.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Utilidades para interior de módulos",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "2.113",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425907
+          },
+          {
+            "index": 2,
+            "text": "Soporte botellero",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.81102579596984,
+            "y_pos": -320.6901547161481
+          },
+          {
+            "index": 3,
+            "text": "Fabricado en tablero HDF de color Grafeno para colocar en estante.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338604414352,
+            "y_pos": -320.6901547161481
+          },
+          {
+            "index": 4,
+            "text": "Ancho módulo\tAncho botellero\tNº Botellas  45\t41,1\t4 50\t46,1\t5 60\t56,1\t6 70*\t60,7\t6 80\t76,1\t8 90\t86,1\t9 100\t96,1\t10 120*\t105,2\t11 120\t116,1\t12 130*\t115,2\t12",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq",
+            "x_pos": 469.1338604414352,
+            "y_pos": -320.6901547161481
+          },
+          {
+            "index": 5,
+            "text": "* Escamoteables de servicio",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 469.1338604414352,
+            "y_pos": -320.6901547161481
+          },
+          {
+            "index": 6,
+            "text": "Soporte para copas",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -152.48229949230296
+          },
+          {
+            "index": 7,
+            "text": "Fabricado en chapa metálica lacada en color Negro.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338579371058,
+            "y_pos": -152.48229949230296
+          },
+          {
+            "index": 8,
+            "text": "Para estantes estándar",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81102607062803,
+            "y_pos": -125.03208803502781
+          },
+          {
+            "index": 9,
+            "text": "Pr módulo\tPr soporte copas  60\t46* 45\t31 35\t26",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": 469.1338607160934,
+            "y_pos": -125.03208803502781
+          },
+          {
+            "index": 10,
+            "text": "* En módulos escamoteables el soporte para copas es de profundidad 31 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 469.1338607160934,
+            "y_pos": -125.03208803502781
+          },
+          {
+            "index": 11,
+            "text": "Para estantes con travesaño",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81102607062803,
+            "y_pos": -0.15959047643406166
+          },
+          {
+            "index": 12,
+            "text": "Pr módulo\tPr soporte copas  60\t42 45\t27 35\t24",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": 469.1338607160934,
+            "y_pos": -0.15959047643406166
+          },
+          {
+            "index": 13,
+            "text": "Accesorios para portaútiles",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.81102165973937,
+            "y_pos": 124.71290619693787
+          },
+          {
+            "index": 14,
+            "text": "Accesorios metálicos en acabado Gris Antracita.  Soporte para escobas metálico efecto inox.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385630520474,
+            "y_pos": 124.71290619693787
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 4,
+            "columns": [
+              "Ancho módulo",
+              "Ancho botellero",
+              "Nº Botellas  45",
+              "41,1",
+              "4 50",
+              "46,1",
+              "5 60",
+              "56,1",
+              "6 70*",
+              "60,7",
+              "6 80",
+              "76,1",
+              "8 90",
+              "86,1",
+              "9 100",
+              "96,1",
+              "10 120*",
+              "105,2",
+              "11 120",
+              "116,1",
+              "12 130*",
+              "115,2",
+              "12"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "Pr módulo",
+              "Pr soporte copas  60",
+              "46* 45",
+              "31 35",
+              "26"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq"
+          },
+          {
+            "index": 12,
+            "columns": [
+              "Pr módulo",
+              "Pr soporte copas  60",
+              "42 45",
+              "27 35",
+              "24"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/B/BO/BOTELLERO_00_00_001.eps",
+            "basename": "BOTELLERO_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "BOTELLERO",
+            "element_type": "Rectangle",
+            "assigned_page": "113",
+            "item_rect": [
+              56.69291305541992,
+              -338.7401521304237,
+              175.64511489868164,
+              -202.6805513003456
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/P/PO/PORTACOPAS1_00_00_001.eps",
+            "basename": "PORTACOPAS1_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "PORTACOPAS1",
+            "element_type": "Rectangle",
+            "assigned_page": "113",
+            "item_rect": [
+              56.69291305541992,
+              -143.08208892024982,
+              173.45661544799805,
+              -36.63478514827716
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/P/PO/PORTACOPAS2_00_00_001.eps",
+            "basename": "PORTACOPAS2_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "PORTACOPAS2",
+            "element_type": "Rectangle",
+            "assigned_page": "113",
+            "item_rect": [
+              56.69291305541992,
+              -18.209591361656067,
+              173.45661544799805,
+              88.23771241031659
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/A/AC/ACCESORIOS-PORTAUTILES_00_00_001.eps",
+            "basename": "ACCESORIOS-PORTAUTILES_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "ACCESORIOS-PORTAUTILES",
+            "element_type": "Rectangle",
+            "assigned_page": "113",
+            "item_rect": [
+              56.69291305541992,
+              106.66290898822854,
+              136.6876106262207,
+              263.83681340717385
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.4 Módulos H150 + Ajustes 2024-12-13 ES.idml",
+        "page_number": "2.113",
+        "global_page_number": 14,
+        "spread_index": 22,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Módulos columna especiales",
+      "texto_raw": "Módulos columna especiales\nVariación\tIncremento\tNormas\tNo disponible\t\n2.116\nPortahorno\t+30%\nancho especial\t\nVariación del ancho del módulo portahorno para adaptarlo a las medidas de los electrodomésticos elegidos.\n\nConsultar disponibilidad con el Departamento de Atención al Cliente.\nSerie A720 ACERO\nMódulos con cajones o gavetas interiores\nMódulos con cajón inferior H15\nVariación nicho frigo\t0\nSi se quiere ajustar el nicho al alto del frigorífico, se debe indicar “Ajustar nicho” y la referencia del electrodoméstico en la columna Observaciones.Altillo mínimo 15 cm.\nVariación nicho horno\t0\n\n\n\n\n\t +50\nVariación del nicho para ajustarlo a los electrodomésticos elegidos. Para ello se puede variar la medida del frente superior (medida estándar) y ajustar con la rejilla suministrada por defecto.\n\nEn caso de que la puerta superior de apertura lateral se sustituya por apertura abatible.\nVariación nicho horno\t+40\nescamoteable\t\nEscamoteable portahorno-de servicio\nEl nicho para horno solo se puede reducir.\nPara calcular el nicho se debe tener en cuenta el espacio que ocupa el travesaño superior (1,9 cm). Se envía siempre la rejilla ajustable de H7,7 para ocultar el travesaño. Indicar el color de la rejilla en la columna Observaciones.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Módulos columna especiales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -411.1417322834345,
+            "y_pos": -368.9768897595774
+          },
+          {
+            "index": 1,
+            "text": "Variación\tIncremento\tNormas\tNo disponible",
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp",
+            "x_pos": -392.3622047244246,
+            "y_pos": -314.30480314540296
+          },
+          {
+            "index": 2,
+            "text": "2.116",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118106615,
+            "y_pos": 322.8874409425924
+          },
+          {
+            "index": 3,
+            "text": "Portahorno\t+30% ancho especial",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp",
+            "x_pos": -452.4803114535895,
+            "y_pos": -292.66497090845974
+          },
+          {
+            "index": 4,
+            "text": "Variación del ancho del módulo portahorno para adaptarlo a las medidas de los electrodomésticos elegidos.  Consultar disponibilidad con el Departamento de Atención al Cliente.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -325.9842484615539,
+            "y_pos": -292.66497091840324
+          },
+          {
+            "index": 5,
+            "text": "Serie A720 ACERO Módulos con cajones o gavetas interiores Módulos con cajón inferior H15",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -150.83857917030605,
+            "y_pos": -292.6649709084602
+          },
+          {
+            "index": 6,
+            "text": "Variación nicho frigo\t0",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp",
+            "x_pos": -452.48031094020564,
+            "y_pos": -178.50524190455354
+          },
+          {
+            "index": 7,
+            "text": "Si se quiere ajustar el nicho al alto del frigorífico, se debe indicar “Ajustar nicho” y la referencia del electrodoméstico en la columna Observaciones.Altillo mínimo 15 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -325.98424794817004,
+            "y_pos": -178.50524191449705
+          },
+          {
+            "index": 8,
+            "text": "Variación nicho horno\t0     \t +50",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp",
+            "x_pos": -452.48030985933406,
+            "y_pos": -64.88752034693636
+          },
+          {
+            "index": 9,
+            "text": "Variación del nicho para ajustarlo a los electrodomésticos elegidos. Para ello se puede variar la medida del frente superior (medida estándar) y ajustar con la rejilla suministrada por defecto.  En caso de que la puerta superior de apertura lateral se sustituya por apertura abatible.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -325.98424686729845,
+            "y_pos": -64.88752035687986
+          },
+          {
+            "index": 10,
+            "text": "Variación nicho horno\t+40 escamoteable",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp",
+            "x_pos": -452.4803114535895,
+            "y_pos": 49.397208656969894
+          },
+          {
+            "index": 11,
+            "text": "Escamoteable portahorno-de servicio El nicho para horno solo se puede reducir. Para calcular el nicho se debe tener en cuenta el espacio que ocupa el travesaño superior (1,9 cm). Se envía siempre la rejilla ajustable de H7,7 para ocultar el travesaño. Indicar el color de la rejilla en la columna Observaciones.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -325.9842484615539,
+            "y_pos": 49.39720864702639
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variación",
+              "Incremento",
+              "Normas",
+              "No disponible"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "Portahorno",
+              "+30% ancho especial"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp"
+          },
+          {
+            "index": 6,
+            "columns": [
+              "Variación nicho frigo",
+              "0"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "Variación nicho horno",
+              "0",
+              "+50"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp"
+          },
+          {
+            "index": 10,
+            "columns": [
+              "Variación nicho horno",
+              "+40 escamoteable"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/R/RH/RHXE_00_00_001.eps",
+            "basename": "RHXE_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "RHXE",
+            "element_type": "Rectangle",
+            "assigned_page": "116",
+            "item_rect": [
+              -566.9291328815226,
+              -283.6399667152782,
+              -539.9222320941691,
+              -215.50956510395008
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/R/RV/RVHF_00_00_001.eps",
+            "basename": "RVHF_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "RVHF",
+            "element_type": "Rectangle",
+            "assigned_page": "116",
+            "item_rect": [
+              -566.9291340232901,
+              -169.48023980292476,
+              -535.0140339256338,
+              -101.89183800849116
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/R/RV/RVHH_00_00_001.eps",
+            "basename": "RVHH_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "RVHH",
+            "element_type": "Rectangle",
+            "assigned_page": "116",
+            "item_rect": [
+              -566.9291340232901,
+              -55.86251815375465,
+              -544.9886337638907,
+              12.392883457573475
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/R/RV/RVHH-E_00_00_001.eps",
+            "basename": "RVHH-E_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "RVHH-E",
+            "element_type": "Rectangle",
+            "assigned_page": "116",
+            "item_rect": [
+              -566.9291286282267,
+              58.42221072295439,
+              -526.806028347465,
+              129.82801058867705
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.4 Módulos H150 + Ajustes 2024-12-13 ES.idml",
+        "page_number": "2.116",
+        "global_page_number": 17,
+        "spread_index": 24,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Módulos columna H150",
+      "texto_raw": "Módulos columna H150\n2.98\nPlataforma A\nPlataforma B\nPlataforma E\nPlataforma F\nN  Nicho electrodoméstico\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Módulos columna H150",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.4558267674527
+          },
+          {
+            "index": 1,
+            "text": "2.98",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.2522834638009
+          },
+          {
+            "index": 2,
+            "text": "Plataforma A",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -323.29521377126645
+          },
+          {
+            "index": 3,
+            "text": "Plataforma B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -227.43200881521176
+          },
+          {
+            "index": 4,
+            "text": "Plataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -131.56878650474493
+          },
+          {
+            "index": 5,
+            "text": "Plataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -38.608917363141586
+          },
+          {
+            "index": 6,
+            "text": "N  Nicho electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 57.253751682835286
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATA-H150_00_00_001.eps",
+            "basename": "CAP2-PLATA-H150_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATA-H150",
+            "element_type": "Rectangle",
+            "assigned_page": "98",
+            "item_rect": [
+              -461.3385126618699,
+              -338.740152338627,
+              -253.4312098054246,
+              -261.30214879858795
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATB-H150_00_00_001.eps",
+            "basename": "CAP2-PLATB-H150_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATB-H150",
+            "element_type": "Rectangle",
+            "assigned_page": "98",
+            "item_rect": [
+              -461.3385126618699,
+              -242.87694738257233,
+              -253.4312098054246,
+              -165.43894384253326
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATE-H150_00_00_001.eps",
+            "basename": "CAP2-PLATE-H150_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATE-H150",
+            "element_type": "Rectangle",
+            "assigned_page": "98",
+            "item_rect": [
+              -461.3384979567918,
+              -147.01372954525004,
+              -253.10899051050274,
+              -72.47903105892192
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATF-H150_00_00_001.eps",
+            "basename": "CAP2-PLATF-H150_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATF-H150",
+            "element_type": "Rectangle",
+            "assigned_page": "98",
+            "item_rect": [
+              -461.3385126618699,
+              -54.05386016048442,
+              -253.4312098054246,
+              23.38363983951558
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.4 Módulos H150 + Ajustes 2024-12-13 ES.idml",
+        "page_number": "2.98",
+        "global_page_number": 18,
+        "spread_index": 25,
+        "page_index": 0
+      }
+    }
+  ]
+}

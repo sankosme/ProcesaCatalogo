@@ -1,0 +1,5824 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:31.530379",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json"
+    ],
+    "total_modules": 30,
+    "total_configurations": 36,
+    "total_variantes": 150,
+    "total_pages_processed": 10,
+    "phase2_version": "1.0.0"
+  },
+  "sections": [
+    {
+      "titulo": "Altos para campana H84",
+      "plataformas": null,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "titulo": "Altos para campana H78",
+      "plataformas": null,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "titulo": "Altos para campana H54",
+      "plataformas": null,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "titulo": "Altos para campana H48",
+      "plataformas": null,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "titulo": "Altos para grupo filtrante H variable",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "titulo": "Altos para grupo filtrante H78",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "titulo": "Altos para grupo filtrante H54",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "titulo": "Protectores para zona de extracción",
+      "plataformas": null,
+      "pages": [
+        8
+      ]
+    },
+    {
+      "titulo": "Altos para campana H variable",
+      "plataformas": null,
+      "pages": [
+        10
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id_modulo": 3013,
+      "titulo_seccion": "Altos para campana H84",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio para campana Pr 35"
+          ],
+          "contexto_compartido": [
+            "2 Puertas hasta H78",
+            "2 Estantes regulables",
+            "Puerta PACB..78"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para campana Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para campana Pr 35",
+                "texto_normalizado": "alto de servicio para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AC 80 78",
+              "mano": null,
+              "precios": {
+                "1": 168,
+                "2": 185,
+                "3": 192,
+                "4": 206,
+                "5": 231,
+                "6": 249,
+                "7": 277,
+                "8": 341,
+                "9": 376
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AC 90 78",
+              "mano": null,
+              "precios": {
+                "1": 168,
+                "2": 185,
+                "3": 192,
+                "4": 206,
+                "5": 231,
+                "6": 249,
+                "7": 277,
+                "8": 341,
+                "9": 376
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AC 100 78",
+              "mano": null,
+              "precios": {
+                "1": 219,
+                "2": 242,
+                "3": 250,
+                "4": 268,
+                "5": 301,
+                "6": 323,
+                "7": 359,
+                "8": 441,
+                "9": 488
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AC 120 78",
+              "mano": null,
+              "precios": {
+                "1": 219,
+                "2": 242,
+                "3": 250,
+                "4": 268,
+                "5": 301,
+                "6": 323,
+                "7": 359,
+                "8": 441,
+                "9": 488
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3013_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.40"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3852,
+      "titulo_seccion": "Altos para campana H84",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para campana Pr 35"
+          ],
+          "contexto_compartido": [
+            "2 Puertas abatibles H42",
+            "1 Cuerpo para campana",
+            "Puerta superior PAA..42S",
+            "Puerta inferior PAA..42I"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para campana Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para campana Pr 35",
+                "texto_normalizado": "alto de servicio abatible para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACA 60 84",
+              "mano": null,
+              "precios": {
+                "1": 355,
+                "2": 376,
+                "3": 387,
+                "4": 409,
+                "5": 443,
+                "6": 468,
+                "7": 505,
+                "8": 591,
+                "9": 634
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "ACA 80 84",
+              "mano": null,
+              "precios": {
+                "1": 384,
+                "2": 407,
+                "3": 418,
+                "4": 442,
+                "5": 477,
+                "6": 505,
+                "7": 545,
+                "8": 636,
+                "9": 681
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "ACA 90 84",
+              "mano": null,
+              "precios": {
+                "1": 384,
+                "2": 407,
+                "3": 418,
+                "4": 442,
+                "5": 477,
+                "6": 505,
+                "7": 545,
+                "8": 636,
+                "9": 681
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACA 100 84",
+              "mano": null,
+              "precios": {
+                "1": 468,
+                "2": 497,
+                "3": 510,
+                "4": 538,
+                "5": 580,
+                "6": 614,
+                "7": 660,
+                "8": 769,
+                "9": 825
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACA 120 84",
+              "mano": null,
+              "precios": {
+                "1": 468,
+                "2": 497,
+                "3": 510,
+                "4": 538,
+                "5": 580,
+                "6": 614,
+                "7": 660,
+                "8": 769,
+                "9": 825
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/38/3852_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.40"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3849,
+      "titulo_seccion": "Altos para campana H84",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para campana centrada Pr 35",
+            "2 Puertas abatibles H42",
+            "1 Cuerpo de ancho 60 cm para campana",
+            "2 Cuerpos de servicio"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta superior PAA..42S\nPuerta inferior PAA..42I",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para campana centrada Pr 35"
+            ],
+            "componentes": [
+              "2 Puertas abatibles H42"
+            ],
+            "frente_puerta": [
+              "Puerta superior PAA..42S",
+              "Puerta inferior PAA..42I"
+            ],
+            "otros": [
+              "1 Cuerpo de ancho 60 cm para campana",
+              "2 Cuerpos de servicio"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para campana centrada Pr 35",
+                "texto_normalizado": "alto de servicio abatible para campana centrada pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas abatibles H42",
+                "texto_normalizado": "2 puertas abatibles h42",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de ancho 60 cm para campana",
+                "texto_normalizado": "1 cuerpo de ancho 60 cm para campana",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Cuerpos de servicio",
+                "texto_normalizado": "2 cuerpos de servicio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta superior PAA..42S",
+                "texto_normalizado": "puerta superior paa..42s",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta inferior PAA..42I",
+                "texto_normalizado": "puerta inferior paa..42i",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 7,
+              "n_lineas_limpias": 7,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 1,
+                "frente_puerta": 2,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "1 Cuerpo de ancho 60 cm para campana",
+                "2 Cuerpos de servicio"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACA 90 84 C",
+              "mano": null,
+              "precios": {
+                "1": 389,
+                "2": 412,
+                "3": 422,
+                "4": 445,
+                "5": 480,
+                "6": 506,
+                "7": 545,
+                "8": 633,
+                "9": 677
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACA 100 84 C",
+              "mano": null,
+              "precios": {
+                "1": 410,
+                "2": 436,
+                "3": 448,
+                "4": 474,
+                "5": 513,
+                "6": 544,
+                "7": 587,
+                "8": 687,
+                "9": 735
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACA 120 84 C",
+              "mano": null,
+              "precios": {
+                "1": 422,
+                "2": 450,
+                "3": 463,
+                "4": 490,
+                "5": 531,
+                "6": 564,
+                "7": 609,
+                "8": 716,
+                "9": 770
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/38/3849_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.40"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3818,
+      "titulo_seccion": "Altos para campana H84",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio plegable para campana lateral Pr 35",
+            "2 Puertas plegables H42",
+            "1 Cuerpo de ancho 60 cm para campana",
+            "1 Cuerpo de servicio",
+            "2 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puertas PACPB..84L",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio plegable para campana lateral Pr 35"
+            ],
+            "componentes": [
+              "2 Puertas plegables H42",
+              "2 Estantes regulables"
+            ],
+            "otros": [
+              "1 Cuerpo de ancho 60 cm para campana",
+              "1 Cuerpo de servicio",
+              "Puertas PACPB..84L"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio plegable para campana lateral Pr 35",
+                "texto_normalizado": "alto de servicio plegable para campana lateral pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas plegables H42",
+                "texto_normalizado": "2 puertas plegables h42",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de ancho 60 cm para campana",
+                "texto_normalizado": "1 cuerpo de ancho 60 cm para campana",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de servicio",
+                "texto_normalizado": "1 cuerpo de servicio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Estantes regulables",
+                "texto_normalizado": "2 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puertas PACPB..84L",
+                "texto_normalizado": "puertas pacpb..84l",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 7,
+              "n_lineas_limpias": 7,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "1 Cuerpo de ancho 60 cm para campana",
+                "1 Cuerpo de servicio",
+                "Puertas PACPB..84L"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACP 60 84 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 333,
+                "2": 355,
+                "3": 365,
+                "4": 388,
+                "5": 422,
+                "6": 448,
+                "7": 487,
+                "8": 574,
+                "9": 618
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "ACP 80 84 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 349,
+                "2": 372,
+                "3": 382,
+                "4": 404,
+                "5": 438,
+                "6": 463,
+                "7": 501,
+                "8": 586,
+                "9": 629
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "ACP 90 84 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 352,
+                "2": 375,
+                "3": 385,
+                "4": 408,
+                "5": 443,
+                "6": 469,
+                "7": 508,
+                "8": 596,
+                "9": 640
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACP 100 84 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 367,
+                "2": 393,
+                "3": 405,
+                "4": 431,
+                "5": 470,
+                "6": 501,
+                "7": 544,
+                "8": 644,
+                "9": 692
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACP 105 84 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 371,
+                "2": 399,
+                "3": 412,
+                "4": 439,
+                "5": 480,
+                "6": 513,
+                "7": 558,
+                "8": 665,
+                "9": 715
+              },
+              "ancho_cm": 105
+            },
+            {
+              "referencia": "ACP 120 84 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 384,
+                "2": 412,
+                "3": 425,
+                "4": 452,
+                "5": 493,
+                "6": 526,
+                "7": 571,
+                "8": 678,
+                "9": 732
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/38/3818_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.40"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3827,
+      "titulo_seccion": "Altos para campana H84",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio plegable para campana centrada Pr 35",
+            "2 Puertas plegables H42",
+            "1 Cuerpo de ancho 60 cm para campana",
+            "2 Cuerpos de servicio",
+            "4 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puertas PACPB..84C",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio plegable para campana centrada Pr 35"
+            ],
+            "componentes": [
+              "2 Puertas plegables H42",
+              "4 Estantes regulables"
+            ],
+            "otros": [
+              "1 Cuerpo de ancho 60 cm para campana",
+              "2 Cuerpos de servicio",
+              "Puertas PACPB..84C"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio plegable para campana centrada Pr 35",
+                "texto_normalizado": "alto de servicio plegable para campana centrada pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas plegables H42",
+                "texto_normalizado": "2 puertas plegables h42",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de ancho 60 cm para campana",
+                "texto_normalizado": "1 cuerpo de ancho 60 cm para campana",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Cuerpos de servicio",
+                "texto_normalizado": "2 cuerpos de servicio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "4 Estantes regulables",
+                "texto_normalizado": "4 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puertas PACPB..84C",
+                "texto_normalizado": "puertas pacpb..84c",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 7,
+              "n_lineas_limpias": 7,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "1 Cuerpo de ancho 60 cm para campana",
+                "2 Cuerpos de servicio",
+                "Puertas PACPB..84C"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACP 90 84 C",
+              "mano": null,
+              "precios": {
+                "1": 381,
+                "2": 404,
+                "3": 414,
+                "4": 437,
+                "5": 472,
+                "6": 498,
+                "7": 537,
+                "8": 625,
+                "9": 669
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACP 100 84 C",
+              "mano": null,
+              "precios": {
+                "1": 402,
+                "2": 428,
+                "3": 440,
+                "4": 466,
+                "5": 505,
+                "6": 536,
+                "7": 579,
+                "8": 679,
+                "9": 727
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACP 120 84 C",
+              "mano": null,
+              "precios": {
+                "1": 414,
+                "2": 442,
+                "3": 455,
+                "4": 482,
+                "5": 523,
+                "6": 556,
+                "7": 601,
+                "8": 708,
+                "9": 762
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/38/3827_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.40"
+        ],
+        "global_page_numbers": [
+          1
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3452,
+      "titulo_seccion": "Altos para campana H78",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para campana Pr 35"
+          ],
+          "contexto_compartido": [
+            "2 Puertas abatibles H39",
+            "1 Cuerpo para campana",
+            "Puerta superior PAA..39S",
+            "Puerta inferior PAA..39I"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para campana Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para campana Pr 35",
+                "texto_normalizado": "alto de servicio abatible para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACA 60 78",
+              "mano": null,
+              "precios": {
+                "1": 349,
+                "2": 370,
+                "3": 380,
+                "4": 400,
+                "5": 433,
+                "6": 457,
+                "7": 493,
+                "8": 575,
+                "9": 616
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "ACA 80 78",
+              "mano": null,
+              "precios": {
+                "1": 377,
+                "2": 399,
+                "3": 409,
+                "4": 431,
+                "5": 465,
+                "6": 491,
+                "7": 529,
+                "8": 615,
+                "9": 658
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "ACA 90 78",
+              "mano": null,
+              "precios": {
+                "1": 377,
+                "2": 399,
+                "3": 409,
+                "4": 431,
+                "5": 465,
+                "6": 491,
+                "7": 529,
+                "8": 615,
+                "9": 658
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACA 100 78",
+              "mano": null,
+              "precios": {
+                "1": 418,
+                "2": 446,
+                "3": 458,
+                "4": 484,
+                "5": 524,
+                "6": 556,
+                "7": 600,
+                "8": 704,
+                "9": 757
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACA 120 78",
+              "mano": null,
+              "precios": {
+                "1": 418,
+                "2": 446,
+                "3": 458,
+                "4": 484,
+                "5": 524,
+                "6": 556,
+                "7": 600,
+                "8": 704,
+                "9": 757
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/34/3452_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.41"
+        ],
+        "global_page_numbers": [
+          2
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3449,
+      "titulo_seccion": "Altos para campana H78",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para campana centrada Pr 35",
+            "2 Puertas abatibles H39",
+            "1 Cuerpo de ancho 60 cm para campana",
+            "2 Cuerpos de servicio"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta superior PAA..39S\nPuerta inferior PAA..39I",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para campana centrada Pr 35"
+            ],
+            "componentes": [
+              "2 Puertas abatibles H39"
+            ],
+            "frente_puerta": [
+              "Puerta superior PAA..39S",
+              "Puerta inferior PAA..39I"
+            ],
+            "otros": [
+              "1 Cuerpo de ancho 60 cm para campana",
+              "2 Cuerpos de servicio"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para campana centrada Pr 35",
+                "texto_normalizado": "alto de servicio abatible para campana centrada pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas abatibles H39",
+                "texto_normalizado": "2 puertas abatibles h39",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de ancho 60 cm para campana",
+                "texto_normalizado": "1 cuerpo de ancho 60 cm para campana",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Cuerpos de servicio",
+                "texto_normalizado": "2 cuerpos de servicio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta superior PAA..39S",
+                "texto_normalizado": "puerta superior paa..39s",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta inferior PAA..39I",
+                "texto_normalizado": "puerta inferior paa..39i",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 7,
+              "n_lineas_limpias": 7,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 1,
+                "frente_puerta": 2,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "1 Cuerpo de ancho 60 cm para campana",
+                "2 Cuerpos de servicio"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACA 90 78 C",
+              "mano": null,
+              "precios": {
+                "1": 375,
+                "2": 397,
+                "3": 407,
+                "4": 429,
+                "5": 463,
+                "6": 489,
+                "7": 527,
+                "8": 613,
+                "9": 656
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACA 100 78 C",
+              "mano": null,
+              "precios": {
+                "1": 395,
+                "2": 421,
+                "3": 433,
+                "4": 457,
+                "5": 495,
+                "6": 525,
+                "7": 567,
+                "8": 665,
+                "9": 713
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACA 120 78 C",
+              "mano": null,
+              "precios": {
+                "1": 449,
+                "2": 477,
+                "3": 489,
+                "4": 515,
+                "5": 555,
+                "6": 587,
+                "7": 631,
+                "8": 735,
+                "9": 788
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/34/3449_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.41"
+        ],
+        "global_page_numbers": [
+          2
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3418,
+      "titulo_seccion": "Altos para campana H78",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio plegable para campana lateral Pr 35",
+            "2 Puertas plegables H39",
+            "1 Cuerpo de ancho 60 cm para campana",
+            "1 Cuerpo de servicio",
+            "2 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puertas PACPB..78L",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio plegable para campana lateral Pr 35"
+            ],
+            "componentes": [
+              "2 Puertas plegables H39",
+              "2 Estantes regulables"
+            ],
+            "otros": [
+              "1 Cuerpo de ancho 60 cm para campana",
+              "1 Cuerpo de servicio",
+              "Puertas PACPB..78L"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio plegable para campana lateral Pr 35",
+                "texto_normalizado": "alto de servicio plegable para campana lateral pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas plegables H39",
+                "texto_normalizado": "2 puertas plegables h39",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de ancho 60 cm para campana",
+                "texto_normalizado": "1 cuerpo de ancho 60 cm para campana",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de servicio",
+                "texto_normalizado": "1 cuerpo de servicio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Estantes regulables",
+                "texto_normalizado": "2 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puertas PACPB..78L",
+                "texto_normalizado": "puertas pacpb..78l",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 7,
+              "n_lineas_limpias": 7,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "1 Cuerpo de ancho 60 cm para campana",
+                "1 Cuerpo de servicio",
+                "Puertas PACPB..78L"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACP 60 78 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 321,
+                "2": 343,
+                "3": 354,
+                "4": 376,
+                "5": 410,
+                "6": 436,
+                "7": 474,
+                "8": 560,
+                "9": 601
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "ACP 80 78 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 341,
+                "2": 363,
+                "3": 374,
+                "4": 397,
+                "5": 431,
+                "6": 458,
+                "7": 497,
+                "8": 584,
+                "9": 625
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "ACP 90 78 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 344,
+                "2": 366,
+                "3": 377,
+                "4": 401,
+                "5": 436,
+                "6": 464,
+                "7": 504,
+                "8": 594,
+                "9": 637
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACP 100 78 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 357,
+                "2": 384,
+                "3": 397,
+                "4": 423,
+                "5": 463,
+                "6": 495,
+                "7": 539,
+                "8": 643,
+                "9": 690
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACP 105 78 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 362,
+                "2": 390,
+                "3": 404,
+                "4": 432,
+                "5": 474,
+                "6": 508,
+                "7": 554,
+                "8": 663,
+                "9": 712
+              },
+              "ancho_cm": 105
+            },
+            {
+              "referencia": "ACP 120 78 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 375,
+                "2": 404,
+                "3": 417,
+                "4": 445,
+                "5": 487,
+                "6": 521,
+                "7": 567,
+                "8": 676,
+                "9": 729
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/34/3418_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.41"
+        ],
+        "global_page_numbers": [
+          2
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3427,
+      "titulo_seccion": "Altos para campana H78",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio plegable para campana centrada Pr 35",
+            "2 Puertas plegables H39",
+            "1 Cuerpo de ancho 60 cm para campana",
+            "2 Cuerpos de servicio",
+            "4 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puertas PACPB..78C",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio plegable para campana centrada Pr 35"
+            ],
+            "componentes": [
+              "2 Puertas plegables H39",
+              "4 Estantes regulables"
+            ],
+            "otros": [
+              "1 Cuerpo de ancho 60 cm para campana",
+              "2 Cuerpos de servicio",
+              "Puertas PACPB..78C"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio plegable para campana centrada Pr 35",
+                "texto_normalizado": "alto de servicio plegable para campana centrada pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas plegables H39",
+                "texto_normalizado": "2 puertas plegables h39",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de ancho 60 cm para campana",
+                "texto_normalizado": "1 cuerpo de ancho 60 cm para campana",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Cuerpos de servicio",
+                "texto_normalizado": "2 cuerpos de servicio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "4 Estantes regulables",
+                "texto_normalizado": "4 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puertas PACPB..78C",
+                "texto_normalizado": "puertas pacpb..78c",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 7,
+              "n_lineas_limpias": 7,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "1 Cuerpo de ancho 60 cm para campana",
+                "2 Cuerpos de servicio",
+                "Puertas PACPB..78C"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACP 90 78 C",
+              "mano": null,
+              "precios": {
+                "1": 368,
+                "2": 390,
+                "3": 401,
+                "4": 425,
+                "5": 460,
+                "6": 488,
+                "7": 528,
+                "8": 618,
+                "9": 661
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACP 100 78 C",
+              "mano": null,
+              "precios": {
+                "1": 388,
+                "2": 415,
+                "3": 428,
+                "4": 454,
+                "5": 494,
+                "6": 526,
+                "7": 570,
+                "8": 674,
+                "9": 721
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACP 120 78 C",
+              "mano": null,
+              "precios": {
+                "1": 401,
+                "2": 430,
+                "3": 443,
+                "4": 471,
+                "5": 513,
+                "6": 547,
+                "7": 593,
+                "8": 702,
+                "9": 755
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/34/3427_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.41"
+        ],
+        "global_page_numbers": [
+          2
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3611,
+      "titulo_seccion": "Altos para campana H54",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio basculante para campana lateral Pr 35"
+          ],
+          "contexto_compartido": [
+            "1 Puerta basculante H60",
+            "1 Cuerpo de ancho 60 cm para campana",
+            "1 Cuerpo de servicio",
+            "1 Estante regulable",
+            "Puerta PAB..60"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio basculante para campana lateral Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio basculante para campana lateral Pr 35",
+                "texto_normalizado": "alto de servicio basculante para campana lateral pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACB 60 60 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 285,
+                "2": 298,
+                "3": 304,
+                "4": 318,
+                "5": 338,
+                "6": 354,
+                "7": 376,
+                "8": 427,
+                "9": 456
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "ACB 80 60 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 295,
+                "2": 308,
+                "3": 314,
+                "4": 328,
+                "5": 348,
+                "6": 364,
+                "7": 386,
+                "8": 437,
+                "9": 466
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "ACB 90 60 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 296,
+                "2": 310,
+                "3": 316,
+                "4": 330,
+                "5": 351,
+                "6": 367,
+                "7": 390,
+                "8": 443,
+                "9": 473
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACB 100 60 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 306,
+                "2": 322,
+                "3": 329,
+                "4": 345,
+                "5": 368,
+                "6": 387,
+                "7": 412,
+                "8": 473,
+                "9": 505
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACB 105 60 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 308,
+                "2": 326,
+                "3": 333,
+                "4": 349,
+                "5": 374,
+                "6": 393,
+                "7": 421,
+                "8": 485,
+                "9": 518
+              },
+              "ancho_cm": 105
+            },
+            {
+              "referencia": "ACB 120 60 L",
+              "mano": "I / D",
+              "precios": {
+                "1": 314,
+                "2": 331,
+                "3": 339,
+                "4": 355,
+                "5": 379,
+                "6": 399,
+                "7": 426,
+                "8": 490,
+                "9": 526
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/36/3611_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.42"
+        ],
+        "global_page_numbers": [
+          3
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3614,
+      "titulo_seccion": "Altos para campana H54",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio basculante para campana centrada Pr 35",
+            "1 Puerta basculante H60",
+            "1 Cuerpo de ancho 60 cm para campana",
+            "2 Cuerpos de servicio",
+            "2 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PAB..60",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio basculante para campana centrada Pr 35"
+            ],
+            "componentes": [
+              "1 Puerta basculante H60",
+              "2 Estantes regulables"
+            ],
+            "frente_puerta": [
+              "Puerta PAB..60"
+            ],
+            "otros": [
+              "1 Cuerpo de ancho 60 cm para campana",
+              "2 Cuerpos de servicio"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio basculante para campana centrada Pr 35",
+                "texto_normalizado": "alto de servicio basculante para campana centrada pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta basculante H60",
+                "texto_normalizado": "1 puerta basculante h60",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de ancho 60 cm para campana",
+                "texto_normalizado": "1 cuerpo de ancho 60 cm para campana",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Cuerpos de servicio",
+                "texto_normalizado": "2 cuerpos de servicio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Estantes regulables",
+                "texto_normalizado": "2 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PAB..60",
+                "texto_normalizado": "puerta pab..60",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 7,
+              "n_lineas_limpias": 7,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "frente_puerta": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "1 Cuerpo de ancho 60 cm para campana",
+                "2 Cuerpos de servicio"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACB 90 60 C",
+              "mano": null,
+              "precios": {
+                "1": 323,
+                "2": 337,
+                "3": 343,
+                "4": 357,
+                "5": 378,
+                "6": 394,
+                "7": 417,
+                "8": 470,
+                "9": 500
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACB 100 60 C",
+              "mano": null,
+              "precios": {
+                "1": 334,
+                "2": 350,
+                "3": 357,
+                "4": 373,
+                "5": 396,
+                "6": 415,
+                "7": 440,
+                "8": 501,
+                "9": 533
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACB 120 60 C",
+              "mano": null,
+              "precios": {
+                "1": 337,
+                "2": 354,
+                "3": 362,
+                "4": 378,
+                "5": 402,
+                "6": 422,
+                "7": 449,
+                "8": 513,
+                "9": 549
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/36/3614_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.42"
+        ],
+        "global_page_numbers": [
+          3
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3578,
+      "titulo_seccion": "Altos para campana H54",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para campana Pr 35"
+          ],
+          "contexto_compartido": [
+            "1 Puerta abatible H541 Cuerpo para campana",
+            "Puerta PAA..54"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para campana Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para campana Pr 35",
+                "texto_normalizado": "alto de servicio abatible para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACA 60 54",
+              "mano": null,
+              "precios": {
+                "1": 204,
+                "2": 216,
+                "3": 223,
+                "4": 236,
+                "5": 255,
+                "6": 270,
+                "7": 291,
+                "8": 340,
+                "9": 366
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "ACA 80 54",
+              "mano": null,
+              "precios": {
+                "1": 229,
+                "2": 241,
+                "3": 248,
+                "4": 262,
+                "5": 281,
+                "6": 297,
+                "7": 319,
+                "8": 369,
+                "9": 395
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "ACA 90 54",
+              "mano": null,
+              "precios": {
+                "1": 229,
+                "2": 241,
+                "3": 248,
+                "4": 262,
+                "5": 281,
+                "6": 297,
+                "7": 319,
+                "8": 369,
+                "9": 395
+              },
+              "ancho_cm": 90
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/35/3578_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.42"
+        ],
+        "global_page_numbers": [
+          3
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3512,
+      "titulo_seccion": "Altos para campana H48",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para campana Pr 35"
+          ],
+          "contexto_compartido": [
+            "1 Puerta abatible H48",
+            "1 Cuerpo para campana",
+            "Puerta PAA..48"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para campana Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para campana Pr 35",
+                "texto_normalizado": "alto de servicio abatible para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACA 60 48",
+              "mano": null,
+              "precios": {
+                "1": 203,
+                "2": 215,
+                "3": 221,
+                "4": 233,
+                "5": 251,
+                "6": 265,
+                "7": 285,
+                "8": 331,
+                "9": 356
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "ACA 80 48",
+              "mano": null,
+              "precios": {
+                "1": 226,
+                "2": 238,
+                "3": 244,
+                "4": 256,
+                "5": 274,
+                "6": 288,
+                "7": 308,
+                "8": 354,
+                "9": 379
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "ACA 90 48",
+              "mano": null,
+              "precios": {
+                "1": 226,
+                "2": 238,
+                "3": 244,
+                "4": 256,
+                "5": 274,
+                "6": 288,
+                "7": 308,
+                "8": 354,
+                "9": 379
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACA 100 48",
+              "mano": null,
+              "precios": {
+                "1": 236,
+                "2": 250,
+                "3": 256,
+                "4": 269,
+                "5": 290,
+                "6": 306,
+                "7": 328,
+                "8": 380,
+                "9": 439
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACA 120 48",
+              "mano": null,
+              "precios": {
+                "1": 236,
+                "2": 250,
+                "3": 256,
+                "4": 269,
+                "5": 290,
+                "6": 306,
+                "7": 328,
+                "8": 380,
+                "9": 439
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/35/3512_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.43"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3513,
+      "titulo_seccion": "Altos para campana H48",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para campana Pr 35",
+            "1 Puerta abatible H48",
+            "1 Cuerpo de ancho 60 cm para campana",
+            "2 Cuerpos de servicio",
+            "2 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PAA..48",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para campana Pr 35"
+            ],
+            "componentes": [
+              "1 Puerta abatible H48",
+              "2 Estantes regulables"
+            ],
+            "frente_puerta": [
+              "Puerta PAA..48"
+            ],
+            "otros": [
+              "1 Cuerpo de ancho 60 cm para campana",
+              "2 Cuerpos de servicio"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para campana Pr 35",
+                "texto_normalizado": "alto de servicio abatible para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta abatible H48",
+                "texto_normalizado": "1 puerta abatible h48",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Cuerpo de ancho 60 cm para campana",
+                "texto_normalizado": "1 cuerpo de ancho 60 cm para campana",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Cuerpos de servicio",
+                "texto_normalizado": "2 cuerpos de servicio",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Estantes regulables",
+                "texto_normalizado": "2 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PAA..48",
+                "texto_normalizado": "puerta paa..48",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 7,
+              "n_lineas_limpias": 7,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "frente_puerta": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "1 Cuerpo de ancho 60 cm para campana",
+                "2 Cuerpos de servicio"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "ACA 90 48 C",
+              "mano": null,
+              "precios": {
+                "1": 253,
+                "2": 265,
+                "3": 271,
+                "4": 283,
+                "5": 301,
+                "6": 315,
+                "7": 335,
+                "8": 381,
+                "9": 406
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "ACA 100 48 C",
+              "mano": null,
+              "precios": {
+                "1": 273,
+                "2": 287,
+                "3": 293,
+                "4": 306,
+                "5": 327,
+                "6": 343,
+                "7": 365,
+                "8": 417,
+                "9": 444
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "ACA 120 48 C",
+              "mano": null,
+              "precios": {
+                "1": 279,
+                "2": 294,
+                "3": 300,
+                "4": 314,
+                "5": 336,
+                "6": 353,
+                "7": 376,
+                "8": 432,
+                "9": 462
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/35/3513_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.43"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3053,
+      "titulo_seccion": "Altos para grupo filtrante H variable",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio para grupo filtrante Pr 35",
+            "1 Puerta hasta H126",
+            "6 Estantes regulables",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PAGB..126",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para grupo filtrante Pr 35"
+            ],
+            "componentes": [
+              "6 Estantes regulables",
+              "1 Piso con protector de acero inox"
+            ],
+            "frente_puerta": [
+              "Puerta PAGB..126"
+            ],
+            "restricciones": [
+              "1 Puerta hasta H126"
+            ],
+            "otros": [
+              "1 Piso fijo"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta hasta H126",
+                "texto_normalizado": "1 puerta hasta h126",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "6 Estantes regulables",
+                "texto_normalizado": "6 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso fijo",
+                "texto_normalizado": "1 piso fijo",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso con protector de acero inox",
+                "texto_normalizado": "1 piso con protector de acero inox",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PAGB..126",
+                "texto_normalizado": "puerta pagb..126",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 6,
+              "n_lineas_limpias": 6,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "frente_puerta": 1,
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "1 Piso fijo"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AG 60 126",
+              "mano": "I / D",
+              "precios": {
+                "1": 300,
+                "2": 319,
+                "3": 326,
+                "4": 341,
+                "5": 368,
+                "6": 388,
+                "7": 418,
+                "8": 485,
+                "9": 524
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AG 70 126",
+              "mano": "I / D",
+              "precios": {
+                "1": 342,
+                "2": 365,
+                "3": 374,
+                "4": 393,
+                "5": 428,
+                "6": 454,
+                "7": 492,
+                "8": 578,
+                "9": 627
+              },
+              "ancho_cm": 70
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3053_00_00_001.eps"
+        },
+        {
+          "config_index": 1,
+          "componentes": [
+            "Alto de servicio para grupo filtrante Pr 35",
+            "2 Puertas hasta H126",
+            "6 Estantes regulables",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PAGB..126",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para grupo filtrante Pr 35"
+            ],
+            "componentes": [
+              "6 Estantes regulables",
+              "1 Piso con protector de acero inox"
+            ],
+            "frente_puerta": [
+              "Puerta PAGB..126"
+            ],
+            "restricciones": [
+              "2 Puertas hasta H126"
+            ],
+            "otros": [
+              "1 Piso fijo"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas hasta H126",
+                "texto_normalizado": "2 puertas hasta h126",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "6 Estantes regulables",
+                "texto_normalizado": "6 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso fijo",
+                "texto_normalizado": "1 piso fijo",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso con protector de acero inox",
+                "texto_normalizado": "1 piso con protector de acero inox",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PAGB..126",
+                "texto_normalizado": "puerta pagb..126",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 6,
+              "n_lineas_limpias": 6,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "frente_puerta": 1,
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "1 Piso fijo"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AG 80 126",
+              "mano": null,
+              "precios": {
+                "1": 383,
+                "2": 411,
+                "3": 422,
+                "4": 445,
+                "5": 487,
+                "6": 519,
+                "7": 566,
+                "8": 671,
+                "9": 730
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AG 90 126",
+              "mano": null,
+              "precios": {
+                "1": 383,
+                "2": 411,
+                "3": 422,
+                "4": 445,
+                "5": 487,
+                "6": 519,
+                "7": 566,
+                "8": 671,
+                "9": 730
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AG 100 126",
+              "mano": null,
+              "precios": {
+                "1": 423,
+                "2": 461,
+                "3": 475,
+                "4": 505,
+                "5": 559,
+                "6": 598,
+                "7": 659,
+                "8": 793,
+                "9": 846
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AG 120 126",
+              "mano": null,
+              "precios": {
+                "1": 444,
+                "2": 481,
+                "3": 495,
+                "4": 525,
+                "5": 579,
+                "6": 619,
+                "7": 680,
+                "8": 814,
+                "9": 891
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3053-2P_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.44"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3052,
+      "titulo_seccion": "Altos para grupo filtrante H variable",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio para grupo filtrante Pr 35",
+            "1 Puerta hasta H96",
+            "4 Estantes regulables",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PAGB..96",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para grupo filtrante Pr 35"
+            ],
+            "componentes": [
+              "4 Estantes regulables",
+              "1 Piso con protector de acero inox"
+            ],
+            "frente_puerta": [
+              "Puerta PAGB..96"
+            ],
+            "restricciones": [
+              "1 Puerta hasta H96"
+            ],
+            "otros": [
+              "1 Piso fijo"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta hasta H96",
+                "texto_normalizado": "1 puerta hasta h96",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "4 Estantes regulables",
+                "texto_normalizado": "4 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso fijo",
+                "texto_normalizado": "1 piso fijo",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso con protector de acero inox",
+                "texto_normalizado": "1 piso con protector de acero inox",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PAGB..96",
+                "texto_normalizado": "puerta pagb..96",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 6,
+              "n_lineas_limpias": 6,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "frente_puerta": 1,
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "1 Piso fijo"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AG 60 96",
+              "mano": "I / D",
+              "precios": {
+                "1": 280,
+                "2": 296,
+                "3": 301,
+                "4": 312,
+                "5": 336,
+                "6": 354,
+                "7": 380,
+                "8": 438,
+                "9": 469
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AG 70 96",
+              "mano": "I / D",
+              "precios": {
+                "1": 319,
+                "2": 338,
+                "3": 345,
+                "4": 360,
+                "5": 389,
+                "6": 412,
+                "7": 446,
+                "8": 520,
+                "9": 560
+              },
+              "ancho_cm": 70
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3052_00_00_001.eps"
+        },
+        {
+          "config_index": 1,
+          "componentes": [
+            "Alto de servicio para grupo filtrante Pr 35",
+            "2 Puertas hasta H96",
+            "4 Estantes regulables",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PAGB..96",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para grupo filtrante Pr 35"
+            ],
+            "componentes": [
+              "4 Estantes regulables",
+              "1 Piso con protector de acero inox"
+            ],
+            "frente_puerta": [
+              "Puerta PAGB..96"
+            ],
+            "restricciones": [
+              "2 Puertas hasta H96"
+            ],
+            "otros": [
+              "1 Piso fijo"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas hasta H96",
+                "texto_normalizado": "2 puertas hasta h96",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "4 Estantes regulables",
+                "texto_normalizado": "4 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso fijo",
+                "texto_normalizado": "1 piso fijo",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso con protector de acero inox",
+                "texto_normalizado": "1 piso con protector de acero inox",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PAGB..96",
+                "texto_normalizado": "puerta pagb..96",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 6,
+              "n_lineas_limpias": 6,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "frente_puerta": 1,
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "1 Piso fijo"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AG 80 96",
+              "mano": null,
+              "precios": {
+                "1": 358,
+                "2": 380,
+                "3": 389,
+                "4": 407,
+                "5": 442,
+                "6": 471,
+                "7": 512,
+                "8": 603,
+                "9": 651
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AG 90 96",
+              "mano": null,
+              "precios": {
+                "1": 358,
+                "2": 380,
+                "3": 389,
+                "4": 407,
+                "5": 442,
+                "6": 471,
+                "7": 512,
+                "8": 603,
+                "9": 651
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AG 100 96",
+              "mano": null,
+              "precios": {
+                "1": 366,
+                "2": 396,
+                "3": 407,
+                "4": 429,
+                "5": 476,
+                "6": 510,
+                "7": 564,
+                "8": 681,
+                "9": 743
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AG 120 96",
+              "mano": null,
+              "precios": {
+                "1": 416,
+                "2": 447,
+                "3": 457,
+                "4": 480,
+                "5": 527,
+                "6": 561,
+                "7": 614,
+                "8": 730,
+                "9": 793
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3052-2P_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.44"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3051,
+      "titulo_seccion": "Altos para grupo filtrante H variable",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio para grupo filtrante Pr 35",
+            "1 Puerta hasta H78",
+            "2 Estantes regulables",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PAGB..78",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para grupo filtrante Pr 35"
+            ],
+            "componentes": [
+              "2 Estantes regulables",
+              "1 Piso con protector de acero inox"
+            ],
+            "frente_puerta": [
+              "Puerta PAGB..78"
+            ],
+            "restricciones": [
+              "1 Puerta hasta H78"
+            ],
+            "otros": [
+              "1 Piso fijo"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta hasta H78",
+                "texto_normalizado": "1 puerta hasta h78",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Estantes regulables",
+                "texto_normalizado": "2 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso fijo",
+                "texto_normalizado": "1 piso fijo",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso con protector de acero inox",
+                "texto_normalizado": "1 piso con protector de acero inox",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PAGB..78",
+                "texto_normalizado": "puerta pagb..78",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 6,
+              "n_lineas_limpias": 6,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "frente_puerta": 1,
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "1 Piso fijo"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AG 60 78",
+              "mano": "I / D",
+              "precios": {
+                "1": 246,
+                "2": 257,
+                "3": 262,
+                "4": 272,
+                "5": 288,
+                "6": 300,
+                "7": 318,
+                "8": 360,
+                "9": 383
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AG 70 78",
+              "mano": "I / D",
+              "precios": {
+                "1": 279,
+                "2": 293,
+                "3": 299,
+                "4": 311,
+                "5": 331,
+                "6": 346,
+                "7": 369,
+                "8": 422,
+                "9": 451
+              },
+              "ancho_cm": 70
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3051_00_00_001.eps"
+        },
+        {
+          "config_index": 1,
+          "componentes": [
+            "Alto de servicio para grupo filtrante Pr 35",
+            "2 Puertas hasta H78",
+            "2 Estantes regulables",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PAGB..78",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para grupo filtrante Pr 35"
+            ],
+            "componentes": [
+              "2 Estantes regulables",
+              "1 Piso con protector de acero inox"
+            ],
+            "frente_puerta": [
+              "Puerta PAGB..78"
+            ],
+            "restricciones": [
+              "2 Puertas hasta H78"
+            ],
+            "otros": [
+              "1 Piso fijo"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas hasta H78",
+                "texto_normalizado": "2 puertas hasta h78",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Estantes regulables",
+                "texto_normalizado": "2 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso fijo",
+                "texto_normalizado": "1 piso fijo",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso con protector de acero inox",
+                "texto_normalizado": "1 piso con protector de acero inox",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PAGB..78",
+                "texto_normalizado": "puerta pagb..78",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 6,
+              "n_lineas_limpias": 6,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "frente_puerta": 1,
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "1 Piso fijo"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AG 80 78",
+              "mano": null,
+              "precios": {
+                "1": 311,
+                "2": 328,
+                "3": 335,
+                "4": 349,
+                "5": 374,
+                "6": 392,
+                "7": 420,
+                "8": 484,
+                "9": 519
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AG 90 78",
+              "mano": null,
+              "precios": {
+                "1": 311,
+                "2": 328,
+                "3": 335,
+                "4": 349,
+                "5": 374,
+                "6": 392,
+                "7": 420,
+                "8": 484,
+                "9": 519
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AG 100 78",
+              "mano": null,
+              "precios": {
+                "1": 339,
+                "2": 362,
+                "3": 371,
+                "4": 391,
+                "5": 423,
+                "6": 447,
+                "7": 483,
+                "8": 567,
+                "9": 613
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AG 120 78",
+              "mano": null,
+              "precios": {
+                "1": 361,
+                "2": 384,
+                "3": 393,
+                "4": 413,
+                "5": 445,
+                "6": 469,
+                "7": 505,
+                "8": 588,
+                "9": 635
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3051-2P_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.44"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3841,
+      "titulo_seccion": "Altos para grupo filtrante H78",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para grupo filtrante Pr 35"
+          ],
+          "contexto_compartido": [
+            "2 Puertas abatibles H42",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox",
+            "Puerta superior PAA..42S",
+            "Puerta inferior PAA..42I"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para grupo filtrante Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio abatible para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AGA 60 84",
+              "mano": null,
+              "precios": {
+                "1": 373,
+                "2": 394,
+                "3": 404,
+                "4": 425,
+                "5": 458,
+                "6": 482,
+                "7": 519,
+                "8": 602,
+                "9": 644
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AGA 70 84",
+              "mano": null,
+              "precios": {
+                "1": 384,
+                "2": 405,
+                "3": 415,
+                "4": 437,
+                "5": 471,
+                "6": 495,
+                "7": 533,
+                "8": 618,
+                "9": 660
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "AGA 80 84",
+              "mano": null,
+              "precios": {
+                "1": 395,
+                "2": 417,
+                "3": 427,
+                "4": 449,
+                "5": 483,
+                "6": 508,
+                "7": 546,
+                "8": 632,
+                "9": 675
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AGA 90 84",
+              "mano": null,
+              "precios": {
+                "1": 411,
+                "2": 434,
+                "3": 444,
+                "4": 467,
+                "5": 502,
+                "6": 528,
+                "7": 567,
+                "8": 655,
+                "9": 699
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AGA 100 84",
+              "mano": null,
+              "precios": {
+                "1": 462,
+                "2": 488,
+                "3": 500,
+                "4": 526,
+                "5": 565,
+                "6": 596,
+                "7": 639,
+                "8": 739,
+                "9": 788
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AGA 105 84",
+              "mano": null,
+              "precios": {
+                "1": 487,
+                "2": 515,
+                "3": 528,
+                "4": 555,
+                "5": 596,
+                "6": 629,
+                "7": 674,
+                "8": 781,
+                "9": 831
+              },
+              "ancho_cm": 105
+            },
+            {
+              "referencia": "AGA 120 84",
+              "mano": null,
+              "precios": {
+                "1": 504,
+                "2": 532,
+                "3": 545,
+                "4": 572,
+                "5": 613,
+                "6": 646,
+                "7": 691,
+                "8": 798,
+                "9": 852
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/38/3841_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.45"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3842,
+      "titulo_seccion": "Altos para grupo filtrante H78",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio plegable para grupo filtrante Pr 35",
+            "2 Puertas plegables H42",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puertas PAGPB..84",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio plegable para grupo filtrante Pr 35"
+            ],
+            "componentes": [
+              "2 Puertas plegables H42",
+              "1 Piso con protector de acero inox"
+            ],
+            "otros": [
+              "1 Piso fijo",
+              "Puertas PAGPB..84"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio plegable para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio plegable para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas plegables H42",
+                "texto_normalizado": "2 puertas plegables h42",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso fijo",
+                "texto_normalizado": "1 piso fijo",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso con protector de acero inox",
+                "texto_normalizado": "1 piso con protector de acero inox",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puertas PAGPB..84",
+                "texto_normalizado": "puertas pagpb..84",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 5,
+              "n_lineas_limpias": 5,
+              "n_lineas_fusionadas": 5,
+              "n_lineas_totales": 5,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "1 Piso fijo",
+                "Puertas PAGPB..84"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AGP 60 84",
+              "mano": null,
+              "precios": {
+                "1": 397,
+                "2": 418,
+                "3": 428,
+                "4": 449,
+                "5": 482,
+                "6": 506,
+                "7": 543,
+                "8": 626,
+                "9": 668
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AGP 70 84",
+              "mano": null,
+              "precios": {
+                "1": 408,
+                "2": 430,
+                "3": 440,
+                "4": 461,
+                "5": 495,
+                "6": 520,
+                "7": 557,
+                "8": 642,
+                "9": 684
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "AGP 80 84",
+              "mano": null,
+              "precios": {
+                "1": 419,
+                "2": 442,
+                "3": 452,
+                "4": 474,
+                "5": 508,
+                "6": 533,
+                "7": 571,
+                "8": 656,
+                "9": 699
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AGP 90 84",
+              "mano": null,
+              "precios": {
+                "1": 436,
+                "2": 459,
+                "3": 469,
+                "4": 492,
+                "5": 527,
+                "6": 553,
+                "7": 592,
+                "8": 680,
+                "9": 724
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AGP 100 84",
+              "mano": null,
+              "precios": {
+                "1": 493,
+                "2": 519,
+                "3": 531,
+                "4": 557,
+                "5": 596,
+                "6": 627,
+                "7": 670,
+                "8": 770,
+                "9": 818
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AGP 105 84",
+              "mano": null,
+              "precios": {
+                "1": 520,
+                "2": 548,
+                "3": 561,
+                "4": 588,
+                "5": 629,
+                "6": 662,
+                "7": 707,
+                "8": 814,
+                "9": 864
+              },
+              "ancho_cm": 105
+            },
+            {
+              "referencia": "AGP 120 84",
+              "mano": null,
+              "precios": {
+                "1": 537,
+                "2": 565,
+                "3": 578,
+                "4": 605,
+                "5": 646,
+                "6": 679,
+                "7": 724,
+                "8": 831,
+                "9": 885
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/38/3842_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.45"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3441,
+      "titulo_seccion": "Altos para grupo filtrante H78",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para grupo filtrante Pr 35"
+          ],
+          "contexto_compartido": [
+            "2 Puertas abatibles H39",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox",
+            "Puerta superior PAA..39S",
+            "Puerta inferior PAA..39I"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para grupo filtrante Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio abatible para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AGA 60 78",
+              "mano": null,
+              "precios": {
+                "1": 368,
+                "2": 389,
+                "3": 399,
+                "4": 419,
+                "5": 452,
+                "6": 476,
+                "7": 512,
+                "8": 594,
+                "9": 635
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AGA 70 78",
+              "mano": null,
+              "precios": {
+                "1": 379,
+                "2": 400,
+                "3": 410,
+                "4": 430,
+                "5": 463,
+                "6": 488,
+                "7": 524,
+                "8": 607,
+                "9": 649
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "AGA 80 78",
+              "mano": null,
+              "precios": {
+                "1": 390,
+                "2": 411,
+                "3": 421,
+                "4": 442,
+                "5": 475,
+                "6": 500,
+                "7": 537,
+                "8": 621,
+                "9": 663
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AGA 90 78",
+              "mano": null,
+              "precios": {
+                "1": 406,
+                "2": 428,
+                "3": 438,
+                "4": 460,
+                "5": 494,
+                "6": 520,
+                "7": 558,
+                "8": 644,
+                "9": 687
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AGA 100 78",
+              "mano": null,
+              "precios": {
+                "1": 456,
+                "2": 482,
+                "3": 494,
+                "4": 518,
+                "5": 556,
+                "6": 586,
+                "7": 628,
+                "8": 726,
+                "9": 774
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AGA 105 78",
+              "mano": null,
+              "precios": {
+                "1": 481,
+                "2": 509,
+                "3": 521,
+                "4": 547,
+                "5": 587,
+                "6": 619,
+                "7": 663,
+                "8": 767,
+                "9": 816
+              },
+              "ancho_cm": 105
+            },
+            {
+              "referencia": "AGA 120 78",
+              "mano": null,
+              "precios": {
+                "1": 498,
+                "2": 526,
+                "3": 538,
+                "4": 564,
+                "5": 604,
+                "6": 636,
+                "7": 680,
+                "8": 784,
+                "9": 837
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/34/3441_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.45"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3442,
+      "titulo_seccion": "Altos para grupo filtrante H78",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio plegable para grupo filtrante Pr 35",
+            "2 Puertas plegables H39",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puertas PAGPB..78",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio plegable para grupo filtrante Pr 35"
+            ],
+            "componentes": [
+              "2 Puertas plegables H39",
+              "1 Piso con protector de acero inox"
+            ],
+            "otros": [
+              "1 Piso fijo",
+              "Puertas PAGPB..78"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio plegable para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio plegable para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas plegables H39",
+                "texto_normalizado": "2 puertas plegables h39",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso fijo",
+                "texto_normalizado": "1 piso fijo",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Piso con protector de acero inox",
+                "texto_normalizado": "1 piso con protector de acero inox",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puertas PAGPB..78",
+                "texto_normalizado": "puertas pagpb..78",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 5,
+              "n_lineas_limpias": 5,
+              "n_lineas_fusionadas": 5,
+              "n_lineas_totales": 5,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 2,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "1 Piso fijo",
+                "Puertas PAGPB..78"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AGP 60 78",
+              "mano": null,
+              "precios": {
+                "1": 393,
+                "2": 414,
+                "3": 424,
+                "4": 445,
+                "5": 478,
+                "6": 502,
+                "7": 540,
+                "8": 622,
+                "9": 662
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AGP 70 78",
+              "mano": null,
+              "precios": {
+                "1": 404,
+                "2": 426,
+                "3": 436,
+                "4": 457,
+                "5": 491,
+                "6": 516,
+                "7": 554,
+                "8": 638,
+                "9": 678
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "AGP 80 78",
+              "mano": null,
+              "precios": {
+                "1": 415,
+                "2": 438,
+                "3": 448,
+                "4": 470,
+                "5": 504,
+                "6": 529,
+                "7": 567,
+                "8": 652,
+                "9": 693
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AGP 90 78",
+              "mano": null,
+              "precios": {
+                "1": 432,
+                "2": 455,
+                "3": 465,
+                "4": 488,
+                "5": 523,
+                "6": 549,
+                "7": 588,
+                "8": 676,
+                "9": 718
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AGP 100 78",
+              "mano": null,
+              "precios": {
+                "1": 489,
+                "2": 515,
+                "3": 527,
+                "4": 553,
+                "5": 592,
+                "6": 623,
+                "7": 666,
+                "8": 766,
+                "9": 812
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AGP 105 78",
+              "mano": null,
+              "precios": {
+                "1": 516,
+                "2": 544,
+                "3": 557,
+                "4": 584,
+                "5": 625,
+                "6": 658,
+                "7": 703,
+                "8": 810,
+                "9": 857
+              },
+              "ancho_cm": 105
+            },
+            {
+              "referencia": "AGP 120 78",
+              "mano": null,
+              "precios": {
+                "1": 533,
+                "2": 561,
+                "3": 574,
+                "4": 601,
+                "5": 642,
+                "6": 675,
+                "7": 720,
+                "8": 827,
+                "9": 878
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/34/3442_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.45"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3642,
+      "titulo_seccion": "Altos para grupo filtrante H54",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio basculante para grupo filtrante Pr 35"
+          ],
+          "contexto_compartido": [
+            "1 Puerta basculante H60",
+            "1 Piso fijo",
+            "1 Piso con protector de acero inox",
+            "Puerta PAB..60"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio basculante para grupo filtrante Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio basculante para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio basculante para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AGB 60 60",
+              "mano": null,
+              "precios": {
+                "1": 355,
+                "2": 369,
+                "3": 375,
+                "4": 388,
+                "5": 408,
+                "6": 423,
+                "7": 445,
+                "8": 495,
+                "9": 523
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AGB 70 60",
+              "mano": null,
+              "precios": {
+                "1": 366,
+                "2": 380,
+                "3": 386,
+                "4": 399,
+                "5": 419,
+                "6": 435,
+                "7": 457,
+                "8": 507,
+                "9": 536
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "AGB 80 60",
+              "mano": null,
+              "precios": {
+                "1": 377,
+                "2": 390,
+                "3": 396,
+                "4": 410,
+                "5": 430,
+                "6": 446,
+                "7": 468,
+                "8": 519,
+                "9": 548
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AGB 90 60",
+              "mano": null,
+              "precios": {
+                "1": 392,
+                "2": 406,
+                "3": 412,
+                "4": 426,
+                "5": 447,
+                "6": 463,
+                "7": 486,
+                "8": 539,
+                "9": 569
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AGB 100 60",
+              "mano": null,
+              "precios": {
+                "1": 425,
+                "2": 441,
+                "3": 448,
+                "4": 464,
+                "5": 487,
+                "6": 506,
+                "7": 531,
+                "8": 592,
+                "9": 623
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AGB 105 60",
+              "mano": null,
+              "precios": {
+                "1": 441,
+                "2": 459,
+                "3": 466,
+                "4": 482,
+                "5": 507,
+                "6": 526,
+                "7": 554,
+                "8": 618,
+                "9": 650
+              },
+              "ancho_cm": 105
+            },
+            {
+              "referencia": "AGB 120 60",
+              "mano": null,
+              "precios": {
+                "1": 459,
+                "2": 476,
+                "3": 484,
+                "4": 500,
+                "5": 524,
+                "6": 544,
+                "7": 571,
+                "8": 635,
+                "9": 671
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/36/3642_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.46"
+        ],
+        "global_page_numbers": [
+          7
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3574,
+      "titulo_seccion": "Altos para grupo filtrante H54",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para grupo filtrante Pr 35"
+          ],
+          "contexto_compartido": [
+            "1 Puerta abatible H54",
+            "1 Piso con protector de acero inox",
+            "Puerta PAA..54"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para grupo filtrante Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio abatible para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AGA 60 54",
+              "mano": null,
+              "precios": {
+                "1": 241,
+                "2": 253,
+                "3": 259,
+                "4": 272,
+                "5": 290,
+                "6": 304,
+                "7": 324,
+                "8": 371,
+                "9": 395
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AGA 70 54",
+              "mano": null,
+              "precios": {
+                "1": 260,
+                "2": 272,
+                "3": 279,
+                "4": 292,
+                "5": 311,
+                "6": 325,
+                "7": 345,
+                "8": 393,
+                "9": 419
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "AGA 80 54",
+              "mano": null,
+              "precios": {
+                "1": 272,
+                "2": 284,
+                "3": 291,
+                "4": 304,
+                "5": 323,
+                "6": 338,
+                "7": 360,
+                "8": 408,
+                "9": 434
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AGA 90 54",
+              "mano": null,
+              "precios": {
+                "1": 285,
+                "2": 297,
+                "3": 304,
+                "4": 318,
+                "5": 337,
+                "6": 353,
+                "7": 375,
+                "8": 425,
+                "9": 451
+              },
+              "ancho_cm": 90
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/35/3574_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.46"
+        ],
+        "global_page_numbers": [
+          7
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3541,
+      "titulo_seccion": "Altos para grupo filtrante H54",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio abatible para grupo filtrante Pr 35"
+          ],
+          "contexto_compartido": [
+            "1 Puerta abatible H48",
+            "1 Piso con protector de acero inox",
+            "Puerta PAA..48"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio abatible para grupo filtrante Pr 35"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio abatible para grupo filtrante Pr 35",
+                "texto_normalizado": "alto de servicio abatible para grupo filtrante pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "descripcion_base": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AGA 60 48",
+              "mano": null,
+              "precios": {
+                "1": 239,
+                "2": 251,
+                "3": 256,
+                "4": 268,
+                "5": 285,
+                "6": 298,
+                "7": 317,
+                "8": 361,
+                "9": 384
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "AGA 70 48",
+              "mano": null,
+              "precios": {
+                "1": 257,
+                "2": 269,
+                "3": 274,
+                "4": 286,
+                "5": 304,
+                "6": 317,
+                "7": 336,
+                "8": 380,
+                "9": 404
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "AGA 80 48",
+              "mano": null,
+              "precios": {
+                "1": 267,
+                "2": 279,
+                "3": 284,
+                "4": 296,
+                "5": 314,
+                "6": 327,
+                "7": 347,
+                "8": 391,
+                "9": 415
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AGA 90 48",
+              "mano": null,
+              "precios": {
+                "1": 280,
+                "2": 292,
+                "3": 298,
+                "4": 310,
+                "5": 328,
+                "6": 342,
+                "7": 362,
+                "8": 408,
+                "9": 433
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AGA 100 48",
+              "mano": null,
+              "precios": {
+                "1": 322,
+                "2": 336,
+                "3": 342,
+                "4": 355,
+                "5": 376,
+                "6": 392,
+                "7": 414,
+                "8": 466,
+                "9": 493
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AGA 105 48",
+              "mano": null,
+              "precios": {
+                "1": 342,
+                "2": 357,
+                "3": 363,
+                "4": 377,
+                "5": 399,
+                "6": 416,
+                "7": 439,
+                "8": 495,
+                "9": 523
+              },
+              "ancho_cm": 105
+            },
+            {
+              "referencia": "AGA 120 48",
+              "mano": null,
+              "precios": {
+                "1": 359,
+                "2": 374,
+                "3": 380,
+                "4": 394,
+                "5": 416,
+                "6": 433,
+                "7": 456,
+                "8": 512,
+                "9": 542
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/35/3541_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.46"
+        ],
+        "global_page_numbers": [
+          7
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 8655,
+      "titulo_seccion": "Protectores para zona de extracción",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Protector acero inox para costado de módulo alto"
+          ],
+          "contexto_compartido": [
+            "Color principal",
+            "Acero",
+            "575 Inox",
+            "Pliegue de 1,5 cm"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Protector acero inox para costado de módulo alto"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Protector acero inox para costado de módulo alto",
+                "texto_normalizado": "protector acero inox para costado de módulo alto",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Protector acero inox para costado de módulo alto"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "PRX 24 C15",
+              "mano": null,
+              "precios": {
+                "1": 13
+              }
+            },
+            {
+              "referencia": "PRX 48 C15",
+              "mano": null,
+              "precios": {
+                "1": 21
+              }
+            },
+            {
+              "referencia": "PRX 60 C15",
+              "mano": null,
+              "precios": {
+                "1": 26
+              }
+            },
+            {
+              "referencia": "PRX 78 C15",
+              "mano": null,
+              "precios": {
+                "1": 31
+              }
+            },
+            {
+              "referencia": "PRX 84 C15",
+              "mano": null,
+              "precios": {
+                "1": 35
+              }
+            },
+            {
+              "referencia": "PRX 90 C15",
+              "mano": null,
+              "precios": {
+                "1": 39
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/6/60/605-8655_00_00_001.eps",
+          "codigos_numericos": [
+            "605-8655"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.47"
+        ],
+        "global_page_numbers": [
+          8
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": "605-8655"
+      }
+    },
+    {
+      "id_modulo": 8656,
+      "titulo_seccion": "Protectores para zona de extracción",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Protector acero inox para costado de módulo alto",
+            "Pliegue de 2,5 cm"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Protector acero inox para costado de módulo alto",
+              "Pliegue de 2,5 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Protector acero inox para costado de módulo alto",
+                "texto_normalizado": "protector acero inox para costado de módulo alto",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Pliegue de 2,5 cm",
+                "texto_normalizado": "pliegue de 2,5 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Protector acero inox para costado de módulo alto",
+                "Pliegue de 2,5 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "PRX 24 C25",
+              "mano": null,
+              "precios": {
+                "1": 13
+              }
+            },
+            {
+              "referencia": "PRX 48 C25",
+              "mano": null,
+              "precios": {
+                "1": 21
+              }
+            },
+            {
+              "referencia": "PRX 60 C25",
+              "mano": null,
+              "precios": {
+                "1": 27
+              }
+            },
+            {
+              "referencia": "PRX 78 C25",
+              "mano": null,
+              "precios": {
+                "1": 32
+              }
+            },
+            {
+              "referencia": "PRX 84 C25",
+              "mano": null,
+              "precios": {
+                "1": 36
+              }
+            },
+            {
+              "referencia": "PRX 90 C25",
+              "mano": null,
+              "precios": {
+                "1": 40
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/6/60/605-8656_00_00_001.eps",
+          "codigos_numericos": [
+            "605-8656"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.47"
+        ],
+        "global_page_numbers": [
+          8
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": "605-8656"
+      }
+    },
+    {
+      "id_modulo": 3018,
+      "titulo_seccion": "Altos para campana H variable",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio para campana Pr 35",
+            "1 Puerta hasta H78",
+            "1 Estantería interior"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PACB..78",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para campana Pr 35"
+            ],
+            "frente_puerta": [
+              "Puerta PACB..78"
+            ],
+            "restricciones": [
+              "1 Puerta hasta H78"
+            ],
+            "otros": [
+              "1 Estantería interior"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para campana Pr 35",
+                "texto_normalizado": "alto de servicio para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta hasta H78",
+                "texto_normalizado": "1 puerta hasta h78",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Estantería interior",
+                "texto_normalizado": "1 estantería interior",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PACB..78",
+                "texto_normalizado": "puerta pacb..78",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "frente_puerta": 1,
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "1 Estantería interior"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AC 60 78 EI",
+              "mano": "I / D",
+              "precios": {
+                "1": 111,
+                "2": 120,
+                "3": 124,
+                "4": 132,
+                "5": 148,
+                "6": 160,
+                "7": 178,
+                "8": 220,
+                "9": 243
+              },
+              "ancho_cm": 60
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3018_00_00_001.eps"
+        },
+        {
+          "config_index": 1,
+          "componentes": [
+            "Alto de servicio para campana Pr 35",
+            "2 Puertas hasta H78",
+            "1 Estantería interior"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PACB..78",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para campana Pr 35"
+            ],
+            "frente_puerta": [
+              "Puerta PACB..78"
+            ],
+            "restricciones": [
+              "2 Puertas hasta H78"
+            ],
+            "otros": [
+              "1 Estantería interior"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para campana Pr 35",
+                "texto_normalizado": "alto de servicio para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas hasta H78",
+                "texto_normalizado": "2 puertas hasta h78",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Estantería interior",
+                "texto_normalizado": "1 estantería interior",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PACB..78",
+                "texto_normalizado": "puerta pacb..78",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "frente_puerta": 1,
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "1 Estantería interior"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AC 80 78 EI",
+              "mano": null,
+              "precios": {
+                "1": 154,
+                "2": 168,
+                "3": 174,
+                "4": 185,
+                "5": 210,
+                "6": 228,
+                "7": 256,
+                "8": 320,
+                "9": 355
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AC 90 78 EI",
+              "mano": null,
+              "precios": {
+                "1": 154,
+                "2": 168,
+                "3": 174,
+                "4": 185,
+                "5": 210,
+                "6": 228,
+                "7": 256,
+                "8": 320,
+                "9": 355
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AC 100 78 EI",
+              "mano": null,
+              "precios": {
+                "1": 201,
+                "2": 220,
+                "3": 226,
+                "4": 241,
+                "5": 274,
+                "6": 296,
+                "7": 332,
+                "8": 414,
+                "9": 461
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AC 120 78 EI",
+              "mano": null,
+              "precios": {
+                "1": 201,
+                "2": 220,
+                "3": 226,
+                "4": 241,
+                "5": 274,
+                "6": 296,
+                "7": 332,
+                "8": 414,
+                "9": 461
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3018-2P_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.39"
+        ],
+        "global_page_numbers": [
+          10
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3016,
+      "titulo_seccion": "Altos para campana H variable",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio para campana Pr 35",
+            "1 Puerta hasta H126",
+            "6 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PACB..126",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para campana Pr 35"
+            ],
+            "componentes": [
+              "6 Estantes regulables"
+            ],
+            "frente_puerta": [
+              "Puerta PACB..126"
+            ],
+            "restricciones": [
+              "1 Puerta hasta H126"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para campana Pr 35",
+                "texto_normalizado": "alto de servicio para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta hasta H126",
+                "texto_normalizado": "1 puerta hasta h126",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "6 Estantes regulables",
+                "texto_normalizado": "6 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PACB..126",
+                "texto_normalizado": "puerta pacb..126",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 1,
+                "frente_puerta": 1,
+                "restricciones": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AC 60 126",
+              "mano": "I / D",
+              "precios": {
+                "1": 181,
+                "2": 200,
+                "3": 207,
+                "4": 222,
+                "5": 249,
+                "6": 269,
+                "7": 299,
+                "8": 366,
+                "9": 405
+              },
+              "ancho_cm": 60
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3016_00_00_001.eps"
+        },
+        {
+          "config_index": 1,
+          "componentes": [
+            "Alto de servicio para campana Pr 35",
+            "2 Puertas hasta H126",
+            "6 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PACB..126",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para campana Pr 35"
+            ],
+            "componentes": [
+              "6 Estantes regulables"
+            ],
+            "frente_puerta": [
+              "Puerta PACB..126"
+            ],
+            "restricciones": [
+              "2 Puertas hasta H126"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para campana Pr 35",
+                "texto_normalizado": "alto de servicio para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas hasta H126",
+                "texto_normalizado": "2 puertas hasta h126",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "6 Estantes regulables",
+                "texto_normalizado": "6 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PACB..126",
+                "texto_normalizado": "puerta pacb..126",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 1,
+                "frente_puerta": 1,
+                "restricciones": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AC 80 126",
+              "mano": null,
+              "precios": {
+                "1": 240,
+                "2": 268,
+                "3": 279,
+                "4": 302,
+                "5": 344,
+                "6": 376,
+                "7": 423,
+                "8": 528,
+                "9": 587
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AC 90 126",
+              "mano": null,
+              "precios": {
+                "1": 240,
+                "2": 268,
+                "3": 279,
+                "4": 302,
+                "5": 344,
+                "6": 376,
+                "7": 423,
+                "8": 528,
+                "9": 587
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AC 100 126",
+              "mano": null,
+              "precios": {
+                "1": 311,
+                "2": 347,
+                "3": 361,
+                "4": 391,
+                "5": 445,
+                "6": 486,
+                "7": 547,
+                "8": 682,
+                "9": 758
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AC 120 126",
+              "mano": null,
+              "precios": {
+                "1": 311,
+                "2": 347,
+                "3": 361,
+                "4": 391,
+                "5": 445,
+                "6": 486,
+                "7": 547,
+                "8": 682,
+                "9": 758
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3016-2P_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.39"
+        ],
+        "global_page_numbers": [
+          10
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3015,
+      "titulo_seccion": "Altos para campana H variable",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio para campana Pr 35",
+            "1 Puerta hasta H96",
+            "4 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PACB..96",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para campana Pr 35"
+            ],
+            "componentes": [
+              "4 Estantes regulables"
+            ],
+            "frente_puerta": [
+              "Puerta PACB..96"
+            ],
+            "restricciones": [
+              "1 Puerta hasta H96"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para campana Pr 35",
+                "texto_normalizado": "alto de servicio para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta hasta H96",
+                "texto_normalizado": "1 puerta hasta h96",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "4 Estantes regulables",
+                "texto_normalizado": "4 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PACB..96",
+                "texto_normalizado": "puerta pacb..96",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 1,
+                "frente_puerta": 1,
+                "restricciones": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AC 60 96",
+              "mano": "I / D",
+              "precios": {
+                "1": 161,
+                "2": 177,
+                "3": 182,
+                "4": 193,
+                "5": 217,
+                "6": 235,
+                "7": 261,
+                "8": 319,
+                "9": 350
+              },
+              "ancho_cm": 60
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3015_00_00_001.eps"
+        },
+        {
+          "config_index": 1,
+          "componentes": [
+            "Alto de servicio para campana Pr 35",
+            "2 Puertas hasta H96",
+            "4 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PACB..96",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para campana Pr 35"
+            ],
+            "componentes": [
+              "4 Estantes regulables"
+            ],
+            "frente_puerta": [
+              "Puerta PACB..96"
+            ],
+            "restricciones": [
+              "2 Puertas hasta H96"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para campana Pr 35",
+                "texto_normalizado": "alto de servicio para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Puertas hasta H96",
+                "texto_normalizado": "2 puertas hasta h96",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "4 Estantes regulables",
+                "texto_normalizado": "4 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PACB..96",
+                "texto_normalizado": "puerta pacb..96",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 1,
+                "frente_puerta": 1,
+                "restricciones": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AC 80 96",
+              "mano": null,
+              "precios": {
+                "1": 215,
+                "2": 237,
+                "3": 246,
+                "4": 264,
+                "5": 299,
+                "6": 328,
+                "7": 369,
+                "8": 460,
+                "9": 508
+              },
+              "ancho_cm": 80
+            },
+            {
+              "referencia": "AC 90 96",
+              "mano": null,
+              "precios": {
+                "1": 215,
+                "2": 237,
+                "3": 246,
+                "4": 264,
+                "5": 299,
+                "6": 328,
+                "7": 369,
+                "8": 460,
+                "9": 508
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "AC 100 96",
+              "mano": null,
+              "precios": {
+                "1": 279,
+                "2": 308,
+                "3": 319,
+                "4": 342,
+                "5": 387,
+                "6": 424,
+                "7": 477,
+                "8": 593,
+                "9": 655
+              },
+              "ancho_cm": 100
+            },
+            {
+              "referencia": "AC 120 96",
+              "mano": null,
+              "precios": {
+                "1": 279,
+                "2": 308,
+                "3": 319,
+                "4": 342,
+                "5": 387,
+                "6": 424,
+                "7": 477,
+                "8": 593,
+                "9": 655
+              },
+              "ancho_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3015-2P_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.39"
+        ],
+        "global_page_numbers": [
+          10
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 3013,
+      "titulo_seccion": "Altos para campana H variable",
+      "plataformas": [
+        "A"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Alto de servicio para campana Pr 35",
+            "1 Puerta hasta H78",
+            "2 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PACB..78",
+          "texto_clasificado": {
+            "descripcion_base": [
+              "Alto de servicio para campana Pr 35"
+            ],
+            "componentes": [
+              "2 Estantes regulables"
+            ],
+            "frente_puerta": [
+              "Puerta PACB..78"
+            ],
+            "restricciones": [
+              "1 Puerta hasta H78"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Alto de servicio para campana Pr 35",
+                "texto_normalizado": "alto de servicio para campana pr 35",
+                "categoria": "descripcion_base",
+                "regla_activada": "R5_descripcion_base",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta hasta H78",
+                "texto_normalizado": "1 puerta hasta h78",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Estantes regulables",
+                "texto_normalizado": "2 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PACB..78",
+                "texto_normalizado": "puerta pacb..78",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "descripcion_base": 1,
+                "componentes": 1,
+                "frente_puerta": 1,
+                "restricciones": 1
+              },
+              "lineas_en_otros": [],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "AC 60 78",
+              "mano": "I / D",
+              "precios": {
+                "1": 127,
+                "2": 138,
+                "3": 143,
+                "4": 153,
+                "5": 169,
+                "6": 181,
+                "7": 199,
+                "8": 241,
+                "9": 264
+              },
+              "ancho_cm": 60
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/30/3013_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "3.39"
+        ],
+        "global_page_numbers": [
+          10
+        ],
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    }
+  ]
+}

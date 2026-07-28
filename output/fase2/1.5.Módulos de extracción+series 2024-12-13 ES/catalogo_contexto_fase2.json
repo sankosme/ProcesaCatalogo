@@ -1,0 +1,538 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:28.899340",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json",
+      "page_18.json",
+      "page_19.json",
+      "page_20.json",
+      "page_21.json"
+    ],
+    "total_pages_input": 21,
+    "total_info_pages": 3,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "funcionamiento": 1,
+      "modulos_especiales": 1,
+      "pagina_blanca": 1
+    },
+    "by_page_type": {
+      "other": 3
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Utilidades para gaveta",
+      "texto_raw": "Utilidades para gaveta\n1.93\nComposición con cajón\ndivisor H12\nPara gaveta y gaveta interior\nPr gaveta\t\tX\tY\n\n40\t\t37\t-\n55\t\t26\t26\n60\t\t26\t31\n65\t\t31\t31\n\nLa gaveta del cajonero zócalo es 5 cm más corta de lo que le corresponde según la profundidad del costado.\nComposición con cajón\ncontenedor H20\nPara gaveta\nPr gaveta\t\tX\tY\n\n55\t\t26\t26\n60\t\t26\t31\n65\t\t31\t31\nSoporte botellero\nPara gaveta y gaveta interior\nPr 55 en módulos con gavetas\nAncho gaveta\t\t\tNº botellas\n\n60\t\t\t9\n70\t\t\t11\n80\t\t\t13\n90\t\t\t15\n100\t\t\t17\n105\t\t\t17\n120\t\t\t21\nPara gaveta interior Pr 55 en\nmódulos de apertura lateral\nAncho gaveta\t\t\tNº botellas\n\n60\t\t\t7\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Utilidades para gaveta",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "1.93",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425907
+          },
+          {
+            "index": 2,
+            "text": "Composición con cajón divisor H12",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 3,
+            "text": "Para gaveta y gaveta interior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110216687726,
+            "y_pos": -283.04035878087694
+          },
+          {
+            "index": 4,
+            "text": "Pr gaveta\t\tX\tY  40\t\t37\t- 55\t\t26\t26 60\t\t26\t31 65\t\t31\t31",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+            "x_pos": 469.13385631423796,
+            "y_pos": -283.04035878087694
+          },
+          {
+            "index": 5,
+            "text": "La gaveta del cajonero zócalo es 5 cm más corta de lo que le corresponde según la profundidad del costado.",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 469.13385631423796,
+            "y_pos": -283.04035878087694
+          },
+          {
+            "index": 6,
+            "text": "Composición con cajón contenedor H20",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -174.25917021984202
+          },
+          {
+            "index": 7,
+            "text": "Para gaveta",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110215569562,
+            "y_pos": -136.60935890905085
+          },
+          {
+            "index": 8,
+            "text": "Pr gaveta\t\tX\tY  55\t\t26\t26 60\t\t26\t31 65\t\t31\t31",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+            "x_pos": 469.13385620242155,
+            "y_pos": -136.60935890905085
+          },
+          {
+            "index": 9,
+            "text": "Soporte botellero",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -26.193832085076394
+          },
+          {
+            "index": 10,
+            "text": "Para gaveta y gaveta interior Pr 55 en módulos con gavetas",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110293452862,
+            "y_pos": 1.2563636556459983
+          },
+          {
+            "index": 11,
+            "text": "Ancho gaveta\t\t\tNº botellas  60\t\t\t9 70\t\t\t11 80\t\t\t13 90\t\t\t15 100\t\t\t17 105\t\t\t17 120\t\t\t21",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+            "x_pos": 469.1338639907516,
+            "y_pos": 1.2563636556459983
+          },
+          {
+            "index": 12,
+            "text": "Para gaveta interior Pr 55 en módulos de apertura lateral",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110185437726,
+            "y_pos": 107.83888275943787
+          },
+          {
+            "index": 13,
+            "text": "Ancho gaveta\t\t\tNº botellas  60\t\t\t7",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+            "x_pos": 469.133853189238,
+            "y_pos": 107.83888275943787
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 4,
+            "columns": [
+              "Pr gaveta",
+              "",
+              "X",
+              "Y  40",
+              "",
+              "37",
+              "- 55",
+              "",
+              "26",
+              "26 60",
+              "",
+              "26",
+              "31 65",
+              "",
+              "31",
+              "31"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "Pr gaveta",
+              "",
+              "X",
+              "Y  55",
+              "",
+              "26",
+              "26 60",
+              "",
+              "26",
+              "31 65",
+              "",
+              "31",
+              "31"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq"
+          },
+          {
+            "index": 11,
+            "columns": [
+              "Ancho gaveta",
+              "",
+              "",
+              "Nº botellas  60",
+              "",
+              "",
+              "9 70",
+              "",
+              "",
+              "11 80",
+              "",
+              "",
+              "13 90",
+              "",
+              "",
+              "15 100",
+              "",
+              "",
+              "17 105",
+              "",
+              "",
+              "17 120",
+              "",
+              "",
+              "21"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq"
+          },
+          {
+            "index": 13,
+            "columns": [
+              "Ancho gaveta",
+              "",
+              "",
+              "Nº botellas  60",
+              "",
+              "",
+              "7"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/S/S4/S422-CAJONH12_ES_00_001.eps",
+            "basename": "S422-CAJONH12_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "93",
+            "item_rect": [
+              56.69291305541992,
+              -301.0903591839217,
+              152.80721664428708,
+              -210.7343563763045
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/S/S4/S422-CAJONH20_ES_00_001.eps",
+            "basename": "S422-CAJONH20_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "93",
+            "item_rect": [
+              56.69291305541992,
+              -154.65935942806232,
+              144.90101242065427,
+              -62.669056388511535
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/S/S4/S422-BOTELLERO-GAVETAS_00_00_001.eps",
+            "basename": "S422-BOTELLERO-GAVETAS_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "S422-BOTELLERO-GAVETAS",
+            "element_type": "Rectangle",
+            "assigned_page": "93",
+            "item_rect": [
+              56.69291305541992,
+              -16.793636771812317,
+              147.95561599731442,
+              71.363666084633
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/S/S4/S422-BOTELLERO-LATERAL_00_00_001.eps",
+            "basename": "S422-BOTELLERO-LATERAL_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "S422-BOTELLERO-LATERAL",
+            "element_type": "Rectangle",
+            "assigned_page": "93",
+            "item_rect": [
+              56.69291305541992,
+              89.78888541010366,
+              154.0533103942871,
+              219.83827811029897
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.5.Módulos de extracción+series 2024-12-13 ES.idml",
+        "page_number": "1.93",
+        "global_page_number": 12,
+        "spread_index": 21,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "modulos_especiales",
+      "page_type": "other",
+      "titulo": "Módulos bajos especiales",
+      "texto_raw": "Módulos bajos especiales\nVariación\tIncremento\tNormas\tNo disponible\t\n1.99\nFrentes de ajuste a 90º\t+15\ncon lados desiguales\nLado mínimo 8 cm\nLado máximo 15 cm\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Módulos bajos especiales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 212.12598425181787,
+            "y_pos": -368.97688975957624
+          },
+          {
+            "index": 1,
+            "text": "Variación\tIncremento\tNormas\tNo disponible",
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp",
+            "x_pos": 231.2598425194889,
+            "y_pos": -314.30531495642674
+          },
+          {
+            "index": 2,
+            "text": "1.99",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346,
+            "y_pos": 322.67769853978547
+          },
+          {
+            "index": 3,
+            "text": "Frentes de ajuste a 90º\t+15 con lados desiguales",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp",
+            "x_pos": 171.1417356251206,
+            "y_pos": -292.6649709084598
+          },
+          {
+            "index": 4,
+            "text": "Lado mínimo 8 cm Lado máximo 15 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 297.63779861715614,
+            "y_pos": -292.6649709184033
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variación",
+              "Incremento",
+              "Normas",
+              "No disponible"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "Frentes de ajuste a 90º",
+              "+15 con lados desiguales"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/R/RF/RFALD_00_00_001.eps",
+            "basename": "RFALD_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "RFALD",
+            "element_type": "Rectangle",
+            "assigned_page": "99",
+            "item_rect": [
+              56.69291575489619,
+              -283.63996648639625,
+              70.48691542683223,
+              -244.7795653328318
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": {
+          "header_columns": [
+            "Variación",
+            "Incremento",
+            "Normas",
+            "No disponible"
+          ],
+          "variaciones": [
+            {
+              "variacion": "Frentes de ajuste a 90º",
+              "incremento": "+15",
+              "detalle_lines": [
+                "con lados desiguales"
+              ]
+            }
+          ],
+          "normas": [
+            "Lado mínimo 8 cm",
+            "Lado máximo 15 cm"
+          ]
+        },
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": true,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.5.Módulos de extracción+series 2024-12-13 ES.idml",
+        "page_number": "1.99",
+        "global_page_number": 18,
+        "spread_index": 24,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "pagina_blanca",
+      "page_type": "other",
+      "titulo": "1.100",
+      "texto_raw": "1.100\n2025\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "1.100",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118106615,
+            "y_pos": 322.8874409425924
+          },
+          {
+            "index": 1,
+            "text": "2025",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": -60.37795275590554,
+            "y_pos": 322.8882677157715
+          }
+        ],
+        "table_rows": [],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": {
+          "is_blank": true,
+          "footer_texts": [
+            "1.100",
+            "2025"
+          ],
+          "graphics_count": 0
+        },
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": true,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.5.Módulos de extracción+series 2024-12-13 ES.idml",
+        "page_number": "1.100",
+        "global_page_number": 19,
+        "spread_index": 25,
+        "page_index": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:30.644352",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json",
+      "page_18.json",
+      "page_19.json",
+      "page_20.json",
+      "page_21.json",
+      "page_22.json",
+      "page_23.json",
+      "page_24.json",
+      "page_25.json",
+      "page_26.json",
+      "page_27.json",
+      "page_28.json",
+      "page_29.json",
+      "page_30.json",
+      "page_31.json",
+      "page_32.json",
+      "page_33.json",
+      "page_34.json",
+      "page_35.json"
+    ],
+    "total_pages_input": 35,
+    "total_info_pages": 4,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "croquis": 3,
+      "limitaciones": 1
+    },
+    "by_page_type": {
+      "other": 4
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Alzados plataformas módulos columna H222 para H84",
+      "texto_raw": "Alzados plataformas módulos columna H222 para H84\n2.26\nPlataforma A\nPlataforma B\nPlataforma D\nPlataforma E\nPlataforma F\n* SAA-M en gaveta y tirador vertical en puerta\nF  Frente fijo\nN  Nicho electrodoméstico\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Alzados plataformas módulos columna H222 para H84",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.4558267674528
+          },
+          {
+            "index": 1,
+            "text": "2.26",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.25228346380084
+          },
+          {
+            "index": 2,
+            "text": "Plataforma A",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -323.2952137712663
+          },
+          {
+            "index": 3,
+            "text": "Plataforma B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -199.43931550767292
+          },
+          {
+            "index": 4,
+            "text": "Plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -75.57950027028971
+          },
+          {
+            "index": 5,
+            "text": "Plataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 48.27841202626092
+          },
+          {
+            "index": 6,
+            "text": "Plataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 172.3003520246321
+          },
+          {
+            "index": 7,
+            "text": "* SAA-M en gaveta y tirador vertical en puerta F  Frente fijo N  Nicho electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 296.15624802072585
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATA-H222-84_00_00_001.eps",
+            "basename": "CAP2-PLATA-H222-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATA-H222-84",
+            "element_type": "Rectangle",
+            "assigned_page": "26",
+            "item_rect": [
+              -461.33850798560036,
+              -338.7401526733454,
+              -62.26471648169411,
+              -233.30945046387274
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATB-H222-84_00_00_001.eps",
+            "basename": "CAP2-PLATB-H222-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATB-H222-84",
+            "element_type": "Rectangle",
+            "assigned_page": "26",
+            "item_rect": [
+              -461.3385158606004,
+              -214.88425872005473,
+              -62.76863060669427,
+              -109.4496578899766
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATD-H222-84_00_00_001.eps",
+            "basename": "CAP2-PLATD-H222-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATD-H222-84",
+            "element_type": "Rectangle",
+            "assigned_page": "26",
+            "item_rect": [
+              -461.3385128918504,
+              -91.02443962305074,
+              -89.18171357544418,
+              14.408261487789105
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATE-H222-84_00_00_001.eps",
+            "basename": "CAP2-PLATE-H222-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATE-H222-84",
+            "element_type": "Rectangle",
+            "assigned_page": "26",
+            "item_rect": [
+              -461.3385114318895,
+              32.83346894107808,
+              -113.55570503540514,
+              138.43017151676167
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATF-H222-84_00_00_001.eps",
+            "basename": "CAP2-PLATF-H222-84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATF-H222-84",
+            "element_type": "Rectangle",
+            "assigned_page": "26",
+            "item_rect": [
+              -461.33850798560036,
+              156.85541312255305,
+              -62.26471648169411,
+              262.2861153320257
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.2 Módulos H222 2025-01-21 ES.idml",
+        "page_number": "2.26",
+        "global_page_number": 1,
+        "spread_index": 16,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Alzados plataformas módulos columna H222 para H78",
+      "texto_raw": "Alzados plataformas módulos columna H222 para H78\n2.27\nPlataforma A\nPlataforma B\nPlataforma D\nPlataforma E\nPlataforma F\n* SAA-M en gaveta y tirador vertical en puerta\nF  Frente fijo\nN  Nicho electrodoméstico\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Alzados plataformas módulos columna H222 para H78",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.4548031454045
+          },
+          {
+            "index": 1,
+            "text": "2.27",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.88744094259044
+          },
+          {
+            "index": 2,
+            "text": "Plataforma A",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.295211858747
+          },
+          {
+            "index": 3,
+            "text": "Plataforma B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -199.43881423513346
+          },
+          {
+            "index": 4,
+            "text": "Plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -75.57361037771159
+          },
+          {
+            "index": 5,
+            "text": "Plataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 48.28430191883905
+          },
+          {
+            "index": 6,
+            "text": "Plataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 172.30615036447585
+          },
+          {
+            "index": 7,
+            "text": "* SAA-M en gaveta y tirador vertical en puerta F  Frente fijo N  Nicho electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 296.1620463605696
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATA-H222-78_00_00_001.eps",
+            "basename": "CAP2-PLATA-H222-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATA-H222-78",
+            "element_type": "Rectangle",
+            "assigned_page": "27",
+            "item_rect": [
+              162.2835342337346,
+              -338.7401547161485,
+              561.3568374563908,
+              -233.3089565960313
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATB-H222-78_00_00_001.eps",
+            "basename": "CAP2-PLATB-H222-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATB-H222-78",
+            "element_type": "Rectangle",
+            "assigned_page": "27",
+            "item_rect": [
+              162.28354037435963,
+              -214.88375325317952,
+              561.3563553157659,
+              -109.44375081177327
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATD-H222-78_00_00_001.eps",
+            "basename": "CAP2-PLATD-H222-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATD-H222-78",
+            "element_type": "Rectangle",
+            "assigned_page": "27",
+            "item_rect": [
+              162.28353418685958,
+              -91.01854973047261,
+              534.4403335032658,
+              14.41415138036723
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATE-H222-78_00_00_001.eps",
+            "basename": "CAP2-PLATE-H222-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATE-H222-78",
+            "element_type": "Rectangle",
+            "assigned_page": "27",
+            "item_rect": [
+              162.28353564682055,
+              32.839358833656206,
+              510.0663420433049,
+              138.4360614093398
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATF-H222-78_00_00_001.eps",
+            "basename": "CAP2-PLATF-H222-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATF-H222-78",
+            "element_type": "Rectangle",
+            "assigned_page": "27",
+            "item_rect": [
+              162.2835390931096,
+              156.8612114623968,
+              561.3573305970159,
+              262.29191367186945
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.2 Módulos H222 2025-01-21 ES.idml",
+        "page_number": "2.27",
+        "global_page_number": 2,
+        "spread_index": 16,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Módulos columna en dos módulos H222",
+      "texto_raw": "Módulos columna en dos módulos H222\n2.55\nCaracterísticas\nColumna compuesto por dos módulos independientes que se deben unir en obra.\n\nEn caso de colocar el módulo en posición terminal, es necesario adosar un costado decorativo.\n\nLas diferencias dimensionales entre módulos debido a las tolerancias no son motivo de reclamación.\n\nNo disponible:\nPlataformas D y E\nMódulo con costado visto\nV-22 (módulo con color interior cuerpo)\nV-RY (reducción en alto)\nPortahornos\n(A) Módulo superior\nIncluye un piso inferior de grosor 1,8 cm.\n\n(B) Módulo inferior\nIncluye:\nPiso superior de grosor 1,6 cm\nUna rejilla ajustable en color 560 Aluminio acabado Acero para tapar el piso superior.\nColgadores específicos para facilitar la instalación y evitar el vuelco.\n\nNo disponible V-76 (frente ajustado al nicho) y V-7N (frente ajustado al nicho con soportes metálicos).\nDe servicio\n(A) Módulo superior\nIncluye un piso inferior de grosor 1,6 cm, excepto en profundidad 35 cm que es de 1,8 cm.\n\n(B) Módulo inferior\nIncluye un piso superior retraído de grosor 1,6 cm, excepto en profundidad 35 cm que es de 1,8 cm.\n\nNo disponible V-60 (puerta entera) en módulos pedidos por series vitrina.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Módulos columna en dos módulos H222",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.97688975957624
+          },
+          {
+            "index": 1,
+            "text": "2.55",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425925
+          },
+          {
+            "index": 2,
+            "text": "Características",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 3,
+            "text": "Columna compuesto por dos módulos independientes que se deben unir en obra.  En caso de colocar el módulo en posición terminal, es necesario adosar un costado decorativo.  Las diferencias dimensionales entre módulos debido a las tolerancias no son motivo de reclamación.  No disponible: Plataformas D y E Módulo con costado visto V-22 (módulo con color interior cuerpo) V-RY (reducción en alto)",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338579371058,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 4,
+            "text": "Portahornos",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110194319562,
+            "y_pos": -179.48236052669313
+          },
+          {
+            "index": 5,
+            "text": "(A) Módulo superior Incluye un piso inferior de grosor 1,8 cm.  (B) Módulo inferior Incluye: Piso superior de grosor 1,6 cm Una rejilla ajustable en color 560 Aluminio acabado Acero para tapar el piso superior. Colgadores específicos para facilitar la instalación y evitar el vuelco.  No disponible V-76 (frente ajustado al nicho) y V-7N (frente ajustado al nicho con soportes metálicos).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338540774216,
+            "y_pos": -179.48236052669313
+          },
+          {
+            "index": 6,
+            "text": "De servicio",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.81102330256164,
+            "y_pos": 44.06004364811156
+          },
+          {
+            "index": 7,
+            "text": "(A) Módulo superior Incluye un piso inferior de grosor 1,6 cm, excepto en profundidad 35 cm que es de 1,8 cm.  (B) Módulo inferior Incluye un piso superior retraído de grosor 1,6 cm, excepto en profundidad 35 cm que es de 1,8 cm.  No disponible V-60 (puerta entera) en módulos pedidos por series vitrina.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.133857948027,
+            "y_pos": 44.06004364811156
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-ESPECIF-PORTAHORNOS-DIVIDIDOS_00_00_001.eps",
+            "basename": "CAP2-ESPECIF-PORTAHORNOS-DIVIDIDOS_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-ESPECIF-PORTAHORNOS-DIVIDIDOS",
+            "element_type": "Rectangle",
+            "assigned_page": "55",
+            "item_rect": [
+              56.69291305541992,
+              -197.5323579053233,
+              220.8971061706543,
+              7.584844853465768
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-ESPECIF-SERVICIO-DIVIDIDOS_00_00_001.eps",
+            "basename": "CAP2-ESPECIF-SERVICIO-DIVIDIDOS_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-ESPECIF-SERVICIO-DIVIDIDOS",
+            "element_type": "Rectangle",
+            "assigned_page": "55",
+            "item_rect": [
+              56.69291305541992,
+              26.010047140086783,
+              216.60021591186523,
+              226.6741401576649
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.2 Módulos H222 2025-01-21 ES.idml",
+        "page_number": "2.55",
+        "global_page_number": 30,
+        "spread_index": 30,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Alzados plataformas módulos columna H222 comunes para H84 y H78",
+      "texto_raw": "Alzados plataformas módulos columna H222 comunes para H84 y H78\n2.25\nPlataforma A\nPlataforma B\nPlataforma D\nPlataforma E\nPlataforma F\n* SAA-M en gaveta y tirador vertical en puerta\nF  Frente fijo\nN  Nicho electrodoméstico\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Alzados plataformas módulos columna H222 comunes para H84 y H78",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.45480314540447
+          },
+          {
+            "index": 1,
+            "text": "2.25",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425905
+          },
+          {
+            "index": 2,
+            "text": "Plataforma A",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.29521377126645
+          },
+          {
+            "index": 3,
+            "text": "Plataforma B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -198.85632522146176
+          },
+          {
+            "index": 4,
+            "text": "Plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -74.41741936411825
+          },
+          {
+            "index": 5,
+            "text": "Plataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 49.771451878147616
+          },
+          {
+            "index": 6,
+            "text": "Plataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 174.04333298166313
+          },
+          {
+            "index": 7,
+            "text": "* SAA-M en gaveta y tirador vertical en puerta F  Frente fijo N  Nicho electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 298.4822367902571
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATA-H222-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATA-H222-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATA-H222-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "25",
+            "item_rect": [
+              162.28353059994555,
+              -338.74015276489627,
+              499.3998330901799,
+              -232.72645037231814
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATB-H222-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATB-H222-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATB-H222-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "25",
+            "item_rect": [
+              162.28353059994555,
+              -214.30126421509158,
+              499.3998330901799,
+              -108.28756182251345
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATD-H222-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATD-H222-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATD-H222-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "25",
+            "item_rect": [
+              162.28354138119556,
+              -89.86236235775004,
+              498.75824230892994,
+              15.901340034828081
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATE-H222-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATE-H222-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATE-H222-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "25",
+            "item_rect": [
+              162.28353813314868,
+              34.326512792962944,
+              500.4344475569768,
+              140.17321536864654
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP2-PLATF-H222-COMUN_00_00_001.eps",
+            "basename": "CAP2-PLATF-H222-COMUN_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP2-PLATF-H222-COMUN",
+            "element_type": "Rectangle",
+            "assigned_page": "25",
+            "item_rect": [
+              162.28353059994555,
+              158.5983939880332,
+              499.3998330901799,
+              264.6120963806113
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "2.2 Módulos H222 2025-01-21 ES.idml",
+        "page_number": "2.25",
+        "global_page_number": 35,
+        "spread_index": 33,
+        "page_index": 0
+      }
+    }
+  ]
+}

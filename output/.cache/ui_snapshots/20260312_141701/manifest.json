@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-03-12T14:17:07",
+  "url": "http://127.0.0.1:7860",
+  "scenario": "tracking-pieza",
+  "barcode": "07010702226",
+  "viewport": {
+    "width": 1840,
+    "height": 960
+  },
+  "shots": [
+    "output\\.cache\\ui_snapshots\\20260312_141701\\full-page.png",
+    "output\\.cache\\ui_snapshots\\20260312_141701\\tracking-topbar.png",
+    "output\\.cache\\ui_snapshots\\20260312_141701\\pedido-head.png",
+    "output\\.cache\\ui_snapshots\\20260312_141701\\pedido-card.png",
+    "output\\.cache\\ui_snapshots\\20260312_141701\\eps-card.png",
+    "output\\.cache\\ui_snapshots\\20260312_141701\\tracking-table-card.png",
+    "output\\.cache\\ui_snapshots\\20260312_141701\\prensas-table-card.png"
+  ]
+}

@@ -1,0 +1,3005 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:28.015773",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json"
+    ],
+    "total_pages_input": 13,
+    "total_info_pages": 13,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "croquis": 10,
+      "estructura_codigo": 1,
+      "funcionamiento": 1,
+      "limitaciones": 1
+    },
+    "by_page_type": {
+      "other": 13
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Portafregaderos",
+      "texto_raw": "Portafregaderos\n1.4\nPortafregadero con puerta y gaveta\nSe construyen con el piso inferior en tablero marino laminado Blanco Perla (canto frontal polimérico de grosor 0,1 cm) y con la gaveta (piso y trasera) en tablero marino laminado Grafeno.\n\nLa mano del módulo indica la posición de la puerta.\n\nEn la plataforma B incorpora un tirador para puerta de apertura lateral y un tirador para frente extraíble.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Portafregaderos",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.9768897595783
+          },
+          {
+            "index": 1,
+            "text": "1.4",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771577004
+          },
+          {
+            "index": 2,
+            "text": "Portafregadero con puerta y gaveta",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81101709963474,
+            "y_pos": -320.6901534981627
+          },
+          {
+            "index": 3,
+            "text": "Se construyen con el piso inferior en tablero marino laminado Blanco Perla (canto frontal polimérico de grosor 0,1 cm) y con la gaveta (piso y trasera) en tablero marino laminado Grafeno.  La mano del módulo indica la posición de la puerta.  En la plataforma B incorpora un tirador para puerta de apertura lateral y un tirador para frente extraíble.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818245416936,
+            "y_pos": -320.6901534981627
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-FREG-PUERTA%20Y%20GAVETA_00_00_001.eps",
+            "basename": "CAP1-FREG-PUERTA%20Y%20GAVETA_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              -338.74015471614837,
+              -485.18593181381743,
+              -275.06925627864837
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.4",
+        "global_page_number": 1,
+        "spread_index": 16,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Distribución de cubos",
+      "texto_raw": "Distribución de cubos\n1.5\nPortafregaderos con cubos en gaveta inferior (excepto módulos con gaveta inferior H36 de las plataformas B y E), portafregaderos H66 y recolector de desperdicios\nEstándar\tVariante 36\tVariante 34\tVariante 34 + 36\nAnchos 45 / 50 / 60 cm\nAnchos 70 / 80 cm\nAnchos\n90 / 100 / 105 / 120 cm\nPortafregaderos y recolector de despedicios con cubos en gaveta inferior H36 de las plataformas B y E\nEstándar\tVariante 36\tVariante 34\tVariante 34 + 36\nAnchos 60 / 70 cm\nAnchos 80 / 90 cm\nAnchos\n100 / 105 / 120 cm\nT  Tapa\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Distribución de cubos",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.4548031454045
+          },
+          {
+            "index": 1,
+            "text": "1.5",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.88744094259044
+          },
+          {
+            "index": 2,
+            "text": "Portafregaderos con cubos en gaveta inferior (excepto módulos con gaveta inferior H36 de las plataformas B y E), portafregaderos H66 y recolector de desperdicios",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.2952137712664
+          },
+          {
+            "index": 3,
+            "text": "Estándar\tVariante 36\tVariante 34\tVariante 34 + 36",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": 416.69291305528407,
+            "y_pos": -285.64541823903977
+          },
+          {
+            "index": 4,
+            "text": "Anchos 45 / 50 / 60 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -257.4563006629473
+          },
+          {
+            "index": 5,
+            "text": "Anchos 70 / 80 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -166.8313008073991
+          },
+          {
+            "index": 6,
+            "text": "Anchos 90 / 100 / 105 / 120 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -76.79620544810354
+          },
+          {
+            "index": 7,
+            "text": "Portafregaderos y recolector de despedicios con cubos en gaveta inferior H36 de las plataformas B y E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 13.828794407444548
+          },
+          {
+            "index": 8,
+            "text": "Estándar\tVariante 36\tVariante 34\tVariante 34 + 36",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": 416.69291305528407,
+            "y_pos": 41.278989719944605
+          },
+          {
+            "index": 9,
+            "text": "Anchos 60 / 70 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 69.46807663400716
+          },
+          {
+            "index": 10,
+            "text": "Anchos 80 / 90 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 161.0900248761946
+          },
+          {
+            "index": 11,
+            "text": "Anchos 100 / 105 / 120 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 251.96447556385948
+          },
+          {
+            "index": 12,
+            "text": "T  Tapa",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 342.5914286847883
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 3,
+            "columns": [
+              "Estándar",
+              "Variante 36",
+              "Variante 34",
+              "Variante 34 + 36"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "Estándar",
+              "Variante 36",
+              "Variante 34",
+              "Variante 34 + 36"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CUBO-INF-45_00_00_001.eps",
+            "basename": "CAP1-CUBO-INF-45_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CUBO-INF-45",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              162.28352691244555,
+              -272.9012417522813,
+              420.1869387776799,
+              -200.70144316829692
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CUBO-INF-70_00_00_001.eps",
+            "basename": "CAP1-CUBO-INF-70_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CUBO-INF-70",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              162.28354130502368,
+              -182.2762413188525,
+              541.0970483851017,
+              -110.66633989062984
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CUBO-INF-90_00_00_001.eps",
+            "basename": "CAP1-CUBO-INF-90_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CUBO-INF-90",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              162.28353416244545,
+              -92.24114653743754,
+              566.9291335276798,
+              -20.04134795345317
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CUBO-INF-60E_00_00_001.eps",
+            "basename": "CAP1-CUBO-INF-60E_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CUBO-INF-60E",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              162.28354201498462,
+              54.02313772069738,
+              444.84024367514087,
+              127.21993795263097
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CUBO-INF-80E_00_00_001.eps",
+            "basename": "CAP1-CUBO-INF-80E_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CUBO-INF-80E",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              162.28353625619553,
+              145.6450857421828,
+              567.6371434339299,
+              218.09438841552264
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CUBO-INF-100E_00_00_001.eps",
+            "basename": "CAP1-CUBO-INF-100E_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CUBO-INF-100E",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              162.28353696127368,
+              236.5195346149062,
+              568.7718487288518,
+              308.72123291812886
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.5",
+        "global_page_number": 2,
+        "spread_index": 16,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Distribución de cubos",
+      "texto_raw": "Distribución de cubos\n1.6\nPortafregaderos con cubos en gaveta superior\nEstándar\tVariante 36\tVariante 34\tVariante 34 + 36\nAnchos\n90 / 100 / 105 / 120 cm\nPortafregaderos y recolector de desperdicios con cubo de 26 L\nEstándar\tVariante 36\tVariante 34\tVariante 35\nAnchos 45 / 50 / 60 cm\nT  Tapa\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Distribución de cubos",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.45582676745255
+          },
+          {
+            "index": 1,
+            "text": "1.6",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.25228346380106
+          },
+          {
+            "index": 2,
+            "text": "Portafregaderos con cubos en gaveta superior",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -323.2952137712663
+          },
+          {
+            "index": 3,
+            "text": "Estándar\tVariante 36\tVariante 34\tVariante 34 + 36",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -295.8450108293716
+          },
+          {
+            "index": 4,
+            "text": "Anchos 90 / 100 / 105 / 120 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -267.65590102712565
+          },
+          {
+            "index": 5,
+            "text": "Portafregaderos y recolector de desperdicios con cubo de 26 L",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -190.4767170671647
+          },
+          {
+            "index": 6,
+            "text": "Estándar\tVariante 36\tVariante 34\tVariante 35",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -163.0265370134536
+          },
+          {
+            "index": 7,
+            "text": "Anchos 45 / 50 / 60 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -134.8374348406022
+          },
+          {
+            "index": 8,
+            "text": "T  Tapa",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -44.819429469508464
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 3,
+            "columns": [
+              "Estándar",
+              "Variante 36",
+              "Variante 34",
+              "Variante 34 + 36"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 6,
+            "columns": [
+              "Estándar",
+              "Variante 36",
+              "Variante 34",
+              "Variante 35"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CUBOS-SUP_00_00_001.eps",
+            "basename": "CAP1-CUBOS-SUP_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CUBOS-SUP",
+            "element_type": "Rectangle",
+            "assigned_page": "6",
+            "item_rect": [
+              -461.33851303931135,
+              -283.10083963318334,
+              -160.58311142798323,
+              -224.3468380157517
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CUBO26_00_00_001.eps",
+            "basename": "CAP1-CUBO26_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CUBO26",
+            "element_type": "Rectangle",
+            "assigned_page": "6",
+            "item_rect": [
+              -461.3385048986863,
+              -150.282373800786,
+              -188.2710915686082,
+              -78.6895774751024
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.6",
+        "global_page_number": 3,
+        "spread_index": 17,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Portahornos",
+      "texto_raw": "Portahornos\n1.7\nImportante\nSe debe adjuntar croquis del electrodoméstico indicando marca y referencia.\nVentilación\nEl módulo se construye con el travesaño frontal desplazado 0,7 cm para permitir la circulación de aire.\nPlataformas A y B\nLos módulos incluyen por defecto una rejilla ajustable en color 560 Aluminio acabado Acero. En caso de necesitar la rejilla en otro color se debe indicar en la columna Observaciones (ver acabados disponibles en pág. 2.111).\nPlataformas D, E y F\nLos módulos incluyen por defecto 1 frente fijo H6.\nH84\nPlataforma A\tPlataforma B\tPlataformas D / E\tPlataforma F\nCódigos:\nBH 60 84 N6\nBH 60 84 65 N6\nCódigos:\nBH 60 84 N5\nBH 60 84 65 N5\nCódigos:\nBH 90 84 N5\nBH 90 84 65 N5\nF Frente fijo\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Portahornos",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.45480314540475
+          },
+          {
+            "index": 1,
+            "text": "1.7",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425902
+          },
+          {
+            "index": 2,
+            "text": "Importante",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.29521377126616
+          },
+          {
+            "index": 3,
+            "text": "Se debe adjuntar croquis del electrodoméstico indicando marca y referencia.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 206.92913352781545,
+            "y_pos": -323.29521377126616
+          },
+          {
+            "index": 4,
+            "text": "Ventilación",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -290.08739669362944
+          },
+          {
+            "index": 5,
+            "text": "El módulo se construye con el travesaño frontal desplazado 0,7 cm para permitir la circulación de aire.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 206.92913352781545,
+            "y_pos": -290.08739669362944
+          },
+          {
+            "index": 6,
+            "text": "Plataformas A y B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -256.8795796159927
+          },
+          {
+            "index": 7,
+            "text": "Los módulos incluyen por defecto una rejilla ajustable en color 560 Aluminio acabado Acero. En caso de necesitar la rejilla en otro color se debe indicar en la columna Observaciones (ver acabados disponibles en pág. 2.111).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 206.92913352781545,
+            "y_pos": -256.8795796159927
+          },
+          {
+            "index": 8,
+            "text": "Plataformas D, E y F",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -205.6717854265396
+          },
+          {
+            "index": 9,
+            "text": "Los módulos incluyen por defecto 1 frente fijo H6.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 206.92913352781545,
+            "y_pos": -205.6717854265396
+          },
+          {
+            "index": 10,
+            "text": "H84",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -178.22159011403954
+          },
+          {
+            "index": 11,
+            "text": "Plataforma A\tPlataforma B\tPlataformas D / E\tPlataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": 416.69291305528407,
+            "y_pos": -178.22159011403954
+          },
+          {
+            "index": 12,
+            "text": "Códigos: BH 60 84 N6 BH 60 84 65 N6",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -150.03247101109054
+          },
+          {
+            "index": 13,
+            "text": "Códigos: BH 60 84 N5 BH 60 84 65 N5",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -35.06665236989909
+          },
+          {
+            "index": 14,
+            "text": "Códigos: BH 90 84 N5 BH 90 84 65 N5",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 79.1457521385658
+          },
+          {
+            "index": 15,
+            "text": "F Frente fijo",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": 192.71893112619483
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 11,
+            "columns": [
+              "Plataforma A",
+              "Plataforma B",
+              "Plataformas D / E",
+              "Plataforma F"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1221_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1221_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1221",
+            "element_type": "Rectangle",
+            "assigned_page": "7",
+            "item_rect": [
+              162.28353636068778,
+              -165.47741362728107,
+              558.8338293294378,
+              -68.93680998958575
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1292_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1292_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1292",
+            "element_type": "Rectangle",
+            "assigned_page": "7",
+            "item_rect": [
+              162.28353484506272,
+              -50.51159163110901,
+              556.4710348450627,
+              45.27560929662536
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1232_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1232_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1232",
+            "element_type": "Rectangle",
+            "assigned_page": "7",
+            "item_rect": [
+              162.28353874252366,
+              63.70080902896893,
+              569.5052489476018,
+              158.84881165348065
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.7",
+        "global_page_number": 4,
+        "spread_index": 17,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Portahornos",
+      "texto_raw": "Portahornos\n1.8\nH78\nPlataforma A\tPlataforma B\tPlataformas D / E\tPlataforma F\nCódigos:\nBH 60 78 N6 F\nCódigos:\nBH 60 78 N6\nBH 60 78 65 N6\nCódigos:\nBH 60 78 N5\nBH 60 78 65 N5\nCódigos:\nBH 90 78 N5\nBH 90 78 65 N5\nF Frente fijo\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Portahornos",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.455826767453
+          },
+          {
+            "index": 1,
+            "text": "1.8",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.2522834638006
+          },
+          {
+            "index": 2,
+            "text": "H78",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -323.2952137712661
+          },
+          {
+            "index": 3,
+            "text": "Plataforma A\tPlataforma B\tPlataformas D / E\tPlataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -323.2952137712661
+          },
+          {
+            "index": 4,
+            "text": "Códigos: BH 60 78 N6 F",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -295.10610243809305
+          },
+          {
+            "index": 5,
+            "text": "Códigos: BH 60 78 N6 BH 60 78 65 N6",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -181.2633970201261
+          },
+          {
+            "index": 6,
+            "text": "Códigos: BH 60 78 N5 BH 60 78 65 N5",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -68.79910476247721
+          },
+          {
+            "index": 7,
+            "text": "Códigos: BH 90 78 N5 BH 90 78 65 N5",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 40.380094456272786
+          },
+          {
+            "index": 8,
+            "text": "F Frente fijo",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": 149.55926315744483
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 3,
+            "columns": [
+              "Plataforma A",
+              "Plataforma B",
+              "Plataformas D / E",
+              "Plataforma F"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1201_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1201_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1201",
+            "element_type": "Rectangle",
+            "assigned_page": "8",
+            "item_rect": [
+              -461.3385147981004,
+              -310.5510449139026,
+              -65.16120766919414,
+              -215.13354155696902
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1202_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1202_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1202",
+            "element_type": "Rectangle",
+            "assigned_page": "8",
+            "item_rect": [
+              -461.33850570874495,
+              -196.7083401409534,
+              -276.4102067585497,
+              -102.66923949398074
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1207_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1207_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1207",
+            "element_type": "Rectangle",
+            "assigned_page": "8",
+            "item_rect": [
+              -461.33851132935035,
+              -84.24404346118536,
+              -65.4649151379441,
+              6.509954341549019
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1206_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1206_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1206",
+            "element_type": "Rectangle",
+            "assigned_page": "8",
+            "item_rect": [
+              -461.33851632935045,
+              24.935155757564644,
+              -53.464920137944205,
+              115.68915356029902
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.8",
+        "global_page_number": 5,
+        "spread_index": 18,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Portahornos",
+      "texto_raw": "Portahornos\n1.9\nH66\nPlataforma A\tPlataforma B\tPlataforma E\t\nCódigos:\nBH 60 66 N6\nCódigos:\nBH 60 66 N5 F\nCódigos:\nBH 90 66 N5 F\nF Frente fijo\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Portahornos",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.45480314540475
+          },
+          {
+            "index": 1,
+            "text": "1.9",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425902
+          },
+          {
+            "index": 2,
+            "text": "H66",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.2952137712661
+          },
+          {
+            "index": 3,
+            "text": "Plataforma A\tPlataforma B\tPlataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": 416.69291305528407,
+            "y_pos": -323.2952137712661
+          },
+          {
+            "index": 4,
+            "text": "Códigos: BH 60 66 N6",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -295.1061021277921
+          },
+          {
+            "index": 5,
+            "text": "Códigos: BH 60 66 N5 F",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -202.19700820486003
+          },
+          {
+            "index": 6,
+            "text": "Códigos: BH 90 66 N5 F",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -103.46661574880534
+          },
+          {
+            "index": 7,
+            "text": "F Frente fijo",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -4.736208033961418
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 3,
+            "columns": [
+              "Plataforma A",
+              "Plataforma B",
+              "Plataforma E"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1267_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1267_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1267",
+            "element_type": "Rectangle",
+            "assigned_page": "9",
+            "item_rect": [
+              162.28352622250418,
+              -310.5510449139026,
+              252.18542746762137,
+              -236.06714293636355
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1271_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1271_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1271",
+            "element_type": "Rectangle",
+            "assigned_page": "9",
+            "item_rect": [
+              162.28352628060958,
+              -217.64194733691784,
+              452.4608334095158,
+              -137.33674866748424
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CODIGOS-1269_00_00_001.eps",
+            "basename": "CAP1-CODIGOS-1269_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CODIGOS-1269",
+            "element_type": "Rectangle",
+            "assigned_page": "9",
+            "item_rect": [
+              162.28353428060962,
+              -118.91155488086315,
+              464.46084140951587,
+              -38.606356211429556
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.9",
+        "global_page_number": 6,
+        "spread_index": 18,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Portaplacas",
+      "texto_raw": "Portaplacas\n1.10\nImportante\nRevisar instrucciones de instalación de la placa seleccionada para elegir el portaplacas más adecuado.\nVentilación\nEl módulo se construye con la trasera más corta y el travesaño frontal desplazado 0,7 cm para permitir la circulación de aire.\n\nEn plataformas D, E y F se debe pedir el perfil gola con V-59 (recorte perfil gola).\nEn plataformas A y B disponible V-65 (portaplaca con ventilación en el frente) en caso de necesitar un espacio de ventilación adicional entre la encimera y el frente del módulo (revisar los requisitos de ventilación del electrodoméstico).\nEspacio disponible para la instalación de la placa\nH84\nPlataformas A / B\tPlataforma D\tPlataformas E / F\t\nCajón superior H16\tCajón superior H13\tCajón superior H13\nGaveta superior H48 con cajón\tGaveta superior H42 con cajón\tGaveta superior H45 con cajón\t\ninterior\tinterior\tinterior\t\nGaveta superior H48 con gaveta\t\tGaveta superior H45 con gaveta\t\ninterior\t\tinterior\t\nFrente fijo H16 / Gaveta superior\tFrente fijo H13 / Gaveta superior\tFrente fijo H13 / Gaveta superior\t\nH48\tH42\tH45\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Portaplacas",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.45582676745255
+          },
+          {
+            "index": 1,
+            "text": "1.10",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.25228346380106
+          },
+          {
+            "index": 2,
+            "text": "Importante",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -323.29521377126616
+          },
+          {
+            "index": 3,
+            "text": "Revisar instrucciones de instalación de la placa seleccionada para elegir el portaplacas más adecuado.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -323.29521377126616
+          },
+          {
+            "index": 4,
+            "text": "Ventilación",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -290.08739669362944
+          },
+          {
+            "index": 5,
+            "text": "El módulo se construye con la trasera más corta y el travesaño frontal desplazado 0,7 cm para permitir la circulación de aire.  En plataformas D, E y F se debe pedir el perfil gola con V-59 (recorte perfil gola).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -290.08739669362944
+          },
+          {
+            "index": 6,
+            "text": "En plataformas A y B disponible V-65 (portaplaca con ventilación en el frente) en caso de necesitar un espacio de ventilación adicional entre la encimera y el frente del módulo (revisar los requisitos de ventilación del electrodoméstico).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -206.92913402342595,
+            "y_pos": -290.08739669362944
+          },
+          {
+            "index": 7,
+            "text": "Espacio disponible para la instalación de la placa",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -229.87961013357096
+          },
+          {
+            "index": 8,
+            "text": "H84",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -202.4294148210708
+          },
+          {
+            "index": 9,
+            "text": "Plataformas A / B\tPlataforma D\tPlataformas E / F",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -202.4294148210708
+          },
+          {
+            "index": 10,
+            "text": "Cajón superior H16\tCajón superior H13\tCajón superior H13",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -124.30987746755517
+          },
+          {
+            "index": 11,
+            "text": "Gaveta superior H48 con cajón\tGaveta superior H42 con cajón\tGaveta superior H45 con cajón\t interior\tinterior\tinterior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -46.17862136403954
+          },
+          {
+            "index": 12,
+            "text": "Gaveta superior H48 con gaveta\t\tGaveta superior H45 con gaveta\t interior\t\tinterior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": 37.01824753244483
+          },
+          {
+            "index": 13,
+            "text": "Frente fijo H16 / Gaveta superior\tFrente fijo H13 / Gaveta superior\tFrente fijo H13 / Gaveta superior\t H48\tH42\tH45",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": 120.16723434885108
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 9,
+            "columns": [
+              "Plataformas A / B",
+              "Plataforma D",
+              "Plataformas E / F"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 10,
+            "columns": [
+              "Cajón superior H16",
+              "Cajón superior H13",
+              "Cajón superior H13"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 11,
+            "columns": [
+              "Gaveta superior H48 con cajón",
+              "Gaveta superior H42 con cajón",
+              "Gaveta superior H45 con cajón",
+              "interior",
+              "interior",
+              "interior"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 12,
+            "columns": [
+              "Gaveta superior H48 con gaveta",
+              "",
+              "Gaveta superior H45 con gaveta",
+              "interior",
+              "",
+              "interior"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 13,
+            "columns": [
+              "Frente fijo H16 / Gaveta superior",
+              "Frente fijo H13 / Gaveta superior",
+              "Frente fijo H13 / Gaveta superior",
+              "H48",
+              "H42",
+              "H45"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H84-1_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H84-1_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H84-1",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -462.04724102345733,
+              -189.6852521139753,
+              -161.0789487871292,
+              -144.71545307222726
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H84-2_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H84-2_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H84-2",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -462.0472526884963,
+              -111.56569933992745,
+              -160.51154712209018,
+              -66.58420062166573
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H84-3_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H84-3_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H84-3",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -462.0472376084182,
+              -28.415736812461603,
+              -160.5135462021682,
+              16.612663608680975
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H84-4_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H84-4_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H84-4",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -462.04723678029325,
+              54.781132660804985,
+              -160.98864303029325,
+              99.76163192838311
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.10",
+        "global_page_number": 7,
+        "spread_index": 19,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Portaplacas",
+      "texto_raw": "Portaplacas\n1.11\nEspacio disponible para la instalación de la placa\nH78\nPlataformas A / B\tPlataforma D\tPlataformas E / F\t\nCajón superior H16\tCajón superior H13\tCajón superior H13\nGaveta superior H42 con cajón\tGaveta superior H36 con cajón\tGaveta superior H39 con cajón\t\ninterior\tinterior\tinterior\t\nFrente fijo H16\tFrente fijo H13\tFrente fijo H13\t\nGaveta superior H42\tGaveta superior H36\tGaveta superior H39\t\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Portaplacas",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.4548031454043
+          },
+          {
+            "index": 1,
+            "text": "1.11",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425907
+          },
+          {
+            "index": 2,
+            "text": "Espacio disponible para la instalación de la placa",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.2952137712663
+          },
+          {
+            "index": 3,
+            "text": "H78",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -295.8450108293716
+          },
+          {
+            "index": 4,
+            "text": "Plataformas A / B\tPlataforma D\tPlataformas E / F",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": 416.69291305528407,
+            "y_pos": -295.8450108293716
+          },
+          {
+            "index": 5,
+            "text": "Cajón superior H16\tCajón superior H13\tCajón superior H13",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": 416.69291305528407,
+            "y_pos": -217.5150624040786
+          },
+          {
+            "index": 6,
+            "text": "Gaveta superior H42 con cajón\tGaveta superior H36 con cajón\tGaveta superior H39 con cajón\t interior\tinterior\tinterior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": 416.69291305528407,
+            "y_pos": -139.29202468435204
+          },
+          {
+            "index": 7,
+            "text": "Frente fijo H16\tFrente fijo H13\tFrente fijo H13",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": 416.69291305528407,
+            "y_pos": -56.08056838552392
+          },
+          {
+            "index": 8,
+            "text": "Gaveta superior H42\tGaveta superior H36\tGaveta superior H39",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": 416.69291305528407,
+            "y_pos": 22.112180637913582
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 4,
+            "columns": [
+              "Plataformas A / B",
+              "Plataforma D",
+              "Plataformas E / F"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "Cajón superior H16",
+              "Cajón superior H13",
+              "Cajón superior H13"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 6,
+            "columns": [
+              "Gaveta superior H42 con cajón",
+              "Gaveta superior H36 con cajón",
+              "Gaveta superior H39 con cajón",
+              "interior",
+              "interior",
+              "interior"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 7,
+            "columns": [
+              "Frente fijo H16",
+              "Frente fijo H13",
+              "Frente fijo H13"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "Gaveta superior H42",
+              "Gaveta superior H36",
+              "Gaveta superior H39"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H78-1_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H78-1_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H78-1",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              161.5748056558386,
+              -283.1008413067246,
+              462.54361669099484,
+              -237.920642637291
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H78-2_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H78-2_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H78-2",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              161.5748019302527,
+              -204.77088462129956,
+              463.10950041658083,
+              -159.69758521334057
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H78-3_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H78-3_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H78-3",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              161.57480222517455,
+              -121.52913955599189,
+              462.2247961216588,
+              -76.48614028841376
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H78-4_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H78-4_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H78-4",
+            "element_type": "Rectangle",
+            "assigned_page": "11",
+            "item_rect": [
+              161.57480222517455,
+              -43.33639053255439,
+              462.2247961216588,
+              1.7066087350237353
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.11",
+        "global_page_number": 8,
+        "spread_index": 19,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Portaplacas",
+      "texto_raw": "Portaplacas\n1.12\nEspacio disponible para la instalación de la placa\nH66\nPlataformas A / B\t\tPlataforma E\t\nGaveta H66 con cajón interior\t\tGaveta H63 con cajón interior\nGaveta H66 con gaveta interior\t\tGaveta H63 con gaveta interior\nCajón H30 con cajón interior\t\tCajón H27 con cajón interior\nGaveta H30\t\tGaveta H27\nFrente fijo H16\t\tFrente fijo H13\t\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Portaplacas",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.45582676745255
+          },
+          {
+            "index": 1,
+            "text": "1.12",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.25228346380106
+          },
+          {
+            "index": 2,
+            "text": "Espacio disponible para la instalación de la placa",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -323.2952137712663
+          },
+          {
+            "index": 3,
+            "text": "H66",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -295.8450108293716
+          },
+          {
+            "index": 4,
+            "text": "Plataformas A / B\t\tPlataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -295.8450108293716
+          },
+          {
+            "index": 5,
+            "text": "Gaveta H66 con cajón interior\t\tGaveta H63 con cajón interior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -217.91197402517236
+          },
+          {
+            "index": 6,
+            "text": "Gaveta H66 con gaveta interior\t\tGaveta H63 con gaveta interior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -136.42822463552392
+          },
+          {
+            "index": 7,
+            "text": "Cajón H30 con cajón interior\t\tCajón H27 con cajón interior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": -58.49716384450829
+          },
+          {
+            "index": 8,
+            "text": "Gaveta H30\t\tGaveta H27",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": 19.437772678929207
+          },
+          {
+            "index": 9,
+            "text": "Frente fijo H16\t\tFrente fijo H13",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+            "x_pos": -206.92913402342595,
+            "y_pos": 97.63049118478858
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 4,
+            "columns": [
+              "Plataformas A / B",
+              "",
+              "Plataforma E"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "Gaveta H66 con cajón interior",
+              "",
+              "Gaveta H63 con cajón interior"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 6,
+            "columns": [
+              "Gaveta H66 con gaveta interior",
+              "",
+              "Gaveta H63 con gaveta interior"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 7,
+            "columns": [
+              "Cajón H30 con cajón interior",
+              "",
+              "Cajón H27 con cajón interior"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "Gaveta H30",
+              "",
+              "Gaveta H27"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "Frente fijo H16",
+              "",
+              "Frente fijo H13"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H66-1_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H66-1_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H66-1",
+            "element_type": "Rectangle",
+            "assigned_page": "12",
+            "item_rect": [
+              -462.0472452646683,
+              -283.10084197200763,
+              -162.75085854591828,
+              -238.317543479576
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H66-2_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H66-2_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H66-2",
+            "element_type": "Rectangle",
+            "assigned_page": "12",
+            "item_rect": [
+              -462.0472377597854,
+              -205.16779635530833,
+              -163.06423605080113,
+              -156.83379672151926
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H66-3_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H66-3_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H66-3",
+            "element_type": "Rectangle",
+            "assigned_page": "12",
+            "item_rect": [
+              -462.04724910158234,
+              -123.68404814876544,
+              -162.1585467090042,
+              -78.90274855770099
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H66-4_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H66-4_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H66-4",
+            "element_type": "Rectangle",
+            "assigned_page": "12",
+            "item_rect": [
+              -462.04724910158234,
+              -45.752986463584705,
+              -162.1585467090042,
+              -0.9677882519147829
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PORTAPLACAS-H66-5_00_00_001.eps",
+            "basename": "CAP1-PORTAPLACAS-H66-5_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PORTAPLACAS-H66-5",
+            "element_type": "Rectangle",
+            "assigned_page": "12",
+            "item_rect": [
+              -462.0472448535354,
+              32.181950531898735,
+              -161.39725095705114,
+              77.22494979947686
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.12",
+        "global_page_number": 9,
+        "spread_index": 20,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Cajoneros",
+      "texto_raw": "Módulos en esquina\nCajoneros\n1.13\nMódulo con mesa extraíble\nCarga máxima 30 kg.\n\nAcabados disponibles:\n\t\nAcabado frente\tAcabado mesa\n\nEstratificados madera\tMismo acabado\n110 Blanco Innsbruck\t\n125 Blanco Seff\t\nDemás acabados\t122 Blanco Perla\nCajoneros zócalo\nCostados y trasera de tablero 074 Light Grey de grosor 1,6 cm.\nCajón HGA de color Grafeno con sistema de apertura mecánico (SAA-MC).\nIncluye reguladores para su nivelación y zócalo H2 de color Grafeno para tapar el hueco frontal.\nSolo para combinar con módulos H66.\nMódulos Pr 60 / 35 para combinar con Pr 60\nA\tP\tC\tH\n\n98\t30\t90\t8\n108\t40\t100\t8\n113\t45\t100\t13\n118\t50\t100\t18\n128\t60\t120\t8\nMódulos Pr 65 / 35 para combinar con Pr 65\nA\tP\tC\tH\n\n103\t30\t90\t13\n113\t40\t100\t13\n118\t45\t100\t18\n123\t50\t100\t23\n133\t60\t120\t13\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Módulos en esquina",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 201.21259825961027,
+            "y_pos": -112.72946348235592
+          },
+          {
+            "index": 1,
+            "text": "Cajoneros",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 2,
+            "text": "1.13",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425907
+          },
+          {
+            "index": 3,
+            "text": "Módulo con mesa extraíble",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110223250226,
+            "y_pos": -320.6901547161481
+          },
+          {
+            "index": 4,
+            "text": "Carga máxima 30 kg.  Acabados disponibles:",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385697048795,
+            "y_pos": -320.6901547161481
+          },
+          {
+            "index": 5,
+            "text": "Acabado frente\tAcabado mesa  Estratificados madera\tMismo acabado 110 Blanco Innsbruck\t 125 Blanco Seff\t Demás acabados\t122 Blanco Perla",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": 469.13385697048795,
+            "y_pos": -320.6901547161481
+          },
+          {
+            "index": 6,
+            "text": "Cajoneros zócalo",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.81102602790344,
+            "y_pos": -215.48239075609678
+          },
+          {
+            "index": 7,
+            "text": "Costados y trasera de tablero 074 Light Grey de grosor 1,6 cm. Cajón HGA de color Grafeno con sistema de apertura mecánico (SAA-MC). Incluye reguladores para su nivelación y zócalo H2 de color Grafeno para tapar el hueco frontal. Solo para combinar con módulos H66.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338606733688,
+            "y_pos": -215.48239075609678
+          },
+          {
+            "index": 8,
+            "text": "Módulos Pr 60 / 35 para combinar con Pr 60",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110237156476,
+            "y_pos": -64.41178781115042
+          },
+          {
+            "index": 9,
+            "text": "A\tP\tC\tH  98\t30\t90\t8 108\t40\t100\t8 113\t45\t100\t13 118\t50\t100\t18 128\t60\t120\t8",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+            "x_pos": 469.13385836111297,
+            "y_pos": -64.41178781115042
+          },
+          {
+            "index": 10,
+            "text": "Módulos Pr 65 / 35 para combinar con Pr 65",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110242556866,
+            "y_pos": 46.90992794812695
+          },
+          {
+            "index": 11,
+            "text": "A\tP\tC\tH  103\t30\t90\t13 113\t40\t100\t13 118\t45\t100\t18 123\t50\t100\t23 133\t60\t120\t13",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+            "x_pos": 469.133858901152,
+            "y_pos": 46.90992794812695
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 5,
+            "columns": [
+              "Acabado frente",
+              "Acabado mesa  Estratificados madera",
+              "Mismo acabado 110 Blanco Innsbruck",
+              "125 Blanco Seff",
+              "Demás acabados",
+              "122 Blanco Perla"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "A",
+              "P",
+              "C",
+              "H  98",
+              "30",
+              "90",
+              "8 108",
+              "40",
+              "100",
+              "8 113",
+              "45",
+              "100",
+              "13 118",
+              "50",
+              "100",
+              "18 128",
+              "60",
+              "120",
+              "8"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq"
+          },
+          {
+            "index": 11,
+            "columns": [
+              "A",
+              "P",
+              "C",
+              "H  103",
+              "30",
+              "90",
+              "13 113",
+              "40",
+              "100",
+              "13 118",
+              "45",
+              "100",
+              "18 123",
+              "50",
+              "100",
+              "23 133",
+              "60",
+              "120",
+              "13"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-MESA-EXTRAIBLE_00_00_001.eps",
+            "basename": "CAP1-MESA-EXTRAIBLE_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-MESA-EXTRAIBLE",
+            "element_type": "Rectangle",
+            "assigned_page": "13",
+            "item_rect": [
+              56.69291305541992,
+              -338.74015331767913,
+              150.50741195678708,
+              -271.0364561130893
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-CAJONERO-ZOC_00_00_001.eps",
+            "basename": "CAP1-CAJONERO-ZOC_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-CAJONERO-ZOC",
+            "element_type": "Rectangle",
+            "assigned_page": "13",
+            "item_rect": [
+              56.69291305541992,
+              -233.53239104427325,
+              126.66371536254883,
+              -196.8311924663924
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-ESQUINA-PR60_00_00_001.eps",
+            "basename": "CAP1-ESQUINA-PR60_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-ESQUINA-PR60",
+            "element_type": "Rectangle",
+            "assigned_page": "13",
+            "item_rect": [
+              56.69291305541992,
+              -82.46178862728107,
+              200.3907127380371,
+              10.434711006507996
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-ESQUINA-PR65_00_00_001.eps",
+            "basename": "CAP1-ESQUINA-PR65_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-ESQUINA-PR65",
+            "element_type": "Rectangle",
+            "assigned_page": "13",
+            "item_rect": [
+              56.69291305541992,
+              28.859927681312683,
+              205.39171981811523,
+              122.25842621646893
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.13",
+        "global_page_number": 10,
+        "spread_index": 20,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Módulos en rincón",
+      "texto_raw": "Frentes de ajuste\nMódulos en rincón\n1.14\nMódulos en rincón a 90º\n2 Puertas de apertura a 155º.\nLa mano del módulo indica la primera puerta en abrir.\nPlataformas A y B: solo la puerta de medida inferior lleva tirador.\n\nMedidas de puerta de grosor 1,3 cm:\n\t\nAncho módulo\tP1\tP2\n\n90 x 90\t28,1\t29,8\n95 x 95\t33,1\t34,8\n\n\nMedidas de puerta de grosor 1,8 cm:\n\nAncho módulo\tP1\tP2\n\n90 x 90\t27,7\t29,8\n95 x 95\t32,7\t34,8\nCaracterísticas\nLos frentes de ajuste se piden con el mismo código de serie frente que el resto de modulación y se rigen por las limitaciones de alto propias de la serie elegida.\n\nAlto mínimo 20 cm.\nFrentes de ajuste\nDisponibles en ancho 15 y 30 cm para ajustar en obra, se componen de las siguientes piezas:\n\n(A) Regleta trasera en Blanco Perla de grosor 1,6 cm.\n(B) Frente acabado 4 lados según serie.\n\n(1) Excepción:\nLos frentes de ajuste de la serie ACERO no se pueden cortar en obra, por lo que deben pedirse siempre indicando la medida total del hueco (H) en la columna Observaciones.\nAncho frente (B) = ancho hueco (H) - 0,6 cm.\nFrentes de ajuste a 90º\nSe componen de las siguientes piezas:\n\n(A) 2 Regletas traseras en Blanco Perla de ancho 15 cm y grosor 1,6 cm para ajustar en obra.\n(B) Frente en ángulo a 90º según serie.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Frentes de ajuste",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.40944881909974,
+            "y_pos": -109.93734922454342
+          },
+          {
+            "index": 1,
+            "text": "Módulos en rincón",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 2,
+            "text": "1.14",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771577027
+          },
+          {
+            "index": 3,
+            "text": "Módulos en rincón a 90º",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110229165292,
+            "y_pos": -320.6901535540704
+          },
+          {
+            "index": 4,
+            "text": "2 Puertas de apertura a 155º. La mano del módulo indica la primera puerta en abrir. Plataformas A y B: solo la puerta de medida inferior lleva tirador.  Medidas de puerta de grosor 1,3 cm:",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818827106385,
+            "y_pos": -320.6901535540704
+          },
+          {
+            "index": 5,
+            "text": "Ancho módulo\tP1\tP2  90 x 90\t28,1\t29,8 95 x 95\t33,1\t34,8   Medidas de puerta de grosor 1,8 cm:  Ancho módulo\tP1\tP2  90 x 90\t27,7\t29,8 95 x 95\t32,7\t34,8",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq",
+            "x_pos": -154.48818827106385,
+            "y_pos": -320.6901535540704
+          },
+          {
+            "index": 6,
+            "text": "Características",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -61.619674370232644
+          },
+          {
+            "index": 7,
+            "text": "Los frentes de ajuste se piden con el mismo código de serie frente que el resto de modulación y se rigen por las limitaciones de alto propias de la serie elegida.  Alto mínimo 20 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -61.619674370232644
+          },
+          {
+            "index": 8,
+            "text": "Frentes de ajuste",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.811025961207,
+            "y_pos": -1.4118790648124673
+          },
+          {
+            "index": 9,
+            "text": "Disponibles en ancho 15 y 30 cm para ajustar en obra, se componen de las siguientes piezas:  (A) Regleta trasera en Blanco Perla de grosor 1,6 cm. (B) Frente acabado 4 lados según serie.  (1) Excepción: Los frentes de ajuste de la serie ACERO no se pueden cortar en obra, por lo que deben pedirse siempre indicando la medida total del hueco (H) en la columna Observaciones. Ancho frente (B) = ancho hueco (H) - 0,6 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819131574163,
+            "y_pos": -1.4118790648124673
+          },
+          {
+            "index": 10,
+            "text": "Frentes de ajuste a 90º",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110293498789,
+            "y_pos": 112.79585297428162
+          },
+          {
+            "index": 11,
+            "text": "Se componen de las siguientes piezas:  (A) 2 Regletas traseras en Blanco Perla de ancho 15 cm y grosor 1,6 cm para ajustar en obra. (B) Frente en ángulo a 90º según serie.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881947044135,
+            "y_pos": 112.79585297428162
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 5,
+            "columns": [
+              "Ancho módulo",
+              "P1",
+              "P2  90 x 90",
+              "28,1",
+              "29,8 95 x 95",
+              "33,1",
+              "34,8   Medidas de puerta de grosor 1,8 cm:  Ancho módulo",
+              "P1",
+              "P2  90 x 90",
+              "27,7",
+              "29,8 95 x 95",
+              "32,7",
+              "34,8"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-MODULO-RINCON_00_00_001.eps",
+            "basename": "CAP1-MODULO-RINCON_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-MODULO-RINCON",
+            "element_type": "Rectangle",
+            "assigned_page": "14",
+            "item_rect": [
+              -566.9291340232901,
+              -338.74015471614825,
+              -440.33243144760655,
+              -221.52235839046466
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-F-AJUSTE_00_00_001.eps",
+            "basename": "CAP1-F-AJUSTE_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-F-AJUSTE",
+            "element_type": "Rectangle",
+            "assigned_page": "14",
+            "item_rect": [
+              -566.9291340232901,
+              -19.46188018001544,
+              -405.01943553696196,
+              58.98492005191815
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-F-AJUSTE-90_00_00_001.eps",
+            "basename": "CAP1-F-AJUSTE-90_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-F-AJUSTE-90",
+            "element_type": "Rectangle",
+            "assigned_page": "14",
+            "item_rect": [
+              -566.9291340232901,
+              94.74585651117837,
+              -483.1961323143057,
+              175.97055743891275
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.14",
+        "global_page_number": 11,
+        "spread_index": 21,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "estructura_codigo",
+      "page_type": "other",
+      "titulo": "Estructura del código",
+      "texto_raw": "Estructura del código\nDefinición frentes / utilidades\nDimensiones\nDefinición familias\nDefinición frentes / utilidades\n\nC\tCajón\nG\tGaveta\nCI\tCajón interior\nGI\tGaveta interior\n2I\tCajón interior + gaveta interior\nGP\tGaveta + Puerta\nS\tCubos en gaveta superior\n15\tCubo 15 L\n26\tCubo 26 L\n2C\tCubos en las 2 gavetas\nSC\tSin cubos\nR\tTrasera recortada\nF\tFrente fijo\nB\tBandejas / Portabombona\nH\tCubrehueco\nBPE\tBandejas con puertas entrantes\nR3\tRegleta ancho 30 cm\nDimensiones\n\nN6\tNicho 59,4 / 60,7 cm\nN5\tNicho 45,7 / 48,7 cm\nDefinición familias\n\nBF\tBajo portafregadero\nBFE\tBajo portafregadero esquina\nBFR\tBajo portafregadero en rincón\nBRD\tBajo recolector de desperdicios\nBH\tBajo portahorno\nBP\tBajo portaplaca\nBPX\tBajo portaplaca para placa\n\tcon extractor con canalización\nBPXS\tBajo portaplaca para placa\n\tcon extractor sin canalización\nBPXE\tBajo portaplaca para\n\tcampana de encimera\nBC\tBajo cajonero\nBCM\tBajo cajonero con mesa extraíble\nB\tBajo de servicio\nBE\tBajo de servicio en esquina\nBR\tBajo de servicio en rincón\nBB\tBajo botellero\nBPN\tBajo panero\nBL\tBajo lavandería\nBCZ\tBajo cajonero zócalo\nBCZX\tBajo cubrehueco con frente\n\tinclinado con canalización\nBCZXS\tBajo cubrehueco con frente\n\tinclinado sin canalización\nBX\tBajo cubrehueco para\n\textracción\nBJ\tFrente ajuste módulo bajo\nBJ90\tFrente ajuste 90º módulo bajo\nBJCZ\tFrente ajuste cajonero zócalo\nBJCZ90\tFrente ajuste 90º cajonero zócalo\n1.15\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Estructura del código",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.4548031454034
+          },
+          {
+            "index": 1,
+            "text": "Definición frentes / utilidades",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 514.4409450469051,
+            "y_pos": -314.5965326654666
+          },
+          {
+            "index": 2,
+            "text": "Dimensiones",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 375.6603608698151,
+            "y_pos": -314.5965326654666
+          },
+          {
+            "index": 3,
+            "text": "Definición familias",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 234.09448818890127,
+            "y_pos": -314.5965326654666
+          },
+          {
+            "index": 4,
+            "text": "Definición frentes / utilidades",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 514.4409450469051,
+            "y_pos": 73.38672844293183
+          },
+          {
+            "index": 5,
+            "text": "C\tCajón G\tGaveta CI\tCajón interior GI\tGaveta interior 2I\tCajón interior + gaveta interior GP\tGaveta + Puerta S\tCubos en gaveta superior 15\tCubo 15 L 26\tCubo 26 L 2C\tCubos en las 2 gavetas SC\tSin cubos R\tTrasera recortada F\tFrente fijo B\tBandejas / Portabombona H\tCubrehueco BPE\tBandejas con puertas entrantes R3\tRegleta ancho 30 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod",
+            "x_pos": 514.4409450469051,
+            "y_pos": 73.38672844293183
+          },
+          {
+            "index": 6,
+            "text": "Dimensiones",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 375.6603608698151,
+            "y_pos": 73.38672844293183
+          },
+          {
+            "index": 7,
+            "text": "N6\tNicho 59,4 / 60,7 cm N5\tNicho 45,7 / 48,7 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod",
+            "x_pos": 375.6603608698151,
+            "y_pos": 73.38672844293183
+          },
+          {
+            "index": 8,
+            "text": "Definición familias",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 234.09448818890127,
+            "y_pos": 73.38672844293183
+          },
+          {
+            "index": 9,
+            "text": "BF\tBajo portafregadero BFE\tBajo portafregadero esquina BFR\tBajo portafregadero en rincón BRD\tBajo recolector de desperdicios BH\tBajo portahorno BP\tBajo portaplaca BPX\tBajo portaplaca para placa \tcon extractor con canalización BPXS\tBajo portaplaca para placa \tcon extractor sin canalización BPXE\tBajo portaplaca para \tcampana de encimera BC\tBajo cajonero BCM\tBajo cajonero con mesa extraíble B\tBajo de servicio BE\tBajo de servicio en esquina BR\tBajo de servicio en rincón BB\tBajo botellero BPN\tBajo panero BL\tBajo lavandería BCZ\tBajo cajonero zócalo BCZX\tBajo cubrehueco con frente \tinclinado con canalización BCZXS\tBajo cubrehueco con frente \tinclinado sin canalización BX\tBajo cubrehueco para \textracción BJ\tFrente ajuste módulo bajo BJ90\tFrente ajuste 90º módulo bajo BJCZ\tFrente ajuste cajonero zócalo BJCZ90\tFrente ajuste 90º cajonero zócalo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod",
+            "x_pos": 234.09448818890127,
+            "y_pos": 73.38672844293183
+          },
+          {
+            "index": 10,
+            "text": "1.15",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425916
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 5,
+            "columns": [
+              "C",
+              "Cajón G",
+              "Gaveta CI",
+              "Cajón interior GI",
+              "Gaveta interior 2I",
+              "Cajón interior + gaveta interior GP",
+              "Gaveta + Puerta S",
+              "Cubos en gaveta superior 15",
+              "Cubo 15 L 26",
+              "Cubo 26 L 2C",
+              "Cubos en las 2 gavetas SC",
+              "Sin cubos R",
+              "Trasera recortada F",
+              "Frente fijo B",
+              "Bandejas / Portabombona H",
+              "Cubrehueco BPE",
+              "Bandejas con puertas entrantes R3",
+              "Regleta ancho 30 cm"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod"
+          },
+          {
+            "index": 7,
+            "columns": [
+              "N6",
+              "Nicho 59,4 / 60,7 cm N5",
+              "Nicho 45,7 / 48,7 cm"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "BF",
+              "Bajo portafregadero BFE",
+              "Bajo portafregadero esquina BFR",
+              "Bajo portafregadero en rincón BRD",
+              "Bajo recolector de desperdicios BH",
+              "Bajo portahorno BP",
+              "Bajo portaplaca BPX",
+              "Bajo portaplaca para placa",
+              "con extractor con canalización BPXS",
+              "Bajo portaplaca para placa",
+              "con extractor sin canalización BPXE",
+              "Bajo portaplaca para",
+              "campana de encimera BC",
+              "Bajo cajonero BCM",
+              "Bajo cajonero con mesa extraíble B",
+              "Bajo de servicio BE",
+              "Bajo de servicio en esquina BR",
+              "Bajo de servicio en rincón BB",
+              "Bajo botellero BPN",
+              "Bajo panero BL",
+              "Bajo lavandería BCZ",
+              "Bajo cajonero zócalo BCZX",
+              "Bajo cubrehueco con frente",
+              "inclinado con canalización BCZXS",
+              "Bajo cubrehueco con frente",
+              "inclinado sin canalización BX",
+              "Bajo cubrehueco para",
+              "extracción BJ",
+              "Frente ajuste módulo bajo BJ90",
+              "Frente ajuste 90º módulo bajo BJCZ",
+              "Frente ajuste cajonero zócalo BJCZ90",
+              "Frente ajuste 90º cajonero zócalo"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-CODIGO1_ES_00_001.eps",
+            "basename": "EJEMPLO-CODIGO1_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "15",
+            "item_rect": [
+              56.69291305541992,
+              -310.1713452068709,
+              531.7789115905762,
+              -237.31044432796466
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-CODIGO2_ES_00_001.eps",
+            "basename": "EJEMPLO-CODIGO2_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "15",
+            "item_rect": [
+              56.69291305541992,
+              -218.88525054134357,
+              531.3248100280762,
+              -149.7504467693709
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-CODIGO4_ES_00_001.eps",
+            "basename": "EJEMPLO-CODIGO4_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "15",
+            "item_rect": [
+              56.69291305541992,
+              -131.32525298274982,
+              531.0709037780762,
+              -59.584949943199035
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-CODIGO3_ES_00_001.eps",
+            "basename": "EJEMPLO-CODIGO3_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "15",
+            "item_rect": [
+              56.69291305541992,
+              -41.15975615657794,
+              531.0709037780762,
+              21.74704315982831
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": {
+          "familias": [
+            {
+              "codigo": "BF",
+              "descripcion": "Bajo portafregadero"
+            },
+            {
+              "codigo": "BFE",
+              "descripcion": "Bajo portafregadero esquina"
+            },
+            {
+              "codigo": "BFR",
+              "descripcion": "Bajo portafregadero en rincón"
+            },
+            {
+              "codigo": "BRD",
+              "descripcion": "Bajo recolector de desperdicios"
+            },
+            {
+              "codigo": "BH",
+              "descripcion": "Bajo portahorno"
+            },
+            {
+              "codigo": "BP",
+              "descripcion": "Bajo portaplaca"
+            },
+            {
+              "codigo": "BPX",
+              "descripcion": "Bajo portaplaca para placa con extractor con canalización"
+            },
+            {
+              "codigo": "BPXS",
+              "descripcion": "Bajo portaplaca para placa con extractor sin canalización"
+            },
+            {
+              "codigo": "BPXE",
+              "descripcion": "Bajo portaplaca para campana de encimera"
+            },
+            {
+              "codigo": "BC",
+              "descripcion": "Bajo cajonero"
+            },
+            {
+              "codigo": "BCM",
+              "descripcion": "Bajo cajonero con mesa extraíble"
+            },
+            {
+              "codigo": "B",
+              "descripcion": "Bajo de servicio"
+            },
+            {
+              "codigo": "BE",
+              "descripcion": "Bajo de servicio en esquina"
+            },
+            {
+              "codigo": "BR",
+              "descripcion": "Bajo de servicio en rincón"
+            },
+            {
+              "codigo": "BB",
+              "descripcion": "Bajo botellero"
+            },
+            {
+              "codigo": "BPN",
+              "descripcion": "Bajo panero"
+            },
+            {
+              "codigo": "BL",
+              "descripcion": "Bajo lavandería"
+            },
+            {
+              "codigo": "BCZ",
+              "descripcion": "Bajo cajonero zócalo"
+            },
+            {
+              "codigo": "BCZX",
+              "descripcion": "Bajo cubrehueco con frente inclinado con canalización"
+            },
+            {
+              "codigo": "BCZXS",
+              "descripcion": "Bajo cubrehueco con frente inclinado sin canalización"
+            },
+            {
+              "codigo": "BX",
+              "descripcion": "Bajo cubrehueco para extracción"
+            },
+            {
+              "codigo": "BJ",
+              "descripcion": "Frente ajuste módulo bajo"
+            },
+            {
+              "codigo": "BJ90",
+              "descripcion": "Frente ajuste 90º módulo bajo"
+            },
+            {
+              "codigo": "BJCZ",
+              "descripcion": "Frente ajuste cajonero zócalo Frente ajuste 90º cajonero zócalo"
+            }
+          ],
+          "dimensiones_nicho": [
+            {
+              "codigo": "N6",
+              "descripcion": "Nicho 59,4 / 60,7 cm",
+              "nicho_min_cm": 59.4,
+              "nicho_max_cm": 60.7
+            },
+            {
+              "codigo": "N5",
+              "descripcion": "Nicho 45,7 / 48,7 cm",
+              "nicho_min_cm": 45.7,
+              "nicho_max_cm": 48.7
+            }
+          ],
+          "frentes_utilidades": [
+            {
+              "codigo": "C",
+              "descripcion": "Cajón"
+            },
+            {
+              "codigo": "G",
+              "descripcion": "Gaveta"
+            },
+            {
+              "codigo": "CI",
+              "descripcion": "Cajón interior"
+            },
+            {
+              "codigo": "GI",
+              "descripcion": "Gaveta interior"
+            },
+            {
+              "codigo": "2I",
+              "descripcion": "Cajón interior + gaveta interior"
+            },
+            {
+              "codigo": "GP",
+              "descripcion": "Gaveta + Puerta"
+            },
+            {
+              "codigo": "S",
+              "descripcion": "Cubos en gaveta superior"
+            },
+            {
+              "codigo": "15",
+              "descripcion": "Cubo 15 L"
+            },
+            {
+              "codigo": "26",
+              "descripcion": "Cubo 26 L"
+            },
+            {
+              "codigo": "2C",
+              "descripcion": "Cubos en las 2 gavetas"
+            },
+            {
+              "codigo": "SC",
+              "descripcion": "Sin cubos"
+            },
+            {
+              "codigo": "R",
+              "descripcion": "Trasera recortada"
+            },
+            {
+              "codigo": "F",
+              "descripcion": "Frente fijo"
+            },
+            {
+              "codigo": "B",
+              "descripcion": "Bandejas / Portabombona"
+            },
+            {
+              "codigo": "H",
+              "descripcion": "Cubrehueco"
+            },
+            {
+              "codigo": "BPE",
+              "descripcion": "Bandejas con puertas entrantes"
+            },
+            {
+              "codigo": "R3",
+              "descripcion": "Regleta ancho 30 cm"
+            }
+          ],
+          "eps_referencias": [
+            {
+              "basename": "EJEMPLO-CODIGO1_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-CODIGO1_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "15",
+              "item_rect": [
+                56.69291305541992,
+                -310.1713452068709,
+                531.7789115905762,
+                -237.31044432796466
+              ]
+            },
+            {
+              "basename": "EJEMPLO-CODIGO2_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-CODIGO2_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "15",
+              "item_rect": [
+                56.69291305541992,
+                -218.88525054134357,
+                531.3248100280762,
+                -149.7504467693709
+              ]
+            },
+            {
+              "basename": "EJEMPLO-CODIGO4_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-CODIGO4_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "15",
+              "item_rect": [
+                56.69291305541992,
+                -131.32525298274982,
+                531.0709037780762,
+                -59.584949943199035
+              ]
+            },
+            {
+              "basename": "EJEMPLO-CODIGO3_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-CODIGO3_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "15",
+              "item_rect": [
+                56.69291305541992,
+                -41.15975615657794,
+                531.0709037780762,
+                21.74704315982831
+              ]
+            }
+          ]
+        },
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": true,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.15",
+        "global_page_number": 12,
+        "spread_index": 21,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Portafregaderos",
+      "texto_raw": "Portafregaderos\n1.3\nPortafregaderos de apertura lateral\nSe construyen con el piso inferior en tablero marino laminado Blanco Perla (canto frontal polimérico de grosor 0,1 cm).\n\nMódulos con dos puertas con cubo de 15 L: el cubo se coloca por defecto en el costado izquierdo. Si se necesita en el costado derecho se debe indicar en la columna Observaciones.\nPortafregaderos extraíbles\nIncluyen dos listones sueltos en tablero marino laminado Grafeno de 55 x 5,8 cm y 40 x 5,8 cm para delimitar y proteger la zona de desagüe. Se deben colocar en obra.\nPortafregaderos con gaveta H84 / H78\nLa posición de la gaveta se eleva para asegurar la estabilidad del frente.\nPortafregaderos con cubos en gaveta inferior y portafregaderos sin cubos\nSe construyen con las gavetas (piso y trasera) en tablero marino laminado Grafeno.\n\nVer distribución de cubos en págs. 1.5 y 1.6.\n\nMedidas del recorte en la trasera:\n\t\nAncho módulo\tX\n\n45 / 50\t29\n60\t44\n70 / 80\t53\n90 / 100 / 105\t63\n120\t78\n\n(1) Portagregadero sin trasera recortada\n(2) Portafregadero con trasera recortada\n(3) Portafregadero sin cubos\n(4) Medidas trasera\n(5) Medidas trasera para módulos H78 de la plataforma D\nPortafregaderos con cubos en gaveta superior\nSe construyen con la gaveta superior (piso y trasera) en tablero marino laminado Grafeno.\nIncorporan un piso intermedio y una trasera desmontables en tablero 074 Light Grey para aislar la gaveta inferior de la superior.\n\nAptos para instalar fregaderos de una única cubeta con desagüe plano (alto máximo 10 cm) situado en el centro y hacia el fondo.\nLa posición de los cubos de desperdicios indica la mano del mueble.\n\nVer distribución de cubos en pág. 1.6.\n\n(1) Medidas trasera\n(2) Medidas trasera para módulos de la plataforma D\nPosición del fregadero:\nEn el croquis se indica la posición del centro del recorte del fregadero desde el costado exterior del módulo.\nConsultar medidas recomendadas desde el frente de la encimera en pág. 12.5.\n\t\nA\tX\tR máx.\n\n90\t23\t40\n100\t26,5\t45\n105\t32,5\t50\n120\t36,5\t50\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Portafregaderos",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595782
+          },
+          {
+            "index": 1,
+            "text": "1.3",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425905
+          },
+          {
+            "index": 2,
+            "text": "Portafregaderos de apertura lateral",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110231887921,
+            "y_pos": -320.6901542794119
+          },
+          {
+            "index": 3,
+            "text": "Se construyen con el piso inferior en tablero marino laminado Blanco Perla (canto frontal polimérico de grosor 0,1 cm).  Módulos con dos puertas con cubo de 15 L: el cubo se coloca por defecto en el costado izquierdo. Si se necesita en el costado derecho se debe indicar en la columna Observaciones.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385783425747,
+            "y_pos": -320.6901542794119
+          },
+          {
+            "index": 4,
+            "text": "Portafregaderos extraíbles",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -233.36065642589688
+          },
+          {
+            "index": 5,
+            "text": "Incluyen dos listones sueltos en tablero marino laminado Grafeno de 55 x 5,8 cm y 40 x 5,8 cm para delimitar y proteger la zona de desagüe. Se deben colocar en obra.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338579371058,
+            "y_pos": -233.36065642589688
+          },
+          {
+            "index": 6,
+            "text": "Portafregaderos con gaveta H84 / H78",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110159801739,
+            "y_pos": -191.15283171810137
+          },
+          {
+            "index": 7,
+            "text": "La posición de la gaveta se eleva para asegurar la estabilidad del frente.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338506256393,
+            "y_pos": -191.15283171810137
+          },
+          {
+            "index": 8,
+            "text": "Portafregaderos con cubos en gaveta inferior y portafregaderos sin cubos",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110203850812,
+            "y_pos": -112.60163848079668
+          },
+          {
+            "index": 9,
+            "text": "Se construyen con las gavetas (piso y trasera) en tablero marino laminado Grafeno.  Ver distribución de cubos en págs. 1.5 y 1.6.  Medidas del recorte en la trasera:",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385503054656,
+            "y_pos": -112.60163848079668
+          },
+          {
+            "index": 10,
+            "text": "Ancho módulo\tX  45 / 50\t29 60\t44 70 / 80\t53 90 / 100 / 105\t63 120\t78",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": 469.13385503054656,
+            "y_pos": -112.60163848079668
+          },
+          {
+            "index": 11,
+            "text": "(1) Portagregadero sin trasera recortada (2) Portafregadero con trasera recortada (3) Portafregadero sin cubos (4) Medidas trasera (5) Medidas trasera para módulos H78 de la plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 469.13385503054656,
+            "y_pos": -112.60163848079668
+          },
+          {
+            "index": 12,
+            "text": "Portafregaderos con cubos en gaveta superior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110230725812,
+            "y_pos": 85.7098549449529
+          },
+          {
+            "index": 13,
+            "text": "Se construyen con la gaveta superior (piso y trasera) en tablero marino laminado Grafeno. Incorporan un piso intermedio y una trasera desmontables en tablero 074 Light Grey para aislar la gaveta inferior de la superior.  Aptos para instalar fregaderos de una única cubeta con desagüe plano (alto máximo 10 cm) situado en el centro y hacia el fondo. La posición de los cubos de desperdicios indica la mano del mueble.  Ver distribución de cubos en pág. 1.6.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385771804656,
+            "y_pos": 85.7098549449529
+          },
+          {
+            "index": 14,
+            "text": "(1) Medidas trasera (2) Medidas trasera para módulos de la plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 469.13385771804656,
+            "y_pos": 85.7098549449529
+          },
+          {
+            "index": 15,
+            "text": "Posición del fregadero: En el croquis se indica la posición del centro del recorte del fregadero desde el costado exterior del módulo. Consultar medidas recomendadas desde el frente de la encimera en pág. 12.5.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385668459927,
+            "y_pos": 226.91767914615633
+          },
+          {
+            "index": 16,
+            "text": "A\tX\tR máx.  90\t23\t40 100\t26,5\t45 105\t32,5\t50 120\t36,5\t50",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq",
+            "x_pos": 469.13385668459927,
+            "y_pos": 226.91767914615633
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 10,
+            "columns": [
+              "Ancho módulo",
+              "X  45 / 50",
+              "29 60",
+              "44 70 / 80",
+              "53 90 / 100 / 105",
+              "63 120",
+              "78"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq"
+          },
+          {
+            "index": 16,
+            "columns": [
+              "A",
+              "X",
+              "R máx.  90",
+              "23",
+              "40 100",
+              "26,5",
+              "45 105",
+              "32,5",
+              "50 120",
+              "36,5",
+              "50"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-FREG-LATERAL_00_00_001.eps",
+            "basename": "CAP1-FREG-LATERAL_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-FREG-LATERAL",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -338.7401547161484,
+              236.54990768432617,
+              -269.8358578411484
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-FREG-GAVETA_00_00_001.eps",
+            "basename": "CAP1-FREG-GAVETA_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-FREG-GAVETA",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -209.20283044267933,
+              107.22811126708984,
+              -149.07683099199573
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-FREG-CUBOS-INF_00_00_001.eps",
+            "basename": "CAP1-FREG-CUBOS-INF_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-FREG-CUBOS-INF",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -130.65163586138,
+              248.37611007690427,
+              49.234670901315326
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-FREG-CUBOS-SUP_00_00_001.eps",
+            "basename": "CAP1-FREG-CUBOS-SUP_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-FREG-CUBOS-SUP",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              67.65985443912501,
+              245.16321945190427,
+              141.6149554523086
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-POS-CUBETA_00_00_001.eps",
+            "basename": "CAP1-POS-CUBETA_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-POS-CUBETA",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              208.8676800624471,
+              147.36731338500974,
+              280.1001782313924
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.1 Especificaciones 2025-01-27 ES.idml",
+        "page_number": "1.3",
+        "global_page_number": 13,
+        "spread_index": 22,
+        "page_index": 0
+      }
+    }
+  ]
+}

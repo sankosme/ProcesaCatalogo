@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-03-03T11:03:32.628487",
+  "fase2_version": "1.0.0",
+  "summary": {
+    "total_modules": 107,
+    "total_configurations": 107,
+    "total_variantes": 334,
+    "modules_sin_plataforma": 0,
+    "modules_sin_eps": 0,
+    "precios_nulos": 0,
+    "modules_duplicados": 0,
+    "variantes_incompletas": 0
+  },
+  "details": {
+    "modules_sin_plataforma": [],
+    "modules_sin_eps": [],
+    "precios_nulos": [],
+    "modules_duplicados": [],
+    "variantes_incompletas": []
+  },
+  "warnings": {
+    "INFO": [
+      "INFO: Página 5.4 (global 1) clasificada como 'other', omitida",
+      "INFO: Página 5.5 (global 2) clasificada como 'other', omitida",
+      "INFO: Página 5.6 (global 3) clasificada como 'other', omitida",
+      "INFO: Página 5.7 (global 4) clasificada como 'other', omitida",
+      "INFO: Página 5.8 (global 5) clasificada como 'other', omitida",
+      "INFO: Página 5.9 (global 6) clasificada como 'other', omitida",
+      "INFO: Página 5.10 (global 7) clasificada como 'other', omitida",
+      "INFO: Página 5.2 (global 24) clasificada como 'other', omitida",
+      "INFO: Página 5.3 (global 25) clasificada como 'other', omitida"
+    ],
+    "WARNING": [],
+    "ERROR": []
+  },
+  "status": "OK"
+}

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\mlago\Dropbox\Programacion\procesaCatalogo\scripts\dashboard_gradio.py", line 2244, in <module>
+    main()
+  File "C:\Users\mlago\Dropbox\Programacion\procesaCatalogo\scripts\dashboard_gradio.py", line 2233, in main
+    demo.launch(
+  File "C:\Users\mlago\Dropbox\Programacion\procesaCatalogo\.venv\Lib\site-packages\gradio\blocks.py", line 2738, in launch
+    ) = http_server.start_server(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mlago\Dropbox\Programacion\procesaCatalogo\.venv\Lib\site-packages\gradio\http_server.py", line 182, in start_server
+    raise OSError(
+OSError: Cannot find empty port in range: 7860-7860. You can specify a different port by setting the GRADIO_SERVER_PORT environment variable or passing the `server_port` parameter to `launch()`.

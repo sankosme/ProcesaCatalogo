@@ -1,0 +1,1293 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:29.480170",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json",
+      "page_18.json",
+      "page_19.json",
+      "page_20.json",
+      "page_21.json",
+      "page_22.json",
+      "page_23.json",
+      "page_24.json",
+      "page_25.json",
+      "page_26.json",
+      "page_27.json",
+      "page_28.json",
+      "page_29.json",
+      "page_30.json",
+      "page_31.json"
+    ],
+    "total_pages_input": 31,
+    "total_info_pages": 1,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "utilidades": 1
+    },
+    "by_page_type": {
+      "other": 1
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "utilidades",
+      "page_type": "other",
+      "titulo": "Costado de cuerpo",
+      "texto_raw": "Descripción\tCódigo\tM\tAlto\tPrecio\t\t\t\thasta\t\nCostado de cuerpo\nCostado sin canal 1,6 cm\n\nPr 60\nMCC 48 60\t\t48\t15\nMCC 66 60\t\t66\t20\nMCC 78 60\t\t78\t24\nMCC 84 60\t\t84\t26\nMCC 90 60\t\t90\t27\nMCC 150 60\t\t150\t45\nColor principal\n\n\n074 Light Grey\n092 Grafeno\nMCC 204 60\t\t204\t60\nMCC 222 60\t\t222\t65\n337-8501\t\nCostado sin canal 1,6 cm\n\nPr 65\nMCC 66 65\t\t66\t22\nMCC 78 65\t\t78\t26\nMCC 84 65\t\t84\t28\nMCC 150 65\t\t150\t48\nMCC 204 65\t\t204\t65\nMCC 222 65\t\t222\t70\n337-8502\t\nCostado sin canal 1,6 cm\n\nPr 70\nMCC 66 70\t\t66\t23\nMCC 78 70\t\t78\t27\nMCC 84 70\t\t84\t29\n337-8503\t\nCostado sin canal 1,6 cm\n\nPr 45\nMCC 66 45\t\t66\t16\nMCC 78 45\t\t78\t18\nMCC 84 45\t\t84\t20\nMCC 90 45\t\t90\t21\nMCC 150 45\t\t150\t35\nMCC 204 45\t\t204\t47\nMCC 222 45\t\t222\t51\n337-8500\t\nCostado sin canal 1,6 cm\n\nPr 35\nMCC 48 35\t\t48\t9\nMCC 66 35\t\t66\t13\nMCC 78 35\t\t78\t15\nMCC 84 35\t\t84\t16\nMCC 90 35\t\t90\t17\nMCC 150 35\t\t150\t28\nMCC 204 35\t\t204\t37\nMCC 222 35\t\t222\t41\n337-8504\t\n11.2\nCaracterísticas\nAlto mínimo 20 cm.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Descripción\tCódigo\tM\tAlto\tPrecio\t\t\t\thasta",
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_Precio_medida",
+            "x_pos": -259.37007890529304,
+            "y_pos": -282.2318177735336
+          },
+          {
+            "index": 1,
+            "text": "Costado de cuerpo",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.3622047244246,
+            "y_pos": -368.97688975957936
+          },
+          {
+            "index": 2,
+            "text": "Costado sin canal 1,6 cm",
+            "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+            "x_pos": -435.8267705122831,
+            "y_pos": -250.26911589778916
+          },
+          {
+            "index": 3,
+            "text": "Pr 60",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267705122831,
+            "y_pos": -250.26911589778916
+          },
+          {
+            "index": 4,
+            "text": "MCC 48 60\t\t48\t15",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.8818820751588,
+            "y_pos": -259.2941158977891
+          },
+          {
+            "index": 5,
+            "text": "MCC 66 60\t\t66\t20",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.8818820751588,
+            "y_pos": -250.2691162792588
+          },
+          {
+            "index": 6,
+            "text": "MCC 78 60\t\t78\t24",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.8818820751588,
+            "y_pos": -241.2441147533799
+          },
+          {
+            "index": 7,
+            "text": "MCC 84 60\t\t84\t26",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.8818820751588,
+            "y_pos": -232.21911704219826
+          },
+          {
+            "index": 8,
+            "text": "MCC 90 60\t\t90\t27",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.8818820751588,
+            "y_pos": -223.19411551631936
+          },
+          {
+            "index": 9,
+            "text": "MCC 150 60\t\t150\t45",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.8818820751588,
+            "y_pos": -214.16911399044045
+          },
+          {
+            "index": 10,
+            "text": "Color principal",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq_cab_tab_colores",
+            "x_pos": -133.93701295392407,
+            "y_pos": -259.6693177735332
+          },
+          {
+            "index": 11,
+            "text": "074 Light Grey 092 Grafeno",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_tab_colores",
+            "x_pos": -133.93701295392407,
+            "y_pos": -259.6693177735332
+          },
+          {
+            "index": 12,
+            "text": "MCC 204 60\t\t204\t60",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.8818820751588,
+            "y_pos": -205.14411246456154
+          },
+          {
+            "index": 13,
+            "text": "MCC 222 60\t\t222\t65",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.8818820751588,
+            "y_pos": -196.11910330928805
+          },
+          {
+            "index": 14,
+            "text": "337-8501",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+            "x_pos": -284.8818820751588,
+            "y_pos": -196.11910330928805
+          },
+          {
+            "index": 15,
+            "text": "Costado sin canal 1,6 cm",
+            "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+            "x_pos": -435.8267704634549,
+            "y_pos": -142.59043488906855
+          },
+          {
+            "index": 16,
+            "text": "Pr 65",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.8267704634549,
+            "y_pos": -142.59043488906855
+          },
+          {
+            "index": 17,
+            "text": "MCC 66 65\t\t66\t22",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188202633063,
+            "y_pos": -151.61543488906847
+          },
+          {
+            "index": 18,
+            "text": "MCC 78 65\t\t78\t26",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188202633063,
+            "y_pos": -142.5904352705382
+          },
+          {
+            "index": 19,
+            "text": "MCC 84 65\t\t84\t28",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188202633063,
+            "y_pos": -133.5654337446593
+          },
+          {
+            "index": 20,
+            "text": "MCC 150 65\t\t150\t48",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188202633063,
+            "y_pos": -124.54043603347765
+          },
+          {
+            "index": 21,
+            "text": "MCC 204 65\t\t204\t65",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188202633063,
+            "y_pos": -115.51543450759874
+          },
+          {
+            "index": 22,
+            "text": "MCC 222 65\t\t222\t70",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188202633063,
+            "y_pos": -106.49043298171978
+          },
+          {
+            "index": 23,
+            "text": "337-8502",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+            "x_pos": -284.88188202633063,
+            "y_pos": -106.49043298171978
+          },
+          {
+            "index": 24,
+            "text": "Costado sin canal 1,6 cm",
+            "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+            "x_pos": -435.82677295631385,
+            "y_pos": -33.9088711468126
+          },
+          {
+            "index": 25,
+            "text": "Pr 70",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.82677295631385,
+            "y_pos": -33.9088711468126
+          },
+          {
+            "index": 26,
+            "text": "MCC 66 70\t\t66\t23",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188451918955,
+            "y_pos": -42.93387114681252
+          },
+          {
+            "index": 27,
+            "text": "MCC 78 70\t\t78\t27",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188451918955,
+            "y_pos": -33.90887152828225
+          },
+          {
+            "index": 28,
+            "text": "MCC 84 70\t\t84\t29",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188451918955,
+            "y_pos": -24.883870002403285
+          },
+          {
+            "index": 29,
+            "text": "337-8503",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+            "x_pos": -284.88188451918955,
+            "y_pos": -24.883870002403285
+          },
+          {
+            "index": 30,
+            "text": "Costado sin canal 1,6 cm",
+            "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+            "x_pos": -435.82677577626015,
+            "y_pos": 39.04761078678115
+          },
+          {
+            "index": 31,
+            "text": "Pr 45",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.82677577626015,
+            "y_pos": 39.04761078678115
+          },
+          {
+            "index": 32,
+            "text": "MCC 66 45\t\t66\t16",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188733913586,
+            "y_pos": 30.02261078678123
+          },
+          {
+            "index": 33,
+            "text": "MCC 78 45\t\t78\t18",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188733913586,
+            "y_pos": 39.0476104053115
+          },
+          {
+            "index": 34,
+            "text": "MCC 84 45\t\t84\t20",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188733913586,
+            "y_pos": 48.07261193119041
+          },
+          {
+            "index": 35,
+            "text": "MCC 90 45\t\t90\t21",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188733913586,
+            "y_pos": 57.09760964237205
+          },
+          {
+            "index": 36,
+            "text": "MCC 150 45\t\t150\t35",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188733913586,
+            "y_pos": 66.12261116825096
+          },
+          {
+            "index": 37,
+            "text": "MCC 204 45\t\t204\t47",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188733913586,
+            "y_pos": 75.14761269412986
+          },
+          {
+            "index": 38,
+            "text": "MCC 222 45\t\t222\t51",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188733913586,
+            "y_pos": 84.17261422000882
+          },
+          {
+            "index": 39,
+            "text": "337-8500",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+            "x_pos": -284.88188733913586,
+            "y_pos": 84.17261422000882
+          },
+          {
+            "index": 40,
+            "text": "Costado sin canal 1,6 cm",
+            "paragraph_style": "ParagraphStyle/Txt_9_Izq",
+            "x_pos": -435.82677439326454,
+            "y_pos": 146.42065809188836
+          },
+          {
+            "index": 41,
+            "text": "Pr 35",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -435.82677439326454,
+            "y_pos": 146.42065809188836
+          },
+          {
+            "index": 42,
+            "text": "MCC 48 35\t\t48\t9",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188595614025,
+            "y_pos": 137.39565809188844
+          },
+          {
+            "index": 43,
+            "text": "MCC 66 35\t\t66\t13",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188595614025,
+            "y_pos": 146.4206577104187
+          },
+          {
+            "index": 44,
+            "text": "MCC 78 35\t\t78\t15",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188595614025,
+            "y_pos": 155.44565923629762
+          },
+          {
+            "index": 45,
+            "text": "MCC 84 35\t\t84\t16",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188595614025,
+            "y_pos": 164.47065694747926
+          },
+          {
+            "index": 46,
+            "text": "MCC 90 35\t\t90\t17",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188595614025,
+            "y_pos": 173.49565847335816
+          },
+          {
+            "index": 47,
+            "text": "MCC 150 35\t\t150\t28",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188595614025,
+            "y_pos": 182.52065999923707
+          },
+          {
+            "index": 48,
+            "text": "MCC 204 35\t\t204\t37",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188595614025,
+            "y_pos": 191.54566152511597
+          },
+          {
+            "index": 49,
+            "text": "MCC 222 35\t\t222\t41",
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+            "x_pos": -284.88188595614025,
+            "y_pos": 200.57067068038947
+          },
+          {
+            "index": 50,
+            "text": "337-8504",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+            "x_pos": -284.88188595614025,
+            "y_pos": 200.57067068038947
+          },
+          {
+            "index": 51,
+            "text": "11.2",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771576964
+          },
+          {
+            "index": 52,
+            "text": "Características",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -322.8450855304768
+          },
+          {
+            "index": 53,
+            "text": "Alto mínimo 20 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -436.25196614164634,
+            "y_pos": -323.29521377126645
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 0,
+            "columns": [
+              "Descripción",
+              "Código",
+              "M",
+              "Alto",
+              "Precio",
+              "",
+              "",
+              "",
+              "hasta"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_Precio_medida"
+          },
+          {
+            "index": 4,
+            "columns": [
+              "MCC 48 60",
+              "",
+              "48",
+              "15"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "MCC 66 60",
+              "",
+              "66",
+              "20"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 6,
+            "columns": [
+              "MCC 78 60",
+              "",
+              "78",
+              "24"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 7,
+            "columns": [
+              "MCC 84 60",
+              "",
+              "84",
+              "26"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "MCC 90 60",
+              "",
+              "90",
+              "27"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "MCC 150 60",
+              "",
+              "150",
+              "45"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 12,
+            "columns": [
+              "MCC 204 60",
+              "",
+              "204",
+              "60"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 13,
+            "columns": [
+              "MCC 222 60",
+              "",
+              "222",
+              "65"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 17,
+            "columns": [
+              "MCC 66 65",
+              "",
+              "66",
+              "22"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 18,
+            "columns": [
+              "MCC 78 65",
+              "",
+              "78",
+              "26"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 19,
+            "columns": [
+              "MCC 84 65",
+              "",
+              "84",
+              "28"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 20,
+            "columns": [
+              "MCC 150 65",
+              "",
+              "150",
+              "48"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 21,
+            "columns": [
+              "MCC 204 65",
+              "",
+              "204",
+              "65"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 22,
+            "columns": [
+              "MCC 222 65",
+              "",
+              "222",
+              "70"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 26,
+            "columns": [
+              "MCC 66 70",
+              "",
+              "66",
+              "23"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 27,
+            "columns": [
+              "MCC 78 70",
+              "",
+              "78",
+              "27"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 28,
+            "columns": [
+              "MCC 84 70",
+              "",
+              "84",
+              "29"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 32,
+            "columns": [
+              "MCC 66 45",
+              "",
+              "66",
+              "16"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 33,
+            "columns": [
+              "MCC 78 45",
+              "",
+              "78",
+              "18"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 34,
+            "columns": [
+              "MCC 84 45",
+              "",
+              "84",
+              "20"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 35,
+            "columns": [
+              "MCC 90 45",
+              "",
+              "90",
+              "21"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 36,
+            "columns": [
+              "MCC 150 45",
+              "",
+              "150",
+              "35"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 37,
+            "columns": [
+              "MCC 204 45",
+              "",
+              "204",
+              "47"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 38,
+            "columns": [
+              "MCC 222 45",
+              "",
+              "222",
+              "51"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 42,
+            "columns": [
+              "MCC 48 35",
+              "",
+              "48",
+              "9"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 43,
+            "columns": [
+              "MCC 66 35",
+              "",
+              "66",
+              "13"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 44,
+            "columns": [
+              "MCC 78 35",
+              "",
+              "78",
+              "15"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 45,
+            "columns": [
+              "MCC 84 35",
+              "",
+              "84",
+              "16"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 46,
+            "columns": [
+              "MCC 90 35",
+              "",
+              "90",
+              "17"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 47,
+            "columns": [
+              "MCC 150 35",
+              "",
+              "150",
+              "28"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 48,
+            "columns": [
+              "MCC 204 35",
+              "",
+              "204",
+              "37"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          },
+          {
+            "index": 49,
+            "columns": [
+              "MCC 222 35",
+              "",
+              "222",
+              "41"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8501_00_00_001.eps",
+            "basename": "337-8501_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "337-8501",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              -272.83161590162695,
+              -537.6957336784415,
+              -183.5781140095371
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8502_00_00_001.eps",
+            "basename": "337-8502_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "337-8502",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              -165.15293547786717,
+              -536.0306335807852,
+              -74.89653441585546
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8503_00_00_001.eps",
+            "basename": "337-8503_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "337-8503",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              -56.47137100013754,
+              -514.179534566503,
+              -1.9400714090730844
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8500_00_00_001.eps",
+            "basename": "337-8500_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "337-8500",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              16.48511088767964,
+              -538.8246342063956,
+              105.43291057029683
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8504_00_00_001.eps",
+            "basename": "337-8504_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "337-8504",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              123.85815766178098,
+              -540.1253334404043,
+              213.18735840640988
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": {
+          "header_columns": [
+            "Descripción",
+            "Código",
+            "M",
+            "Alto",
+            "Precio",
+            "hasta"
+          ],
+          "price_groups": [],
+          "color_principal_gp": [],
+          "items": [
+            {
+              "index": 0,
+              "nombre": "Costado sin canal 1,6 cm",
+              "descripcion_lines": [
+                "Pr 60"
+              ],
+              "codigo_serie": "337-8501",
+              "serie": "337",
+              "codigo_modulo": "8501",
+              "codigos_comerciales": [
+                "MCC 48 60",
+                "MCC 66 60",
+                "MCC 78 60",
+                "MCC 84 60",
+                "MCC 90 60",
+                "MCC 150 60",
+                "MCC 204 60",
+                "MCC 222 60"
+              ],
+              "variantes": [
+                {
+                  "codigo_comercial": "MCC 48 60",
+                  "mano": "48",
+                  "precios": {
+                    "precio": 15
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 66 60",
+                  "mano": "66",
+                  "precios": {
+                    "precio": 20
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 78 60",
+                  "mano": "78",
+                  "precios": {
+                    "precio": 24
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 84 60",
+                  "mano": "84",
+                  "precios": {
+                    "precio": 26
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 90 60",
+                  "mano": "90",
+                  "precios": {
+                    "precio": 27
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 150 60",
+                  "mano": "150",
+                  "precios": {
+                    "precio": 45
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 204 60",
+                  "mano": "204",
+                  "precios": {
+                    "precio": 60
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 222 60",
+                  "mano": "222",
+                  "precios": {
+                    "precio": 65
+                  }
+                }
+              ],
+              "eps_refs": [
+                {
+                  "basename": "337-8501_00_00_001.eps",
+                  "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8501_00_00_001.eps",
+                  "eps_code": "337-8501",
+                  "assigned_page": "2",
+                  "item_rect": [
+                    -566.9291340232901,
+                    -272.83161590162695,
+                    -537.6957336784415,
+                    -183.5781140095371
+                  ]
+                }
+              ]
+            },
+            {
+              "index": 1,
+              "nombre": "Costado sin canal 1,6 cm",
+              "descripcion_lines": [
+                "Pr 65"
+              ],
+              "codigo_serie": "337-8502",
+              "serie": "337",
+              "codigo_modulo": "8502",
+              "codigos_comerciales": [
+                "MCC 66 65",
+                "MCC 78 65",
+                "MCC 84 65",
+                "MCC 150 65",
+                "MCC 204 65",
+                "MCC 222 65"
+              ],
+              "variantes": [
+                {
+                  "codigo_comercial": "MCC 66 65",
+                  "mano": "66",
+                  "precios": {
+                    "precio": 22
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 78 65",
+                  "mano": "78",
+                  "precios": {
+                    "precio": 26
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 84 65",
+                  "mano": "84",
+                  "precios": {
+                    "precio": 28
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 150 65",
+                  "mano": "150",
+                  "precios": {
+                    "precio": 48
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 204 65",
+                  "mano": "204",
+                  "precios": {
+                    "precio": 65
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 222 65",
+                  "mano": "222",
+                  "precios": {
+                    "precio": 70
+                  }
+                }
+              ],
+              "eps_refs": [
+                {
+                  "basename": "337-8502_00_00_001.eps",
+                  "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8502_00_00_001.eps",
+                  "eps_code": "337-8502",
+                  "assigned_page": "2",
+                  "item_rect": [
+                    -566.9291340232901,
+                    -165.15293547786717,
+                    -536.0306335807852,
+                    -74.89653441585546
+                  ]
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "nombre": "Costado sin canal 1,6 cm",
+              "descripcion_lines": [
+                "Pr 70"
+              ],
+              "codigo_serie": "337-8503",
+              "serie": "337",
+              "codigo_modulo": "8503",
+              "codigos_comerciales": [
+                "MCC 66 70",
+                "MCC 78 70",
+                "MCC 84 70"
+              ],
+              "variantes": [
+                {
+                  "codigo_comercial": "MCC 66 70",
+                  "mano": "66",
+                  "precios": {
+                    "precio": 23
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 78 70",
+                  "mano": "78",
+                  "precios": {
+                    "precio": 27
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 84 70",
+                  "mano": "84",
+                  "precios": {
+                    "precio": 29
+                  }
+                }
+              ],
+              "eps_refs": [
+                {
+                  "basename": "337-8503_00_00_001.eps",
+                  "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8503_00_00_001.eps",
+                  "eps_code": "337-8503",
+                  "assigned_page": "2",
+                  "item_rect": [
+                    -566.9291340232901,
+                    -56.47137100013754,
+                    -514.179534566503,
+                    -1.9400714090730844
+                  ]
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "nombre": "Costado sin canal 1,6 cm",
+              "descripcion_lines": [
+                "Pr 45"
+              ],
+              "codigo_serie": "337-8500",
+              "serie": "337",
+              "codigo_modulo": "8500",
+              "codigos_comerciales": [
+                "MCC 66 45",
+                "MCC 78 45",
+                "MCC 84 45",
+                "MCC 90 45",
+                "MCC 150 45",
+                "MCC 204 45",
+                "MCC 222 45"
+              ],
+              "variantes": [
+                {
+                  "codigo_comercial": "MCC 66 45",
+                  "mano": "66",
+                  "precios": {
+                    "precio": 16
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 78 45",
+                  "mano": "78",
+                  "precios": {
+                    "precio": 18
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 84 45",
+                  "mano": "84",
+                  "precios": {
+                    "precio": 20
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 90 45",
+                  "mano": "90",
+                  "precios": {
+                    "precio": 21
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 150 45",
+                  "mano": "150",
+                  "precios": {
+                    "precio": 35
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 204 45",
+                  "mano": "204",
+                  "precios": {
+                    "precio": 47
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 222 45",
+                  "mano": "222",
+                  "precios": {
+                    "precio": 51
+                  }
+                }
+              ],
+              "eps_refs": [
+                {
+                  "basename": "337-8500_00_00_001.eps",
+                  "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8500_00_00_001.eps",
+                  "eps_code": "337-8500",
+                  "assigned_page": "2",
+                  "item_rect": [
+                    -566.9291340232901,
+                    16.48511088767964,
+                    -538.8246342063956,
+                    105.43291057029683
+                  ]
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "nombre": "Costado sin canal 1,6 cm",
+              "descripcion_lines": [
+                "Pr 35"
+              ],
+              "codigo_serie": "337-8504",
+              "serie": "337",
+              "codigo_modulo": "8504",
+              "codigos_comerciales": [
+                "MCC 48 35",
+                "MCC 66 35",
+                "MCC 78 35",
+                "MCC 84 35",
+                "MCC 90 35",
+                "MCC 150 35",
+                "MCC 204 35",
+                "MCC 222 35"
+              ],
+              "variantes": [
+                {
+                  "codigo_comercial": "MCC 48 35",
+                  "mano": "48",
+                  "precios": {
+                    "precio": 9
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 66 35",
+                  "mano": "66",
+                  "precios": {
+                    "precio": 13
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 78 35",
+                  "mano": "78",
+                  "precios": {
+                    "precio": 15
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 84 35",
+                  "mano": "84",
+                  "precios": {
+                    "precio": 16
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 90 35",
+                  "mano": "90",
+                  "precios": {
+                    "precio": 17
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 150 35",
+                  "mano": "150",
+                  "precios": {
+                    "precio": 28
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 204 35",
+                  "mano": "204",
+                  "precios": {
+                    "precio": 37
+                  }
+                },
+                {
+                  "codigo_comercial": "MCC 222 35",
+                  "mano": "222",
+                  "precios": {
+                    "precio": 41
+                  }
+                }
+              ],
+              "eps_refs": [
+                {
+                  "basename": "337-8504_00_00_001.eps",
+                  "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/33/337-8504_00_00_001.eps",
+                  "eps_code": "337-8504",
+                  "assigned_page": "2",
+                  "item_rect": [
+                    -566.9291340232901,
+                    123.85815766178098,
+                    -540.1253334404043,
+                    213.18735840640988
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": true,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "11. Varios 2024-12-19 ES.idml",
+        "page_number": "11.2",
+        "global_page_number": 30,
+        "spread_index": 31,
+        "page_index": 0
+      }
+    }
+  ]
+}

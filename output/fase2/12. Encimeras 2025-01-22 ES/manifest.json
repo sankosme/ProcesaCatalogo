@@ -1,0 +1,21 @@
+{
+  "phase": "fase2",
+  "generated_at": "2026-03-03T11:03:29.727214",
+  "input_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1_rebuild\\12. Encimeras 2025-01-22 ES",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase2_rebuild\\12. Encimeras 2025-01-22 ES",
+  "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+  "if_exists_policy": "overwrite",
+  "stats": {
+    "total_modules": 39,
+    "total_configurations": 39,
+    "total_variantes": 169,
+    "total_pages_processed": 29,
+    "warnings_total": 21,
+    "qa_status": "OK"
+  },
+  "files": {
+    "modules": "catalogo_fase2.json",
+    "context": "catalogo_contexto_fase2.json",
+    "qa_report": "fase2_qa_report.json"
+  }
+}

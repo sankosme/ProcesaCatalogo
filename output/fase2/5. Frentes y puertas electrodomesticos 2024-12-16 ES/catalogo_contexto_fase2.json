@@ -1,0 +1,2139 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:32.623486",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json",
+      "page_18.json",
+      "page_19.json",
+      "page_20.json",
+      "page_21.json",
+      "page_22.json",
+      "page_23.json",
+      "page_24.json",
+      "page_25.json"
+    ],
+    "total_pages_input": 25,
+    "total_info_pages": 9,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "croquis": 7,
+      "limitaciones": 2
+    },
+    "by_page_type": {
+      "other": 9
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Instalación de lavavajillas Modulación H84",
+      "texto_raw": "Instalación de lavavajillas\nModulación H84\n5.4\nCon columnas portahorno sobre electrodoméstico\nPlataformas\tZ\tTipo\tT\tB\tH\n\t\tlavavajillas\t\t\t\n\nA / B / F\t6\t82 (1)\t6\t-\t82,7\n\t\t82 (2)*\t2\t4,1\t82,6\n\n\t\t87 (1)\t2\t-\t86,7\n\t\t87 (2)*\t-\t-\t88,7\n\n\t8\t82 (1)\t7\t-\t83,7\n\t\t82 (2)*\t2\t5,9\t82,8\n\n\t\t87 (1)\t3,7\t-\t87\n\t\t87 (2)*\t-\t4,1\t86,6\n\n\t10\t82 (1)\t7\t2,3\t83,4\n\t\t82 (2)\t10\t-\t82,7\n\n\t\t87 (1)\t3,7\t2,3\t86,7\n\t\t87 (2)\t6\t-\t86,7\n\n\t12\t82 (1)\t7\t4,1\t83,6\n\t\t82 (2)\t12\t-\t82,7\n\n\t\t87 (1)\t3\t4,1\t87,6\n\t\t87 (2)\t7\t-\t87,7\n* No apto frente H84. Se debe pedir el código CFL..84F (H75 + frente fijo H9)\nPlataforma D\nEl piso inferior del columna portahorno sobre electrodoméstico no invade el hueco para el lavavajillas. Por este motivo, se utilizan las mismas piezas que en la instalación con módulos bajos o columnas de servicio sobre electrodoméstico (ver pág. 5.3).\nTipo lavavajillas\n\n(1): admite zócalo mínimo ≤ 6 cm\n(2): admite zócalo mínimo ≥  9 cm\nZ  Alto de zócalo de la modulación\nT  Alto travesaño\nB  Alto base elevadora\nH  Hueco lavavajillas\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Instalación de lavavajillas Modulación H84",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.9768897595783
+          },
+          {
+            "index": 1,
+            "text": "5.4",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771577004
+          },
+          {
+            "index": 2,
+            "text": "Con columnas portahorno sobre electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81102378706953,
+            "y_pos": -320.6901547169126
+          },
+          {
+            "index": 3,
+            "text": "Plataformas\tZ\tTipo\tT\tB\tH \t\tlavavajillas\t\t\t  A / B / F\t6\t82 (1)\t6\t-\t82,7 \t\t82 (2)*\t2\t4,1\t82,6  \t\t87 (1)\t2\t-\t86,7 \t\t87 (2)*\t-\t-\t88,7  \t8\t82 (1)\t7\t-\t83,7 \t\t82 (2)*\t2\t5,9\t82,8  \t\t87 (1)\t3,7\t-\t87 \t\t87 (2)*\t-\t4,1\t86,6  \t10\t82 (1)\t7\t2,3\t83,4 \t\t82 (2)\t10\t-\t82,7  \t\t87 (1)\t3,7\t2,3\t86,7 \t\t87 (2)\t6\t-\t86,7  \t12\t82 (1)\t7\t4,1\t83,6 \t\t82 (2)\t12\t-\t82,7  \t\t87 (1)\t3\t4,1\t87,6 \t\t87 (2)\t7\t-\t87,7",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": -311.81101699270107,
+            "y_pos": -293.23995177425377
+          },
+          {
+            "index": 4,
+            "text": "* No apto frente H84. Se debe pedir el código CFL..84F (H75 + frente fijo H9)",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -311.81102378706953,
+            "y_pos": -44.03227202648293
+          },
+          {
+            "index": 5,
+            "text": "Plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -16.58207671398287
+          },
+          {
+            "index": 6,
+            "text": "El piso inferior del columna portahorno sobre electrodoméstico no invade el hueco para el lavavajillas. Por este motivo, se utilizan las mismas piezas que en la instalación con módulos bajos o columnas de servicio sobre electrodoméstico (ver pág. 5.3).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -16.58207671398287
+          },
+          {
+            "index": 7,
+            "text": "Tipo lavavajillas  (1): admite zócalo mínimo ≤ 6 cm (2): admite zócalo mínimo ≥  9 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": -311.81102378706953,
+            "y_pos": 34.625717475470196
+          },
+          {
+            "index": 8,
+            "text": "Z  Alto de zócalo de la modulación T  Alto travesaño B  Alto base elevadora H  Hueco lavavajillas",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -311.81102378706953,
+            "y_pos": 85.83351166492332
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 3,
+            "columns": [
+              "Plataformas",
+              "Z",
+              "Tipo",
+              "T",
+              "B",
+              "H",
+              "",
+              "lavavajillas",
+              "",
+              "",
+              "A / B / F",
+              "6",
+              "82 (1)",
+              "6",
+              "-",
+              "82,7",
+              "",
+              "82 (2)*",
+              "2",
+              "4,1",
+              "82,6",
+              "",
+              "87 (1)",
+              "2",
+              "-",
+              "86,7",
+              "",
+              "87 (2)*",
+              "-",
+              "-",
+              "88,7",
+              "8",
+              "82 (1)",
+              "7",
+              "-",
+              "83,7",
+              "",
+              "82 (2)*",
+              "2",
+              "5,9",
+              "82,8",
+              "",
+              "87 (1)",
+              "3,7",
+              "-",
+              "87",
+              "",
+              "87 (2)*",
+              "-",
+              "4,1",
+              "86,6",
+              "10",
+              "82 (1)",
+              "7",
+              "2,3",
+              "83,4",
+              "",
+              "82 (2)",
+              "10",
+              "-",
+              "82,7",
+              "",
+              "87 (1)",
+              "3,7",
+              "2,3",
+              "86,7",
+              "",
+              "87 (2)",
+              "6",
+              "-",
+              "86,7",
+              "12",
+              "82 (1)",
+              "7",
+              "4,1",
+              "83,6",
+              "",
+              "82 (2)",
+              "12",
+              "-",
+              "82,7",
+              "",
+              "87 (1)",
+              "3",
+              "4,1",
+              "87,6",
+              "",
+              "87 (2)",
+              "7",
+              "-",
+              "87,7"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-INSTALAC-COLUMNAS84A_00_00_001.eps",
+            "basename": "CAP5-INSTALAC-COLUMNAS84A_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-INSTALAC-COLUMNAS84A",
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              -311.2899486035684,
+              -449.9212375999503,
+              -150.54574694341215
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+        "page_number": "5.4",
+        "global_page_number": 1,
+        "spread_index": 16,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Instalación de lavavajillas Modulación H78",
+      "texto_raw": "Instalación de lavavajillas\nModulación H78\n5.5\nCon módulos bajos y columnas de servicio sobre electrodoméstico\nPlataformas\tZ\tTipo\tT\tB\tH\n\t\tlavavajillas\t\t\t\n\nA / B / F (a)\t6\t82 (1)\t1,6\t-\t82,4\n\t\t82 (2)*\t-\t2,3\t81,7\n\n\t8\t82 (1)\t3,7\t-\t82,3\n\t\t82 (2)*\t-\t4,1\t81,9\n\n\t10\t82 (1)\t5\t-\t83\n\t\t82 (2)\t6\t-\t82\n\n\t\t87 (1)\t-\t-\t88\n\t\t87 (2)\t1\t-\t87\n\n\t12\t82 (1)\t5\t2,3\t82,7\n\t\t82 (2)\t6\t2,3\t81,7\n\n\t\t87 (1)\t3\t-\t87\n\t\t87 (2)\t3\t-\t87\n(a) Para Plataforma F con módulos columna de servicio sobre electrodoméstico\n* No apto frente H78. Se debe pedir el código BFL..78F o CFL..78F (H69 + frente fijo H9)\nPlataformas\tZ\tTipo\tT\tB\tH\n\t\tlavavajillas\t\t\t\n\nD / E / F (b)\t10\t82 (1)\t-\t-\t83,2\n\t\t82 (2)\t1,6\t-\t81,6\n\n\t12\t82 (1)\t-\t2,3\t82,9\n\t\t82 (2)\t3\t-\t82,2\n\t\n\n\n(b) Para Plataforma F con módulos bajos\nTipo lavavajillas\n\n(1): admite zócalo mínimo ≤ 6 cm\n(2): admite zócalo mínimo ≥  9 cm\nZ  Alto de zócalo de la modulación\nT  Alto travesaño\nB  Alto base elevadora\nH  Hueco lavavajillas\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Instalación de lavavajillas Modulación H78",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595783
+          },
+          {
+            "index": 1,
+            "text": "5.5",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.88744094259044
+          },
+          {
+            "index": 2,
+            "text": "Con módulos bajos y columnas de servicio sobre electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916405,
+            "y_pos": -320.6901547169126
+          },
+          {
+            "index": 3,
+            "text": "Plataformas\tZ\tTipo\tT\tB\tH \t\tlavavajillas\t\t\t  A / B / F (a)\t6\t82 (1)\t1,6\t-\t82,4 \t\t82 (2)*\t-\t2,3\t81,7  \t8\t82 (1)\t3,7\t-\t82,3 \t\t82 (2)*\t-\t4,1\t81,9  \t10\t82 (1)\t5\t-\t83 \t\t82 (2)\t6\t-\t82  \t\t87 (1)\t-\t-\t88 \t\t87 (2)\t1\t-\t87  \t12\t82 (1)\t5\t2,3\t82,7 \t\t82 (2)\t6\t2,3\t81,7  \t\t87 (1)\t3\t-\t87 \t\t87 (2)\t3\t-\t87",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": 311.8110261734113,
+            "y_pos": -293.2399505674988
+          },
+          {
+            "index": 4,
+            "text": "(a) Para Plataforma F con módulos columna de servicio sobre electrodoméstico * No apto frente H78. Se debe pedir el código BFL..78F o CFL..78F (H69 + frente fijo H9)",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 311.8110232916405,
+            "y_pos": -98.03218047374855
+          },
+          {
+            "index": 5,
+            "text": "Plataformas\tZ\tTipo\tT\tB\tH \t\tlavavajillas\t\t\t  D / E / F (b)\t10\t82 (1)\t-\t-\t83,2 \t\t82 (2)\t1,6\t-\t81,6  \t12\t82 (1)\t-\t2,3\t82,9 \t\t82 (2)\t3\t-\t82,2",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": 311.81102230060856,
+            "y_pos": -65.54536406673424
+          },
+          {
+            "index": 6,
+            "text": "(b) Para Plataforma F con módulos bajos",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 311.81102230060856,
+            "y_pos": -65.54536406673424
+          },
+          {
+            "index": 7,
+            "text": "Tipo lavavajillas  (1): admite zócalo mínimo ≤ 6 cm (2): admite zócalo mínimo ≥  9 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": 311.8110232916405,
+            "y_pos": 81.4306491160952
+          },
+          {
+            "index": 8,
+            "text": "Z  Alto de zócalo de la modulación T  Alto travesaño B  Alto base elevadora H  Hueco lavavajillas",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 311.8110232916405,
+            "y_pos": 132.63850434070457
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 3,
+            "columns": [
+              "Plataformas",
+              "Z",
+              "Tipo",
+              "T",
+              "B",
+              "H",
+              "",
+              "lavavajillas",
+              "",
+              "",
+              "A / B / F (a)",
+              "6",
+              "82 (1)",
+              "1,6",
+              "-",
+              "82,4",
+              "",
+              "82 (2)*",
+              "-",
+              "2,3",
+              "81,7",
+              "8",
+              "82 (1)",
+              "3,7",
+              "-",
+              "82,3",
+              "",
+              "82 (2)*",
+              "-",
+              "4,1",
+              "81,9",
+              "10",
+              "82 (1)",
+              "5",
+              "-",
+              "83",
+              "",
+              "82 (2)",
+              "6",
+              "-",
+              "82",
+              "",
+              "87 (1)",
+              "-",
+              "-",
+              "88",
+              "",
+              "87 (2)",
+              "1",
+              "-",
+              "87",
+              "12",
+              "82 (1)",
+              "5",
+              "2,3",
+              "82,7",
+              "",
+              "82 (2)",
+              "6",
+              "2,3",
+              "81,7",
+              "",
+              "87 (1)",
+              "3",
+              "-",
+              "87",
+              "",
+              "87 (2)",
+              "3",
+              "-",
+              "87"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "Plataformas",
+              "Z",
+              "Tipo",
+              "T",
+              "B",
+              "H",
+              "",
+              "lavavajillas",
+              "",
+              "",
+              "D / E / F (b)",
+              "10",
+              "82 (1)",
+              "-",
+              "-",
+              "83,2",
+              "",
+              "82 (2)",
+              "1,6",
+              "-",
+              "81,6",
+              "12",
+              "82 (1)",
+              "-",
+              "2,3",
+              "82,9",
+              "",
+              "82 (2)",
+              "3",
+              "-",
+              "82,2"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-INSTALAC-LAVAV78A_00_00_001.eps",
+            "basename": "CAP5-INSTALAC-LAVAV78A_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-INSTALAC-LAVAV78A",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              56.69291305541992,
+              -311.28995177425395,
+              173.11821365356445,
+              -183.4476513592149
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-INSTALAC-LAVAV78D_00_00_001.eps",
+            "basename": "CAP5-INSTALAC-LAVAV78D_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-INSTALAC-LAVAV78D",
+            "element_type": "Rectangle",
+            "assigned_page": "5",
+            "item_rect": [
+              56.69291305541992,
+              -83.59536132036527,
+              174.01861190795896,
+              44.95543518842379
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+        "page_number": "5.5",
+        "global_page_number": 2,
+        "spread_index": 16,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Instalación de lavavajillas Modulación H78",
+      "texto_raw": "Instalación de lavavajillas\nModulación H78\n5.6\nCon columnas portahorno sobre electrodoméstico\nPlataformas\tZ\tTipo\tT\tB\tH\n\t\tlavavajillas\t\t\t\n\nA / B / F\t6\t82 (1)\t-\t-\t82,7\n\n\t8\t82 (1)\t1,6\t-\t83,1\n\n\t10\t82 (1)\t4\t-\t82,7\n\t\t82 (2)\t5\t-\t81,7\n\n\t\t87 (1)\t-\t-\t86,7\n\t\t87 (2)\t-\t-\t86,7\n\n\t12\t82 (1)\t4\t2,3\t82,4\n\t\t82 (2)\t5\t-\t83,7\n\n\t\t87 (1)\t1,6\t-\t87,1\n\t\t87 (2)\t1,6\t-\t87,1\nPlataforma D\nEl piso inferior del columna portahorno sobre electrodoméstico no invade el hueco para el lavavajillas. Por este motivo, se utilizan las mismas piezas que en la instalación con módulos bajos o columnas de servicio sobre electrodoméstico (ver pág. 5.5).\nTipo lavavajillas\n\n(1): admite zócalo mínimo ≤ 6 cm\n(2): admite zócalo mínimo ≥  9 cm\nZ  Alto de zócalo de la modulación\nT  Alto travesaño\nB  Alto base elevadora\nH  Hueco lavavajillas\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Instalación de lavavajillas Modulación H78",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.9768897595785
+          },
+          {
+            "index": 1,
+            "text": "5.6",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.8882677157698
+          },
+          {
+            "index": 2,
+            "text": "Con columnas portahorno sobre electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81102378706953,
+            "y_pos": -320.6901547169124
+          },
+          {
+            "index": 3,
+            "text": "Plataformas\tZ\tTipo\tT\tB\tH \t\tlavavajillas\t\t\t  A / B / F\t6\t82 (1)\t-\t-\t82,7  \t8\t82 (1)\t1,6\t-\t83,1  \t10\t82 (1)\t4\t-\t82,7 \t\t82 (2)\t5\t-\t81,7  \t\t87 (1)\t-\t-\t86,7 \t\t87 (2)\t-\t-\t86,7  \t12\t82 (1)\t4\t2,3\t82,4 \t\t82 (2)\t5\t-\t83,7  \t\t87 (1)\t1,6\t-\t87,1 \t\t87 (2)\t1,6\t-\t87,1",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": -311.81102093679283,
+            "y_pos": -293.239951774254
+          },
+          {
+            "index": 4,
+            "text": "Plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -114.07008330577952
+          },
+          {
+            "index": 5,
+            "text": "El piso inferior del columna portahorno sobre electrodoméstico no invade el hueco para el lavavajillas. Por este motivo, se utilizan las mismas piezas que en la instalación con módulos bajos o columnas de servicio sobre electrodoméstico (ver pág. 5.5).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -114.07008330577952
+          },
+          {
+            "index": 6,
+            "text": "Tipo lavavajillas  (1): admite zócalo mínimo ≤ 6 cm (2): admite zócalo mínimo ≥  9 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": -311.81102378706953,
+            "y_pos": -62.86228911632645
+          },
+          {
+            "index": 7,
+            "text": "Z  Alto de zócalo de la modulación T  Alto travesaño B  Alto base elevadora H  Hueco lavavajillas",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -311.81102378706953,
+            "y_pos": -11.654464409295201
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 3,
+            "columns": [
+              "Plataformas",
+              "Z",
+              "Tipo",
+              "T",
+              "B",
+              "H",
+              "",
+              "lavavajillas",
+              "",
+              "",
+              "A / B / F",
+              "6",
+              "82 (1)",
+              "-",
+              "-",
+              "82,7",
+              "8",
+              "82 (1)",
+              "1,6",
+              "-",
+              "83,1",
+              "10",
+              "82 (1)",
+              "4",
+              "-",
+              "82,7",
+              "",
+              "82 (2)",
+              "5",
+              "-",
+              "81,7",
+              "",
+              "87 (1)",
+              "-",
+              "-",
+              "86,7",
+              "",
+              "87 (2)",
+              "-",
+              "-",
+              "86,7",
+              "12",
+              "82 (1)",
+              "4",
+              "2,3",
+              "82,4",
+              "",
+              "82 (2)",
+              "5",
+              "-",
+              "83,7",
+              "",
+              "87 (1)",
+              "1,6",
+              "-",
+              "87,1",
+              "",
+              "87 (2)",
+              "1,6",
+              "-",
+              "87,1"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-INSTALAC-COLUMNAS78A_00_00_001.eps",
+            "basename": "CAP5-INSTALAC-COLUMNAS78A_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-INSTALAC-COLUMNAS78A",
+            "element_type": "Rectangle",
+            "assigned_page": "6",
+            "item_rect": [
+              -566.92913402329,
+              -311.28994837358636,
+              -450.2181354881338,
+              -150.54524317339104
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+        "page_number": "5.6",
+        "global_page_number": 3,
+        "spread_index": 17,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Instalación de lavavajillas Modulación H66",
+      "texto_raw": "Instalación de lavavajillas\nModulación H66\n5.7\nCon módulos bajos\nPlataformas\tZ\tTipo\tT\tB\tH\n\t\tlavavajillas\t\t\t\n\nA / B\t24\t87\t1,6\t2,3\t88,1\n\t26\t\t1,6\t4,1\t88,3\n\t28\t\t1,6\t5,9\t88,5\nPlataformas\tZ\tTipo\tT\tB\tH\n\t\tlavavajillas\t\t\t\n\nE\t24\t82\t1,6\t2,3\t83,3\n\t26\t\t1,6\t4,1\t83,5\n\t28\t\t1,6\t5,9\t83,7\nZ  Alto cajonero zócalo\nT  Alto travesaño\nB  Alto base elevadora\nH  Hueco lavavajillas\nFrente para lavavajillas integrable\nEl código de frente para lavavajillas incluye las siguientes piezas:\n\n(A) Frente H66 unido a un frente inferior H12. Ambos realizan la apertura mediante un bastidor interior que se fija al aparato.\n\n(B) Frente fijo con chaflán en canto superior y herrajes para fijación a los costados adyacentes.\nCódigo BCZFL..90: 1 frente H66 + 12 y frente fijo H12\nCódigo BCZFL..92: 1 frente H66 + 12 y frente fijo H14\nCódigo BCZFL..94: 1 frente H66 + 12 y frente fijo H16\n\n(C) Zócalo H2 de color Grafeno para tapar el hueco frontal (incluye herrajes para fijación). Ancho 60,4 cm para ajustar en obra.\nLavavajillas en posición terminal\nSi la posición del lavavajillas en el amueblamiento es terminal, se debe pedir el costado decorativo cajonero zócalo a suelo con regulador (CDCZR13..).\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Instalación de lavavajillas Modulación H66",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595785
+          },
+          {
+            "index": 1,
+            "text": "5.7",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425902
+          },
+          {
+            "index": 2,
+            "text": "Con módulos bajos",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916405,
+            "y_pos": -320.6901547169124
+          },
+          {
+            "index": 3,
+            "text": "Plataformas\tZ\tTipo\tT\tB\tH \t\tlavavajillas\t\t\t  A / B\t24\t87\t1,6\t2,3\t88,1 \t26\t\t1,6\t4,1\t88,3 \t28\t\t1,6\t5,9\t88,5",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": 311.81102016633116,
+            "y_pos": -293.2399505206236
+          },
+          {
+            "index": 4,
+            "text": "Plataformas\tZ\tTipo\tT\tB\tH \t\tlavavajillas\t\t\t  E\t24\t82\t1,6\t2,3\t83,3 \t26\t\t1,6\t4,1\t83,5 \t28\t\t1,6\t5,9\t83,7",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": 311.81102539411444,
+            "y_pos": -148.51396057115983
+          },
+          {
+            "index": 5,
+            "text": "Z  Alto cajonero zócalo T  Alto travesaño B  Alto base elevadora H  Hueco lavavajillas",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 311.8110232916405,
+            "y_pos": -2.734267876092076
+          },
+          {
+            "index": 6,
+            "text": "Frente para lavavajillas integrable",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110235794171,
+            "y_pos": 47.75251840735547
+          },
+          {
+            "index": 7,
+            "text": "El código de frente para lavavajillas incluye las siguientes piezas:  (A) Frente H66 unido a un frente inferior H12. Ambos realizan la apertura mediante un bastidor interior que se fija al aparato.  (B) Frente fijo con chaflán en canto superior y herrajes para fijación a los costados adyacentes. Código BCZFL..90: 1 frente H66 + 12 y frente fijo H12 Código BCZFL..92: 1 frente H66 + 12 y frente fijo H14 Código BCZFL..94: 1 frente H66 + 12 y frente fijo H16  (C) Zócalo H2 de color Grafeno para tapar el hueco frontal (incluye herrajes para fijación). Ancho 60,4 cm para ajustar en obra.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338582248825,
+            "y_pos": 47.75251840735547
+          },
+          {
+            "index": 8,
+            "text": "Lavavajillas en posición terminal",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": 179.9603427196111
+          },
+          {
+            "index": 9,
+            "text": "Si la posición del lavavajillas en el amueblamiento es terminal, se debe pedir el costado decorativo cajonero zócalo a suelo con regulador (CDCZR13..).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338579371058,
+            "y_pos": 179.9603427196111
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 3,
+            "columns": [
+              "Plataformas",
+              "Z",
+              "Tipo",
+              "T",
+              "B",
+              "H",
+              "",
+              "lavavajillas",
+              "",
+              "",
+              "A / B",
+              "24",
+              "87",
+              "1,6",
+              "2,3",
+              "88,1",
+              "26",
+              "",
+              "1,6",
+              "4,1",
+              "88,3",
+              "28",
+              "",
+              "1,6",
+              "5,9",
+              "88,5"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1"
+          },
+          {
+            "index": 4,
+            "columns": [
+              "Plataformas",
+              "Z",
+              "Tipo",
+              "T",
+              "B",
+              "H",
+              "",
+              "lavavajillas",
+              "",
+              "",
+              "E",
+              "24",
+              "82",
+              "1,6",
+              "2,3",
+              "83,3",
+              "26",
+              "",
+              "1,6",
+              "4,1",
+              "83,5",
+              "28",
+              "",
+              "1,6",
+              "5,9",
+              "83,7"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-INSTALAC-LAVAV66A_00_00_001.eps",
+            "basename": "CAP5-INSTALAC-LAVAV66A_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-INSTALAC-LAVAV66A",
+            "element_type": "Rectangle",
+            "assigned_page": "7",
+            "item_rect": [
+              56.69291305541992,
+              -311.2899517742537,
+              174.76771163940427,
+              -184.98915526546466
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-INSTALAC-LAVAV66E_00_00_001.eps",
+            "basename": "CAP5-INSTALAC-LAVAV66E_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-INSTALAC-LAVAV66E",
+            "element_type": "Rectangle",
+            "assigned_page": "7",
+            "item_rect": [
+              56.69291305541992,
+              -166.56396147884357,
+              175.4332160949707,
+              -39.209461661949035
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-FRENTE66_00_00_001.eps",
+            "basename": "CAP5-FRENTE66_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-FRENTE66",
+            "element_type": "Rectangle",
+            "assigned_page": "7",
+            "item_rect": [
+              56.69291305541992,
+              29.702518013343933,
+              224.30820846557614,
+              136.93891480289471
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+        "page_number": "5.7",
+        "global_page_number": 4,
+        "spread_index": 17,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Instalación de lavavajillas parcialmente integrable",
+      "texto_raw": "Complementos para lavavajillas\nInstalación de lavavajillas parcialmente integrable\n5.8\nCaracterísticas\nNo apto para instalar con modulación H84 ni H66 con cajonero zócalo.\nModulación H78\nDisponible para plataforma A.\nSe debe pedir aparte un frente fijo (FF) H6 para ajustar el hueco en la parte superior.\nEn caso necesario, pedir base elevadora código LBE.. para elevar el electrodoméstico.\nProtector de costado adyacente\nFabricado en acero de grosor 0,5 mm.\nSe recomienda colocar el protector (A) en el módulo adyacente al lavavajillas para evitar los posibles daños causados por la exposición al vapor y la condensación.\nEn el ancho de hueco disponible para el lavavajillas, es necesario tener en cuenta el grosor del protector.\nEn costados con recorte (B) para perfil gola se debe proteger el recorte con cinta adhesiva de aluminio (ver pág. 11.28).\n\n\t\nAlto módulo\tPlataforma\tAlto protector\tPr protector\n\n84\tA, B\t84\t6\n\tD, E, F\t79,2\t6\n78\tA, B\t78\t6\n\tD, E, F\t73,2\t6\n66\tA, B\t66\t8\n\tE\t61,2\t8\nTravesaño en tablero marino laminado\nSe recomienda su instalación para ajustar el hueco entre el lavavajillas y la encimera. Se suministra de ancho 46 o 61 cm para ajustar en obra.\nListones de apoyo en tablero marino laminado\nSe recomiendan para la correcta instalación de la encimera o módulo sobre electrodoméstico cuando se coloca el lavavajillas en posición terminal o adosado a un costado decorativo / módulo columna.\nSe suministran 2 unidades de ancho 70 cm para ajustar en obra.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Complementos para lavavajillas",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.40944881909974,
+            "y_pos": -149.76243772552044
+          },
+          {
+            "index": 1,
+            "text": "Instalación de lavavajillas parcialmente integrable",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.9768897595785
+          },
+          {
+            "index": 2,
+            "text": "5.8",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.8882677157698
+          },
+          {
+            "index": 3,
+            "text": "Características",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 4,
+            "text": "No apto para instalar con modulación H84 ni H66 con cajonero zócalo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 5,
+            "text": "Modulación H78",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.811028961207,
+            "y_pos": -287.4823370035337
+          },
+          {
+            "index": 6,
+            "text": "Disponible para plataforma A. Se debe pedir aparte un frente fijo (FF) H6 para ajustar el hueco en la parte superior. En caso necesario, pedir base elevadora código LBE.. para elevar el electrodoméstico.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819431574162,
+            "y_pos": -287.4823370035337
+          },
+          {
+            "index": 7,
+            "text": "Protector de costado adyacente",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.811022813746,
+            "y_pos": -101.44474761165588
+          },
+          {
+            "index": 8,
+            "text": "Fabricado en acero de grosor 0,5 mm. Se recomienda colocar el protector (A) en el módulo adyacente al lavavajillas para evitar los posibles daños causados por la exposición al vapor y la condensación. En el ancho de hueco disponible para el lavavajillas, es necesario tener en cuenta el grosor del protector. En costados con recorte (B) para perfil gola se debe proteger el recorte con cinta adhesiva de aluminio (ver pág. 11.28).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881881682806,
+            "y_pos": -101.44474761165588
+          },
+          {
+            "index": 9,
+            "text": "Alto módulo\tPlataforma\tAlto protector\tPr protector  84\tA, B\t84\t6 \tD, E, F\t79,2\t6 78\tA, B\t78\t6 \tD, E, F\t73,2\t6 66\tA, B\t66\t8 \tE\t61,2\t8",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+            "x_pos": -154.4881881682806,
+            "y_pos": -101.44474761165588
+          },
+          {
+            "index": 10,
+            "text": "Travesaño en tablero marino laminado",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81101728274024,
+            "y_pos": 119.70027191959412
+          },
+          {
+            "index": 11,
+            "text": "Se recomienda su instalación para ajustar el hueco entre el lavavajillas y la encimera. Se suministra de ancho 46 o 61 cm para ajustar en obra.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818263727486,
+            "y_pos": 119.70027191959412
+          },
+          {
+            "index": 12,
+            "text": "Listones de apoyo en tablero marino laminado",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81102151467377,
+            "y_pos": 226.16304047428156
+          },
+          {
+            "index": 13,
+            "text": "Se recomiendan para la correcta instalación de la encimera o módulo sobre electrodoméstico cuando se coloca el lavavajillas en posición terminal o adosado a un costado decorativo / módulo columna. Se suministran 2 unidades de ancho 70 cm para ajustar en obra.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881868692084,
+            "y_pos": 226.16304047428156
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 9,
+            "columns": [
+              "Alto módulo",
+              "Plataforma",
+              "Alto protector",
+              "Pr protector  84",
+              "A, B",
+              "84",
+              "6",
+              "D, E, F",
+              "79,2",
+              "6 78",
+              "A, B",
+              "78",
+              "6",
+              "D, E, F",
+              "73,2",
+              "6 66",
+              "A, B",
+              "66",
+              "8",
+              "E",
+              "61,2",
+              "8"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-MODULACIONH78PARCIAL_00_00_001.eps",
+            "basename": "CAP5-MODULACIONH78PARCIAL_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-MODULACIONH78PARCIAL",
+            "element_type": "Rectangle",
+            "assigned_page": "8",
+            "item_rect": [
+              -566.9291340232901,
+              -305.532337638512,
+              -501.01943553696196,
+              -219.78273436702762
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-607PROTECTOR_00_00_001.eps",
+            "basename": "CAP5-607PROTECTOR_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-607PROTECTOR",
+            "element_type": "Rectangle",
+            "assigned_page": "8",
+            "item_rect": [
+              -566.92913402329,
+              -119.49474503911512,
+              -386.54583324204,
+              83.2250578173302
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-607TRAVESA%C3%91O_00_00_001.eps",
+            "basename": "CAP5-607TRAVESA%C3%91O_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "8",
+            "item_rect": [
+              -566.9291340232901,
+              101.65027509223302,
+              -491.8519321800284,
+              189.68787274848302
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-607LISTONES_00_00_001.eps",
+            "basename": "CAP5-607LISTONES_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-607LISTONES",
+            "element_type": "Rectangle",
+            "assigned_page": "8",
+            "item_rect": [
+              -566.9291340232901,
+              208.11304333466455,
+              -493.12053264389556,
+              299.1111436154263
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+        "page_number": "5.8",
+        "global_page_number": 5,
+        "spread_index": 18,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Complementos para lavavajillas",
+      "texto_raw": "Complementos para lavavajillas\n5.9\nBase elevadora\nBase de color Light Grey de 60 x 53 o 45 x 53 cm para elevar el lavavajillas.\nIncluye 5 taladros (2 en la parte frontal y 3 en la parte trasera) y 5 soportes de plástico para apoyar la base.\nEl alto necesario varía en función de la modulación y del tipo de lavavajillas a integrar (ver págs. 5.3 a 5.7).\nPieza para ajustar en profundidad\nPieza de 10 x 10 cm para ajuste del hueco en profundidad. Fabricada en tablero marino de grosor 1,8 cm.\nSuplemento para frente de lavavajillas con 2 puertas unidas\nPieza de alto 72 cm para atornillar por la cara interior de las puertas unidas.\nFabricada en tablero de grosor 0,8 cm en color Grafeno.\nCostado para adosar\nSe debe colocar cuando el lavavajillas no se instale entre dos módulos o entre un costado decorativo y un módulo.\nMediante la colocación de este costado adosado al aparato, se consigue un apoyo adicional para la encimera y una correcta sujeción del perfil gola o zócalo.\nModulación H84 / H78\nIncluye 2 patas de costado para atornillar.\nModulación H66 con cajonero zócalo\nIncluye 2 patas de costado para embutir.\n\n\t\nAlto modulación\tAlto costado\n\nH66 + 24\t90\nH66 + 26\t92\nH66 + 28\t94\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Complementos para lavavajillas",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595785
+          },
+          {
+            "index": 1,
+            "text": "5.9",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425902
+          },
+          {
+            "index": 2,
+            "text": "Base elevadora",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.81102562409484,
+            "y_pos": -320.6901543709649
+          },
+          {
+            "index": 3,
+            "text": "Base de color Light Grey de 60 x 53 o 45 x 53 cm para elevar el lavavajillas. Incluye 5 taladros (2 en la parte frontal y 3 en la parte trasera) y 5 soportes de plástico para apoyar la base. El alto necesario varía en función de la modulación y del tipo de lavavajillas a integrar (ver págs. 5.3 a 5.7).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338602695602,
+            "y_pos": -320.6901543709649
+          },
+          {
+            "index": 4,
+            "text": "Pieza para ajustar en profundidad",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.81102224665347,
+            "y_pos": -213.5686634529962
+          },
+          {
+            "index": 5,
+            "text": "Pieza de 10 x 10 cm para ajuste del hueco en profundidad. Fabricada en tablero marino de grosor 1,8 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385689211884,
+            "y_pos": -213.5686634529962
+          },
+          {
+            "index": 6,
+            "text": "Suplemento para frente de lavavajillas con 2 puertas unidas",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.81102165973937,
+            "y_pos": -112.96125762142151
+          },
+          {
+            "index": 7,
+            "text": "Pieza de alto 72 cm para atornillar por la cara interior de las puertas unidas. Fabricada en tablero de grosor 0,8 cm en color Grafeno.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385630520474,
+            "y_pos": -112.96125762142151
+          },
+          {
+            "index": 8,
+            "text": "Costado para adosar",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -3.7313381885920194
+          },
+          {
+            "index": 9,
+            "text": "Se debe colocar cuando el lavavajillas no se instale entre dos módulos o entre un costado decorativo y un módulo. Mediante la colocación de este costado adosado al aparato, se consigue un apoyo adicional para la encimera y una correcta sujeción del perfil gola o zócalo.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338579371058,
+            "y_pos": -3.7313381885920194
+          },
+          {
+            "index": 10,
+            "text": "Modulación H84 / H78",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110183250226,
+            "y_pos": 56.476456531867086
+          },
+          {
+            "index": 11,
+            "text": "Incluye 2 patas de costado para atornillar.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385297048796,
+            "y_pos": 56.476456531867086
+          },
+          {
+            "index": 12,
+            "text": "Modulación H66 con cajonero zócalo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81101769123353,
+            "y_pos": 164.90803559146906
+          },
+          {
+            "index": 13,
+            "text": "Incluye 2 patas de costado para embutir.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338523366989,
+            "y_pos": 164.90803559146906
+          },
+          {
+            "index": 14,
+            "text": "Alto modulación\tAlto costado  H66 + 24\t90 H66 + 26\t92 H66 + 28\t94",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": 469.1338523366989,
+            "y_pos": 164.90803559146906
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 14,
+            "columns": [
+              "Alto modulación",
+              "Alto costado  H66 + 24",
+              "90 H66 + 26",
+              "92 H66 + 28",
+              "94"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-607BASE_00_00_001.eps",
+            "basename": "CAP5-607BASE_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-607BASE",
+            "element_type": "Rectangle",
+            "assigned_page": "9",
+            "item_rect": [
+              56.69291305541992,
+              -338.74015471614825,
+              130.18271255493164,
+              -250.04385802425372
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-607PIEZA-PROF_00_00_001.eps",
+            "basename": "CAP5-607PIEZA-PROF_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-607PIEZA-PROF",
+            "element_type": "Rectangle",
+            "assigned_page": "9",
+            "item_rect": [
+              56.69291305541992,
+              -231.61866423763263,
+              171.64711380004886,
+              -149.43646666683185
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-607SUPLEMENTO_00_00_001.eps",
+            "basename": "CAP5-607SUPLEMENTO_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-607SUPLEMENTO",
+            "element_type": "Rectangle",
+            "assigned_page": "9",
+            "item_rect": [
+              56.69291305541992,
+              -131.01125500005168,
+              164.75011062622067,
+              -40.206552241262614
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-607COSTADOH84-78_00_00_001.eps",
+            "basename": "CAP5-607COSTADOH84-78_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-607COSTADOH84-78",
+            "element_type": "Rectangle",
+            "assigned_page": "9",
+            "item_rect": [
+              56.69291305541992,
+              38.42645600162473,
+              145.0074119567871,
+              128.43285706363645
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-607COSTADOH66_00_00_001.eps",
+            "basename": "CAP5-607COSTADOH66_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-607COSTADOH66",
+            "element_type": "Rectangle",
+            "assigned_page": "9",
+            "item_rect": [
+              56.69291305541992,
+              146.8580382555631,
+              132.21441268920896,
+              229.86984092890293
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+        "page_number": "5.9",
+        "global_page_number": 6,
+        "spread_index": 18,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Frentes y puertas para electrodoméstico",
+      "texto_raw": "Frentes y puertas para electrodoméstico\n5.10\nFrentes para lavavajillas\nTirador en posición centrada.\nLos frentes de grosor 1,3 cm incluyen herrajes específicos para su fijación.\nLos frentes con dos puertas unidas incluyen un suplemento para atornillar por la cara interior.\nPuertas sin bisagras para lavadora / secadora\nTirador en posición izquierda o derecha según mano.\nLas puertas de grosor 1,3 cm incluyen un suplemento.\nPuertas y frentes sin bisagras para frigorífico\nPuertas con tirador en posición izquierda o derecha según mano.\nFrentes con tirador en posición centrada.\nPuertas y frentes de grosor 1,3 cm incluyen herrajes específicos para su fijación.\n\nAncho mínimo 40 cm.\nPuertas sin bisagras para vinoteca\nCon módulos bajos\nTirador en posición izquierda o derecha según mano.\nPlataforma B: Tirador correspondiente a puertas de apertura lateral en el canto superior.\n\nCon módulos columna\nTirador en posición izquierda o derecha según mano.\nPuertas H ≥ 150 tirador en posición vertical y a la altura que corresponde a una puerta superior de módulo columna con puerta inferior H84.\nPlataforma B: Tirador en posición vertical en el canto de la puerta. En caso de utilizar vinoteca de apertura abatible se debe pedir la puerta correspondiente a módulos bajos con el tirador horizontal.\n\n\nEn acabados estratificados, laminados y chapas, el canto interior del marco es en color Negro.\nLas puertas de grosor 1,3 cm incluyen herrajes específicos para su fijación.\nAncho mínimo del marco 7 cm, excepto con tirador 259 que requiere marco de ancho mínimo 9 cm.\nPuertas con bisagras para frigorífico\nTirador en posición izquierda o derecha según mano.\nIncluye bisagras sin cierre amortiguado.\nEl ángulo de apertura es de 95º para puertas de grosor 1,8 cm y de 94º para puertas de grosor 1,3 cm.\nLas puertas de grosor 1,3 cm incluyen herrajes específicos para su fijación.\nPuertas con bisagras para campana y grupo filtrante\nTirador en posición centrada.\nEs necesario indicar el color del cuerpo del módulo en la columna CIC1, para que los herrajes se envíen del color correspondiente.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Frentes y puertas para electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "5.10",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771577027
+          },
+          {
+            "index": 2,
+            "text": "Frentes para lavavajillas",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110232257333,
+            "y_pos": -320.69015436901174
+          },
+          {
+            "index": 3,
+            "text": "Tirador en posición centrada. Los frentes de grosor 1,3 cm incluyen herrajes específicos para su fijación. Los frentes con dos puertas unidas incluyen un suplemento para atornillar por la cara interior.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818858026794,
+            "y_pos": -320.69015436901174
+          },
+          {
+            "index": 4,
+            "text": "Puertas sin bisagras para lavadora / secadora",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110232257333,
+            "y_pos": -222.612043902459
+          },
+          {
+            "index": 5,
+            "text": "Tirador en posición izquierda o derecha según mano. Las puertas de grosor 1,3 cm incluyen un suplemento.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818858026794,
+            "y_pos": -222.612043902459
+          },
+          {
+            "index": 6,
+            "text": "Puertas y frentes sin bisagras para frigorífico",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110250884043,
+            "y_pos": -124.53294233995899
+          },
+          {
+            "index": 7,
+            "text": "Puertas con tirador en posición izquierda o derecha según mano. Frentes con tirador en posición centrada. Puertas y frentes de grosor 1,3 cm incluyen herrajes específicos para su fijación.  Ancho mínimo 40 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881904429389,
+            "y_pos": -124.53294233995899
+          },
+          {
+            "index": 8,
+            "text": "Puertas sin bisagras para vinoteca",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110232257333,
+            "y_pos": -26.453841228141698
+          },
+          {
+            "index": 9,
+            "text": "Con módulos bajos Tirador en posición izquierda o derecha según mano. Plataforma B: Tirador correspondiente a puertas de apertura lateral en el canto superior.  Con módulos columna Tirador en posición izquierda o derecha según mano. Puertas H ≥ 150 tirador en posición vertical y a la altura que corresponde a una puerta superior de módulo columna con puerta inferior H84. Plataforma B: Tirador en posición vertical en el canto de la puerta. En caso de utilizar vinoteca de apertura abatible se debe pedir la puerta correspondiente a módulos bajos con el tirador horizontal.   En acabados estratificados, laminados y chapas, el canto interior del marco es en color Negro. Las puertas de grosor 1,3 cm incluyen herrajes específicos para su fijación. Ancho mínimo del marco 7 cm, excepto con tirador 259 que requiere marco de ancho mínimo 9 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818858026794,
+            "y_pos": -26.453841228141698
+          },
+          {
+            "index": 10,
+            "text": "Puertas con bisagras para frigorífico",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110232257333,
+            "y_pos": 177.75386113391886
+          },
+          {
+            "index": 11,
+            "text": "Tirador en posición izquierda o derecha según mano. Incluye bisagras sin cierre amortiguado. El ángulo de apertura es de 95º para puertas de grosor 1,8 cm y de 94º para puertas de grosor 1,3 cm. Las puertas de grosor 1,3 cm incluyen herrajes específicos para su fijación.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818858026794,
+            "y_pos": 177.75386113391886
+          },
+          {
+            "index": 12,
+            "text": "Puertas con bisagras para campana y grupo filtrante",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110232257333,
+            "y_pos": 275.8319250987626
+          },
+          {
+            "index": 13,
+            "text": "Tirador en posición centrada. Es necesario indicar el color del cuerpo del módulo en la columna CIC1, para que los herrajes se envíen del color correspondiente.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818858026794,
+            "y_pos": 275.8319250987626
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-FRENTE-LAVAV_00_00_001.eps",
+            "basename": "CAP5-FRENTE-LAVAV_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-FRENTE-LAVAV",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -566.9291340232901,
+              -338.74015471614825,
+              -506.4193340660147,
+              -259.0872540203475
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-PUERTA-LAVAD_00_00_001.eps",
+            "basename": "CAP5-PUERTA-LAVAD_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-PUERTA-LAVAD",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -566.9291340232901,
+              -240.66204497493732,
+              -506.4193340660147,
+              -161.00814482845294
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-S-BISAGRAS-FRIGO_00_00_001.eps",
+            "basename": "CAP5-S-BISAGRAS-FRIGO_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-S-BISAGRAS-FRIGO",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -566.9291340232901,
+              -142.58294341243732,
+              -506.41983379135655,
+              -62.92904326595294
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-VINOTECA_00_00_001.eps",
+            "basename": "CAP5-VINOTECA_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-VINOTECA",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -566.9291340232901,
+              -44.50384184993641,
+              -506.4193340660147,
+              74.14805939518078
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-C-BISAGRAS-FRIGO_00_00_001.eps",
+            "basename": "CAP5-C-BISAGRAS-FRIGO_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-C-BISAGRAS-FRIGO",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -566.9291340232901,
+              159.70386078678234,
+              -506.4193340660147,
+              239.35676148258312
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-CAMPANA_00_00_001.eps",
+            "basename": "CAP5-CAMPANA_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-CAMPANA",
+            "element_type": "Rectangle",
+            "assigned_page": "10",
+            "item_rect": [
+              -566.9291340232901,
+              257.7819247516261,
+              -506.4193340660147,
+              337.4348254474269
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+        "page_number": "5.10",
+        "global_page_number": 7,
+        "spread_index": 19,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Instalación de electrodomésticos",
+      "texto_raw": "Instalación de lavavajillas totalmente integrable\nInstalación de electrodomésticos\n5.2\nElección del electrodoméstico\nSe debe tener en cuenta el alto de hueco disponible para la instalación. El hueco varía en función de la plataforma, el alto de módulo y el alto de zócalo elegidos.\n\n\t\nPlataforma\tH (Hueco disponible)\n\nA, B\tAlto módulo + Alto zócalo\nD, E, F\t(Alto módulo + Alto zócalo) - 4,8\nClasificación lavavajillas\nLos lavavajillas totalmente integrables se clasifican según se indica a continuación:\n\nClasificación por alto:\n\t\nTipo lavavajillas\tRegulación en alto\n\n82\t81,5 a 86,5\n87\t86,5 a 91,5\nClasificación por zócalo mínimo admisible en la instalación:\n\nTipo lavavajillas\n\n(1): admite zócalo mínimo ≤ 6 cm\n(2): admite zócalo mínimo ≥  9 cm\nFrente para lavavajillas\nLos altos de zócalo disponibles son 6, 8, 10 y 12 cm.\n\nEn caso de instalar un lavavajillas con un zócalo de alto menor al zócalo mínimo indicado por el fabricante, se debe pedir el código específico de frente que incorpora un frente fijo H9 en la parte inferior para permitir la apertura. El frente fijo incluye un chaflán en el canto superior y herrajes de fijación.\n\nVer tabla de piezas necesarias para la instalación en págs. 5.3 a 5.7.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Instalación de lavavajillas totalmente integrable",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.40944881909974,
+            "y_pos": -170.56505003020766
+          },
+          {
+            "index": 1,
+            "text": "Instalación de electrodomésticos",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.9768897595782
+          },
+          {
+            "index": 2,
+            "text": "5.2",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.8882677157701
+          },
+          {
+            "index": 3,
+            "text": "Elección del electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81102732937103,
+            "y_pos": -320.6901535093932
+          },
+          {
+            "index": 4,
+            "text": "Se debe tener en cuenta el alto de hueco disponible para la instalación. El hueco varía en función de la plataforma, el alto de módulo y el alto de zócalo elegidos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819268390565,
+            "y_pos": -320.6901535093932
+          },
+          {
+            "index": 5,
+            "text": "Plataforma\tH (Hueco disponible)  A, B\tAlto módulo + Alto zócalo D, E, F\t(Alto módulo + Alto zócalo) - 4,8",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": -154.48819268390565,
+            "y_pos": -320.6901535093932
+          },
+          {
+            "index": 6,
+            "text": "Clasificación lavavajillas",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -122.24735991710781
+          },
+          {
+            "index": 7,
+            "text": "Los lavavajillas totalmente integrables se clasifican según se indica a continuación:  Clasificación por alto:",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -122.24735991710781
+          },
+          {
+            "index": 8,
+            "text": "Tipo lavavajillas\tRegulación en alto  82\t81,5 a 86,5 87\t86,5 a 91,5",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -122.24735991710781
+          },
+          {
+            "index": 9,
+            "text": "Clasificación por zócalo mínimo admisible en la instalación:  Tipo lavavajillas  (1): admite zócalo mínimo ≤ 6 cm (2): admite zócalo mínimo ≥  9 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -26.039596245232815
+          },
+          {
+            "index": 10,
+            "text": "Frente para lavavajillas",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110253967538,
+            "y_pos": 43.16820277429724
+          },
+          {
+            "index": 11,
+            "text": "Los altos de zócalo disponibles son 6, 8, 10 y 12 cm.  En caso de instalar un lavavajillas con un zócalo de alto menor al zócalo mínimo indicado por el fabricante, se debe pedir el código específico de frente que incorpora un frente fijo H9 en la parte inferior para permitir la apertura. El frente fijo incluye un chaflán en el canto superior y herrajes de fijación.  Ver tabla de piezas necesarias para la instalación en págs. 5.3 a 5.7.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881907512884,
+            "y_pos": 43.16820277429724
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 5,
+            "columns": [
+              "Plataforma",
+              "H (Hueco disponible)  A, B",
+              "Alto módulo + Alto zócalo D, E, F",
+              "(Alto módulo + Alto zócalo) - 4,8"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "Tipo lavavajillas",
+              "Regulación en alto  82",
+              "81,5 a 86,5 87",
+              "86,5 a 91,5"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-ELECCI%C3%93N-ELECTR_00_00_001.eps",
+            "basename": "CAP5-ELECCI%C3%93N-ELECTR_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              -338.7401547161484,
+              -419.12054027329015,
+              -240.58535430110936
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-FRENTE%20LAVAVAJ_00_00_001.eps",
+            "basename": "CAP5-FRENTE%20LAVAVAJ_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.92913402329,
+              25.118197944984388,
+              -420.21712840805566,
+              282.61239960514064
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+        "page_number": "5.2",
+        "global_page_number": 24,
+        "spread_index": 28,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Instalación de lavavajillas Modulación H84",
+      "texto_raw": "Instalación de lavavajillas\nModulación H84\n5.3\nCon módulos bajos y columnas de servicio sobre electrodoméstico\nPlataformas\tZ\tTipo\tT\tB\tH\n\t\tlavavajillas\t\t\t\n\nA / B / F (a)\t6\t82 (1)\t8\t-\t82\n\t\t82 (2)*\t3,7\t4,1\t82,2\n\n\t\t87 (1)\t3\t-\t87\n\t\t87 (2)*\t-\t2,3\t87,7\n\n\t8\t82 (1)\t8\t-\t84\n\t\t82 (2)*\t4\t5,9\t82,1\n\n\t\t87 (1)\t5\t-\t87\n\t\t87 (2)*\t-\t4,1\t87,9\n\n\t10\t82 (1)\t8\t2,3\t83,7\n\t\t82 (2)\t12\t-\t82\n\n\t\t87 (1)\t4\t2,3\t87,7\n\t\t87 (2)\t7\t-\t87\n\n\t12\t82 (1)\t8\t4,1\t83,9\n\t\t82 (2)\t12\t-\t84\n\n\t\t87 (1)\t4\t4,1\t87,9\n\t\t87 (2)\t8\t-\t88\n(a) Para Plataforma F con módulos columna de servicio sobre electrodoméstico\n* No apto frente H84. Se debe pedir el código BFL..84F o CFL..84F (H75 + frente fijo H9)\nPlataformas\tZ\tTipo\tT\tB\tH\n\t\tlavavajillas\t\t\t\n\nD / E / F (b)\t6\t82 (1)\t3\t-\t82,2\n\t\t82 (2)*\t-\t2,3\t82,9\n\n\t8\t82 (1)\t4\t-\t83,2\n\t\t82 (2)*\t-\t4,1\t83,1\n\n\t\t87 (1)\t-\t-\t87,2\n\n\t10\t82 (1)\t4\t2,3\t82,9\n\t\t82 (2)\t7\t-\t82,2\n\n\t\t87 (1)\t2\t-\t87,2\n\t\t87 (2)\t2\t-\t87,2\n\n\t12\t82 (1)\t4\t4,1\t83,1\n\t\t82 (2)\t8\t-\t83,2\n\n\t\t87 (1)\t-\t2,3\t88,9\n\t\t87 (2)\t4\t-\t87,2\n(b) Para Plataforma F con módulos bajos\n* No apto frente H81. Se debe pedir el código BFL..84F o CFL..84F (H72 + frente fijo H9)\nTipo lavavajillas\n\n(1): admite zócalo mínimo ≤ 6 cm\n(2): admite zócalo mínimo ≥  9 cm\nZ  Alto de zócalo de la modulación\nT  Alto travesaño\nB  Alto base elevadora\nH  Hueco lavavajillas\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Instalación de lavavajillas Modulación H84",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595782
+          },
+          {
+            "index": 1,
+            "text": "5.3",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425905
+          },
+          {
+            "index": 2,
+            "text": "Con módulos bajos y columnas de servicio sobre electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916405,
+            "y_pos": -320.69015471691256
+          },
+          {
+            "index": 3,
+            "text": "Plataformas\tZ\tTipo\tT\tB\tH \t\tlavavajillas\t\t\t  A / B / F (a)\t6\t82 (1)\t8\t-\t82 \t\t82 (2)*\t3,7\t4,1\t82,2  \t\t87 (1)\t3\t-\t87 \t\t87 (2)*\t-\t2,3\t87,7  \t8\t82 (1)\t8\t-\t84 \t\t82 (2)*\t4\t5,9\t82,1  \t\t87 (1)\t5\t-\t87 \t\t87 (2)*\t-\t4,1\t87,9  \t10\t82 (1)\t8\t2,3\t83,7 \t\t82 (2)\t12\t-\t82  \t\t87 (1)\t4\t2,3\t87,7 \t\t87 (2)\t7\t-\t87  \t12\t82 (1)\t8\t4,1\t83,9 \t\t82 (2)\t12\t-\t84  \t\t87 (1)\t4\t4,1\t87,9 \t\t87 (2)\t8\t-\t88",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": 311.8110216443585,
+            "y_pos": -293.2399473599792
+          },
+          {
+            "index": 4,
+            "text": "(a) Para Plataforma F con módulos columna de servicio sobre electrodoméstico * No apto frente H84. Se debe pedir el código BFL..84F o CFL..84F (H75 + frente fijo H9)",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 311.8110232916405,
+            "y_pos": -44.03227202648287
+          },
+          {
+            "index": 5,
+            "text": "Plataformas\tZ\tTipo\tT\tB\tH \t\tlavavajillas\t\t\t  D / E / F (b)\t6\t82 (1)\t3\t-\t82,2 \t\t82 (2)*\t-\t2,3\t82,9  \t8\t82 (1)\t4\t-\t83,2 \t\t82 (2)*\t-\t4,1\t83,1  \t\t87 (1)\t-\t-\t87,2  \t10\t82 (1)\t4\t2,3\t82,9 \t\t82 (2)\t7\t-\t82,2  \t\t87 (1)\t2\t-\t87,2 \t\t87 (2)\t2\t-\t87,2  \t12\t82 (1)\t4\t4,1\t83,1 \t\t82 (2)\t8\t-\t83,2  \t\t87 (1)\t-\t2,3\t88,9 \t\t87 (2)\t4\t-\t87,2",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": 311.81102418659486,
+            "y_pos": -11.54548613704668
+          },
+          {
+            "index": 6,
+            "text": "(b) Para Plataforma F con módulos bajos * No apto frente H81. Se debe pedir el código BFL..84F o CFL..84F (H72 + frente fijo H9)",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 311.8110232916405,
+            "y_pos": 201.66236908679838
+          },
+          {
+            "index": 7,
+            "text": "Tipo lavavajillas  (1): admite zócalo mínimo ≤ 6 cm (2): admite zócalo mínimo ≥  9 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+            "x_pos": 311.8110232916405,
+            "y_pos": 234.14918549304838
+          },
+          {
+            "index": 8,
+            "text": "Z  Alto de zócalo de la modulación T  Alto travesaño B  Alto base elevadora H  Hueco lavavajillas",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 311.8110232916405,
+            "y_pos": 285.3569491649234
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 3,
+            "columns": [
+              "Plataformas",
+              "Z",
+              "Tipo",
+              "T",
+              "B",
+              "H",
+              "",
+              "lavavajillas",
+              "",
+              "",
+              "A / B / F (a)",
+              "6",
+              "82 (1)",
+              "8",
+              "-",
+              "82",
+              "",
+              "82 (2)*",
+              "3,7",
+              "4,1",
+              "82,2",
+              "",
+              "87 (1)",
+              "3",
+              "-",
+              "87",
+              "",
+              "87 (2)*",
+              "-",
+              "2,3",
+              "87,7",
+              "8",
+              "82 (1)",
+              "8",
+              "-",
+              "84",
+              "",
+              "82 (2)*",
+              "4",
+              "5,9",
+              "82,1",
+              "",
+              "87 (1)",
+              "5",
+              "-",
+              "87",
+              "",
+              "87 (2)*",
+              "-",
+              "4,1",
+              "87,9",
+              "10",
+              "82 (1)",
+              "8",
+              "2,3",
+              "83,7",
+              "",
+              "82 (2)",
+              "12",
+              "-",
+              "82",
+              "",
+              "87 (1)",
+              "4",
+              "2,3",
+              "87,7",
+              "",
+              "87 (2)",
+              "7",
+              "-",
+              "87",
+              "12",
+              "82 (1)",
+              "8",
+              "4,1",
+              "83,9",
+              "",
+              "82 (2)",
+              "12",
+              "-",
+              "84",
+              "",
+              "87 (1)",
+              "4",
+              "4,1",
+              "87,9",
+              "",
+              "87 (2)",
+              "8",
+              "-",
+              "88"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "Plataformas",
+              "Z",
+              "Tipo",
+              "T",
+              "B",
+              "H",
+              "",
+              "lavavajillas",
+              "",
+              "",
+              "D / E / F (b)",
+              "6",
+              "82 (1)",
+              "3",
+              "-",
+              "82,2",
+              "",
+              "82 (2)*",
+              "-",
+              "2,3",
+              "82,9",
+              "8",
+              "82 (1)",
+              "4",
+              "-",
+              "83,2",
+              "",
+              "82 (2)*",
+              "-",
+              "4,1",
+              "83,1",
+              "",
+              "87 (1)",
+              "-",
+              "-",
+              "87,2",
+              "10",
+              "82 (1)",
+              "4",
+              "2,3",
+              "82,9",
+              "",
+              "82 (2)",
+              "7",
+              "-",
+              "82,2",
+              "",
+              "87 (1)",
+              "2",
+              "-",
+              "87,2",
+              "",
+              "87 (2)",
+              "2",
+              "-",
+              "87,2",
+              "12",
+              "82 (1)",
+              "4",
+              "4,1",
+              "83,1",
+              "",
+              "82 (2)",
+              "8",
+              "-",
+              "83,2",
+              "",
+              "87 (1)",
+              "-",
+              "2,3",
+              "88,9",
+              "",
+              "87 (2)",
+              "4",
+              "-",
+              "87,2"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-INSTALAC-LAVAV84A_00_00_001.eps",
+            "basename": "CAP5-INSTALAC-LAVAV84A_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-INSTALAC-LAVAV84A",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -311.2899517742539,
+              174.56841659545896,
+              -181.79285094417577
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP5-INSTALAC-LAVAV84D_00_00_001.eps",
+            "basename": "CAP5-INSTALAC-LAVAV84D_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP5-INSTALAC-LAVAV84D",
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -29.59548274761039,
+              175.02841567993164,
+              100.60282047504586
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "5. Frentes y puertas electrodomesticos 2024-12-16 ES.idml",
+        "page_number": "5.3",
+        "global_page_number": 25,
+        "spread_index": 28,
+        "page_index": 1
+      }
+    }
+  ]
+}

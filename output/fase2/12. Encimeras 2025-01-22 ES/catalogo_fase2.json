@@ -1,0 +1,5448 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:29.695221",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json",
+      "page_18.json",
+      "page_19.json",
+      "page_20.json",
+      "page_21.json",
+      "page_22.json",
+      "page_23.json",
+      "page_24.json",
+      "page_25.json",
+      "page_26.json",
+      "page_27.json",
+      "page_28.json",
+      "page_29.json"
+    ],
+    "total_modules": 39,
+    "total_configurations": 39,
+    "total_variantes": 169,
+    "total_pages_processed": 29,
+    "phase2_version": "1.0.0"
+  },
+  "sections": [
+    {
+      "titulo": "Encimera laminado canto recto H1,3",
+      "plataformas": null,
+      "pages": [
+        17
+      ]
+    },
+    {
+      "titulo": "Encimera alistonada H5",
+      "plataformas": null,
+      "pages": [
+        18
+      ]
+    },
+    {
+      "titulo": "Copete laminado compacto H6",
+      "plataformas": null,
+      "pages": [
+        19
+      ]
+    },
+    {
+      "titulo": "Panel pared laminado",
+      "plataformas": null,
+      "pages": [
+        20
+      ]
+    },
+    {
+      "titulo": "Mesado H6",
+      "plataformas": null,
+      "pages": [
+        21
+      ]
+    },
+    {
+      "titulo": "Pata metálica curvada",
+      "plataformas": null,
+      "pages": [
+        22
+      ]
+    },
+    {
+      "titulo": "Mesa con pata cuadrada",
+      "plataformas": null,
+      "pages": [
+        23
+      ]
+    },
+    {
+      "titulo": "Varios",
+      "plataformas": null,
+      "pages": [
+        24
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id_modulo": 9100,
+      "titulo_seccion": "Encimera laminado canto recto H1,3",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera un frente visto H1,2"
+          ],
+          "contexto_compartido": [
+            "Ancho variable"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera un frente visto H1,2"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera un frente visto H1,2",
+                "texto_normalizado": "encimera un frente visto h1,2",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Encimera un frente visto H1,2"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "ELC 12 40 F",
+              "mano": null,
+              "precios": {
+                "1": 1.01,
+                "2": 1.46,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 40
+            },
+            {
+              "referencia": "ELC 12 50 F",
+              "mano": null,
+              "precios": {
+                "1": 1.24,
+                "2": 1.81,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 50
+            },
+            {
+              "referencia": "ELC 12 65 F",
+              "mano": null,
+              "precios": {
+                "1": 1.61,
+                "2": 2.36,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 65
+            },
+            {
+              "referencia": "ELC 12 70 F",
+              "mano": null,
+              "precios": {
+                "1": 1.72,
+                "2": 2.53,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 70
+            },
+            {
+              "referencia": "ELC 12 75 F",
+              "mano": null,
+              "precios": {
+                "1": 1.84,
+                "2": 2.71,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/104-9100_00_00_001.eps",
+          "codigos_numericos": [
+            "104-9100"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.20"
+        ],
+        "global_page_numbers": [
+          17
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "104-9100"
+      }
+    },
+    {
+      "id_modulo": 9200,
+      "titulo_seccion": "Encimera laminado canto recto H1,3",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera dos frentes vistos H1,2",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera dos frentes vistos H1,2",
+              "Ancho variable"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera dos frentes vistos H1,2",
+                "texto_normalizado": "encimera dos frentes vistos h1,2",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Encimera dos frentes vistos H1,2",
+                "Ancho variable"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "ELC 12 75 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.87,
+                "2": 2.74,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            },
+            {
+              "referencia": "ELC 12 95 2F",
+              "mano": null,
+              "precios": {
+                "1": 2.34,
+                "2": 3.44,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 95
+            },
+            {
+              "referencia": "ELC 12 105 2F",
+              "mano": null,
+              "precios": {
+                "1": 2.58,
+                "2": 3.8,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 105
+            },
+            {
+              "referencia": "ELC 12 115 2F",
+              "mano": null,
+              "precios": {
+                "1": 2.82,
+                "2": 4.15,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 115
+            },
+            {
+              "referencia": "ELC 12 127 2F",
+              "mano": null,
+              "precios": {
+                "1": 3.1,
+                "2": 4.57,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 127
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/104-9200_00_00_001.eps",
+          "codigos_numericos": [
+            "104-9200"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.20"
+        ],
+        "global_page_numbers": [
+          17
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "104-9200"
+      }
+    },
+    {
+      "id_modulo": 9100,
+      "titulo_seccion": "Encimera laminado canto recto H1,3",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera un frente visto H1,3"
+          ],
+          "contexto_compartido": [
+            "Ancho variable"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera un frente visto H1,3"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera un frente visto H1,3",
+                "texto_normalizado": "encimera un frente visto h1,3",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Encimera un frente visto H1,3"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "EL 13 40 F",
+              "mano": null,
+              "precios": {
+                "1": 0.62,
+                "2": 0.8,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 40
+            },
+            {
+              "referencia": "EL 13 50 F",
+              "mano": null,
+              "precios": {
+                "1": 0.73,
+                "2": 0.96,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 50
+            },
+            {
+              "referencia": "EL 13 65 F",
+              "mano": null,
+              "precios": {
+                "1": 0.95,
+                "2": 1.25,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 65
+            },
+            {
+              "referencia": "EL 13 70 F",
+              "mano": null,
+              "precios": {
+                "1": 0.97,
+                "2": 1.3,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 70
+            },
+            {
+              "referencia": "EL 13 75 F",
+              "mano": null,
+              "precios": {
+                "1": 1.03,
+                "2": 1.38,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/108-9100_00_00_001.eps",
+          "codigos_numericos": [
+            "108-9100"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.20"
+        ],
+        "global_page_numbers": [
+          17
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "108-9100"
+      }
+    },
+    {
+      "id_modulo": 9200,
+      "titulo_seccion": "Encimera laminado canto recto H1,3",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera dos frentes vistos H1,3",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera dos frentes vistos H1,3",
+              "Ancho variable"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera dos frentes vistos H1,3",
+                "texto_normalizado": "encimera dos frentes vistos h1,3",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Encimera dos frentes vistos H1,3",
+                "Ancho variable"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "EL 13 40 2F",
+              "mano": null,
+              "precios": {
+                "1": 0.64,
+                "2": 0.82,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 40
+            },
+            {
+              "referencia": "EL 13 50 2F",
+              "mano": null,
+              "precios": {
+                "1": 0.75,
+                "2": 0.98,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 50
+            },
+            {
+              "referencia": "EL 13 65 2F",
+              "mano": null,
+              "precios": {
+                "1": 0.97,
+                "2": 1.27,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 65
+            },
+            {
+              "referencia": "EL 13 75 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.05,
+                "2": 1.4,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            },
+            {
+              "referencia": "EL 13 95 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.21,
+                "2": 1.63,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 95
+            },
+            {
+              "referencia": "EL 13 105 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.36,
+                "2": 1.83,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 105
+            },
+            {
+              "referencia": "EL 13 115 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.5,
+                "2": 2.03,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 115
+            },
+            {
+              "referencia": "EL 13 127 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.63,
+                "2": 2.22,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 127
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/108-9200_00_00_001.eps",
+          "codigos_numericos": [
+            "108-9200"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.20"
+        ],
+        "global_page_numbers": [
+          17
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "108-9200"
+      }
+    },
+    {
+      "id_modulo": 9100,
+      "titulo_seccion": "Encimera laminado canto recto H1,3",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera un frente visto H2"
+          ],
+          "contexto_compartido": [
+            "Ancho variable"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera un frente visto H2"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera un frente visto H2",
+                "texto_normalizado": "encimera un frente visto h2",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Encimera un frente visto H2"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "EA 20 40 F",
+              "mano": null,
+              "precios": {
+                "1": 1.25,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 40
+            },
+            {
+              "referencia": "EA 20 50 F",
+              "mano": null,
+              "precios": {
+                "1": 1.51,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 50
+            },
+            {
+              "referencia": "EA 20 65 F",
+              "mano": null,
+              "precios": {
+                "1": 1.79,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 65
+            },
+            {
+              "referencia": "EA 20 70 F",
+              "mano": null,
+              "precios": {
+                "1": 2.05,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 70
+            },
+            {
+              "referencia": "EA 20 75 F",
+              "mano": null,
+              "precios": {
+                "1": 2.18,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/113-9100_00_00_001.eps",
+          "codigos_numericos": [
+            "113-9100"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.20"
+        ],
+        "global_page_numbers": [
+          17
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "113-9100"
+      }
+    },
+    {
+      "id_modulo": 9200,
+      "titulo_seccion": "Encimera laminado canto recto H1,3",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera dos frentes vistos H2",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera dos frentes vistos H2",
+              "Ancho variable"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera dos frentes vistos H2",
+                "texto_normalizado": "encimera dos frentes vistos h2",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Encimera dos frentes vistos H2",
+                "Ancho variable"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "EA 20 75 2F",
+              "mano": null,
+              "precios": {
+                "1": 2.48,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            },
+            {
+              "referencia": "EA 20 95 2F",
+              "mano": null,
+              "precios": {
+                "1": 2.74,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 95
+            },
+            {
+              "referencia": "EA 20 105 2F",
+              "mano": null,
+              "precios": {
+                "1": 3.01,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 105
+            },
+            {
+              "referencia": "EA 20 115 2F",
+              "mano": null,
+              "precios": {
+                "1": 3.27,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 115
+            },
+            {
+              "referencia": "EA 20 120 2F",
+              "mano": null,
+              "precios": {
+                "1": 3.75,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/113-9200_00_00_001.eps",
+          "codigos_numericos": [
+            "113-9200"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.20"
+        ],
+        "global_page_numbers": [
+          17
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "113-9200"
+      }
+    },
+    {
+      "id_modulo": 9100,
+      "titulo_seccion": "Encimera alistonada H5",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera un frente visto H3,9"
+          ],
+          "contexto_compartido": [
+            "Ancho variable"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera un frente visto H3,9"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera un frente visto H3,9",
+                "texto_normalizado": "encimera un frente visto h3,9",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Encimera un frente visto H3,9"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "EL 39 40 F",
+              "mano": null,
+              "precios": {
+                "1": 0.56,
+                "2": 0.71,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 40
+            },
+            {
+              "referencia": "EL 39 50 F",
+              "mano": null,
+              "precios": {
+                "1": 0.63,
+                "2": 0.86,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 50
+            },
+            {
+              "referencia": "EL 39 65 F",
+              "mano": null,
+              "precios": {
+                "1": 0.81,
+                "2": 1.1,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 65
+            },
+            {
+              "referencia": "EL 39 70 F",
+              "mano": null,
+              "precios": {
+                "1": 0.86,
+                "2": 1.18,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 70
+            },
+            {
+              "referencia": "EL 39 75 F",
+              "mano": null,
+              "precios": {
+                "1": 0.91,
+                "2": 1.26,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/114-9100_00_00_001.eps",
+          "codigos_numericos": [
+            "114-9100"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.21"
+        ],
+        "global_page_numbers": [
+          18
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "114-9100"
+      }
+    },
+    {
+      "id_modulo": 9200,
+      "titulo_seccion": "Encimera alistonada H5",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera dos frentes vistos H3,9",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera dos frentes vistos H3,9",
+              "Ancho variable"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera dos frentes vistos H3,9",
+                "texto_normalizado": "encimera dos frentes vistos h3,9",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Encimera dos frentes vistos H3,9",
+                "Ancho variable"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "EL 39 40 2F",
+              "mano": null,
+              "precios": {
+                "1": 0.58,
+                "2": 0.73,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 40
+            },
+            {
+              "referencia": "EL 39 50 2F",
+              "mano": null,
+              "precios": {
+                "1": 0.65,
+                "2": 0.88,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 50
+            },
+            {
+              "referencia": "EL 39 65 2F",
+              "mano": null,
+              "precios": {
+                "1": 0.83,
+                "2": 1.12,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 65
+            },
+            {
+              "referencia": "EL 39 75 2F",
+              "mano": null,
+              "precios": {
+                "1": 0.93,
+                "2": 1.27,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            },
+            {
+              "referencia": "EL 39 95 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.14,
+                "2": 1.58,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 95
+            },
+            {
+              "referencia": "EL 39 105 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.26,
+                "2": 1.73,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 105
+            },
+            {
+              "referencia": "EL 39 115 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.37,
+                "2": 1.89,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 115
+            },
+            {
+              "referencia": "EL 39 127 2F",
+              "mano": null,
+              "precios": {
+                "1": 1.5,
+                "2": 2.07,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 127
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/114-9200_00_00_001.eps",
+          "codigos_numericos": [
+            "114-9200"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.21"
+        ],
+        "global_page_numbers": [
+          18
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "114-9200"
+      }
+    },
+    {
+      "id_modulo": 9100,
+      "titulo_seccion": "Encimera alistonada H5",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera un frente visto H5"
+          ],
+          "contexto_compartido": [
+            "Ancho variable"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera un frente visto H5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera un frente visto H5",
+                "texto_normalizado": "encimera un frente visto h5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Encimera un frente visto H5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "EA 50 40 F",
+              "mano": null,
+              "precios": {
+                "1": 1.87,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 40
+            },
+            {
+              "referencia": "EA 50 50 F",
+              "mano": null,
+              "precios": {
+                "1": 2.26,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 50
+            },
+            {
+              "referencia": "EA 50 65 F",
+              "mano": null,
+              "precios": {
+                "1": 2.68,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 65
+            },
+            {
+              "referencia": "EA 50 70 F",
+              "mano": null,
+              "precios": {
+                "1": 3.07,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 70
+            },
+            {
+              "referencia": "EA 50 75 F",
+              "mano": null,
+              "precios": {
+                "1": 3.27,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/116-9100_00_00_001.eps",
+          "codigos_numericos": [
+            "116-9100"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.21"
+        ],
+        "global_page_numbers": [
+          18
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "116-9100"
+      }
+    },
+    {
+      "id_modulo": 9200,
+      "titulo_seccion": "Encimera alistonada H5",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Encimera dos frentes vistos H5",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Encimera dos frentes vistos H5",
+              "Ancho variable"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Encimera dos frentes vistos H5",
+                "texto_normalizado": "encimera dos frentes vistos h5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Encimera dos frentes vistos H5",
+                "Ancho variable"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "EA 50 75 2F",
+              "mano": null,
+              "precios": {
+                "1": 3.72,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 75
+            },
+            {
+              "referencia": "EA 50 95 2F",
+              "mano": null,
+              "precios": {
+                "1": 4.11,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 95
+            },
+            {
+              "referencia": "EA 50 105 2F",
+              "mano": null,
+              "precios": {
+                "1": 4.51,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "pr_hasta_cm": 105
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/116-9200_00_00_001.eps",
+          "codigos_numericos": [
+            "116-9200"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.21"
+        ],
+        "global_page_numbers": [
+          18
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "116-9200"
+      }
+    },
+    {
+      "id_modulo": 5101,
+      "titulo_seccion": "Copete laminado compacto H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Copete metálico H3 revestido con laminado",
+            "Incluye kit de remates"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "observaciones": [
+              "Incluye kit de remates"
+            ],
+            "otros": [
+              "Copete metálico H3 revestido con laminado"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Copete metálico H3 revestido con laminado",
+                "texto_normalizado": "copete metálico h3 revestido con laminado",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Incluye kit de remates",
+                "texto_normalizado": "incluye kit de remates",
+                "categoria": "observaciones",
+                "regla_activada": "R6_observaciones",
+                "score_confianza": 0.7,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "observaciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Copete metálico H3 revestido con laminado"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "CM 200",
+              "mano": null,
+              "precios": {
+                "1": 18,
+                "2": 20,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "CM 400",
+              "mano": null,
+              "precios": {
+                "1": 36,
+                "2": 40,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/26/263-5101_00_00_001.eps",
+          "codigos_numericos": [
+            "263-5101"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.22"
+        ],
+        "global_page_numbers": [
+          19
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "263-5101"
+      }
+    },
+    {
+      "id_modulo": 5160,
+      "titulo_seccion": "Copete laminado compacto H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Kit de remates para copete metálico H3"
+          ],
+          "contexto_compartido": [
+            "Color principal",
+            "585 Negro",
+            "586 Blanco",
+            "588 Marrón",
+            "591 Gris",
+            "592 Beige"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Kit de remates para copete metálico H3"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Kit de remates para copete metálico H3",
+                "texto_normalizado": "kit de remates para copete metálico h3",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Kit de remates para copete metálico H3"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "CM K",
+              "mano": null,
+              "precios": {
+                "1": 3
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/26/263-5160_00_00_001.eps",
+          "codigos_numericos": [
+            "263-5160"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.22"
+        ],
+        "global_page_numbers": [
+          19
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "263-5160"
+      }
+    },
+    {
+      "id_modulo": 5101,
+      "titulo_seccion": "Copete laminado compacto H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Copete laminado compacto H6",
+            "Grosor 1,2 cm",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Copete laminado compacto H6",
+              "Grosor 1,2 cm",
+              "Ancho variable"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Copete laminado compacto H6",
+                "texto_normalizado": "copete laminado compacto h6",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Grosor 1,2 cm",
+                "texto_normalizado": "grosor 1,2 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Copete laminado compacto H6",
+                "Grosor 1,2 cm",
+                "Ancho variable"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "CLC",
+              "mano": null,
+              "precios": {
+                "1": 0.26,
+                "2": 0.3,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 400
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/26/261-5101_00_00_001.eps",
+          "codigos_numericos": [
+            "261-5101"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.22"
+        ],
+        "global_page_numbers": [
+          19
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "261-5101"
+      }
+    },
+    {
+      "id_modulo": 5101,
+      "titulo_seccion": "Copete laminado compacto H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Copete laminado H6",
+            "Grosor 1,3 cm",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Copete laminado H6",
+              "Grosor 1,3 cm",
+              "Ancho variable"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Copete laminado H6",
+                "texto_normalizado": "copete laminado h6",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Grosor 1,3 cm",
+                "texto_normalizado": "grosor 1,3 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Copete laminado H6",
+                "Grosor 1,3 cm",
+                "Ancho variable"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "CL",
+              "mano": null,
+              "precios": {
+                "1": 0.25,
+                "2": 0.29,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 400
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/26/268-5101_00_00_001.eps",
+          "codigos_numericos": [
+            "268-5101"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.22"
+        ],
+        "global_page_numbers": [
+          19
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "268-5101"
+      }
+    },
+    {
+      "id_modulo": 4505,
+      "titulo_seccion": "Panel pared laminado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Panel pared laminado compacto"
+          ],
+          "contexto_compartido": [
+            "Grosor 1,2 cmAncho variable"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Panel pared laminado compacto"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Panel pared laminado compacto",
+                "texto_normalizado": "panel pared laminado compacto",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Panel pared laminado compacto"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "alto_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "PPLC 30",
+              "mano": null,
+              "precios": {
+                "1": 0.74,
+                "2": 1.08,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "alto_hasta_cm": 30
+            },
+            {
+              "referencia": "PPLC 60",
+              "mano": null,
+              "precios": {
+                "1": 1.44,
+                "2": 2.14,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "alto_hasta_cm": 60
+            },
+            {
+              "referencia": "PPLC 90",
+              "mano": null,
+              "precios": {
+                "1": 2.16,
+                "2": 3.21,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "alto_hasta_cm": 90
+            },
+            {
+              "referencia": "PPLC 127",
+              "mano": null,
+              "precios": {
+                "1": 3.03,
+                "2": 4.52,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "alto_hasta_cm": 127
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/35/353-4505_00_00_001.eps",
+          "codigos_numericos": [
+            "351-4505"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.23"
+        ],
+        "global_page_numbers": [
+          20
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "351-4505"
+      }
+    },
+    {
+      "id_modulo": 4505,
+      "titulo_seccion": "Panel pared laminado",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Panel pared laminado"
+          ],
+          "contexto_compartido": [
+            "Grosor 1,3 cm",
+            "Ancho variable"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Panel pared laminado"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Panel pared laminado",
+                "texto_normalizado": "panel pared laminado",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Panel pared laminado"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "alto_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "PPL 30",
+              "mano": null,
+              "precios": {
+                "1": 0.43,
+                "2": 0.53,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "alto_hasta_cm": 30
+            },
+            {
+              "referencia": "PPL 60",
+              "mano": null,
+              "precios": {
+                "1": 0.7,
+                "2": 0.86,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "alto_hasta_cm": 60
+            },
+            {
+              "referencia": "PPL 90",
+              "mano": null,
+              "precios": {
+                "1": 0.96,
+                "2": 1.19,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "alto_hasta_cm": 90
+            },
+            {
+              "referencia": "PPL 127",
+              "mano": null,
+              "precios": {
+                "1": 1.32,
+                "2": 1.64,
+                "3": null,
+                "4": null,
+                "5": null
+              },
+              "alto_hasta_cm": 127
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/3/35/353-4505_00_00_001.eps",
+          "codigos_numericos": [
+            "359-4505"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.23"
+        ],
+        "global_page_numbers": [
+          20
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "359-4505"
+      }
+    },
+    {
+      "id_modulo": 9150,
+      "titulo_seccion": "Mesado H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Mesado sobre encimera"
+          ],
+          "contexto_compartido": [
+            "Ancho variable hasta 150 cm"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Mesado sobre encimera"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Mesado sobre encimera",
+                "texto_normalizado": "mesado sobre encimera",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Mesado sobre encimera"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "MSE 150 50",
+              "mano": null,
+              "precios": {
+                "1": 1.77,
+                "2": 1.89,
+                "3": 1.99,
+                "4": 2.36,
+                "5": null
+              },
+              "pr_hasta_cm": 50
+            },
+            {
+              "referencia": "MSE 150 60",
+              "mano": null,
+              "precios": {
+                "1": 1.93,
+                "2": 2.05,
+                "3": 2.21,
+                "4": 2.58,
+                "5": null
+              },
+              "pr_hasta_cm": 60
+            },
+            {
+              "referencia": "MSE 150 70",
+              "mano": null,
+              "precios": {
+                "1": 2.16,
+                "2": 2.3,
+                "3": 2.74,
+                "4": 3.45,
+                "5": null
+              },
+              "pr_hasta_cm": 70
+            },
+            {
+              "referencia": "MSE 150 80",
+              "mano": null,
+              "precios": {
+                "1": 2.73,
+                "2": 2.88,
+                "3": 2.96,
+                "4": 3.67,
+                "5": null
+              },
+              "pr_hasta_cm": 80
+            },
+            {
+              "referencia": "MSE 150 90",
+              "mano": null,
+              "precios": {
+                "1": 2.89,
+                "2": 3.09,
+                "3": 3.19,
+                "4": 3.91,
+                "5": null
+              },
+              "pr_hasta_cm": 90
+            },
+            {
+              "referencia": "MSE 150 100",
+              "mano": null,
+              "precios": {
+                "1": 3.04,
+                "2": 3.31,
+                "3": 3.41,
+                "4": 4.13,
+                "5": null
+              },
+              "pr_hasta_cm": 100
+            },
+            {
+              "referencia": "MSE 150 110",
+              "mano": null,
+              "precios": {
+                "1": 3.21,
+                "2": 3.46,
+                "3": 3.64,
+                "4": 4.37,
+                "5": null
+              },
+              "pr_hasta_cm": 110
+            },
+            {
+              "referencia": "MSE 150 120",
+              "mano": null,
+              "precios": {
+                "1": 3.36,
+                "2": 3.62,
+                "3": 3.85,
+                "4": 4.58,
+                "5": null
+              },
+              "pr_hasta_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/42/429-9150_00_00_001.eps",
+          "codigos_numericos": [
+            "429-9150"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.24"
+        ],
+        "global_page_numbers": [
+          21
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "429-9150"
+      }
+    },
+    {
+      "id_modulo": 9151,
+      "titulo_seccion": "Mesado H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Mesado sobre encimera",
+            "Ancho variable hasta 240 cm",
+            "Ancho mínimo 151 cm"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "restricciones": [
+              "Ancho variable hasta 240 cm",
+              "Ancho mínimo 151 cm"
+            ],
+            "otros": [
+              "Mesado sobre encimera"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Mesado sobre encimera",
+                "texto_normalizado": "mesado sobre encimera",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable hasta 240 cm",
+                "texto_normalizado": "ancho variable hasta 240 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho mínimo 151 cm",
+                "texto_normalizado": "ancho mínimo 151 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "restricciones": 2,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Mesado sobre encimera"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "MSE 240 50",
+              "mano": null,
+              "precios": {
+                "1": 1.61,
+                "2": 1.72,
+                "3": 1.82,
+                "4": 2.18,
+                "5": null
+              },
+              "pr_hasta_cm": 50
+            },
+            {
+              "referencia": "MSE 240 60",
+              "mano": null,
+              "precios": {
+                "1": 1.77,
+                "2": 1.88,
+                "3": 2.03,
+                "4": 2.4,
+                "5": null
+              },
+              "pr_hasta_cm": 60
+            },
+            {
+              "referencia": "MSE 240 70",
+              "mano": null,
+              "precios": {
+                "1": 2.01,
+                "2": 2.13,
+                "3": 2.56,
+                "4": 3.26,
+                "5": null
+              },
+              "pr_hasta_cm": 70
+            },
+            {
+              "referencia": "MSE 240 80",
+              "mano": null,
+              "precios": {
+                "1": 2.56,
+                "2": 2.7,
+                "3": 2.77,
+                "4": 3.47,
+                "5": null
+              },
+              "pr_hasta_cm": 80
+            },
+            {
+              "referencia": "MSE 240 90",
+              "mano": null,
+              "precios": {
+                "1": 2.71,
+                "2": 2.9,
+                "3": 3.01,
+                "4": 3.71,
+                "5": null
+              },
+              "pr_hasta_cm": 90
+            },
+            {
+              "referencia": "MSE 240 100",
+              "mano": null,
+              "precios": {
+                "1": 2.86,
+                "2": 3.12,
+                "3": 3.21,
+                "4": 3.92,
+                "5": null
+              },
+              "pr_hasta_cm": 100
+            },
+            {
+              "referencia": "MSE 240 110",
+              "mano": null,
+              "precios": {
+                "1": 3.03,
+                "2": 3.27,
+                "3": 3.43,
+                "4": 4.16,
+                "5": null
+              },
+              "pr_hasta_cm": 110
+            },
+            {
+              "referencia": "MSE 240 120",
+              "mano": null,
+              "precios": {
+                "1": 3.18,
+                "2": 3.42,
+                "3": 3.64,
+                "4": 4.37,
+                "5": null
+              },
+              "pr_hasta_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/42/429-9151_00_00_001.eps",
+          "codigos_numericos": [
+            "429-9151"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.24"
+        ],
+        "global_page_numbers": [
+          21
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "429-9151"
+      }
+    },
+    {
+      "id_modulo": 9310,
+      "titulo_seccion": "Mesado H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Mesado con pata",
+            "Ancho variable hasta 150 cm"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Pedir pata código MSPP98",
+          "texto_clasificado": {
+            "restricciones": [
+              "Ancho variable hasta 150 cm"
+            ],
+            "otros": [
+              "Mesado con pata",
+              "Pedir pata código MSPP98"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Mesado con pata",
+                "texto_normalizado": "mesado con pata",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable hasta 150 cm",
+                "texto_normalizado": "ancho variable hasta 150 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Pedir pata código MSPP98",
+                "texto_normalizado": "pedir pata código mspp98",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Mesado con pata",
+                "Pedir pata código MSPP98"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "MSP 150 100",
+              "mano": null,
+              "precios": {
+                "1": 3.3,
+                "2": 3.56,
+                "3": 3.67,
+                "4": 4.38,
+                "5": null
+              },
+              "pr_hasta_cm": 100
+            },
+            {
+              "referencia": "MSP 150 110",
+              "mano": null,
+              "precios": {
+                "1": 3.47,
+                "2": 3.72,
+                "3": 3.89,
+                "4": 4.62,
+                "5": null
+              },
+              "pr_hasta_cm": 110
+            },
+            {
+              "referencia": "MSP 150 120",
+              "mano": null,
+              "precios": {
+                "1": 3.62,
+                "2": 3.87,
+                "3": 4.11,
+                "4": 4.84,
+                "5": null
+              },
+              "pr_hasta_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/42/429-9310_00_00_001.eps",
+          "codigos_numericos": [
+            "429-9310"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.24"
+        ],
+        "global_page_numbers": [
+          21
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "429-9310"
+      }
+    },
+    {
+      "id_modulo": 9311,
+      "titulo_seccion": "Mesado H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Mesado con pata",
+            "Ancho variable hasta 240 cm",
+            "Ancho mínimo 151 cm"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Pedir pata código MSPP98",
+          "texto_clasificado": {
+            "restricciones": [
+              "Ancho variable hasta 240 cm",
+              "Ancho mínimo 151 cm"
+            ],
+            "otros": [
+              "Mesado con pata",
+              "Pedir pata código MSPP98"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Mesado con pata",
+                "texto_normalizado": "mesado con pata",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable hasta 240 cm",
+                "texto_normalizado": "ancho variable hasta 240 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho mínimo 151 cm",
+                "texto_normalizado": "ancho mínimo 151 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Pedir pata código MSPP98",
+                "texto_normalizado": "pedir pata código mspp98",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "restricciones": 2,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Mesado con pata",
+                "Pedir pata código MSPP98"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "pr_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "MSP 240 100",
+              "mano": null,
+              "precios": {
+                "1": 3.01,
+                "2": 3.28,
+                "3": 3.37,
+                "4": 4.09,
+                "5": null
+              },
+              "pr_hasta_cm": 100
+            },
+            {
+              "referencia": "MSP 240 110",
+              "mano": null,
+              "precios": {
+                "1": 3.18,
+                "2": 3.43,
+                "3": 3.59,
+                "4": 4.32,
+                "5": null
+              },
+              "pr_hasta_cm": 110
+            },
+            {
+              "referencia": "MSP 240 120",
+              "mano": null,
+              "precios": {
+                "1": 3.33,
+                "2": 3.58,
+                "3": 3.81,
+                "4": 4.53,
+                "5": null
+              },
+              "pr_hasta_cm": 120
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/42/429-9311_00_00_001.eps",
+          "codigos_numericos": [
+            "429-9311"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.24"
+        ],
+        "global_page_numbers": [
+          21
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "429-9311"
+      }
+    },
+    {
+      "id_modulo": 9304,
+      "titulo_seccion": "Mesado H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Pata apoyo mesado Pr 40"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Alto mínimo 70 cm",
+          "texto_clasificado": {
+            "restricciones": [
+              "Alto mínimo 70 cm"
+            ],
+            "otros": [
+              "Pata apoyo mesado Pr 40"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Pata apoyo mesado Pr 40",
+                "texto_normalizado": "pata apoyo mesado pr 40",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Alto mínimo 70 cm",
+                "texto_normalizado": "alto mínimo 70 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Pata apoyo mesado Pr 40"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "alto_hasta_cm",
+          "variantes": [
+            {
+              "referencia": "MSP P 98",
+              "mano": null,
+              "precios": {
+                "1": 2.2,
+                "2": 2.28,
+                "3": 2.55,
+                "4": 2.76,
+                "5": null
+              },
+              "alto_hasta_cm": 98
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/42/429-9304_00_00_001.eps",
+          "codigos_numericos": [
+            "429-9304"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.24"
+        ],
+        "global_page_numbers": [
+          21
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "429-9304"
+      }
+    },
+    {
+      "id_modulo": 8586,
+      "titulo_seccion": "Mesado H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Ángulo soporte para mesado con pata",
+            "Ancho 80 cm"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Aluminio",
+            "561 Mate 2",
+            "564 Negro 4"
+          ],
+          "descripcion": "Para instalación adosada",
+          "texto_clasificado": {
+            "otros": [
+              "Ángulo soporte para mesado con pata",
+              "Ancho 80 cm",
+              "Para instalación adosada"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Ángulo soporte para mesado con pata",
+                "texto_normalizado": "ángulo soporte para mesado con pata",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 80 cm",
+                "texto_normalizado": "ancho 80 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Para instalación adosada",
+                "texto_normalizado": "para instalación adosada",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Ángulo soporte para mesado con pata",
+                "Ancho 80 cm",
+                "Para instalación adosada"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "MSP A 80",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 16,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/42/429-8586_00_00_001.eps",
+          "codigos_numericos": [
+            "429-8586"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Aluminio",
+                "items": [
+                  {
+                    "color": "Mate",
+                    "gp": 2,
+                    "codigo_color": "561"
+                  },
+                  {
+                    "color": "Negro",
+                    "gp": 4,
+                    "codigo_color": "564"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Aluminio",
+              "561 Mate 2",
+              "564 Negro 4"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.24"
+        ],
+        "global_page_numbers": [
+          21
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "429-8586"
+      }
+    },
+    {
+      "id_modulo": 8582,
+      "titulo_seccion": "Mesado H6",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Pletina de aluminio para mesado",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Ancho mínimo 15 cm\nPara instalación sobre\nencimera",
+          "texto_clasificado": {
+            "restricciones": [
+              "Ancho mínimo 15 cm"
+            ],
+            "otros": [
+              "Pletina de aluminio para mesado",
+              "Ancho variable",
+              "Para instalación sobre encimera"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Pletina de aluminio para mesado",
+                "texto_normalizado": "pletina de aluminio para mesado",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho mínimo 15 cm",
+                "texto_normalizado": "ancho mínimo 15 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Para instalación sobre encimera",
+                "texto_normalizado": "para instalación sobre encimera",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 6,
+              "n_lineas_limpias": 6,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Pletina de aluminio para mesado",
+                "Ancho variable",
+                "Para instalación sobre encimera"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "MSE PL 25",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": 5,
+                "5": null
+              }
+            },
+            {
+              "referencia": "MSE PL 75",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": 6,
+                "5": null
+              }
+            },
+            {
+              "referencia": "MSE PL 115",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": 7,
+                "5": null
+              }
+            },
+            {
+              "referencia": "MSE PL 150",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": 8,
+                "5": null
+              }
+            },
+            {
+              "referencia": "MSE PL 240",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": 11,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/42/429-8582_00_00_001.eps",
+          "codigos_numericos": [
+            "429-8582"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.24"
+        ],
+        "global_page_numbers": [
+          21
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "429-8582"
+      }
+    },
+    {
+      "id_modulo": 8258,
+      "titulo_seccion": "Pata metálica curvada",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Pata metálica curvada"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Aluminio",
+            "564 Negro 2",
+            "565 Blanco 2",
+            "Pletina de 8 x 1,2 cm",
+            "Hasta H90Pr variable"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Pata metálica curvada"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Pata metálica curvada",
+                "texto_normalizado": "pata metálica curvada",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Pata metálica curvada"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "PMC 8 90 40",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 348,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 90 50",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 365,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 90 60",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 381,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 90 70",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 398,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 90 80",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 414,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 90 90",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 430,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 90 100",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 447,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 90 110",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 463,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 90 120",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 480,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/414-8258_00_00_001.eps",
+          "codigos_numericos": [
+            "414-8258"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Aluminio",
+                "items": [
+                  {
+                    "color": "Negro",
+                    "gp": 2,
+                    "codigo_color": "564"
+                  },
+                  {
+                    "color": "Blanco",
+                    "gp": 2,
+                    "codigo_color": "565"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Aluminio",
+              "564 Negro 2",
+              "565 Blanco 2",
+              "Pletina de 8 x 1,2 cm",
+              "Hasta H90Pr variable"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.25"
+        ],
+        "global_page_numbers": [
+          22
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "414-8258"
+      }
+    },
+    {
+      "id_modulo": 8257,
+      "titulo_seccion": "Pata metálica curvada",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Pata metálica curvada",
+            "Pletina de 8 x 1,2 cm",
+            "Hasta H94Pr variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "restricciones": [
+              "Hasta H94Pr variable"
+            ],
+            "otros": [
+              "Pata metálica curvada",
+              "Pletina de 8 x 1,2 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Pata metálica curvada",
+                "texto_normalizado": "pata metálica curvada",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Pletina de 8 x 1,2 cm",
+                "texto_normalizado": "pletina de 8 x 1,2 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Hasta H94Pr variable",
+                "texto_normalizado": "hasta h94pr variable",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Pata metálica curvada",
+                "Pletina de 8 x 1,2 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "PMC 8 94 40",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 354,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 94 50",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 370,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 94 60",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 390,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 94 70",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 398,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 94 80",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 420,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 94 90",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 437,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 94 100",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 453,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 94 110",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 470,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 94 120",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 487,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/414-8257_00_00_001.eps",
+          "codigos_numericos": [
+            "414-8257"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.25"
+        ],
+        "global_page_numbers": [
+          22
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "414-8257"
+      }
+    },
+    {
+      "id_modulo": 8256,
+      "titulo_seccion": "Pata metálica curvada",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Pata metálica curvada",
+            "Pletina de 8 x 1,2 cm",
+            "Hasta H98Pr variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "restricciones": [
+              "Hasta H98Pr variable"
+            ],
+            "otros": [
+              "Pata metálica curvada",
+              "Pletina de 8 x 1,2 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Pata metálica curvada",
+                "texto_normalizado": "pata metálica curvada",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Pletina de 8 x 1,2 cm",
+                "texto_normalizado": "pletina de 8 x 1,2 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Hasta H98Pr variable",
+                "texto_normalizado": "hasta h98pr variable",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Pata metálica curvada",
+                "Pletina de 8 x 1,2 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "PMC 8 98 40",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 360,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 98 50",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 376,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 98 60",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 391,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 98 70",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 410,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 98 80",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 425,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 98 90",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 443,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 98 100",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 460,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 98 110",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 477,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 8 98 120",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 493,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/414-8256_00_00_001.eps",
+          "codigos_numericos": [
+            "414-8256"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.25"
+        ],
+        "global_page_numbers": [
+          22
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "414-8256"
+      }
+    },
+    {
+      "id_modulo": 8255,
+      "titulo_seccion": "Pata metálica curvada",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Pata metálica curvada",
+            "Pletina de 6 x 1 cm",
+            "Hasta H90Pr variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "restricciones": [
+              "Hasta H90Pr variable"
+            ],
+            "otros": [
+              "Pata metálica curvada",
+              "Pletina de 6 x 1 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Pata metálica curvada",
+                "texto_normalizado": "pata metálica curvada",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Pletina de 6 x 1 cm",
+                "texto_normalizado": "pletina de 6 x 1 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Hasta H90Pr variable",
+                "texto_normalizado": "hasta h90pr variable",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Pata metálica curvada",
+                "Pletina de 6 x 1 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "PMC 6 90 40",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 318,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 90 50",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 332,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 90 60",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 346,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 90 70",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 360,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 90 80",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 374,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 90 90",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 388,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 90 100",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 402,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 90 110",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 417,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 90 120",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 431,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/414-8255_00_00_001.eps",
+          "codigos_numericos": [
+            "414-8255"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.25"
+        ],
+        "global_page_numbers": [
+          22
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "414-8255"
+      }
+    },
+    {
+      "id_modulo": 8254,
+      "titulo_seccion": "Pata metálica curvada",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Pata metálica curvada",
+            "Pletina de 6 x 1 cm",
+            "Hasta H94Pr variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "restricciones": [
+              "Hasta H94Pr variable"
+            ],
+            "otros": [
+              "Pata metálica curvada",
+              "Pletina de 6 x 1 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Pata metálica curvada",
+                "texto_normalizado": "pata metálica curvada",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Pletina de 6 x 1 cm",
+                "texto_normalizado": "pletina de 6 x 1 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Hasta H94Pr variable",
+                "texto_normalizado": "hasta h94pr variable",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Pata metálica curvada",
+                "Pletina de 6 x 1 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "PMC 6 94 40",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 322,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 94 50",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 337,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 94 60",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 354,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 94 70",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 360,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 94 80",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 379,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 94 90",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 394,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 94 100",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 408,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 94 110",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 422,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 94 120",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 436,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/414-8254_00_00_001.eps",
+          "codigos_numericos": [
+            "414-8254"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.25"
+        ],
+        "global_page_numbers": [
+          22
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "414-8254"
+      }
+    },
+    {
+      "id_modulo": 8253,
+      "titulo_seccion": "Pata metálica curvada",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Pata metálica curvada",
+            "Pletina de 6 x 1 cm",
+            "Hasta H98Pr variable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "restricciones": [
+              "Hasta H98Pr variable"
+            ],
+            "otros": [
+              "Pata metálica curvada",
+              "Pletina de 6 x 1 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Pata metálica curvada",
+                "texto_normalizado": "pata metálica curvada",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Pletina de 6 x 1 cm",
+                "texto_normalizado": "pletina de 6 x 1 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Hasta H98Pr variable",
+                "texto_normalizado": "hasta h98pr variable",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Pata metálica curvada",
+                "Pletina de 6 x 1 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "PMC 6 98 40",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 327,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 98 50",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 342,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 98 60",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 354,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 98 70",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 370,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 98 80",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 383,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 98 90",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 399,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 98 100",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 414,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 98 110",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 428,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "PMC 6 98 120",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 442,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/414-8253_00_00_001.eps",
+          "codigos_numericos": [
+            "414-8253"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.25"
+        ],
+        "global_page_numbers": [
+          22
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "414-8253"
+      }
+    },
+    {
+      "id_modulo": 7921,
+      "titulo_seccion": "Mesa con pata cuadrada",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Mesa con pata cuadrada H75 Pr 70"
+          ],
+          "contexto_compartido": [
+            "La mesa se compone de los siguientes elementos: (A) Sobre de la mesa de grosor 1,3 cm (Color principal)",
+            "(B) Estructura fabricada con tubo de aluminio de 5 x 5 cm (Color auxiliar)",
+            "560 Acabado Acero",
+            "564 Negro",
+            "565 Blanco",
+            "Ancho: mínimo 90 cm / máximo 200 cm.",
+            "Profundidad: mínima 60 / máxima 100 cm",
+            "No se permiten reducciones con decimales.",
+            "Consultar disponibilidad e incremento con el Departamento de Atención al Cliente.",
+            "Color principal GP",
+            "Estratificados unicolor",
+            "110 Blanco Innsbruck 1",
+            "113 Gris Bruma 1",
+            "118 Beige 1",
+            "122 Blanco Perla 1",
+            "125 Blanco Seff 1",
+            "127 Cashmere 1",
+            "128 Gris Arena 1"
+          ],
+          "descripcion": "Desmontado",
+          "texto_clasificado": {
+            "montaje": [
+              "Desmontado"
+            ],
+            "otros": [
+              "Mesa con pata cuadrada H75 Pr 70"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Mesa con pata cuadrada H75 Pr 70",
+                "texto_normalizado": "mesa con pata cuadrada h75 pr 70",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Desmontado",
+                "texto_normalizado": "desmontado",
+                "categoria": "montaje",
+                "regla_activada": "R3_montaje",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "montaje": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Mesa con pata cuadrada H75 Pr 70"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "M 110 70",
+              "mano": null,
+              "precios": {
+                "1": 240,
+                "2": 289,
+                "3": 311
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/43/435-7921_00_00_001.eps",
+          "codigos_numericos": [
+            "435-7921"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Estratificados unicolor",
+                "items": [
+                  {
+                    "color": "Blanco Innsbruck",
+                    "gp": 1,
+                    "codigo_color": "110"
+                  },
+                  {
+                    "color": "Gris Bruma",
+                    "gp": 1,
+                    "codigo_color": "113"
+                  },
+                  {
+                    "color": "Beige",
+                    "gp": 1,
+                    "codigo_color": "118"
+                  },
+                  {
+                    "color": "Blanco Perla",
+                    "gp": 1,
+                    "codigo_color": "122"
+                  },
+                  {
+                    "color": "Blanco Seff",
+                    "gp": 1,
+                    "codigo_color": "125"
+                  },
+                  {
+                    "color": "Cashmere",
+                    "gp": 1,
+                    "codigo_color": "127"
+                  },
+                  {
+                    "color": "Gris Arena",
+                    "gp": 1,
+                    "codigo_color": "128"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Estratificados unicolor",
+              "110 Blanco Innsbruck 1",
+              "113 Gris Bruma 1",
+              "118 Beige 1",
+              "122 Blanco Perla 1",
+              "125 Blanco Seff 1",
+              "127 Cashmere 1",
+              "128 Gris Arena 1"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.26"
+        ],
+        "global_page_numbers": [
+          23
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "435-7921"
+      }
+    },
+    {
+      "id_modulo": 7922,
+      "titulo_seccion": "Mesa con pata cuadrada",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Mesa con pata cuadrada H75 Pr 80"
+          ],
+          "contexto_compartido": [
+            "La mesa se compone de los siguientes elementos: (A) Sobre de la mesa de grosor 1,3 cm (Color principal)",
+            "(B) Estructura fabricada con tubo de aluminio de 5 x 5 cm (Color auxiliar)",
+            "560 Acabado Acero",
+            "564 Negro",
+            "565 Blanco",
+            "Ancho: mínimo 90 cm / máximo 200 cm.",
+            "Profundidad: mínima 60 / máxima 100 cm",
+            "No se permiten reducciones con decimales.",
+            "Consultar disponibilidad e incremento con el Departamento de Atención al Cliente.",
+            "Color principal GP",
+            "Laminados unicolor",
+            "213 Gris Bruma 2",
+            "215 Blanco Seff 2",
+            "217 Cashmere 2",
+            "264 Beige 2",
+            "275 Blanco Innsbruck 2"
+          ],
+          "descripcion": "Desmontado",
+          "texto_clasificado": {
+            "montaje": [
+              "Desmontado"
+            ],
+            "otros": [
+              "Mesa con pata cuadrada H75 Pr 80"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Mesa con pata cuadrada H75 Pr 80",
+                "texto_normalizado": "mesa con pata cuadrada h75 pr 80",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Desmontado",
+                "texto_normalizado": "desmontado",
+                "categoria": "montaje",
+                "regla_activada": "R3_montaje",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "montaje": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Mesa con pata cuadrada H75 Pr 80"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "M 130 80",
+              "mano": null,
+              "precios": {
+                "1": 259,
+                "2": 325,
+                "3": 353
+              }
+            },
+            {
+              "referencia": "M 150 80",
+              "mano": null,
+              "precios": {
+                "1": 271,
+                "2": 348,
+                "3": 379
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/43/435-7922_00_00_001.eps",
+          "codigos_numericos": [
+            "435-7922"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Laminados unicolor",
+                "items": [
+                  {
+                    "color": "Gris Bruma",
+                    "gp": 2,
+                    "codigo_color": "213"
+                  },
+                  {
+                    "color": "Blanco Seff",
+                    "gp": 2,
+                    "codigo_color": "215"
+                  },
+                  {
+                    "color": "Cashmere",
+                    "gp": 2,
+                    "codigo_color": "217"
+                  },
+                  {
+                    "color": "Beige",
+                    "gp": 2,
+                    "codigo_color": "264"
+                  },
+                  {
+                    "color": "Blanco Innsbruck",
+                    "gp": 2,
+                    "codigo_color": "275"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Laminados unicolor",
+              "213 Gris Bruma 2",
+              "215 Blanco Seff 2",
+              "217 Cashmere 2",
+              "264 Beige 2",
+              "275 Blanco Innsbruck 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.26"
+        ],
+        "global_page_numbers": [
+          23
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "435-7922"
+      }
+    },
+    {
+      "id_modulo": 7923,
+      "titulo_seccion": "Mesa con pata cuadrada",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Mesa con pata cuadrada H75 Pr 90"
+          ],
+          "contexto_compartido": [
+            "La mesa se compone de los siguientes elementos: (A) Sobre de la mesa de grosor 1,3 cm (Color principal)",
+            "(B) Estructura fabricada con tubo de aluminio de 5 x 5 cm (Color auxiliar)",
+            "560 Acabado Acero",
+            "564 Negro",
+            "565 Blanco",
+            "Ancho: mínimo 90 cm / máximo 200 cm.",
+            "Profundidad: mínima 60 / máxima 100 cm",
+            "No se permiten reducciones con decimales.",
+            "Consultar disponibilidad e incremento con el Departamento de Atención al Cliente.",
+            "Color principal GP",
+            "Laminados madera",
+            "220 Roble Kairós 2",
+            "224 Roble Natural 2",
+            "242 Roble Café Sincro 3",
+            "243 Roble alistonado 2",
+            "244 Roble Claro Sincro 3",
+            "245 Laricio Fumé 2",
+            "283 Nogal Tierra 2",
+            "284 Olmo Claro 2",
+            "289 Roble Rústico Sincro 3"
+          ],
+          "descripcion": "Desmontado",
+          "texto_clasificado": {
+            "montaje": [
+              "Desmontado"
+            ],
+            "otros": [
+              "Mesa con pata cuadrada H75 Pr 90"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Mesa con pata cuadrada H75 Pr 90",
+                "texto_normalizado": "mesa con pata cuadrada h75 pr 90",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Desmontado",
+                "texto_normalizado": "desmontado",
+                "categoria": "montaje",
+                "regla_activada": "R3_montaje",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "montaje": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Mesa con pata cuadrada H75 Pr 90"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "M 180 90",
+              "mano": null,
+              "precios": {
+                "1": 298,
+                "2": 401,
+                "3": 442
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/43/435-7923_00_00_001.eps",
+          "codigos_numericos": [
+            "435-7923"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Laminados madera",
+                "items": [
+                  {
+                    "color": "Roble Kairós",
+                    "gp": 2,
+                    "codigo_color": "220"
+                  },
+                  {
+                    "color": "Roble Natural",
+                    "gp": 2,
+                    "codigo_color": "224"
+                  },
+                  {
+                    "color": "Roble Café Sincro",
+                    "gp": 3,
+                    "codigo_color": "242"
+                  },
+                  {
+                    "color": "Roble alistonado",
+                    "gp": 2,
+                    "codigo_color": "243"
+                  },
+                  {
+                    "color": "Roble Claro Sincro",
+                    "gp": 3,
+                    "codigo_color": "244"
+                  },
+                  {
+                    "color": "Laricio Fumé",
+                    "gp": 2,
+                    "codigo_color": "245"
+                  },
+                  {
+                    "color": "Nogal Tierra",
+                    "gp": 2,
+                    "codigo_color": "283"
+                  },
+                  {
+                    "color": "Olmo Claro",
+                    "gp": 2,
+                    "codigo_color": "284"
+                  },
+                  {
+                    "color": "Roble Rústico Sincro",
+                    "gp": 3,
+                    "codigo_color": "289"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Laminados madera",
+              "220 Roble Kairós 2",
+              "224 Roble Natural 2",
+              "242 Roble Café Sincro 3",
+              "243 Roble alistonado 2",
+              "244 Roble Claro Sincro 3",
+              "245 Laricio Fumé 2",
+              "283 Nogal Tierra 2",
+              "284 Olmo Claro 2",
+              "289 Roble Rústico Sincro 3"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.26"
+        ],
+        "global_page_numbers": [
+          23
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "435-7923"
+      }
+    },
+    {
+      "id_modulo": 8540,
+      "titulo_seccion": "Varios",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Soporte para voladizo de encimera",
+            "Color gris H8 Pr 20"
+          ],
+          "contexto_compartido": [
+            "Color principal GP 000 1"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Soporte para voladizo de encimera",
+              "Color gris H8 Pr 20"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Soporte para voladizo de encimera",
+                "texto_normalizado": "soporte para voladizo de encimera",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Color gris H8 Pr 20",
+                "texto_normalizado": "color gris h8 pr 20",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Soporte para voladizo de encimera",
+                "Color gris H8 Pr 20"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "V SVE",
+              "mano": null,
+              "precios": {
+                "1": 21,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/102-8540_00_00_001.eps",
+          "codigos_numericos": [
+            "102-8540"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.27"
+        ],
+        "global_page_numbers": [
+          24
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "102-8540"
+      }
+    },
+    {
+      "id_modulo": 8541,
+      "titulo_seccion": "Varios",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfiles de refuerzo para prolongación de encimera",
+            "Ancho variable"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Aluminio",
+            "565 Blanco 3",
+            "564 Negro 4"
+          ],
+          "descripcion": "Conjunto de 2 uds\nPara encimera de laminado compacto",
+          "texto_clasificado": {
+            "otros": [
+              "Perfiles de refuerzo para prolongación de encimera",
+              "Ancho variable",
+              "Conjunto de 2 uds",
+              "Para encimera de laminado compacto"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfiles de refuerzo para prolongación de encimera",
+                "texto_normalizado": "perfiles de refuerzo para prolongación de encimera",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho variable",
+                "texto_normalizado": "ancho variable",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Conjunto de 2 uds",
+                "texto_normalizado": "conjunto de 2 uds",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Para encimera de laminado compacto",
+                "texto_normalizado": "para encimera de laminado compacto",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "otros": 4
+              },
+              "lineas_en_otros": [
+                "Perfiles de refuerzo para prolongación de encimera",
+                "Ancho variable",
+                "Conjunto de 2 uds",
+                "Para encimera de laminado compacto"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "V PRE 90",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 57,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "V PRE 120",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 69,
+                "4": null,
+                "5": null
+              }
+            },
+            {
+              "referencia": "V PRE 150",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 82,
+                "4": null,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/102-8541_00_00_001.eps",
+          "codigos_numericos": [
+            "102-8541"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Aluminio",
+                "items": [
+                  {
+                    "color": "Blanco",
+                    "gp": 3,
+                    "codigo_color": "565"
+                  },
+                  {
+                    "color": "Negro",
+                    "gp": 4,
+                    "codigo_color": "564"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Aluminio",
+              "565 Blanco 3",
+              "564 Negro 4"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.27"
+        ],
+        "global_page_numbers": [
+          24
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "102-8541"
+      }
+    },
+    {
+      "id_modulo": 8542,
+      "titulo_seccion": "Varios",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Ángulo separador encimera - costado decorativo",
+            "Ancho 34 cm 1,5 x 1,5 cm"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Indicar color encimera 5"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Ángulo separador encimera - costado decorativo",
+              "Ancho 34 cm 1,5 x 1,5 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Ángulo separador encimera - costado decorativo",
+                "texto_normalizado": "ángulo separador encimera - costado decorativo",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 34 cm 1,5 x 1,5 cm",
+                "texto_normalizado": "ancho 34 cm 1,5 x 1,5 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Ángulo separador encimera - costado decorativo",
+                "Ancho 34 cm 1,5 x 1,5 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "V ASE",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": 13,
+                "5": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/102-8542_00_00_001.eps",
+          "codigos_numericos": [
+            "102-8542"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": null,
+                "items": [
+                  {
+                    "color": "Indicar color encimera",
+                    "gp": 5
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Indicar color encimera 5"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.27"
+        ],
+        "global_page_numbers": [
+          24
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "102-8542"
+      }
+    },
+    {
+      "id_modulo": 8531,
+      "titulo_seccion": "Varios",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Canto laminado 0,8 / 1 mm H1,7"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Para encimera H1,3",
+          "texto_clasificado": {
+            "otros": [
+              "Canto laminado 0,8 / 1 mm H1,7",
+              "Para encimera H1,3"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Canto laminado 0,8 / 1 mm H1,7",
+                "texto_normalizado": "canto laminado 0,8 / 1 mm h1,7",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Para encimera H1,3",
+                "texto_normalizado": "para encimera h1,3",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Canto laminado 0,8 / 1 mm H1,7",
+                "Para encimera H1,3"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "EL13 CT 100",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": 2
+              }
+            },
+            {
+              "referencia": "EL13 CT 200",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": 2
+              }
+            },
+            {
+              "referencia": "EL13 CT 300",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": 3
+              }
+            },
+            {
+              "referencia": "EL13 CT 400",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": 4
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/102-8531_00_00_001.eps",
+          "codigos_numericos": [
+            "102-8531"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.27"
+        ],
+        "global_page_numbers": [
+          24
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "102-8531"
+      }
+    },
+    {
+      "id_modulo": 8534,
+      "titulo_seccion": "Varios",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Canto laminado 0,8 mm H4,3"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Para encimera H3,9",
+          "texto_clasificado": {
+            "otros": [
+              "Canto laminado 0,8 mm H4,3",
+              "Para encimera H3,9"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Canto laminado 0,8 mm H4,3",
+                "texto_normalizado": "canto laminado 0,8 mm h4,3",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Para encimera H3,9",
+                "texto_normalizado": "para encimera h3,9",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Canto laminado 0,8 mm H4,3",
+                "Para encimera H3,9"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "EL39 CT 100",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": 2
+              }
+            },
+            {
+              "referencia": "EL39 CT 200",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": 3
+              }
+            },
+            {
+              "referencia": "EL39 CT 300",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": 5
+              }
+            },
+            {
+              "referencia": "EL39 CT 400",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": 6
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/102-8534_00_00_001.eps",
+          "codigos_numericos": [
+            "102-8534"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.27"
+        ],
+        "global_page_numbers": [
+          24
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "102-8534"
+      }
+    },
+    {
+      "id_modulo": 8509,
+      "titulo_seccion": "Varios",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cinta adhesiva de aluminio H2,5"
+          ],
+          "contexto_compartido": [
+            "Color principal 000"
+          ],
+          "descripcion": "Rollo de 10 m\nPara encimera H1,3",
+          "texto_clasificado": {
+            "otros": [
+              "Cinta adhesiva de aluminio H2,5",
+              "Rollo de 10 m",
+              "Para encimera H1,3"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cinta adhesiva de aluminio H2,5",
+                "texto_normalizado": "cinta adhesiva de aluminio h2,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Rollo de 10 m",
+                "texto_normalizado": "rollo de 10 m",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Para encimera H1,3",
+                "texto_normalizado": "para encimera h1,3",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Cinta adhesiva de aluminio H2,5",
+                "Rollo de 10 m",
+                "Para encimera H1,3"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "V CAL25",
+              "mano": null,
+              "precios": {
+                "1": 3
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/102-8509_00_00_001.eps",
+          "codigos_numericos": [
+            "102-8509"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.27"
+        ],
+        "global_page_numbers": [
+          24
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "102-8509"
+      }
+    },
+    {
+      "id_modulo": 8505,
+      "titulo_seccion": "Varios",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cinta adhesiva de aluminio H5"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Rollo de 10 m\nPara encimera H3,9",
+          "texto_clasificado": {
+            "otros": [
+              "Cinta adhesiva de aluminio H5",
+              "Rollo de 10 m",
+              "Para encimera H3,9"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cinta adhesiva de aluminio H5",
+                "texto_normalizado": "cinta adhesiva de aluminio h5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Rollo de 10 m",
+                "texto_normalizado": "rollo de 10 m",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Para encimera H3,9",
+                "texto_normalizado": "para encimera h3,9",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Cinta adhesiva de aluminio H5",
+                "Rollo de 10 m",
+                "Para encimera H3,9"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "V CAL50",
+              "mano": null,
+              "precios": {
+                "1": 6
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/10/102-8505_00_00_001.eps",
+          "codigos_numericos": [
+            "102-8505"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "12.27"
+        ],
+        "global_page_numbers": [
+          24
+        ],
+        "source_idml": "12. Encimeras 2025-01-22 ES.idml",
+        "module_code_full": "102-8505"
+      }
+    }
+  ]
+}

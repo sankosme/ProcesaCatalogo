@@ -1,0 +1,21 @@
+{
+  "phase": "fase2",
+  "generated_at": "2026-03-03T11:03:28.903333",
+  "input_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1_rebuild\\1.5.Módulos de extracción+series 2024-12-13 ES",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase2_rebuild\\1.5.Módulos de extracción+series 2024-12-13 ES",
+  "source_idml": "1.5.Módulos de extracción+series 2024-12-13 ES.idml",
+  "if_exists_policy": "overwrite",
+  "stats": {
+    "total_modules": 99,
+    "total_configurations": 104,
+    "total_variantes": 479,
+    "total_pages_processed": 21,
+    "warnings_total": 3,
+    "qa_status": "OK"
+  },
+  "files": {
+    "modules": "catalogo_fase2.json",
+    "context": "catalogo_contexto_fase2.json",
+    "qa_report": "fase2_qa_report.json"
+  }
+}

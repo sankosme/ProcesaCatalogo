@@ -1,0 +1,3362 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:30.241266",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json"
+    ],
+    "total_modules": 14,
+    "total_configurations": 14,
+    "total_variantes": 127,
+    "total_pages_processed": 14,
+    "phase2_version": "1.0.0"
+  },
+  "sections": [
+    {
+      "titulo": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id_modulo": 2311,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60"
+          ],
+          "contexto_compartido": [
+            "1 Puerta H90",
+            "2 Estantes regulables",
+            "Puerta PSP..90"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 30 90",
+              "mano": "I / D",
+              "precios": {
+                "1": 89,
+                "2": 97,
+                "3": 100,
+                "4": 107,
+                "5": 123,
+                "6": 135,
+                "7": 152,
+                "8": 191,
+                "9": 208
+              },
+              "ancho_cm": 30
+            },
+            {
+              "referencia": "SP 40 90",
+              "mano": "I / D",
+              "precios": {
+                "1": 102,
+                "2": 111,
+                "3": 114,
+                "4": 123,
+                "5": 140,
+                "6": 154,
+                "7": 174,
+                "8": 219,
+                "9": 242
+              },
+              "ancho_cm": 40
+            },
+            {
+              "referencia": "SP 45 90",
+              "mano": "I / D",
+              "precios": {
+                "1": 102,
+                "2": 111,
+                "3": 114,
+                "4": 123,
+                "5": 140,
+                "6": 154,
+                "7": 174,
+                "8": 219,
+                "9": 242
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 50 90",
+              "mano": "I / D",
+              "precios": {
+                "1": 121,
+                "2": 133,
+                "3": 137,
+                "4": 148,
+                "5": 171,
+                "6": 188,
+                "7": 214,
+                "8": 271,
+                "9": 301
+              },
+              "ancho_cm": 50
+            },
+            {
+              "referencia": "SP 60 90",
+              "mano": "I / D",
+              "precios": {
+                "1": 121,
+                "2": 133,
+                "3": 137,
+                "4": 148,
+                "5": 171,
+                "6": 188,
+                "7": 214,
+                "8": 271,
+                "9": 301
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 70 90",
+              "mano": "I / D",
+              "precios": {
+                "1": 141,
+                "2": 155,
+                "3": 159,
+                "4": 171,
+                "5": 198,
+                "6": 217,
+                "7": 247,
+                "8": 313,
+                "9": 347
+              },
+              "ancho_cm": 70
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2311_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.14"
+        ],
+        "global_page_numbers": [
+          11
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2312,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta H84",
+            "2 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..84",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta H84",
+              "2 Estantes regulables"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..84"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta H84",
+                "texto_normalizado": "1 puerta h84",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Estantes regulables",
+                "texto_normalizado": "2 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..84",
+                "texto_normalizado": "puerta psp..84",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "componentes": 2,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 30 84",
+              "mano": "I / D",
+              "precios": {
+                "1": 79,
+                "2": 87,
+                "3": 91,
+                "4": 98,
+                "5": 112,
+                "6": 121,
+                "7": 136,
+                "8": 169,
+                "9": 184
+              },
+              "ancho_cm": 30
+            },
+            {
+              "referencia": "SP 40 84",
+              "mano": "I / D",
+              "precios": {
+                "1": 91,
+                "2": 101,
+                "3": 105,
+                "4": 113,
+                "5": 129,
+                "6": 140,
+                "7": 156,
+                "8": 195,
+                "9": 216
+              },
+              "ancho_cm": 40
+            },
+            {
+              "referencia": "SP 45 84",
+              "mano": "I / D",
+              "precios": {
+                "1": 91,
+                "2": 101,
+                "3": 105,
+                "4": 113,
+                "5": 129,
+                "6": 140,
+                "7": 156,
+                "8": 195,
+                "9": 216
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 50 84",
+              "mano": "I / D",
+              "precios": {
+                "1": 108,
+                "2": 120,
+                "3": 125,
+                "4": 136,
+                "5": 155,
+                "6": 169,
+                "7": 192,
+                "8": 241,
+                "9": 268
+              },
+              "ancho_cm": 50
+            },
+            {
+              "referencia": "SP 60 84",
+              "mano": "I / D",
+              "precios": {
+                "1": 108,
+                "2": 120,
+                "3": 125,
+                "4": 136,
+                "5": 155,
+                "6": 169,
+                "7": 192,
+                "8": 241,
+                "9": 268
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 70 84",
+              "mano": "I / D",
+              "precios": {
+                "1": 125,
+                "2": 140,
+                "3": 145,
+                "4": 157,
+                "5": 180,
+                "6": 196,
+                "7": 222,
+                "8": 280,
+                "9": 309
+              },
+              "ancho_cm": 70
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2312_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.14"
+        ],
+        "global_page_numbers": [
+          11
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2324,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta H78",
+            "2 Estantes regulables"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..78",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta H78",
+              "2 Estantes regulables"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..78"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta H78",
+                "texto_normalizado": "1 puerta h78",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Estantes regulables",
+                "texto_normalizado": "2 estantes regulables",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..78",
+                "texto_normalizado": "puerta psp..78",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "componentes": 2,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 30 78",
+              "mano": "I / D",
+              "precios": {
+                "1": 69,
+                "2": 76,
+                "3": 79,
+                "4": 85,
+                "5": 95,
+                "6": 102,
+                "7": 115,
+                "8": 142,
+                "9": 156
+              },
+              "ancho_cm": 30
+            },
+            {
+              "referencia": "SP 40 78",
+              "mano": "I / D",
+              "precios": {
+                "1": 80,
+                "2": 88,
+                "3": 91,
+                "4": 98,
+                "5": 110,
+                "6": 119,
+                "7": 133,
+                "8": 165,
+                "9": 183
+              },
+              "ancho_cm": 40
+            },
+            {
+              "referencia": "SP 45 78",
+              "mano": "I / D",
+              "precios": {
+                "1": 80,
+                "2": 88,
+                "3": 91,
+                "4": 98,
+                "5": 110,
+                "6": 119,
+                "7": 133,
+                "8": 165,
+                "9": 183
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 50 78",
+              "mano": "I / D",
+              "precios": {
+                "1": 95,
+                "2": 104,
+                "3": 109,
+                "4": 118,
+                "5": 134,
+                "6": 146,
+                "7": 164,
+                "8": 206,
+                "9": 229
+              },
+              "ancho_cm": 50
+            },
+            {
+              "referencia": "SP 60 78",
+              "mano": "I / D",
+              "precios": {
+                "1": 95,
+                "2": 104,
+                "3": 109,
+                "4": 118,
+                "5": 134,
+                "6": 146,
+                "7": 164,
+                "8": 206,
+                "9": 229
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 70 78",
+              "mano": "I / D",
+              "precios": {
+                "1": 110,
+                "2": 120,
+                "3": 126,
+                "4": 137,
+                "5": 156,
+                "6": 169,
+                "7": 190,
+                "8": 239,
+                "9": 265
+              },
+              "ancho_cm": 70
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2324_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.14"
+        ],
+        "global_page_numbers": [
+          11
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2376,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta H66",
+            "1 Estante regulable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..66",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta H66",
+              "1 Estante regulable"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..66"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta H66",
+                "texto_normalizado": "1 puerta h66",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Estante regulable",
+                "texto_normalizado": "1 estante regulable",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..66",
+                "texto_normalizado": "puerta psp..66",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "componentes": 2,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 30 66",
+              "mano": "I / D",
+              "precios": {
+                "1": 67,
+                "2": 74,
+                "3": 76,
+                "4": 81,
+                "5": 91,
+                "6": 97,
+                "7": 109,
+                "8": 133,
+                "9": 145
+              },
+              "ancho_cm": 30
+            },
+            {
+              "referencia": "SP 40 66",
+              "mano": "I / D",
+              "precios": {
+                "1": 77,
+                "2": 85,
+                "3": 88,
+                "4": 93,
+                "5": 105,
+                "6": 112,
+                "7": 125,
+                "8": 153,
+                "9": 168
+              },
+              "ancho_cm": 40
+            },
+            {
+              "referencia": "SP 45 66",
+              "mano": "I / D",
+              "precios": {
+                "1": 77,
+                "2": 85,
+                "3": 88,
+                "4": 93,
+                "5": 105,
+                "6": 112,
+                "7": 125,
+                "8": 153,
+                "9": 168
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 50 66",
+              "mano": "I / D",
+              "precios": {
+                "1": 92,
+                "2": 101,
+                "3": 105,
+                "4": 113,
+                "5": 127,
+                "6": 138,
+                "7": 154,
+                "8": 191,
+                "9": 211
+              },
+              "ancho_cm": 50
+            },
+            {
+              "referencia": "SP 60 66",
+              "mano": "I / D",
+              "precios": {
+                "1": 92,
+                "2": 101,
+                "3": 105,
+                "4": 113,
+                "5": 127,
+                "6": 138,
+                "7": 154,
+                "8": 191,
+                "9": 211
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 70 66",
+              "mano": "I / D",
+              "precios": {
+                "1": 107,
+                "2": 117,
+                "3": 121,
+                "4": 130,
+                "5": 147,
+                "6": 159,
+                "7": 177,
+                "8": 220,
+                "9": 242
+              },
+              "ancho_cm": 70
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2376_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.14"
+        ],
+        "global_page_numbers": [
+          11
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2325,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta H60",
+            "1 Estante regulable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..60",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta H60",
+              "1 Estante regulable"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..60"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta H60",
+                "texto_normalizado": "1 puerta h60",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Estante regulable",
+                "texto_normalizado": "1 estante regulable",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..60",
+                "texto_normalizado": "puerta psp..60",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "componentes": 2,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 30 60",
+              "mano": "I / D",
+              "precios": {
+                "1": 66,
+                "2": 73,
+                "3": 75,
+                "4": 80,
+                "5": 89,
+                "6": 95,
+                "7": 106,
+                "8": 130,
+                "9": 142
+              },
+              "ancho_cm": 30
+            },
+            {
+              "referencia": "SP 40 60",
+              "mano": "I / D",
+              "precios": {
+                "1": 76,
+                "2": 84,
+                "3": 86,
+                "4": 91,
+                "5": 102,
+                "6": 109,
+                "7": 121,
+                "8": 148,
+                "9": 162
+              },
+              "ancho_cm": 40
+            },
+            {
+              "referencia": "SP 45 60",
+              "mano": "I / D",
+              "precios": {
+                "1": 76,
+                "2": 84,
+                "3": 86,
+                "4": 91,
+                "5": 102,
+                "6": 109,
+                "7": 121,
+                "8": 148,
+                "9": 162
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 50 60",
+              "mano": "I / D",
+              "precios": {
+                "1": 91,
+                "2": 100,
+                "3": 103,
+                "4": 110,
+                "5": 124,
+                "6": 134,
+                "7": 149,
+                "8": 184,
+                "9": 203
+              },
+              "ancho_cm": 50
+            },
+            {
+              "referencia": "SP 60 60",
+              "mano": "I / D",
+              "precios": {
+                "1": 91,
+                "2": 100,
+                "3": 103,
+                "4": 110,
+                "5": 124,
+                "6": 134,
+                "7": 149,
+                "8": 184,
+                "9": 203
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 70 60",
+              "mano": "I / D",
+              "precios": {
+                "1": 105,
+                "2": 115,
+                "3": 119,
+                "4": 127,
+                "5": 143,
+                "6": 155,
+                "7": 172,
+                "8": 212,
+                "9": 233
+              },
+              "ancho_cm": 70
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2325_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.14"
+        ],
+        "global_page_numbers": [
+          11
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2307,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta abatible H54",
+            "1 Estante regulable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..54",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta abatible H54",
+              "1 Estante regulable"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..54"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta abatible H54",
+                "texto_normalizado": "1 puerta abatible h54",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Estante regulable",
+                "texto_normalizado": "1 estante regulable",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..54",
+                "texto_normalizado": "puerta psp..54",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "componentes": 2,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 45 54",
+              "mano": null,
+              "precios": {
+                "1": 145,
+                "2": 154,
+                "3": 158,
+                "4": 165,
+                "5": 180,
+                "6": 189,
+                "7": 204,
+                "8": 240,
+                "9": 257
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 60 54",
+              "mano": null,
+              "precios": {
+                "1": 158,
+                "2": 167,
+                "3": 171,
+                "4": 179,
+                "5": 198,
+                "6": 209,
+                "7": 225,
+                "8": 264,
+                "9": 282
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 62 54",
+              "mano": null,
+              "precios": {
+                "1": 165,
+                "2": 175,
+                "3": 179,
+                "4": 187,
+                "5": 201,
+                "6": 214,
+                "7": 233,
+                "8": 272,
+                "9": 289
+              },
+              "ancho_cm": 62
+            },
+            {
+              "referencia": "SP 70 54",
+              "mano": null,
+              "precios": {
+                "1": 176,
+                "2": 186,
+                "3": 190,
+                "4": 198,
+                "5": 214,
+                "6": 226,
+                "7": 249,
+                "8": 294,
+                "9": 313
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "SP 72 54",
+              "mano": null,
+              "precios": {
+                "1": 177,
+                "2": 188,
+                "3": 192,
+                "4": 200,
+                "5": 220,
+                "6": 235,
+                "7": 257,
+                "8": 305,
+                "9": 328
+              },
+              "ancho_cm": 72
+            },
+            {
+              "referencia": "SP 75 54",
+              "mano": null,
+              "precios": {
+                "1": 177,
+                "2": 188,
+                "3": 192,
+                "4": 200,
+                "5": 220,
+                "6": 235,
+                "7": 257,
+                "8": 305,
+                "9": 328
+              },
+              "ancho_cm": 75
+            },
+            {
+              "referencia": "SP 76 54",
+              "mano": null,
+              "precios": {
+                "1": 177,
+                "2": 188,
+                "3": 192,
+                "4": 200,
+                "5": 220,
+                "6": 235,
+                "7": 257,
+                "8": 305,
+                "9": 328
+              },
+              "ancho_cm": 76
+            },
+            {
+              "referencia": "SP 90 54",
+              "mano": null,
+              "precios": {
+                "1": 185,
+                "2": 196,
+                "3": 201,
+                "4": 211,
+                "5": 232,
+                "6": 248,
+                "7": 271,
+                "8": 325,
+                "9": 350
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "SP 92 54",
+              "mano": null,
+              "precios": {
+                "1": 187,
+                "2": 201,
+                "3": 207,
+                "4": 219,
+                "5": 240,
+                "6": 256,
+                "7": 279,
+                "8": 328,
+                "9": 356
+              },
+              "ancho_cm": 92
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2307_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.14"
+        ],
+        "global_page_numbers": [
+          11
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2326,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta abatible H48",
+            "1 Estante regulable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..48",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta abatible H48",
+              "1 Estante regulable"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..48"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta abatible H48",
+                "texto_normalizado": "1 puerta abatible h48",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Estante regulable",
+                "texto_normalizado": "1 estante regulable",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..48",
+                "texto_normalizado": "puerta psp..48",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "componentes": 2,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 45 48",
+              "mano": null,
+              "precios": {
+                "1": 135,
+                "2": 142,
+                "3": 146,
+                "4": 153,
+                "5": 166,
+                "6": 175,
+                "7": 190,
+                "8": 222,
+                "9": 237
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 60 48",
+              "mano": null,
+              "precios": {
+                "1": 147,
+                "2": 155,
+                "3": 159,
+                "4": 167,
+                "5": 182,
+                "6": 193,
+                "7": 209,
+                "8": 244,
+                "9": 261
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 62 48",
+              "mano": null,
+              "precios": {
+                "1": 152,
+                "2": 161,
+                "3": 165,
+                "4": 173,
+                "5": 187,
+                "6": 198,
+                "7": 215,
+                "8": 250,
+                "9": 267
+              },
+              "ancho_cm": 62
+            },
+            {
+              "referencia": "SP 70 48",
+              "mano": null,
+              "precios": {
+                "1": 162,
+                "2": 171,
+                "3": 175,
+                "4": 182,
+                "5": 198,
+                "6": 210,
+                "7": 229,
+                "8": 270,
+                "9": 289
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "SP 72 48",
+              "mano": null,
+              "precios": {
+                "1": 163,
+                "2": 173,
+                "3": 177,
+                "4": 186,
+                "5": 204,
+                "6": 217,
+                "7": 237,
+                "8": 281,
+                "9": 303
+              },
+              "ancho_cm": 72
+            },
+            {
+              "referencia": "SP 75 48",
+              "mano": null,
+              "precios": {
+                "1": 163,
+                "2": 173,
+                "3": 177,
+                "4": 186,
+                "5": 204,
+                "6": 217,
+                "7": 237,
+                "8": 281,
+                "9": 303
+              },
+              "ancho_cm": 75
+            },
+            {
+              "referencia": "SP 76 48",
+              "mano": null,
+              "precios": {
+                "1": 163,
+                "2": 173,
+                "3": 177,
+                "4": 186,
+                "5": 204,
+                "6": 217,
+                "7": 237,
+                "8": 281,
+                "9": 303
+              },
+              "ancho_cm": 76
+            },
+            {
+              "referencia": "SP 90 48",
+              "mano": null,
+              "precios": {
+                "1": 170,
+                "2": 180,
+                "3": 185,
+                "4": 196,
+                "5": 215,
+                "6": 229,
+                "7": 250,
+                "8": 298,
+                "9": 322
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "SP 92 48",
+              "mano": null,
+              "precios": {
+                "1": 174,
+                "2": 185,
+                "3": 191,
+                "4": 202,
+                "5": 221,
+                "6": 235,
+                "7": 256,
+                "8": 303,
+                "9": 328
+              },
+              "ancho_cm": 92
+            },
+            {
+              "referencia": "SP 120 48",
+              "mano": null,
+              "precios": {
+                "1": 215,
+                "2": 231,
+                "3": 238,
+                "4": 252,
+                "5": 277,
+                "6": 295,
+                "7": 322,
+                "8": 383,
+                "9": 415
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "SP 122 48",
+              "mano": null,
+              "precios": {
+                "1": 215,
+                "2": 231,
+                "3": 238,
+                "4": 252,
+                "5": 277,
+                "6": 295,
+                "7": 322,
+                "8": 383,
+                "9": 415
+              },
+              "ancho_cm": 122
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2326_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.14"
+        ],
+        "global_page_numbers": [
+          11
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2327,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60"
+          ],
+          "contexto_compartido": [
+            "1 Puerta abatible H45",
+            "1 Estante regulable",
+            "Puerta PSP..45"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 45 45",
+              "mano": null,
+              "precios": {
+                "1": 130,
+                "2": 136,
+                "3": 140,
+                "4": 147,
+                "5": 159,
+                "6": 168,
+                "7": 183,
+                "8": 213,
+                "9": 227
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 60 45",
+              "mano": null,
+              "precios": {
+                "1": 142,
+                "2": 149,
+                "3": 153,
+                "4": 161,
+                "5": 174,
+                "6": 185,
+                "7": 201,
+                "8": 234,
+                "9": 251
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 62 45",
+              "mano": null,
+              "precios": {
+                "1": 146,
+                "2": 154,
+                "3": 158,
+                "4": 166,
+                "5": 180,
+                "6": 190,
+                "7": 206,
+                "8": 239,
+                "9": 256
+              },
+              "ancho_cm": 62
+            },
+            {
+              "referencia": "SP 70 45",
+              "mano": null,
+              "precios": {
+                "1": 154,
+                "2": 164,
+                "3": 167,
+                "4": 174,
+                "5": 190,
+                "6": 202,
+                "7": 219,
+                "8": 258,
+                "9": 277
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "SP 72 45",
+              "mano": null,
+              "precios": {
+                "1": 155,
+                "2": 166,
+                "3": 170,
+                "4": 179,
+                "5": 196,
+                "6": 208,
+                "7": 227,
+                "8": 269,
+                "9": 290
+              },
+              "ancho_cm": 72
+            },
+            {
+              "referencia": "SP 75 45",
+              "mano": null,
+              "precios": {
+                "1": 155,
+                "2": 166,
+                "3": 170,
+                "4": 179,
+                "5": 196,
+                "6": 208,
+                "7": 227,
+                "8": 269,
+                "9": 290
+              },
+              "ancho_cm": 75
+            },
+            {
+              "referencia": "SP 76 45",
+              "mano": null,
+              "precios": {
+                "1": 155,
+                "2": 166,
+                "3": 170,
+                "4": 179,
+                "5": 196,
+                "6": 208,
+                "7": 227,
+                "8": 269,
+                "9": 290
+              },
+              "ancho_cm": 76
+            },
+            {
+              "referencia": "SP 90 45",
+              "mano": null,
+              "precios": {
+                "1": 163,
+                "2": 173,
+                "3": 178,
+                "4": 189,
+                "5": 207,
+                "6": 220,
+                "7": 240,
+                "8": 285,
+                "9": 309
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "SP 92 45",
+              "mano": null,
+              "precios": {
+                "1": 168,
+                "2": 178,
+                "3": 183,
+                "4": 194,
+                "5": 212,
+                "6": 225,
+                "7": 245,
+                "8": 291,
+                "9": 314
+              },
+              "ancho_cm": 92
+            },
+            {
+              "referencia": "SP 120 45",
+              "mano": null,
+              "precios": {
+                "1": 207,
+                "2": 221,
+                "3": 228,
+                "4": 242,
+                "5": 265,
+                "6": 282,
+                "7": 308,
+                "8": 368,
+                "9": 398
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "SP 122 45",
+              "mano": null,
+              "precios": {
+                "1": 207,
+                "2": 221,
+                "3": 228,
+                "4": 242,
+                "5": 265,
+                "6": 282,
+                "7": 308,
+                "8": 368,
+                "9": 398
+              },
+              "ancho_cm": 122
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2327_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2335,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta abatible H42",
+            "1 Estante regulable"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..42",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta abatible H42",
+              "1 Estante regulable"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..42"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta abatible H42",
+                "texto_normalizado": "1 puerta abatible h42",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Estante regulable",
+                "texto_normalizado": "1 estante regulable",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..42",
+                "texto_normalizado": "puerta psp..42",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "componentes": 2,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 45 42",
+              "mano": null,
+              "precios": {
+                "1": 125,
+                "2": 131,
+                "3": 134,
+                "4": 141,
+                "5": 152,
+                "6": 161,
+                "7": 175,
+                "8": 204,
+                "9": 218
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 60 42",
+              "mano": null,
+              "precios": {
+                "1": 136,
+                "2": 143,
+                "3": 147,
+                "4": 154,
+                "5": 167,
+                "6": 177,
+                "7": 192,
+                "8": 224,
+                "9": 240
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 62 42",
+              "mano": null,
+              "precios": {
+                "1": 140,
+                "2": 148,
+                "3": 152,
+                "4": 159,
+                "5": 172,
+                "6": 182,
+                "7": 197,
+                "8": 229,
+                "9": 245
+              },
+              "ancho_cm": 62
+            },
+            {
+              "referencia": "SP 70 42",
+              "mano": null,
+              "precios": {
+                "1": 148,
+                "2": 157,
+                "3": 160,
+                "4": 167,
+                "5": 182,
+                "6": 193,
+                "7": 210,
+                "8": 247,
+                "9": 265
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "SP 72 42",
+              "mano": null,
+              "precios": {
+                "1": 149,
+                "2": 159,
+                "3": 163,
+                "4": 171,
+                "5": 187,
+                "6": 199,
+                "7": 217,
+                "8": 257,
+                "9": 277
+              },
+              "ancho_cm": 72
+            },
+            {
+              "referencia": "SP 75 42",
+              "mano": null,
+              "precios": {
+                "1": 149,
+                "2": 159,
+                "3": 163,
+                "4": 171,
+                "5": 187,
+                "6": 199,
+                "7": 217,
+                "8": 257,
+                "9": 277
+              },
+              "ancho_cm": 75
+            },
+            {
+              "referencia": "SP 76 42",
+              "mano": null,
+              "precios": {
+                "1": 149,
+                "2": 159,
+                "3": 163,
+                "4": 171,
+                "5": 187,
+                "6": 199,
+                "7": 217,
+                "8": 257,
+                "9": 277
+              },
+              "ancho_cm": 76
+            },
+            {
+              "referencia": "SP 90 42",
+              "mano": null,
+              "precios": {
+                "1": 155,
+                "2": 165,
+                "3": 170,
+                "4": 180,
+                "5": 197,
+                "6": 210,
+                "7": 229,
+                "8": 272,
+                "9": 294
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "SP 92 42",
+              "mano": null,
+              "precios": {
+                "1": 159,
+                "2": 170,
+                "3": 175,
+                "4": 185,
+                "5": 202,
+                "6": 215,
+                "7": 234,
+                "8": 277,
+                "9": 299
+              },
+              "ancho_cm": 92
+            },
+            {
+              "referencia": "SP 120 42",
+              "mano": null,
+              "precios": {
+                "1": 197,
+                "2": 211,
+                "3": 217,
+                "4": 230,
+                "5": 252,
+                "6": 269,
+                "7": 294,
+                "8": 350,
+                "9": 379
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "SP 122 42",
+              "mano": null,
+              "precios": {
+                "1": 197,
+                "2": 211,
+                "3": 217,
+                "4": 230,
+                "5": 252,
+                "6": 269,
+                "7": 294,
+                "8": 350,
+                "9": 379
+              },
+              "ancho_cm": 122
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2335_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2322,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta abatible H39"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..39",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta abatible H39"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..39"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta abatible H39",
+                "texto_normalizado": "1 puerta abatible h39",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..39",
+                "texto_normalizado": "puerta psp..39",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "componentes": 1,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 45 39",
+              "mano": null,
+              "precios": {
+                "1": 124,
+                "2": 130,
+                "3": 133,
+                "4": 140,
+                "5": 151,
+                "6": 160,
+                "7": 173,
+                "8": 201,
+                "9": 214
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 60 39",
+              "mano": null,
+              "precios": {
+                "1": 135,
+                "2": 142,
+                "3": 146,
+                "4": 153,
+                "5": 165,
+                "6": 175,
+                "7": 190,
+                "8": 221,
+                "9": 236
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 62 39",
+              "mano": null,
+              "precios": {
+                "1": 139,
+                "2": 147,
+                "3": 151,
+                "4": 158,
+                "5": 170,
+                "6": 180,
+                "7": 195,
+                "8": 226,
+                "9": 241
+              },
+              "ancho_cm": 62
+            },
+            {
+              "referencia": "SP 70 39",
+              "mano": null,
+              "precios": {
+                "1": 147,
+                "2": 156,
+                "3": 159,
+                "4": 166,
+                "5": 181,
+                "6": 192,
+                "7": 208,
+                "8": 245,
+                "9": 262
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "SP 72 39",
+              "mano": null,
+              "precios": {
+                "1": 148,
+                "2": 157,
+                "3": 161,
+                "4": 169,
+                "5": 184,
+                "6": 196,
+                "7": 214,
+                "8": 253,
+                "9": 272
+              },
+              "ancho_cm": 72
+            },
+            {
+              "referencia": "SP 75 39",
+              "mano": null,
+              "precios": {
+                "1": 148,
+                "2": 157,
+                "3": 161,
+                "4": 169,
+                "5": 184,
+                "6": 196,
+                "7": 214,
+                "8": 253,
+                "9": 272
+              },
+              "ancho_cm": 75
+            },
+            {
+              "referencia": "SP 76 39",
+              "mano": null,
+              "precios": {
+                "1": 148,
+                "2": 157,
+                "3": 161,
+                "4": 169,
+                "5": 184,
+                "6": 196,
+                "7": 214,
+                "8": 253,
+                "9": 272
+              },
+              "ancho_cm": 76
+            },
+            {
+              "referencia": "SP 90 39",
+              "mano": null,
+              "precios": {
+                "1": 154,
+                "2": 163,
+                "3": 168,
+                "4": 177,
+                "5": 193,
+                "6": 206,
+                "7": 224,
+                "8": 266,
+                "9": 287
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "SP 92 39",
+              "mano": null,
+              "precios": {
+                "1": 157,
+                "2": 167,
+                "3": 172,
+                "4": 182,
+                "5": 198,
+                "6": 211,
+                "7": 229,
+                "8": 271,
+                "9": 292
+              },
+              "ancho_cm": 92
+            },
+            {
+              "referencia": "SP 120 39",
+              "mano": null,
+              "precios": {
+                "1": 194,
+                "2": 207,
+                "3": 213,
+                "4": 226,
+                "5": 247,
+                "6": 264,
+                "7": 288,
+                "8": 342,
+                "9": 369
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "SP 122 39",
+              "mano": null,
+              "precios": {
+                "1": 194,
+                "2": 207,
+                "3": 213,
+                "4": 226,
+                "5": 247,
+                "6": 264,
+                "7": 288,
+                "8": 342,
+                "9": 369
+              },
+              "ancho_cm": 122
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2322_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2333,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta abatible H36"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..36",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta abatible H36"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..36"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta abatible H36",
+                "texto_normalizado": "1 puerta abatible h36",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..36",
+                "texto_normalizado": "puerta psp..36",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "componentes": 1,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 45 36",
+              "mano": null,
+              "precios": {
+                "1": 122,
+                "2": 128,
+                "3": 131,
+                "4": 138,
+                "5": 149,
+                "6": 158,
+                "7": 170,
+                "8": 197,
+                "9": 211
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 60 36",
+              "mano": null,
+              "precios": {
+                "1": 133,
+                "2": 140,
+                "3": 144,
+                "4": 151,
+                "5": 163,
+                "6": 173,
+                "7": 187,
+                "8": 217,
+                "9": 232
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 62 36",
+              "mano": null,
+              "precios": {
+                "1": 138,
+                "2": 145,
+                "3": 149,
+                "4": 156,
+                "5": 168,
+                "6": 178,
+                "7": 192,
+                "8": 222,
+                "9": 237
+              },
+              "ancho_cm": 62
+            },
+            {
+              "referencia": "SP 70 36",
+              "mano": null,
+              "precios": {
+                "1": 146,
+                "2": 155,
+                "3": 158,
+                "4": 165,
+                "5": 179,
+                "6": 190,
+                "7": 206,
+                "8": 242,
+                "9": 259
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "SP 72 36",
+              "mano": null,
+              "precios": {
+                "1": 147,
+                "2": 156,
+                "3": 160,
+                "4": 167,
+                "5": 182,
+                "6": 194,
+                "7": 210,
+                "8": 248,
+                "9": 267
+              },
+              "ancho_cm": 72
+            },
+            {
+              "referencia": "SP 75 36",
+              "mano": null,
+              "precios": {
+                "1": 147,
+                "2": 156,
+                "3": 160,
+                "4": 167,
+                "5": 182,
+                "6": 194,
+                "7": 210,
+                "8": 248,
+                "9": 267
+              },
+              "ancho_cm": 75
+            },
+            {
+              "referencia": "SP 76 36",
+              "mano": null,
+              "precios": {
+                "1": 147,
+                "2": 156,
+                "3": 160,
+                "4": 167,
+                "5": 182,
+                "6": 194,
+                "7": 210,
+                "8": 248,
+                "9": 267
+              },
+              "ancho_cm": 76
+            },
+            {
+              "referencia": "SP 90 36",
+              "mano": null,
+              "precios": {
+                "1": 153,
+                "2": 161,
+                "3": 165,
+                "4": 174,
+                "5": 189,
+                "6": 202,
+                "7": 219,
+                "8": 259,
+                "9": 279
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "SP 92 36",
+              "mano": null,
+              "precios": {
+                "1": 155,
+                "2": 164,
+                "3": 169,
+                "4": 179,
+                "5": 194,
+                "6": 207,
+                "7": 224,
+                "8": 264,
+                "9": 284
+              },
+              "ancho_cm": 92
+            },
+            {
+              "referencia": "SP 120 36",
+              "mano": null,
+              "precios": {
+                "1": 192,
+                "2": 203,
+                "3": 209,
+                "4": 223,
+                "5": 242,
+                "6": 259,
+                "7": 281,
+                "8": 333,
+                "9": 358
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "SP 122 36",
+              "mano": null,
+              "precios": {
+                "1": 192,
+                "2": 203,
+                "3": 209,
+                "4": 223,
+                "5": 242,
+                "6": 259,
+                "7": 281,
+                "8": 333,
+                "9": 358
+              },
+              "ancho_cm": 122
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2333_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2330,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta abatible H30"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..30",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta abatible H30"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..30"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta abatible H30",
+                "texto_normalizado": "1 puerta abatible h30",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..30",
+                "texto_normalizado": "puerta psp..30",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "componentes": 1,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 45 30",
+              "mano": null,
+              "precios": {
+                "1": 98,
+                "2": 104,
+                "3": 107,
+                "4": 114,
+                "5": 124,
+                "6": 132,
+                "7": 144,
+                "8": 171,
+                "9": 182
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 60 30",
+              "mano": null,
+              "precios": {
+                "1": 107,
+                "2": 114,
+                "3": 117,
+                "4": 125,
+                "5": 136,
+                "6": 145,
+                "7": 159,
+                "8": 188,
+                "9": 200
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 62 30",
+              "mano": null,
+              "precios": {
+                "1": 112,
+                "2": 119,
+                "3": 122,
+                "4": 130,
+                "5": 141,
+                "6": 150,
+                "7": 164,
+                "8": 193,
+                "9": 206
+              },
+              "ancho_cm": 62
+            },
+            {
+              "referencia": "SP 70 30",
+              "mano": null,
+              "precios": {
+                "1": 122,
+                "2": 130,
+                "3": 133,
+                "4": 140,
+                "5": 153,
+                "6": 164,
+                "7": 180,
+                "8": 214,
+                "9": 228
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "SP 72 30",
+              "mano": null,
+              "precios": {
+                "1": 122,
+                "2": 131,
+                "3": 134,
+                "4": 140,
+                "5": 154,
+                "6": 165,
+                "7": 181,
+                "8": 216,
+                "9": 232
+              },
+              "ancho_cm": 72
+            },
+            {
+              "referencia": "SP 75 30",
+              "mano": null,
+              "precios": {
+                "1": 122,
+                "2": 131,
+                "3": 134,
+                "4": 140,
+                "5": 154,
+                "6": 165,
+                "7": 181,
+                "8": 216,
+                "9": 232
+              },
+              "ancho_cm": 75
+            },
+            {
+              "referencia": "SP 76 30",
+              "mano": null,
+              "precios": {
+                "1": 122,
+                "2": 131,
+                "3": 134,
+                "4": 140,
+                "5": 154,
+                "6": 165,
+                "7": 181,
+                "8": 216,
+                "9": 232
+              },
+              "ancho_cm": 76
+            },
+            {
+              "referencia": "SP 90 30",
+              "mano": null,
+              "precios": {
+                "1": 126,
+                "2": 135,
+                "3": 138,
+                "4": 144,
+                "5": 158,
+                "6": 169,
+                "7": 186,
+                "8": 222,
+                "9": 239
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "SP 92 30",
+              "mano": null,
+              "precios": {
+                "1": 126,
+                "2": 135,
+                "3": 140,
+                "4": 149,
+                "5": 163,
+                "6": 174,
+                "7": 191,
+                "8": 227,
+                "9": 244
+              },
+              "ancho_cm": 92
+            },
+            {
+              "referencia": "SP 120 30",
+              "mano": null,
+              "precios": {
+                "1": 156,
+                "2": 168,
+                "3": 174,
+                "4": 186,
+                "5": 204,
+                "6": 219,
+                "7": 241,
+                "8": 288,
+                "9": 310
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "SP 122 30",
+              "mano": null,
+              "precios": {
+                "1": 156,
+                "2": 168,
+                "3": 174,
+                "4": 186,
+                "5": 204,
+                "6": 219,
+                "7": 241,
+                "8": 288,
+                "9": 310
+              },
+              "ancho_cm": 122
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2330_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2334,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60"
+          ],
+          "contexto_compartido": [
+            "1 Puerta abatible H24",
+            "Puerta PSP..24"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 45 24",
+              "mano": null,
+              "precios": {
+                "1": 95,
+                "2": 101,
+                "3": 104,
+                "4": 111,
+                "5": 120,
+                "6": 128,
+                "7": 140,
+                "8": 164,
+                "9": 175
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 60 24",
+              "mano": null,
+              "precios": {
+                "1": 105,
+                "2": 111,
+                "3": 114,
+                "4": 122,
+                "5": 132,
+                "6": 141,
+                "7": 154,
+                "8": 181,
+                "9": 192
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 62 24",
+              "mano": null,
+              "precios": {
+                "1": 109,
+                "2": 116,
+                "3": 119,
+                "4": 127,
+                "5": 137,
+                "6": 146,
+                "7": 159,
+                "8": 186,
+                "9": 198
+              },
+              "ancho_cm": 62
+            },
+            {
+              "referencia": "SP 70 24",
+              "mano": null,
+              "precios": {
+                "1": 120,
+                "2": 128,
+                "3": 131,
+                "4": 138,
+                "5": 150,
+                "6": 161,
+                "7": 176,
+                "8": 209,
+                "9": 222
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "SP 72 24",
+              "mano": null,
+              "precios": {
+                "1": 120,
+                "2": 128,
+                "3": 132,
+                "4": 139,
+                "5": 151,
+                "6": 162,
+                "7": 177,
+                "8": 210,
+                "9": 224
+              },
+              "ancho_cm": 72
+            },
+            {
+              "referencia": "SP 75 24",
+              "mano": null,
+              "precios": {
+                "1": 120,
+                "2": 128,
+                "3": 132,
+                "4": 139,
+                "5": 151,
+                "6": 162,
+                "7": 177,
+                "8": 210,
+                "9": 224
+              },
+              "ancho_cm": 75
+            },
+            {
+              "referencia": "SP 76 24",
+              "mano": null,
+              "precios": {
+                "1": 120,
+                "2": 128,
+                "3": 132,
+                "4": 139,
+                "5": 151,
+                "6": 162,
+                "7": 177,
+                "8": 210,
+                "9": 224
+              },
+              "ancho_cm": 76
+            },
+            {
+              "referencia": "SP 90 24",
+              "mano": null,
+              "precios": {
+                "1": 123,
+                "2": 131,
+                "3": 135,
+                "4": 142,
+                "5": 154,
+                "6": 165,
+                "7": 180,
+                "8": 213,
+                "9": 228
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "SP 92 24",
+              "mano": null,
+              "precios": {
+                "1": 123,
+                "2": 131,
+                "3": 135,
+                "4": 142,
+                "5": 154,
+                "6": 165,
+                "7": 180,
+                "8": 213,
+                "9": 228
+              },
+              "ancho_cm": 92
+            },
+            {
+              "referencia": "SP 120 24",
+              "mano": null,
+              "precios": {
+                "1": 153,
+                "2": 163,
+                "3": 168,
+                "4": 177,
+                "5": 193,
+                "6": 207,
+                "7": 227,
+                "8": 270,
+                "9": 289
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "SP 122 24",
+              "mano": null,
+              "precios": {
+                "1": 153,
+                "2": 163,
+                "3": 168,
+                "4": 177,
+                "5": 193,
+                "6": 207,
+                "7": 227,
+                "8": 270,
+                "9": 289
+              },
+              "ancho_cm": 122
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2334_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    },
+    {
+      "id_modulo": 2331,
+      "titulo_seccion": "Módulos superponibles",
+      "plataformas": [
+        "A",
+        "D",
+        "E",
+        "F"
+      ],
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Superponible para columna Pr 60",
+            "1 Puerta abatible H20"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Puerta PSP..20",
+          "texto_clasificado": {
+            "componentes": [
+              "1 Puerta abatible H20"
+            ],
+            "frente_puerta": [
+              "Puerta PSP..20"
+            ],
+            "otros": [
+              "Superponible para columna Pr 60"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Superponible para columna Pr 60",
+                "texto_normalizado": "superponible para columna pr 60",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Puerta abatible H20",
+                "texto_normalizado": "1 puerta abatible h20",
+                "categoria": "componentes",
+                "regla_activada": "R4_componentes",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Puerta PSP..20",
+                "texto_normalizado": "puerta psp..20",
+                "categoria": "frente_puerta",
+                "regla_activada": "R1_frente_puerta",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "componentes": 1,
+                "frente_puerta": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Superponible para columna Pr 60"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "SP 45 20",
+              "mano": null,
+              "precios": {
+                "1": 95,
+                "2": 101,
+                "3": 104,
+                "4": 111,
+                "5": 120,
+                "6": 128,
+                "7": 140,
+                "8": 164,
+                "9": 175
+              },
+              "ancho_cm": 45
+            },
+            {
+              "referencia": "SP 60 20",
+              "mano": null,
+              "precios": {
+                "1": 105,
+                "2": 111,
+                "3": 114,
+                "4": 122,
+                "5": 132,
+                "6": 141,
+                "7": 154,
+                "8": 181,
+                "9": 192
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "SP 62 20",
+              "mano": null,
+              "precios": {
+                "1": 109,
+                "2": 116,
+                "3": 119,
+                "4": 127,
+                "5": 137,
+                "6": 146,
+                "7": 159,
+                "8": 186,
+                "9": 198
+              },
+              "ancho_cm": 62
+            },
+            {
+              "referencia": "SP 70 20",
+              "mano": null,
+              "precios": {
+                "1": 120,
+                "2": 128,
+                "3": 131,
+                "4": 138,
+                "5": 150,
+                "6": 161,
+                "7": 176,
+                "8": 209,
+                "9": 222
+              },
+              "ancho_cm": 70
+            },
+            {
+              "referencia": "SP 72 20",
+              "mano": null,
+              "precios": {
+                "1": 120,
+                "2": 128,
+                "3": 132,
+                "4": 139,
+                "5": 151,
+                "6": 162,
+                "7": 177,
+                "8": 210,
+                "9": 224
+              },
+              "ancho_cm": 72
+            },
+            {
+              "referencia": "SP 75 20",
+              "mano": null,
+              "precios": {
+                "1": 120,
+                "2": 128,
+                "3": 132,
+                "4": 139,
+                "5": 151,
+                "6": 162,
+                "7": 177,
+                "8": 210,
+                "9": 224
+              },
+              "ancho_cm": 75
+            },
+            {
+              "referencia": "SP 76 20",
+              "mano": null,
+              "precios": {
+                "1": 120,
+                "2": 128,
+                "3": 132,
+                "4": 139,
+                "5": 151,
+                "6": 162,
+                "7": 177,
+                "8": 210,
+                "9": 224
+              },
+              "ancho_cm": 76
+            },
+            {
+              "referencia": "SP 90 20",
+              "mano": null,
+              "precios": {
+                "1": 123,
+                "2": 131,
+                "3": 135,
+                "4": 142,
+                "5": 154,
+                "6": 165,
+                "7": 180,
+                "8": 213,
+                "9": 228
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "SP 92 20",
+              "mano": null,
+              "precios": {
+                "1": 123,
+                "2": 131,
+                "3": 135,
+                "4": 142,
+                "5": 154,
+                "6": 165,
+                "7": 180,
+                "8": 213,
+                "9": 228
+              },
+              "ancho_cm": 92
+            },
+            {
+              "referencia": "SP 120 20",
+              "mano": null,
+              "precios": {
+                "1": 153,
+                "2": 163,
+                "3": 168,
+                "4": 177,
+                "5": 193,
+                "6": 207,
+                "7": 227,
+                "8": 270,
+                "9": 289
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "SP 122 20",
+              "mano": null,
+              "precios": {
+                "1": 153,
+                "2": 163,
+                "3": 168,
+                "4": 177,
+                "5": 193,
+                "6": 207,
+                "7": 227,
+                "8": 270,
+                "9": 289
+              },
+              "ancho_cm": 122
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/2331_00_00_001.eps"
+        }
+      ],
+      "source": {
+        "pages": [
+          "2.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "2.1 Especificaciones 2024-12-13 ES.idml",
+        "module_code_full": null
+      }
+    }
+  ]
+}

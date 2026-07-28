@@ -1,0 +1,3603 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:29.022884",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json"
+    ],
+    "total_modules": 33,
+    "total_configurations": 33,
+    "total_variantes": 82,
+    "total_pages_processed": 17,
+    "phase2_version": "1.0.0"
+  },
+  "sections": [
+    {
+      "titulo": "Focos",
+      "plataformas": null,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "titulo": "Perfil de iluminación interior",
+      "plataformas": null,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "titulo": "Accesorios de iluminación",
+      "plataformas": null,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "titulo": "Perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "pages": [
+        12
+      ]
+    },
+    {
+      "titulo": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "pages": [
+        13,
+        14
+      ]
+    },
+    {
+      "titulo": "Base de tomas de corriente",
+      "plataformas": null,
+      "pages": [
+        15
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id_modulo": 8524,
+      "titulo_seccion": "Focos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Foco",
+            "Luz 4000K blanco neutro"
+          ],
+          "contexto_compartido": [
+            "Color principal GP 000 1"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Foco",
+              "Luz 4000K blanco neutro"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Foco",
+                "texto_normalizado": "foco",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Luz 4000K blanco neutro",
+                "texto_normalizado": "luz 4000k blanco neutro",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Foco",
+                "Luz 4000K blanco neutro"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IF N",
+              "mano": null,
+              "precios": {
+                "1": 31,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/500-8524_00_00_001.eps",
+          "codigos_numericos": [
+            "500-8524"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.7"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "500-8524"
+      }
+    },
+    {
+      "id_modulo": 8523,
+      "titulo_seccion": "Focos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Foco",
+            "Luz 3000K blanco cálido"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Plástico",
+            "585 Negro 2",
+            "586 Blanco 2",
+            "590 Acabado Acero 2"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Foco",
+              "Luz 3000K blanco cálido"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Foco",
+                "texto_normalizado": "foco",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Luz 3000K blanco cálido",
+                "texto_normalizado": "luz 3000k blanco cálido",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Foco",
+                "Luz 3000K blanco cálido"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IF C",
+              "mano": null,
+              "precios": {
+                "1": 31,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/500-8523_00_00_001.eps",
+          "codigos_numericos": [
+            "500-8523"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Plástico",
+                "items": [
+                  {
+                    "color": "Negro",
+                    "gp": 2,
+                    "codigo_color": "585"
+                  },
+                  {
+                    "color": "Blanco",
+                    "gp": 2,
+                    "codigo_color": "586"
+                  },
+                  {
+                    "color": "Acabado Acero",
+                    "gp": 2,
+                    "codigo_color": "590"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Plástico",
+              "585 Negro 2",
+              "586 Blanco 2",
+              "590 Acabado Acero 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.7"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "500-8523"
+      }
+    },
+    {
+      "id_modulo": 8525,
+      "titulo_seccion": "Focos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Foco",
+            "Luz 2700-5000K multiblanco"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Foco",
+              "Luz 2700-5000K multiblanco"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Foco",
+                "texto_normalizado": "foco",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Luz 2700-5000K multiblanco",
+                "texto_normalizado": "luz 2700-5000k multiblanco",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Foco",
+                "Luz 2700-5000K multiblanco"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IF M",
+              "mano": null,
+              "precios": {
+                "1": 31,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/500-8525_00_00_001.eps",
+          "codigos_numericos": [
+            "500-8525"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.7"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "500-8525"
+      }
+    },
+    {
+      "id_modulo": 8522,
+      "titulo_seccion": "Focos",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Aro decorativo para foco"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Aro decorativo para foco"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Aro decorativo para foco",
+                "texto_normalizado": "aro decorativo para foco",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Aro decorativo para foco"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IF AD",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 3,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/500-8522_00_00_001.eps",
+          "codigos_numericos": [
+            "500-8522"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.7"
+        ],
+        "global_page_numbers": [
+          4
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "500-8522"
+      }
+    },
+    {
+      "id_modulo": 8584,
+      "titulo_seccion": "Perfil de iluminación interior",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil de iluminación interior para costados de 1,6 cm"
+          ],
+          "contexto_compartido": [
+            "Perfil de aluminio lacado.",
+            "Para módulos columna y altos pedidos con V-88 (módulo mecanizado para perfil de iluminación interior).",
+            "Incluye perfil con iluminación blanco neutro (4000K).",
+            "Opcional V-LC luz blanco cálido (3000K) / V-LM luz multiblanco (2700-5000K).",
+            "Anchos 150 cm y 180 cm se componen de dos tramos de perfil que se conectan directamente al driver.",
+            "Color principal GP",
+            "Aluminio",
+            "564 Negro 1",
+            "565 Blanco 1"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil de iluminación interior para costados de 1,6 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil de iluminación interior para costados de 1,6 cm",
+                "texto_normalizado": "perfil de iluminación interior para costados de 1,6 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil de iluminación interior para costados de 1,6 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IPI 30 16",
+              "mano": null,
+              "precios": {
+                "1": 22,
+                "2": 23,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 40 16",
+              "mano": null,
+              "precios": {
+                "1": 28,
+                "2": 30,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 45 16",
+              "mano": null,
+              "precios": {
+                "1": 31,
+                "2": 33,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 50 16",
+              "mano": null,
+              "precios": {
+                "1": 34,
+                "2": 36,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 60 16",
+              "mano": null,
+              "precios": {
+                "1": 40,
+                "2": 42,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 70 16",
+              "mano": null,
+              "precios": {
+                "1": 46,
+                "2": 49,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 80 16",
+              "mano": null,
+              "precios": {
+                "1": 52,
+                "2": 55,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 90 16",
+              "mano": null,
+              "precios": {
+                "1": 59,
+                "2": 61,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 100 16",
+              "mano": null,
+              "precios": {
+                "1": 65,
+                "2": 68,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 105 16",
+              "mano": null,
+              "precios": {
+                "1": 68,
+                "2": 71,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 120 16",
+              "mano": null,
+              "precios": {
+                "1": 77,
+                "2": 80,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 150 16",
+              "mano": null,
+              "precios": {
+                "1": 104,
+                "2": 110,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 180 16",
+              "mano": null,
+              "precios": {
+                "1": 118,
+                "2": 122,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/505-8584_00_00_001.eps",
+          "codigos_numericos": [
+            "505-8584"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Aluminio",
+                "items": [
+                  {
+                    "color": "Negro",
+                    "gp": 1,
+                    "codigo_color": "564"
+                  },
+                  {
+                    "color": "Blanco",
+                    "gp": 1,
+                    "codigo_color": "565"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Aluminio",
+              "564 Negro 1",
+              "565 Blanco 1"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.8"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "505-8584"
+      }
+    },
+    {
+      "id_modulo": 8551,
+      "titulo_seccion": "Perfil de iluminación interior",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil de iluminación interior para costados de 1,8 cm"
+          ],
+          "contexto_compartido": [
+            "Perfil de aluminio lacado.",
+            "Para módulos columna y altos pedidos con V-88 (módulo mecanizado para perfil de iluminación interior).",
+            "Incluye perfil con iluminación blanco neutro (4000K).",
+            "Opcional V-LC luz blanco cálido (3000K) / V-LM luz multiblanco (2700-5000K).",
+            "Anchos 150 cm y 180 cm se componen de dos tramos de perfil que se conectan directamente al driver.",
+            "Color principal GP",
+            "Lacas SM 2"
+          ],
+          "descripcion": "Ancho mínimo 20 cm",
+          "texto_clasificado": {
+            "restricciones": [
+              "Ancho mínimo 20 cm"
+            ],
+            "otros": [
+              "Perfil de iluminación interior para costados de 1,8 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil de iluminación interior para costados de 1,8 cm",
+                "texto_normalizado": "perfil de iluminación interior para costados de 1,8 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho mínimo 20 cm",
+                "texto_normalizado": "ancho mínimo 20 cm",
+                "categoria": "restricciones",
+                "regla_activada": "R2_restricciones",
+                "score_confianza": 1.0,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "restricciones": 1,
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil de iluminación interior para costados de 1,8 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IPI 30 18",
+              "mano": null,
+              "precios": {
+                "1": 22,
+                "2": 23,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 40 18",
+              "mano": null,
+              "precios": {
+                "1": 28,
+                "2": 30,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 45 18",
+              "mano": null,
+              "precios": {
+                "1": 31,
+                "2": 33,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 50 18",
+              "mano": null,
+              "precios": {
+                "1": 34,
+                "2": 36,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 60 18",
+              "mano": null,
+              "precios": {
+                "1": 40,
+                "2": 42,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 70 18",
+              "mano": null,
+              "precios": {
+                "1": 46,
+                "2": 49,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 80 18",
+              "mano": null,
+              "precios": {
+                "1": 52,
+                "2": 55,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 90 18",
+              "mano": null,
+              "precios": {
+                "1": 59,
+                "2": 61,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 100 18",
+              "mano": null,
+              "precios": {
+                "1": 65,
+                "2": 68,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 105 18",
+              "mano": null,
+              "precios": {
+                "1": 68,
+                "2": 71,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 120 18",
+              "mano": null,
+              "precios": {
+                "1": 77,
+                "2": 80,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 150 18",
+              "mano": null,
+              "precios": {
+                "1": 104,
+                "2": 110,
+                "3": null
+              }
+            },
+            {
+              "referencia": "IPI 180 18",
+              "mano": null,
+              "precios": {
+                "1": 118,
+                "2": 122,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/505-8551_00_00_001.eps",
+          "codigos_numericos": [
+            "505-8551"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": null,
+                "items": [
+                  {
+                    "color": "Lacas SM",
+                    "gp": 2
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Lacas SM 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.8"
+        ],
+        "global_page_numbers": [
+          5
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "505-8551"
+      }
+    },
+    {
+      "id_modulo": 8552,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Mando a distancia con receptor"
+          ],
+          "contexto_compartido": [
+            "Color principal GP 000 1"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Mando a distancia con receptor"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Mando a distancia con receptor",
+                "texto_normalizado": "mando a distancia con receptor",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Mando a distancia con receptor"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA MR",
+              "mano": null,
+              "precios": {
+                "1": 95,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8552_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8552"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8552"
+      }
+    },
+    {
+      "id_modulo": 8553,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Receptor para conexión con App"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Plástico",
+            "584 Gris metalizado 2",
+            "585 Negro 2",
+            "586 Blanco 2"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Receptor para conexión con App"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Receptor para conexión con App",
+                "texto_normalizado": "receptor para conexión con app",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Receptor para conexión con App"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA RAP",
+              "mano": null,
+              "precios": {
+                "1": 44,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8553_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8553"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Plástico",
+                "items": [
+                  {
+                    "color": "Gris metalizado",
+                    "gp": 2,
+                    "codigo_color": "584"
+                  },
+                  {
+                    "color": "Negro",
+                    "gp": 2,
+                    "codigo_color": "585"
+                  },
+                  {
+                    "color": "Blanco",
+                    "gp": 2,
+                    "codigo_color": "586"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Plástico",
+              "584 Gris metalizado 2",
+              "585 Negro 2",
+              "586 Blanco 2"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8553"
+      }
+    },
+    {
+      "id_modulo": 8564,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Interruptor por radiofrecuencia"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Acero",
+            "573 Blanco 3",
+            "574 Negro 3"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Interruptor por radiofrecuencia"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Interruptor por radiofrecuencia",
+                "texto_normalizado": "interruptor por radiofrecuencia",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Interruptor por radiofrecuencia"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA IR",
+              "mano": null,
+              "precios": {
+                "1": 101,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8564_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8564"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Acero",
+                "items": [
+                  {
+                    "color": "Blanco",
+                    "gp": 3,
+                    "codigo_color": "573"
+                  },
+                  {
+                    "color": "Negro",
+                    "gp": 3,
+                    "codigo_color": "574"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Acero",
+              "573 Blanco 3",
+              "574 Negro 3"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8564"
+      }
+    },
+    {
+      "id_modulo": 8561,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Interruptor mecánico"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Interruptor mecánico"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Interruptor mecánico",
+                "texto_normalizado": "interruptor mecánico",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Interruptor mecánico"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA IM",
+              "mano": null,
+              "precios": {
+                "1": 15,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8561_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8561"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8561"
+      }
+    },
+    {
+      "id_modulo": 8567,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Sensor"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Sensor"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Sensor",
+                "texto_normalizado": "sensor",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Sensor"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA IS",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 24,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8567_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8567"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8567"
+      }
+    },
+    {
+      "id_modulo": 8520,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Driver 20 W"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Driver 20 W"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Driver 20 W",
+                "texto_normalizado": "driver 20 w",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Driver 20 W"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA D20",
+              "mano": null,
+              "precios": {
+                "1": 27,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8520_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8520"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8520"
+      }
+    },
+    {
+      "id_modulo": 8540,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Driver 40 W"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Driver 40 W"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Driver 40 W",
+                "texto_normalizado": "driver 40 w",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Driver 40 W"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA D40",
+              "mano": null,
+              "precios": {
+                "1": 46,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8540_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8540"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8540"
+      }
+    },
+    {
+      "id_modulo": 8590,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Driver 90 W"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Driver 90 W"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Driver 90 W",
+                "texto_normalizado": "driver 90 w",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Driver 90 W"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA D90",
+              "mano": null,
+              "precios": {
+                "1": 101,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8590_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8590"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8590"
+      }
+    },
+    {
+      "id_modulo": 8576,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cable de alimentación para driver"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cable de alimentación para driver"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cable de alimentación para driver",
+                "texto_normalizado": "cable de alimentación para driver",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 2,
+              "n_lineas_limpias": 2,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cable de alimentación para driver"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA CD",
+              "mano": null,
+              "precios": {
+                "1": 6,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8576_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8576"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8576"
+      }
+    },
+    {
+      "id_modulo": 8578,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cable de extensión"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cable de extensión"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cable de extensión",
+                "texto_normalizado": "cable de extensión",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cable de extensión"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA CE",
+              "mano": null,
+              "precios": {
+                "1": 4,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8578_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8578"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8578"
+      }
+    },
+    {
+      "id_modulo": 8579,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cable de extensión para interruptor"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cable de extensión para interruptor"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cable de extensión para interruptor",
+                "texto_normalizado": "cable de extensión para interruptor",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Cable de extensión para interruptor"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA CEI",
+              "mano": null,
+              "precios": {
+                "1": 7,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8579_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8579"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8579"
+      }
+    },
+    {
+      "id_modulo": 8580,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Distribuidor 6 contactos"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Distribuidor 6 contactos"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Distribuidor 6 contactos",
+                "texto_normalizado": "distribuidor 6 contactos",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Distribuidor 6 contactos"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA D6",
+              "mano": null,
+              "precios": {
+                "1": 6,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8580_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8580"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8580"
+      }
+    },
+    {
+      "id_modulo": 8591,
+      "titulo_seccion": "Accesorios de iluminación",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Soporte para drivers"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Ancho 41 cm\nH4\nPr 17,3\nPr base 15",
+          "texto_clasificado": {
+            "otros": [
+              "Soporte para drivers",
+              "Ancho 41 cm H4 Pr 17,3",
+              "Pr base 15"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Soporte para drivers",
+                "texto_normalizado": "soporte para drivers",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 41 cm H4 Pr 17,3",
+                "texto_normalizado": "ancho 41 cm h4 pr 17,3",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Pr base 15",
+                "texto_normalizado": "pr base 15",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 5,
+              "n_lineas_limpias": 5,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Soporte para drivers",
+                "Ancho 41 cm H4 Pr 17,3",
+                "Pr base 15"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IA SD",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": null,
+                "3": 32
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/506-8591_00_00_001.eps",
+          "codigos_numericos": [
+            "506-8591"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.9"
+        ],
+        "global_page_numbers": [
+          6
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "506-8591"
+      }
+    },
+    {
+      "id_modulo": 8500,
+      "titulo_seccion": "Perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil de iluminación recto"
+          ],
+          "contexto_compartido": [
+            "2 Remates laterales",
+            "Incluye cable de alimentación",
+            "(IACD) para driver"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Perfil de iluminación recto"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil de iluminación recto",
+                "texto_normalizado": "perfil de iluminación recto",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 1,
+              "n_lineas_limpias": 1,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Perfil de iluminación recto"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "IPP 30",
+              "mano": null,
+              "precios": {
+                "1": 46,
+                "2": 68,
+                "3": 73,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 30
+            },
+            {
+              "referencia": "IPP 60",
+              "mano": null,
+              "precios": {
+                "1": 64,
+                "2": 86,
+                "3": 90,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "IPP 90",
+              "mano": null,
+              "precios": {
+                "1": 81,
+                "2": 110,
+                "3": 116,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "IPP 120",
+              "mano": null,
+              "precios": {
+                "1": 100,
+                "2": 134,
+                "3": 143,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "IPP 150",
+              "mano": null,
+              "precios": {
+                "1": 120,
+                "2": 160,
+                "3": 171,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 150
+            },
+            {
+              "referencia": "IPP 180",
+              "mano": null,
+              "precios": {
+                "1": 138,
+                "2": 184,
+                "3": 198,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 180
+            },
+            {
+              "referencia": "IPP 210",
+              "mano": null,
+              "precios": {
+                "1": 156,
+                "2": 208,
+                "3": 224,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 210
+            },
+            {
+              "referencia": "IPP 240",
+              "mano": null,
+              "precios": {
+                "1": 176,
+                "2": 235,
+                "3": 253,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 240
+            },
+            {
+              "referencia": "IPP 270",
+              "mano": null,
+              "precios": {
+                "1": 194,
+                "2": 259,
+                "3": 279,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 270
+            },
+            {
+              "referencia": "IPP 300",
+              "mano": null,
+              "precios": {
+                "1": 212,
+                "2": 282,
+                "3": 305,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 300
+            },
+            {
+              "referencia": "IPP 330",
+              "mano": null,
+              "precios": {
+                "1": 232,
+                "2": 309,
+                "3": 334,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 330
+            },
+            {
+              "referencia": "IPP 360",
+              "mano": null,
+              "precios": {
+                "1": 250,
+                "2": 333,
+                "3": 360,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 360
+            },
+            {
+              "referencia": "IPP 400",
+              "mano": null,
+              "precios": {
+                "1": 274,
+                "2": 365,
+                "3": 395,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 400
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/51/515-8500_00_00_001.eps",
+          "codigos_numericos": [
+            "515-8500"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "515-8500"
+      }
+    },
+    {
+      "id_modulo": 8517,
+      "titulo_seccion": "Perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Perfil de iluminación con corte a 45º",
+            "1 Remate lateral",
+            "Incluye cable de alimentación",
+            "(IACD) para driver"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "Mano I: corte a 45º en el extremo\nizquierdo del perfil\nMano D: corte a 45º en el extremo\nderecho del perfil",
+          "texto_clasificado": {
+            "observaciones": [
+              "Incluye cable de alimentación"
+            ],
+            "otros": [
+              "Perfil de iluminación con corte a 45º",
+              "1 Remate lateral",
+              "(IACD) para driver",
+              "Mano I: corte a 45º en el extremo izquierdo del perfil",
+              "Mano D: corte a 45º en el extremo derecho del perfil"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Perfil de iluminación con corte a 45º",
+                "texto_normalizado": "perfil de iluminación con corte a 45º",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Remate lateral",
+                "texto_normalizado": "1 remate lateral",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Incluye cable de alimentación",
+                "texto_normalizado": "incluye cable de alimentación",
+                "categoria": "observaciones",
+                "regla_activada": "R6_observaciones",
+                "score_confianza": 0.7,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "(IACD) para driver",
+                "texto_normalizado": "(iacd) para driver",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Mano I: corte a 45º en el extremo izquierdo del perfil",
+                "texto_normalizado": "mano i: corte a 45º en el extremo izquierdo del perfil",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Mano D: corte a 45º en el extremo derecho del perfil",
+                "texto_normalizado": "mano d: corte a 45º en el extremo derecho del perfil",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 9,
+              "n_lineas_limpias": 9,
+              "n_lineas_fusionadas": 6,
+              "n_lineas_totales": 6,
+              "n_por_categoria": {
+                "observaciones": 1,
+                "otros": 5
+              },
+              "lineas_en_otros": [
+                "Perfil de iluminación con corte a 45º",
+                "1 Remate lateral",
+                "(IACD) para driver",
+                "Mano I: corte a 45º en el extremo izquierdo del perfil",
+                "Mano D: corte a 45º en el extremo derecho del perfil"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": true,
+          "dimension_type": "ancho_cm",
+          "variantes": [
+            {
+              "referencia": "IPP 30 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 44,
+                "2": 66,
+                "3": 71,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 30
+            },
+            {
+              "referencia": "IPP 60 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 62,
+                "2": 84,
+                "3": 89,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 60
+            },
+            {
+              "referencia": "IPP 90 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 80,
+                "2": 108,
+                "3": 115,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 90
+            },
+            {
+              "referencia": "IPP 120 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 98,
+                "2": 132,
+                "3": 141,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 120
+            },
+            {
+              "referencia": "IPP 150 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 118,
+                "2": 158,
+                "3": 170,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 150
+            },
+            {
+              "referencia": "IPP 180 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 136,
+                "2": 182,
+                "3": 196,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 180
+            },
+            {
+              "referencia": "IPP 210 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 154,
+                "2": 206,
+                "3": 222,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 210
+            },
+            {
+              "referencia": "IPP 240 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 174,
+                "2": 233,
+                "3": 251,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 240
+            },
+            {
+              "referencia": "IPP 270 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 193,
+                "2": 257,
+                "3": 277,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 270
+            },
+            {
+              "referencia": "IPP 300 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 210,
+                "2": 281,
+                "3": 303,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 300
+            },
+            {
+              "referencia": "IPP 330 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 231,
+                "2": 307,
+                "3": 332,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 330
+            },
+            {
+              "referencia": "IPP 360 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 248,
+                "2": 331,
+                "3": 358,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 360
+            },
+            {
+              "referencia": "IPP 400 45",
+              "mano": "I / D",
+              "precios": {
+                "1": 272,
+                "2": 363,
+                "3": 393,
+                "4": null,
+                "5": null
+              },
+              "ancho_cm": 400
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/51/515-8517_00_00_001.eps",
+          "codigos_numericos": [
+            "515-8517"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.15"
+        ],
+        "global_page_numbers": [
+          12
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "515-8517"
+      }
+    },
+    {
+      "id_modulo": 8616,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Portarrollos",
+            "2 Niveles con sistema de corte",
+            "1 Nivel para papel de cocina",
+            "Ancho 35 cm H33,5 Pr 17,5"
+          ],
+          "contexto_compartido": [
+            "Soportes laterales de aluminio lacado negro.",
+            "Base y piezas transversales de madera Fresno Olivo o Nogal.",
+            "Color principal GP 000 1"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Portarrollos",
+              "2 Niveles con sistema de corte",
+              "1 Nivel para papel de cocina",
+              "Ancho 35 cm H33,5 Pr 17,5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Portarrollos",
+                "texto_normalizado": "portarrollos",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Niveles con sistema de corte",
+                "texto_normalizado": "2 niveles con sistema de corte",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Nivel para papel de cocina",
+                "texto_normalizado": "1 nivel para papel de cocina",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 35 cm H33,5 Pr 17,5",
+                "texto_normalizado": "ancho 35 cm h33,5 pr 17,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 6,
+              "n_lineas_limpias": 6,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "otros": 4
+              },
+              "lineas_en_otros": [
+                "Portarrollos",
+                "2 Niveles con sistema de corte",
+                "1 Nivel para papel de cocina",
+                "Ancho 35 cm H33,5 Pr 17,5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP PR3N",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 104,
+                "3": 141
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8616_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8616"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8616"
+      }
+    },
+    {
+      "id_modulo": 8619,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Barra con 5 ganchos",
+            "Ancho 30 cm H10 Pr 5,4"
+          ],
+          "contexto_compartido": [
+            "Soportes laterales de aluminio lacado negro.",
+            "Base y piezas transversales de madera Fresno Olivo o Nogal.",
+            "Color principal GP",
+            "Madera",
+            "406 Fresno Olivo 2",
+            "411 Nogal 3"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Barra con 5 ganchos",
+              "Ancho 30 cm H10 Pr 5,4"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Barra con 5 ganchos",
+                "texto_normalizado": "barra con 5 ganchos",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 30 cm H10 Pr 5,4",
+                "texto_normalizado": "ancho 30 cm h10 pr 5,4",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Barra con 5 ganchos",
+                "Ancho 30 cm H10 Pr 5,4"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP G5G",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 37,
+                "3": 43
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8619_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8619"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Madera",
+                "items": [
+                  {
+                    "color": "Fresno Olivo",
+                    "gp": 2,
+                    "codigo_color": "406"
+                  },
+                  {
+                    "color": "Nogal",
+                    "gp": 3,
+                    "codigo_color": "411"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Madera",
+              "406 Fresno Olivo 2",
+              "411 Nogal 3"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8619"
+      }
+    },
+    {
+      "id_modulo": 8614,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Portarrollos para papel de cocina",
+            "Ancho 30 cm H23 Pr 17,5"
+          ],
+          "contexto_compartido": [
+            "Soportes laterales de aluminio lacado negro.",
+            "Base y piezas transversales de madera Fresno Olivo o Nogal."
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Portarrollos para papel de cocina",
+              "Ancho 30 cm H23 Pr 17,5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Portarrollos para papel de cocina",
+                "texto_normalizado": "portarrollos para papel de cocina",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 30 cm H23 Pr 17,5",
+                "texto_normalizado": "ancho 30 cm h23 pr 17,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 5,
+              "n_lineas_limpias": 5,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Portarrollos para papel de cocina",
+                "Ancho 30 cm H23 Pr 17,5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP PR",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 50,
+                "3": 66
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8614_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8614"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8614"
+      }
+    },
+    {
+      "id_modulo": 8620,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Estante multiusos",
+            "Ancho 30 / 45 cm H22 Pr 17,5"
+          ],
+          "contexto_compartido": [
+            "Soportes laterales de aluminio lacado negro.",
+            "Base y piezas transversales de madera Fresno Olivo o Nogal."
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Estante multiusos",
+              "Ancho 30 / 45 cm H22 Pr 17,5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Estante multiusos",
+                "texto_normalizado": "estante multiusos",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 30 / 45 cm H22 Pr 17,5",
+                "texto_normalizado": "ancho 30 / 45 cm h22 pr 17,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Estante multiusos",
+                "Ancho 30 / 45 cm H22 Pr 17,5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP EM 30",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 39,
+                "3": 43
+              }
+            },
+            {
+              "referencia": "UP EM 45",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 42,
+                "3": 51
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8620_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8620"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8620"
+      }
+    },
+    {
+      "id_modulo": 8621,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Soporte con bote multiusos blanco Ø11 cm",
+            "Ancho 15 cm H34 Pr 17,5"
+          ],
+          "contexto_compartido": [
+            "Soportes laterales de aluminio lacado negro.",
+            "Base y piezas transversales de madera Fresno Olivo o Nogal."
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Soporte con bote multiusos blanco Ø11 cm",
+              "Ancho 15 cm H34 Pr 17,5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Soporte con bote multiusos blanco Ø11 cm",
+                "texto_normalizado": "soporte con bote multiusos blanco ø11 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 15 cm H34 Pr 17,5",
+                "texto_normalizado": "ancho 15 cm h34 pr 17,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 5,
+              "n_lineas_limpias": 5,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Soporte con bote multiusos blanco Ø11 cm",
+                "Ancho 15 cm H34 Pr 17,5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP SBM",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 61,
+                "3": 65
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8621_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8621"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8621"
+      }
+    },
+    {
+      "id_modulo": 8675,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Bote multiusos blanco Ø11 cm H14"
+          ],
+          "contexto_compartido": [
+            "Soportes laterales de aluminio lacado negro.",
+            "Base y piezas transversales de madera Fresno Olivo o Nogal."
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Bote multiusos blanco Ø11 cm H14"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Bote multiusos blanco Ø11 cm H14",
+                "texto_normalizado": "bote multiusos blanco ø11 cm h14",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 1,
+              "n_lineas_totales": 1,
+              "n_por_categoria": {
+                "otros": 1
+              },
+              "lineas_en_otros": [
+                "Bote multiusos blanco Ø11 cm H14"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP BM",
+              "mano": null,
+              "precios": {
+                "1": 20,
+                "2": null,
+                "3": null
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8675_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8675"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8675"
+      }
+    },
+    {
+      "id_modulo": 8622,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Atril",
+            "Ancho 30 cm H38,5 Pr 10,5"
+          ],
+          "contexto_compartido": [
+            "Soportes laterales de aluminio lacado negro.",
+            "Base y piezas transversales de madera Fresno Olivo o Nogal."
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Atril",
+              "Ancho 30 cm H38,5 Pr 10,5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Atril",
+                "texto_normalizado": "atril",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 30 cm H38,5 Pr 10,5",
+                "texto_normalizado": "ancho 30 cm h38,5 pr 10,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Atril",
+                "Ancho 30 cm H38,5 Pr 10,5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP AT",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 50,
+                "3": 55
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8622_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8622"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.16"
+        ],
+        "global_page_numbers": [
+          13
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8622"
+      }
+    },
+    {
+      "id_modulo": 8678,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Cuchillero",
+            "Ancho 25 cm H49 Pr 7,7"
+          ],
+          "contexto_compartido": [
+            "Color principal GP 000 1"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Cuchillero",
+              "Ancho 25 cm H49 Pr 7,7"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Cuchillero",
+                "texto_normalizado": "cuchillero",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 25 cm H49 Pr 7,7",
+                "texto_normalizado": "ancho 25 cm h49 pr 7,7",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Cuchillero",
+                "Ancho 25 cm H49 Pr 7,7"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP CUC",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 62,
+                "3": 67
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8678_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8678"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.17"
+        ],
+        "global_page_numbers": [
+          14
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8678"
+      }
+    },
+    {
+      "id_modulo": 8673,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Especiero",
+            "Incluye 5 botes de vidrio Ø4,7 cm sin dispensador y con tapa de madera",
+            "Ancho 35 cm H22 Pr 8,5"
+          ],
+          "contexto_compartido": [
+            "Color principal GP",
+            "Madera",
+            "406 Fresno Olivo 2",
+            "411 Nogal 3"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "observaciones": [
+              "Incluye 5 botes de vidrio Ø4,7 cm sin dispensador y con tapa de madera"
+            ],
+            "otros": [
+              "Especiero",
+              "Ancho 35 cm H22 Pr 8,5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Especiero",
+                "texto_normalizado": "especiero",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Incluye 5 botes de vidrio Ø4,7 cm sin dispensador y con tapa de madera",
+                "texto_normalizado": "incluye 5 botes de vidrio ø4,7 cm sin dispensador y con tapa de madera",
+                "categoria": "observaciones",
+                "regla_activada": "R6_observaciones",
+                "score_confianza": 0.7,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 35 cm H22 Pr 8,5",
+                "texto_normalizado": "ancho 35 cm h22 pr 8,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 7,
+              "n_lineas_limpias": 7,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "observaciones": 1,
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Especiero",
+                "Ancho 35 cm H22 Pr 8,5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP ES",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 84,
+                "3": 95
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8673_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8673"
+          ],
+          "tabla_colores_gp": {
+            "tipo": "color_principal_gp",
+            "columnas": [
+              "color",
+              "gp"
+            ],
+            "grupos": [
+              {
+                "familia": "Madera",
+                "items": [
+                  {
+                    "color": "Fresno Olivo",
+                    "gp": 2,
+                    "codigo_color": "406"
+                  },
+                  {
+                    "color": "Nogal",
+                    "gp": 3,
+                    "codigo_color": "411"
+                  }
+                ]
+              }
+            ],
+            "raw_lines": [
+              "Color principal GP",
+              "Madera",
+              "406 Fresno Olivo 2",
+              "411 Nogal 3"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.17"
+        ],
+        "global_page_numbers": [
+          14
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8673"
+      }
+    },
+    {
+      "id_modulo": 8677,
+      "titulo_seccion": "Utilidades para perfil de iluminación con canal para equipamiento",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Botes de vidrio Ø4,7 cm sin dispensador y con tapa de madera",
+            "5 Unidades H10,5"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Botes de vidrio Ø4,7 cm sin dispensador y con tapa de madera",
+              "5 Unidades H10,5"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Botes de vidrio Ø4,7 cm sin dispensador y con tapa de madera",
+                "texto_normalizado": "botes de vidrio ø4,7 cm sin dispensador y con tapa de madera",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "5 Unidades H10,5",
+                "texto_normalizado": "5 unidades h10,5",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 5,
+              "n_lineas_limpias": 5,
+              "n_lineas_fusionadas": 2,
+              "n_lineas_totales": 2,
+              "n_por_categoria": {
+                "otros": 2
+              },
+              "lineas_en_otros": [
+                "Botes de vidrio Ø4,7 cm sin dispensador y con tapa de madera",
+                "5 Unidades H10,5"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "UP 5BM",
+              "mano": null,
+              "precios": {
+                "1": null,
+                "2": 46,
+                "3": 54
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/41/415-8677_00_00_001.eps",
+          "codigos_numericos": [
+            "415-8677"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.17"
+        ],
+        "global_page_numbers": [
+          14
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "415-8677"
+      }
+    },
+    {
+      "id_modulo": 8501,
+      "titulo_seccion": "Base de tomas de corriente",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Base de tomas de corriente",
+            "3 Tomas de corriente",
+            "Ancho 23 cm"
+          ],
+          "contexto_compartido": [
+            "Color principal",
+            "Aluminio",
+            "561 Mate"
+          ],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Base de tomas de corriente",
+              "3 Tomas de corriente",
+              "Ancho 23 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Base de tomas de corriente",
+                "texto_normalizado": "base de tomas de corriente",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "3 Tomas de corriente",
+                "texto_normalizado": "3 tomas de corriente",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 23 cm",
+                "texto_normalizado": "ancho 23 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 3,
+              "n_lineas_limpias": 3,
+              "n_lineas_fusionadas": 3,
+              "n_lineas_totales": 3,
+              "n_por_categoria": {
+                "otros": 3
+              },
+              "lineas_en_otros": [
+                "Base de tomas de corriente",
+                "3 Tomas de corriente",
+                "Ancho 23 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IB 3T",
+              "mano": null,
+              "precios": {
+                "1": 79
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/509-8501_00_00_001.eps",
+          "codigos_numericos": [
+            "509-8501"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.18"
+        ],
+        "global_page_numbers": [
+          15
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "509-8501"
+      }
+    },
+    {
+      "id_modulo": 8502,
+      "titulo_seccion": "Base de tomas de corriente",
+      "plataformas": null,
+      "configuraciones": [
+        {
+          "config_index": 0,
+          "componentes": [
+            "Base de tomas de corriente",
+            "2 Tomas de corriente",
+            "1 Interruptor",
+            "Ancho 23 cm"
+          ],
+          "contexto_compartido": [],
+          "descripcion": "",
+          "texto_clasificado": {
+            "otros": [
+              "Base de tomas de corriente",
+              "2 Tomas de corriente",
+              "1 Interruptor",
+              "Ancho 23 cm"
+            ]
+          },
+          "clasificacion_detallada": {
+            "lineas_clasificadas": [
+              {
+                "texto_original": "Base de tomas de corriente",
+                "texto_normalizado": "base de tomas de corriente",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "2 Tomas de corriente",
+                "texto_normalizado": "2 tomas de corriente",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "1 Interruptor",
+                "texto_normalizado": "1 interruptor",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              },
+              {
+                "texto_original": "Ancho 23 cm",
+                "texto_normalizado": "ancho 23 cm",
+                "categoria": "otros",
+                "regla_activada": "R7_fallback",
+                "score_confianza": 0.4,
+                "repeticiones": 1
+              }
+            ],
+            "resumen": {
+              "n_lineas_entrada": 4,
+              "n_lineas_limpias": 4,
+              "n_lineas_fusionadas": 4,
+              "n_lineas_totales": 4,
+              "n_por_categoria": {
+                "otros": 4
+              },
+              "lineas_en_otros": [
+                "Base de tomas de corriente",
+                "2 Tomas de corriente",
+                "1 Interruptor",
+                "Ancho 23 cm"
+              ],
+              "lineas_repetidas": [],
+              "lineas_descartadas": []
+            }
+          },
+          "mano_aplicable": false,
+          "dimension_type": null,
+          "variantes": [
+            {
+              "referencia": "IB 2TI",
+              "mano": null,
+              "precios": {
+                "1": 86
+              }
+            }
+          ],
+          "eps_vinculo": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/5/50/509-8502_00_00_001.eps",
+          "codigos_numericos": [
+            "509-8502"
+          ]
+        }
+      ],
+      "source": {
+        "pages": [
+          "10.18"
+        ],
+        "global_page_numbers": [
+          15
+        ],
+        "source_idml": "10. Iluminacion 2024-12-20 ES.idml",
+        "module_code_full": "509-8502"
+      }
+    }
+  ]
+}

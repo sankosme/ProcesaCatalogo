@@ -1,0 +1,918 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:28.650246",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json"
+    ],
+    "total_pages_input": 15,
+    "total_info_pages": 5,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "croquis": 5
+    },
+    "by_page_type": {
+      "other": 5
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Bajos portaplaca de extracción",
+      "texto_raw": "Bajos portaplaca de extracción\n1.74\nPara placa con extractor\nMódulo apto para la instalación de:\n(1) Placa de inducción con extractor integrado\n(2) Extractor de superficie con placas de cocción\n\nSe recomienda proyectar con Pr 65.\nPara campana de encimera\nMódulo apto para la instalación de campana de encimera.\nSe recomienda proyectar en isla / península y colocar el motor de la campana hacia la parte posterior del amueblamiento.\nImportante\nEs imprescindible indicar en el pedido la marca y referencia del electrodoméstico.\nSe deben tener en cuenta las dimensiones e instrucciones de montaje del electrodoméstico para confirmar que su instalación es viable en el módulo elegido.\nEncimera\nSi la encimera tiene un grosor ≤ 1,6 cm, se debe reforzar el área de instalación de la placa.\nSi es necesario retirar algún travesaño del módulo, se debe asegurar el soporte de la encimera.\n\nProfundidad\nPara calcular la profundidad de la encimera se deben tener en cuenta las distancias recomendadas en las instrucciones de instalación del fabricante.\nSalida de aire\nEs necesaria en caso de instalar el electrodoméstico en recirculación.\n\nModulación H84 / H78\nSe debe pedir el número necesario de tramos de ventilación en zócalo (V-74) para garantizar la sección de salida de aire indicada por el fabricante.\n\nModulación H66\nDebajo del portaplacas se coloca el módulo cubrehueco con frente inclinado de alto 24 / 26 / 28 cm, que incorpora rejillas de ventilación del color asignado en función del acabado del frente (ver tabla en pág. VAR.7). No es necesario pedir ventilación adicional.\n\nCon panel trasero o costado decorativo\nEs necesario colocar una o más rejillas de ventilación para garantizar la sección de salida de aire indicada por el fabricante.\nRecortes en obra\nCualquier recorte realizado en obra se debe proteger con cinta adhesiva de aluminio, ver pág. 12.27.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Bajos portaplaca de extracción",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "1.74",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771577027
+          },
+          {
+            "index": 2,
+            "text": "Para placa con extractor",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81102352175384,
+            "y_pos": -320.6901536110767
+          },
+          {
+            "index": 3,
+            "text": "Módulo apto para la instalación de: (1) Placa de inducción con extractor integrado (2) Extractor de superficie con placas de cocción  Se recomienda proyectar con Pr 65.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818887628846,
+            "y_pos": -320.6901536110767
+          },
+          {
+            "index": 4,
+            "text": "Para campana de encimera",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.81102169777927,
+            "y_pos": -247.16726595543747
+          },
+          {
+            "index": 5,
+            "text": "Módulo apto para la instalación de campana de encimera. Se recomienda proyectar en isla / península y colocar el motor de la campana hacia la parte posterior del amueblamiento.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881870523139,
+            "y_pos": -247.16726595543747
+          },
+          {
+            "index": 6,
+            "text": "Importante",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -157.5271603321467
+          },
+          {
+            "index": 7,
+            "text": "Es imprescindible indicar en el pedido la marca y referencia del electrodoméstico. Se deben tener en cuenta las dimensiones e instrucciones de montaje del electrodoméstico para confirmar que su instalación es viable en el módulo elegido.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -157.5271603321467
+          },
+          {
+            "index": 8,
+            "text": "Encimera",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -97.31935088390452
+          },
+          {
+            "index": 9,
+            "text": "Si la encimera tiene un grosor ≤ 1,6 cm, se debe reforzar el área de instalación de la placa. Si es necesario retirar algún travesaño del módulo, se debe asegurar el soporte de la encimera.  Profundidad Para calcular la profundidad de la encimera se deben tener en cuenta las distancias recomendadas en las instrucciones de instalación del fabricante.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -97.31935088390452
+          },
+          {
+            "index": 10,
+            "text": "Salida de aire",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -1.1116177296076444
+          },
+          {
+            "index": 11,
+            "text": "Es necesaria en caso de instalar el electrodoméstico en recirculación.  Modulación H84 / H78 Se debe pedir el número necesario de tramos de ventilación en zócalo (V-74) para garantizar la sección de salida de aire indicada por el fabricante.  Modulación H66 Debajo del portaplacas se coloca el módulo cubrehueco con frente inclinado de alto 24 / 26 / 28 cm, que incorpora rejillas de ventilación del color asignado en función del acabado del frente (ver tabla en pág. VAR.7). No es necesario pedir ventilación adicional.  Con panel trasero o costado decorativo Es necesario colocar una o más rejillas de ventilación para garantizar la sección de salida de aire indicada por el fabricante.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -1.1116177296076444
+          },
+          {
+            "index": 12,
+            "text": "Recortes en obra",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": 176.52140382782494
+          },
+          {
+            "index": 13,
+            "text": "Cualquier recorte realizado en obra se debe proteger con cinta adhesiva de aluminio, ver pág. 12.27.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": 176.52140382782494
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXTRACCION1_00_00_001.eps",
+            "basename": "CAP1-EXTRACCION1_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-EXTRACCION1",
+            "element_type": "Rectangle",
+            "assigned_page": "74",
+            "item_rect": [
+              -566.9291340232901,
+              -338.74015471614825,
+              -388.34603465805577,
+              -283.6424565044781
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXTRACCION-CAMP-ENCIM_00_00_001.eps",
+            "basename": "CAP1-EXTRACCION-CAMP-ENCIM_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-EXTRACCION-CAMP-ENCIM",
+            "element_type": "Rectangle",
+            "assigned_page": "74",
+            "item_rect": [
+              -566.9291340232901,
+              -265.2172665325545,
+              -494.09903301010655,
+              -194.00236937679279
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.4 Módulos H66 2024-12-13 ES.idml",
+        "page_number": "1.74",
+        "global_page_number": 11,
+        "spread_index": 21,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Para placa con extractor con canalización en recirculación",
+      "texto_raw": "Para placa con extractor con canalización en recirculación\n1.75\nCaracterísticas\nIncluye una tapa frontal en color Blanco Perla y una trasera adelantada desmontables.\n(1) Modulación H84 / H78\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(2) Modulación H66\n\n\n\n\n\nMedidas de instalación\nIncluye dos patas de costado (A) para colocar en la parte trasera.\nNo disponibles V-01 / V-03 (pata retranqueada).\nEn caso de colocar el módulo en posición terminal, es necesario adosar un costado decorativo con retranqueo o a suelo.\n\nLa ventilación del zócalo debe situarse frente a los conductos de salida.\n\nLa ventilación adicional puede situarse en el zócalo de los módulos adyacentes o posteriores.\n\nPlataforma D\nEn el módulo H78 la gaveta H23 cambia a cajón H23 y Pr 40.\n\n\nSe debe pedir el bajo cubrehueco con frente inclinado con canalización. Incorpora la trasera adelantada para permitir la instalación.\nNo es necesario pedir ventilación adicional.\n\n\t\nAlto módulo\t\t\tY\n\n84\t\t\t25*\n78\t\t\t22\n66 con gaveta H66\t\t25\n66 con cajón H30\t\t19\n\n\nPr\tX\tC\tH\n\n60\t7\t43\t17\n65\t8 - 10\t52,5\t12,5\n\n* En plataforma D el valor Y es 21.\nProlongación tubo\nAl proyectar con Pr 65 puede ser necesario colocar una prolongación en el tubo de salida de la placa.\n\n(1) Placa sin prolongación de tubo\n(2) Placa con prolongación de tubo\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Para placa con extractor con canalización en recirculación",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "1.75",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425907
+          },
+          {
+            "index": 2,
+            "text": "Características",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 3,
+            "text": "Incluye una tapa frontal en color Blanco Perla y una trasera adelantada desmontables.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338579371058,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 4,
+            "text": "(1) Modulación H84 / H78               (2) Modulación H66      Medidas de instalación",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110221643781,
+            "y_pos": -287.48233763851135
+          },
+          {
+            "index": 5,
+            "text": "Incluye dos patas de costado (A) para colocar en la parte trasera. No disponibles V-01 / V-03 (pata retranqueada). En caso de colocar el módulo en posición terminal, es necesario adosar un costado decorativo con retranqueo o a suelo.  La ventilación del zócalo debe situarse frente a los conductos de salida.  La ventilación adicional puede situarse en el zócalo de los módulos adyacentes o posteriores.  Plataforma D En el módulo H78 la gaveta H23 cambia a cajón H23 y Pr 40.   Se debe pedir el bajo cubrehueco con frente inclinado con canalización. Incorpora la trasera adelantada para permitir la instalación. No es necesario pedir ventilación adicional.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385680984345,
+            "y_pos": -287.48233763851135
+          },
+          {
+            "index": 6,
+            "text": "Alto módulo\t\t\tY  84\t\t\t25* 78\t\t\t22 66 con gaveta H66\t\t25 66 con cajón H30\t\t19   Pr\tX\tC\tH  60\t7\t43\t17 65\t8 - 10\t52,5\t12,5",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+            "x_pos": 469.13385680984345,
+            "y_pos": -287.48233763851135
+          },
+          {
+            "index": 7,
+            "text": "* En plataforma D el valor Y es 21.",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 469.13385680984345,
+            "y_pos": -287.48233763851135
+          },
+          {
+            "index": 8,
+            "text": "Prolongación tubo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.81102222443667,
+            "y_pos": 42.72520478092224
+          },
+          {
+            "index": 9,
+            "text": "Al proyectar con Pr 65 puede ser necesario colocar una prolongación en el tubo de salida de la placa.  (1) Placa sin prolongación de tubo (2) Placa con prolongación de tubo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385686990205,
+            "y_pos": 42.72520478092224
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 6,
+            "columns": [
+              "Alto módulo",
+              "",
+              "",
+              "Y  84",
+              "",
+              "",
+              "25* 78",
+              "",
+              "",
+              "22 66 con gaveta H66",
+              "",
+              "25 66 con cajón H30",
+              "",
+              "19   Pr",
+              "X",
+              "C",
+              "H  60",
+              "7",
+              "43",
+              "17 65",
+              "8 - 10",
+              "52,5",
+              "12,5"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXT-CON%20CANAL-H84-H66_00_00_001.eps",
+            "basename": "CAP1-EXT-CON%20CANAL-H84-H66_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "75",
+            "item_rect": [
+              56.69291305541992,
+              -305.53233027153607,
+              280.99860763549805,
+              -168.86433100395794
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXT-CON%20CANAL-TUBO_00_00_001.eps",
+            "basename": "CAP1-EXT-CON%20CANAL-TUBO_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "75",
+            "item_rect": [
+              56.69291305541992,
+              24.675205446969414,
+              231.05480575561526,
+              81.48040411640301
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.4 Módulos H66 2024-12-13 ES.idml",
+        "page_number": "1.75",
+        "global_page_number": 12,
+        "spread_index": 21,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Para placa con extractor sin canalización en recirculación",
+      "texto_raw": "Para placa con extractor con salida de gases al exterior\nPara placa con extractor sin canalización en recirculación\n1.76\nCaracterísticas\nIncluye la trasera adelantada para permitir la circulación del aire hacia el zócalo. La trasera se debe recortar en obra.\nEn caso de isla o peninsula, los módulos situados frente a la salida de gases deben incorporar trasera (cajoneros o de servicio) para evitar la entrada de aire procedente del extractor.\n\nCuando la placa se instale contra una pared que no está bien aislada o es exterior se recomienda, para evitar condensación, la instalación con canalización.\n(1) Modulación H84 / H78\n\n\n\n\n\n\n(2) Modulación H66\n\n\n\n\nMedidas de instalación\nLa ventilación puede situarse en el zócalo del módulo portaplaca o de los módulos adyacentes o posteriores.\n\nPlataforma D\nEn el módulo H78 la gaveta H23 cambia a cajón H23.\n\n\nSe debe pedir el bajo cubrehueco con frente inclinado sin canalización.\nNo es necesario pedir ventilación adicional.\n\n\t\nAlto módulo\t\t\tY\n\n84\t\t\t25*\n84 con cajón H32\t\t24*\n78\t\t\t22\n78 con cajón H26\t\t21\n66 con gaveta H66\t\t25\n66 con cajón H30\t\t19\n\n\nPr\tX\tC\tH\n\n60\t7\t56\t3\n65\t8\t59\t5\n70\t8 - 12\t64\t5\n\n* En plataforma D el valor Y es 21.\nZócalo\n\n\nModulación disponible\nNo es necesario incorporar ventilación en el zócalo.\n\n\nEn caso de instalación con salida exterior, se distingue:\n\n(1) Salida exterior sin canalización.\n\n(2) Salida exterior con canalización.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Para placa con extractor con salida de gases al exterior",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.40944881909974,
+            "y_pos": 85.2703228945972
+          },
+          {
+            "index": 1,
+            "text": "Para placa con extractor sin canalización en recirculación",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 2,
+            "text": "1.76",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.88826771577027
+          },
+          {
+            "index": 3,
+            "text": "Características",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110237870696,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 4,
+            "text": "Incluye la trasera adelantada para permitir la circulación del aire hacia el zócalo. La trasera se debe recortar en obra. En caso de isla o peninsula, los módulos situados frente a la salida de gases deben incorporar trasera (cajoneros o de servicio) para evitar la entrada de aire procedente del extractor.  Cuando la placa se instale contra una pared que no está bien aislada o es exterior se recomienda, para evitar condensación, la instalación con canalización.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.4881891416042,
+            "y_pos": -320.69015471691233
+          },
+          {
+            "index": 5,
+            "text": "(1) Modulación H84 / H78       (2) Modulación H66     Medidas de instalación",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.81102654616785,
+            "y_pos": -224.48240630306213
+          },
+          {
+            "index": 6,
+            "text": "La ventilación puede situarse en el zócalo del módulo portaplaca o de los módulos adyacentes o posteriores.  Plataforma D En el módulo H78 la gaveta H23 cambia a cajón H23.   Se debe pedir el bajo cubrehueco con frente inclinado sin canalización. No es necesario pedir ventilación adicional.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48819190070247,
+            "y_pos": -224.48240630306213
+          },
+          {
+            "index": 7,
+            "text": "Alto módulo\t\t\tY  84\t\t\t25* 84 con cajón H32\t\t24* 78\t\t\t22 78 con cajón H26\t\t21 66 con gaveta H66\t\t25 66 con cajón H30\t\t19   Pr\tX\tC\tH  60\t7\t56\t3 65\t8\t59\t5 70\t8 - 12\t64\t5",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+            "x_pos": -154.48819190070247,
+            "y_pos": -224.48240630306213
+          },
+          {
+            "index": 8,
+            "text": "* En plataforma D el valor Y es 21.",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -154.48819190070247,
+            "y_pos": -224.48240630306213
+          },
+          {
+            "index": 9,
+            "text": "Zócalo   Modulación disponible",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -311.81102391237886,
+            "y_pos": 133.5879717176586
+          },
+          {
+            "index": 10,
+            "text": "No es necesario incorporar ventilación en el zócalo.   En caso de instalación con salida exterior, se distingue:  (1) Salida exterior sin canalización.  (2) Salida exterior con canalización.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818926691348,
+            "y_pos": 133.5879717176586
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 7,
+            "columns": [
+              "Alto módulo",
+              "",
+              "",
+              "Y  84",
+              "",
+              "",
+              "25* 84 con cajón H32",
+              "",
+              "24* 78",
+              "",
+              "",
+              "22 78 con cajón H26",
+              "",
+              "21 66 con gaveta H66",
+              "",
+              "25 66 con cajón H30",
+              "",
+              "19   Pr",
+              "X",
+              "C",
+              "H  60",
+              "7",
+              "56",
+              "3 65",
+              "8",
+              "59",
+              "5 70",
+              "8 - 12",
+              "64",
+              "5"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_4_izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXT-SIN%20CANAL-H84-H66_00_00_001.eps",
+            "basename": "CAP1-EXT-SIN%20CANAL-H84-H66_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "76",
+            "item_rect": [
+              -566.92913402329,
+              -242.53240307427046,
+              -387.4598347068837,
+              -107.13779553032515
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXT-SALIDA%20EXTERIOR2_00_00_001.eps",
+            "basename": "CAP1-EXT-SALIDA%20EXTERIOR2_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "76",
+            "item_rect": [
+              -566.9291340232901,
+              115.53796723209484,
+              -395.10433543930577,
+              255.1073642047511
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.4 Módulos H66 2024-12-13 ES.idml",
+        "page_number": "1.76",
+        "global_page_number": 13,
+        "spread_index": 22,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Para campana de encimera",
+      "texto_raw": "Para campana de encimera\n1.77\nImportante\nPara el cálculo de la profundidad de encimera (P) se deben considerar las siguientes dimensiones:\n(X) Distancia desde el canto frontal hasta el recorte de la placa\n(R) Profundidad del recorte de la placa\n(A) Distancia entre los recortes de placa y campana recomendada por el fabricante\n(B) Profundidad del recorte de la campana\n(E) Espacio adicional hasta el canto de la encimera\nCon motor hacia la parte delantera\nEs necesario proyectar con portaplaca para campana de encimera.\nLa instalación del motor hacia delante reduce la profundidad de las gavetas del módulo.\nSe debe tener en cuenta el espacio disponible para el motor y en caso necesario prever un espacio (H) adicional.\nLa canalización de salida de aire puede dirigirse hacia la parte delantera o trasera.\n\n(1) Modulación H84 / H78\n\n(2) Modulación H66\nSe debe pedir el bajo cubrehueco con frente inclinado con canalización.\nCon motor hacia la parte trasera\nNo es necesario utilizar portaplaca para campana de encimera.\nEn la parte delantera se recomienda utilizar un portaplaca Pr 60 con el recorte de la placa a 10 cm del borde de la encimera y una placa de profundidad 50 - 52 cm.\nModulación H84 / H78\nEl motor se oculta mediante el bajo cubrehueco para extracción o mediante un panel trasero.\nEl bajo cubrehueco incorpora una estantería interior desmontable para facilitar la instalación.\n\nLa canalización de salida de aire puede dirigirse hacia la parte delantera o trasera.\n\t\nPr cubrehueco\tH\n\n35\t25\n45\t35\n\nSi el espacio (H) no es suficiente, es necesario separar los módulos para conseguir espacio adicional.\nModulación H66\nPara ocultar el motor se recomienda la colocación de un panel trasero que sea desmontable. Pedir herraje VHFPD, ver pág. 11.27.\nLa canalización de salida de aire puede dirigirse hacia la parte delantera o hacia el panel.\n\n(1) Salida hacia el panel\nEn la parte delantera se coloca un módulo portaplaca H66 y un cajonero zócalo, ambos de Pr 60.\nEs necesario incorporar salida de aire en el panel mediante una o más rejillas de ventilación (ver pág. 11.10).\n\n(2) Salida hacia la parte delantera\nEl módulo portaplaca es de H66 y Pr 60.\nSe debe pedir el bajo cubrehueco con frente inclinado con canalización.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Para campana de encimera",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "1.77",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425907
+          },
+          {
+            "index": 2,
+            "text": "Importante",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110224256085,
+            "y_pos": -320.6901547161481
+          },
+          {
+            "index": 3,
+            "text": "Para el cálculo de la profundidad de encimera (P) se deben considerar las siguientes dimensiones: (X) Distancia desde el canto frontal hasta el recorte de la placa (R) Profundidad del recorte de la placa (A) Distancia entre los recortes de placa y campana recomendada por el fabricante (B) Profundidad del recorte de la campana (E) Espacio adicional hasta el canto de la encimera",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.13385707107386,
+            "y_pos": -320.6901547161481
+          },
+          {
+            "index": 4,
+            "text": "Con motor hacia la parte delantera",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110188162335,
+            "y_pos": -214.833250719109
+          },
+          {
+            "index": 5,
+            "text": "Es necesario proyectar con portaplaca para campana de encimera. La instalación del motor hacia delante reduce la profundidad de las gavetas del módulo. Se debe tener en cuenta el espacio disponible para el motor y en caso necesario prever un espacio (H) adicional. La canalización de salida de aire puede dirigirse hacia la parte delantera o trasera.  (1) Modulación H84 / H78  (2) Modulación H66 Se debe pedir el bajo cubrehueco con frente inclinado con canalización.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338534616989,
+            "y_pos": -214.833250719109
+          },
+          {
+            "index": 6,
+            "text": "Con motor hacia la parte trasera",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 311.8110232916404,
+            "y_pos": -76.01835601085764
+          },
+          {
+            "index": 7,
+            "text": "No es necesario utilizar portaplaca para campana de encimera. En la parte delantera se recomienda utilizar un portaplaca Pr 60 con el recorte de la placa a 10 cm del borde de la encimera y una placa de profundidad 50 - 52 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338579371058,
+            "y_pos": -76.01835601085764
+          },
+          {
+            "index": 8,
+            "text": "Modulación H84 / H78",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110234409894,
+            "y_pos": -24.810560725701237
+          },
+          {
+            "index": 9,
+            "text": "El motor se oculta mediante el bajo cubrehueco para extracción o mediante un panel trasero. El bajo cubrehueco incorpora una estantería interior desmontable para facilitar la instalación.  La canalización de salida de aire puede dirigirse hacia la parte delantera o trasera.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338580864548,
+            "y_pos": -24.810560725701237
+          },
+          {
+            "index": 10,
+            "text": "Pr cubrehueco\tH  35\t25 45\t35  Si el espacio (H) no es suficiente, es necesario separar los módulos para conseguir espacio adicional.",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": 469.1338580864548,
+            "y_pos": -24.810560725701237
+          },
+          {
+            "index": 11,
+            "text": "Modulación H66",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 311.8110217757062,
+            "y_pos": 125.39717133365662
+          },
+          {
+            "index": 12,
+            "text": "Para ocultar el motor se recomienda la colocación de un panel trasero que sea desmontable. Pedir herraje VHFPD, ver pág. 11.27. La canalización de salida de aire puede dirigirse hacia la parte delantera o hacia el panel.  (1) Salida hacia el panel En la parte delantera se coloca un módulo portaplaca H66 y un cajonero zócalo, ambos de Pr 60. Es necesario incorporar salida de aire en el panel mediante una o más rejillas de ventilación (ver pág. 11.10).  (2) Salida hacia la parte delantera El módulo portaplaca es de H66 y Pr 60. Se debe pedir el bajo cubrehueco con frente inclinado con canalización.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 469.1338564211716,
+            "y_pos": 125.39717133365662
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 10,
+            "columns": [
+              "Pr cubrehueco",
+              "H  35",
+              "25 45",
+              "35  Si el espacio (H) no es suficiente, es necesario separar los módulos para conseguir espacio adicional."
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXT-ENCIMERA_00_00_001.eps",
+            "basename": "CAP1-EXT-ENCIMERA_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-EXT-ENCIMERA",
+            "element_type": "Rectangle",
+            "assigned_page": "77",
+            "item_rect": [
+              56.69291305541992,
+              -338.7401515454623,
+              204.33501815795898,
+              -251.30844988530606
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXT-ENCIMERA-MOTORD1_00_00_001.eps",
+            "basename": "CAP1-EXT-ENCIMERA-MOTORD1_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-EXT-ENCIMERA-MOTORD1",
+            "element_type": "Rectangle",
+            "assigned_page": "77",
+            "item_rect": [
+              56.69291305541992,
+              -232.88325163997638,
+              236.90581893920896,
+              -112.49354979671466
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXT-ENCIMERA-MOTORH84_ES_00_001.eps",
+            "basename": "CAP1-EXT-ENCIMERA-MOTORH84_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "77",
+            "item_rect": [
+              56.69291305541992,
+              -42.86056182064044,
+              183.0792121887207,
+              68.01303437076581
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-EXT-ENCIMERA-MOTORH66_00_00_001.eps",
+            "basename": "CAP1-EXT-ENCIMERA-MOTORH66_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-EXT-ENCIMERA-MOTORH66",
+            "element_type": "Rectangle",
+            "assigned_page": "77",
+            "item_rect": [
+              56.69291305541992,
+              107.34717403119748,
+              167.88441085815427,
+              358.2505706376428
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.4 Módulos H66 2024-12-13 ES.idml",
+        "page_number": "1.77",
+        "global_page_number": 14,
+        "spread_index": 22,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Alzados plataformas módulos bajos H66",
+      "texto_raw": "Alzados plataformas módulos bajos H66\n1.63\nPlataforma A\nPlataforma B\nPlataforma E\nF  Frente fijo\nN  Nicho electrodoméstico\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Alzados plataformas módulos bajos H66",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.45480314540447
+          },
+          {
+            "index": 1,
+            "text": "1.63",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425905
+          },
+          {
+            "index": 2,
+            "text": "Plataforma A",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": -329.71515393184677
+          },
+          {
+            "index": 3,
+            "text": "Plataforma B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": -244.20389372982032
+          },
+          {
+            "index": 4,
+            "text": "Plataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": -158.49783796089952
+          },
+          {
+            "index": 5,
+            "text": "F  Frente fijo N  Nicho electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": -72.95540434993757
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PLATA-H66_00_00_001.eps",
+            "basename": "CAP1-PLATA-H66_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PLATA-H66",
+            "element_type": "Rectangle",
+            "assigned_page": "63",
+            "item_rect": [
+              161.57480817146387,
+              -338.7401547161484,
+              569.1564121753702,
+              -280.7249531475449
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PLATB-H66_00_00_001.eps",
+            "basename": "CAP1-PLATB-H66_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PLATB-H66",
+            "element_type": "Rectangle",
+            "assigned_page": "63",
+            "item_rect": [
+              161.5748020777138,
+              -253.2288922720565,
+              497.82339826912005,
+              -195.01889318758384
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PLATE-H66_00_00_001.eps",
+            "basename": "CAP1-PLATE-H66_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PLATE-H66",
+            "element_type": "Rectangle",
+            "assigned_page": "63",
+            "item_rect": [
+              161.5747996558389,
+              -167.5228390423203,
+              568.7311106909951,
+              -109.4764408794785
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.4 Módulos H66 2024-12-13 ES.idml",
+        "page_number": "1.63",
+        "global_page_number": 15,
+        "spread_index": 23,
+        "page_index": 0
+      }
+    }
+  ]
+}

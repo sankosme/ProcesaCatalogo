@@ -1,0 +1,3359 @@
+{
+  "source_idml": "0.2.Plataforma+series 2024-12-17 ES.idml",
+  "spread_index": 32,
+  "page_index": 0,
+  "page_number": "0.36",
+  "text": {
+    "raw": "Series FINE\n110 Blanco Innsbruck\n125 Blanco Seff\n122 Blanco Perla\n118 Beige\n127 Cashmere\n113 Gris Bruma\n128 Gris Arena\n182 Gris Visón\n188 Gris Antracita\n192 Grafeno\n146 Roble Natural V\n147 Roble Natural H\n148 Olmo Claro V\n149 Olmo Claro H\n178 Roble Kairós V\n179 Roble Kairós H\n140 Nogal Tierra V\n130 Blanco Sapporo Seda\n131 Blanco Perla Seda\n136 Beige Seda\n135 Gris Bruma Seda\n132 Gris Visón Seda\n137 Verde Jade Seda\n133 Gris Antracita Seda\n134 Negro Seda\n115 Blanco Ártico Brillo\n141 Nogal Tierra H\n162 Laricio Fumé V\n163 Laricio Fumé H\n285 Roble Rústico Sincro V\n286 Roble Rústico Sincro H\n238 Roble Claro Sincro V\n239 Roble Claro Sincro H\n240 Roble Café Sincro V\n241 Roble Café Sincro H\n267 Ceppo di Gré\n246 Cuarcita Crema\n249 Mármol Kobe Bronce\n250 Cuarcita Imperial\n268 Terrazo Gris\n247 Mármol Emperador\n266 Mármol Blanco\n223 Calacatta Oro\n248 Cuarcita Gris\n276 Mármol Basalto\n450 Fresno Olivo V\n452 Roble Rústico V\n0.36\nCódigos serie      Descripción\nA110 B110 D111 E110   Frente de grosor 1,3 cm canteado 4 lados. Cantos 1 mm. (Color auxiliar 000)\nColor principal\nGP 1\nGP 2\nGP 3\nGP 4\nGP 5\n",
+    "paragraphs": [
+      {
+        "text": "Series FINE",
+        "paragraph_style": "ParagraphStyle/Enc_14",
+        "character_styles": [],
+        "x_pos": -392.9291338584185,
+        "y_pos": -368.45582676745255
+      },
+      {
+        "text": "110 Blanco Innsbruck",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": -86.75834977899211
+      },
+      {
+        "text": "125 Blanco Seff",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.74961372417465,
+        "y_pos": -86.75834977899211
+      },
+      {
+        "text": "122 Blanco Perla",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -311.92374702495584,
+        "y_pos": -86.75835164471476
+      },
+      {
+        "text": "118 Beige",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -207.09786506694803,
+        "y_pos": -86.75835078204392
+      },
+      {
+        "text": "127 Cashmere",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -102.27266975444803,
+        "y_pos": -86.75835164471476
+      },
+      {
+        "text": "113 Gris Bruma",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": -56.21849469836485
+      },
+      {
+        "text": "128 Gris Arena",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.7489423374559,
+        "y_pos": -56.218495687683514
+      },
+      {
+        "text": "182 Gris Visón",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": -7.441030138973872
+      },
+      {
+        "text": "188 Gris Antracita",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.7489423374559,
+        "y_pos": -7.4410298673710145
+      },
+      {
+        "text": "192 Grafeno",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -311.9230756382371,
+        "y_pos": -7.4410280016483625
+      },
+      {
+        "text": "146 Roble Natural V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -207.09719368022928,
+        "y_pos": -7.4410298673710145
+      },
+      {
+        "text": "147 Roble Natural H",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -102.2708081821824,
+        "y_pos": -7.4410298673710145
+      },
+      {
+        "text": "148 Olmo Claro V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": 23.098826089660236
+      },
+      {
+        "text": "149 Olmo Claro H",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.7469434360887,
+        "y_pos": 23.098828230044603
+      },
+      {
+        "text": "178 Roble Kairós V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -311.9190778355027,
+        "y_pos": 23.098827955382887
+      },
+      {
+        "text": "179 Roble Kairós H",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -207.0931958774949,
+        "y_pos": 23.098826089660236
+      },
+      {
+        "text": "140 Nogal Tierra V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -102.26735969585428,
+        "y_pos": 23.098826089660236
+      },
+      {
+        "text": "130 Blanco Sapporo Seda",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": 71.876322155948
+      },
+      {
+        "text": "131 Blanco Perla Seda",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.7489423374559,
+        "y_pos": 71.87632429327351
+      },
+      {
+        "text": "136 Beige Seda",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -311.92374702495584,
+        "y_pos": 71.8763232902217
+      },
+      {
+        "text": "135 Gris Bruma Seda",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -207.09853645366678,
+        "y_pos": 71.87632341686952
+      },
+      {
+        "text": "132 Gris Visón Seda",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -102.27266975444803,
+        "y_pos": 71.87632242755086
+      },
+      {
+        "text": "137 Verde Jade Seda",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": 102.41617924725296
+      },
+      {
+        "text": "133 Gris Antracita Seda",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.74961372417465,
+        "y_pos": 102.41617838458211
+      },
+      {
+        "text": "134 Negro Seda",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -311.92374702495584,
+        "y_pos": 102.41617838458211
+      },
+      {
+        "text": "115 Blanco Ártico Brillo",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -207.09786506694803,
+        "y_pos": 102.41617811297925
+      },
+      {
+        "text": "141 Nogal Tierra H",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -102.2720288853074,
+        "y_pos": 102.41617811297925
+      },
+      {
+        "text": "162 Laricio Fumé V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": 132.95606660361028
+      },
+      {
+        "text": "163 Laricio Fumé H",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.6522321323778,
+        "y_pos": 132.95606580807447
+      },
+      {
+        "text": "285 Roble Rústico Sincro V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -311.7296704868699,
+        "y_pos": 132.95606669515945
+      },
+      {
+        "text": "286 Roble Rústico Sincro H",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -206.90429206890116,
+        "y_pos": 132.95606594845896
+      },
+      {
+        "text": "238 Roble Claro Sincro V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -102.07912727397928,
+        "y_pos": 132.95606773559524
+      },
+      {
+        "text": "239 Roble Claro Sincro H",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": 163.4959236926265
+      },
+      {
+        "text": "240 Roble Café Sincro V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.74961372417465,
+        "y_pos": 163.49592167889358
+      },
+      {
+        "text": "241 Roble Café Sincro H",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -311.92374702495584,
+        "y_pos": 163.49592167889358
+      },
+      {
+        "text": "267 Ceppo di Gré",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": 212.27344948858962
+      },
+      {
+        "text": "246 Cuarcita Crema",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.74961372417465,
+        "y_pos": 212.27344755877624
+      },
+      {
+        "text": "249 Mármol Kobe Bronce",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -311.92374702495584,
+        "y_pos": 212.27345035660102
+      },
+      {
+        "text": "250 Cuarcita Imperial",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -207.09786506694803,
+        "y_pos": 212.27345076095895
+      },
+      {
+        "text": "268 Terrazo Gris",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -102.2720288853074,
+        "y_pos": 212.27344767169149
+      },
+      {
+        "text": "247 Mármol Emperador",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": 242.81330362872274
+      },
+      {
+        "text": "266 Mármol Blanco",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": 291.59077016369946
+      },
+      {
+        "text": "223 Calacatta Oro",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -416.7489423374559,
+        "y_pos": 291.5907703979182
+      },
+      {
+        "text": "248 Cuarcita Gris",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -311.9235639194871,
+        "y_pos": 291.59077213394477
+      },
+      {
+        "text": "276 Mármol Basalto",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -207.09835334819803,
+        "y_pos": 291.59077213394477
+      },
+      {
+        "text": "450 Fresno Olivo V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -102.27318855327616,
+        "y_pos": 291.5907715894196
+      },
+      {
+        "text": "452 Roble Rústico V",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": 322.1306263122248
+      },
+      {
+        "text": "0.36",
+        "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+        "character_styles": [],
+        "x_pos": -479.90551181084254,
+        "y_pos": 322.25228346380106
+      },
+      {
+        "text": "Códigos serie      Descripción",
+        "paragraph_style": "ParagraphStyle/Txt_10_Izq_Interlineado_9",
+        "character_styles": [],
+        "x_pos": -521.5748033146288,
+        "y_pos": -323.29521377126616
+      },
+      {
+        "text": "A110 B110 D111 E110   Frente de grosor 1,3 cm canteado 4 lados. Cantos 1 mm. (Color auxiliar 000)",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": -416.69291355089456,
+        "y_pos": -323.29521377126616
+      },
+      {
+        "text": "Color principal",
+        "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146286,
+        "y_pos": -142.60751540700846
+      },
+      {
+        "text": "GP 1",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146286,
+        "y_pos": -124.36993606130534
+      },
+      {
+        "text": "GP 2",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146286,
+        "y_pos": -45.052583766383464
+      },
+      {
+        "text": "GP 3",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146286,
+        "y_pos": 34.264738010960286
+      },
+      {
+        "text": "GP 4",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146286,
+        "y_pos": 174.6618632551009
+      },
+      {
+        "text": "GP 5",
+        "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+        "character_styles": [],
+        "x_pos": -521.5748033146286,
+        "y_pos": 253.97918503244466
+      }
+    ]
+  },
+  "graphics": [
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/110_00_00_001.eps",
+      "geometric_bounds": [
+        -338.448431048193,
+        61.29932507037552,
+        -329.42393115500454,
+        152.0074244356099
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.2281235135049 216.87116390528328",
+      "transform_chain": [
+        "1 0 0 1 -628.2281235135049 216.87116390528328",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.2281235135049,
+      "y_pos": 216.87116390528328,
+      "item_rect": [
+        -566.9287984431294,
+        -121.57726714290973,
+        -476.220699077895,
+        -112.55276724972126
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e31f",
+      "parent_chain": [
+        "u15e31f"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.5952330328873,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/12/125_00_00_001.eps",
+      "geometric_bounds": [
+        -338.448431048193,
+        61.298874936098066,
+        -329.42393115500454,
+        152.00787456988712
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.4024849230508 216.87116390528328",
+      "transform_chain": [
+        "1 0 0 1 -523.4024849230508 216.87116390528328",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.4024849230508,
+      "y_pos": 216.87116390528328,
+      "item_rect": [
+        -462.10360998695273,
+        -121.57726714290973,
+        -371.39461035316367,
+        -112.55276724972126
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e367",
+      "parent_chain": [
+        "u15e367"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.603357506363,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/12/122_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.298874936098116,
+        -329.4234810207272,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -418.576618223832 216.87161403956063",
+      "transform_chain": [
+        "1 0 0 1 -418.576618223832 216.87161403956063",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -418.576618223832,
+      "y_pos": 216.87161403956063,
+      "item_rect": [
+        -357.27774328773387,
+        -121.57726714290973,
+        -266.5687436539448,
+        -112.55186698116657
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e3a0",
+      "parent_chain": [
+        "u15e3a0"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/118_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4491310451412,
+        61.29932507037546,
+        -329.42323115805624,
+        152.00742443560983
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -313.7511852658242 216.87186390223147",
+      "transform_chain": [
+        "1 0 0 1 -313.7511852658242 216.87186390223147",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -313.7511852658242,
+      "y_pos": 216.87186390223147,
+      "item_rect": [
+        -252.45186019544872,
+        -121.57726714290973,
+        -161.74376083021434,
+        -112.55136725582477
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e3d8",
+      "parent_chain": [
+        "u15e3d8"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.7222238183604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/12/127_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.298874936098116,
+        -329.4234810207272,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -208.92554095332417 216.87161403956063",
+      "transform_chain": [
+        "1 0 0 1 -208.92554095332417 216.87161403956063",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -208.92554095332417,
+      "y_pos": 216.87161403956063,
+      "item_rect": [
+        -147.62666601722606,
+        -121.57726714290973,
+        -56.917666383436995,
+        -112.55186698116657
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e40e",
+      "parent_chain": [
+        "u15e40e"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/113_00_00_001.eps",
+      "geometric_bounds": [
+        -338.6075811717892,
+        61.29887493609817,
+        -329.26478103140835,
+        152.00787456988724
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.2276745135049 247.57016998591055",
+      "transform_chain": [
+        "1 0 0 1 -628.2276745135049 247.57016998591055",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.2276745135049,
+      "y_pos": 247.57016998591055,
+      "item_rect": [
+        -566.9287995774067,
+        -91.03741118587865,
+        -476.21979994361766,
+        -81.6946110454978
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e444",
+      "parent_chain": [
+        "u15e444"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 847.4760545123718,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/12/128_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.29887493609806,
+        -329.4234810207272,
+        152.00787456988712
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.401813536332 247.41146999659188",
+      "transform_chain": [
+        "1 0 0 1 -523.401813536332 247.41146999659188",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.401813536332,
+      "y_pos": 247.41146999659188,
+      "item_rect": [
+        -462.102938600234,
+        -91.03741118587848,
+        -371.3939389664449,
+        -82.01201102413532
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e47b",
+      "parent_chain": [
+        "u15e47b"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/18/182_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4486809108639,
+        61.29887493609817,
+        -329.42368129233364,
+        152.00787456988724
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.2276745135049 296.1887355453015",
+      "transform_chain": [
+        "1 0 0 1 -628.2276745135049 296.1887355453015",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.2276745135049,
+      "y_pos": 296.1887355453015,
+      "item_rect": [
+        -566.9287995774067,
+        -42.25994536556243,
+        -476.21979994361766,
+        -33.23494574703216
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e4e1",
+      "parent_chain": [
+        "u15e4e1"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.648687092209,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/18/188_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.29887493609806,
+        -329.4234810207272,
+        152.00787456988712
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.401813536332 296.1889358169044",
+      "transform_chain": [
+        "1 0 0 1 -523.401813536332 296.1889358169044",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.401813536332,
+      "y_pos": 296.1889358169044,
+      "item_rect": [
+        -462.102938600234,
+        -42.259945365565954,
+        -371.3939389664449,
+        -33.23454520382279
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e518",
+      "parent_chain": [
+        "u15e518"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/19/192_00_00_001.eps",
+      "geometric_bounds": [
+        -338.448431048193,
+        61.29887493609811,
+        -329.42393115500454,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -418.57594683711324 296.18848568262706",
+      "transform_chain": [
+        "1 0 0 1 -418.57594683711324 296.18848568262706",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -418.57594683711324,
+      "y_pos": 296.18848568262706,
+      "item_rect": [
+        -357.2770719010151,
+        -42.259945365565954,
+        -266.56807226722606,
+        -33.23544547237748
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e54e",
+      "parent_chain": [
+        "u15e54e"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.603357506363,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/14/146_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.29862316607859,
+        -329.4234810207272,
+        152.0081263399067
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -313.7498108791054 296.1889358169044",
+      "transform_chain": [
+        "1 0 0 1 -313.7498108791054 296.1889358169044",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -313.7498108791054,
+      "y_pos": 296.1889358169044,
+      "item_rect": [
+        -252.4511877130268,
+        -42.259945365565954,
+        -161.74168453919867,
+        -33.23454520382279
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e585",
+      "parent_chain": [
+        "u15e585"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6895646167104,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/14/147_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.299122891420375,
+        -329.4234810207272,
+        152.0076266145649
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -208.9239273810585 296.1889358169044",
+      "transform_chain": [
+        "1 0 0 1 -208.9239273810585 296.1889358169044",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -208.9239273810585,
+      "y_pos": 296.1889358169044,
+      "item_rect": [
+        -147.6248044896381,
+        -42.259945365565954,
+        -56.91630076649358,
+        -33.23454520382279
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e5c2",
+      "parent_chain": [
+        "u15e5c2"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.680544174349,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/14/148_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.29787548541458,
+        -329.4234810207272,
+        152.00887402057083
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.2266745135048 326.72879177393565",
+      "transform_chain": [
+        "1 0 0 1 -628.2266745135048 326.72879177393565",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.2266745135048,
+      "y_pos": 326.72879177393565,
+      "item_rect": [
+        -566.9287990280902,
+        -11.720089408534704,
+        -476.217800492934,
+        -2.6946892467915404
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e5fb",
+      "parent_chain": [
+        "u15e5fb"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.7030608510831,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/14/149_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4479313228512,
+        61.29787548541458,
+        -329.42443088034634,
+        152.00887402057083
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.3988146349648 326.72784191432004",
+      "transform_chain": [
+        "1 0 0 1 -523.3988146349648 326.72784191432004",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.3988146349648,
+      "y_pos": 326.72784191432004,
+      "item_rect": [
+        -462.1009391495502,
+        -11.72008940853118,
+        -371.38994061439394,
+        -2.6965889660262974
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e633",
+      "parent_chain": [
+        "u15e633"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.5307354220422,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/17/178_00_00_001.eps",
+      "geometric_bounds": [
+        -338.448431048193,
+        61.29887493609811,
+        -329.42393115500454,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -418.57194903437886 326.7283416396583",
+      "transform_chain": [
+        "1 0 0 1 -418.57194903437886 326.7283416396583",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -418.57194903437886,
+      "y_pos": 326.7283416396583,
+      "item_rect": [
+        -357.27307409828074,
+        -11.720089408534704,
+        -266.5640744644917,
+        -2.695589515346228
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e66c",
+      "parent_chain": [
+        "u15e66c"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.603357506363,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/17/179_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.298874936098116,
+        -329.4234810207272,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -313.74606707637105 326.72879177393565",
+      "transform_chain": [
+        "1 0 0 1 -313.74606707637105 326.72879177393565",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -313.74606707637105,
+      "y_pos": 326.72879177393565,
+      "item_rect": [
+        -252.44719214027293,
+        -11.720089408534704,
+        -161.73819250648387,
+        -2.6946892467915404
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e6a2",
+      "parent_chain": [
+        "u15e6a2"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/14/140_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.298874936098116,
+        -329.4234810207272,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -208.92023089473042 326.72879177393565",
+      "transform_chain": [
+        "1 0 0 1 -208.92023089473042 326.72879177393565",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -208.92023089473042,
+      "y_pos": 326.72879177393565,
+      "item_rect": [
+        -147.6213559586323,
+        -11.720089408534704,
+        -56.912356324843245,
+        -2.6946892467915404
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e6da",
+      "parent_chain": [
+        "u15e6da"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/13/130_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4486809108639,
+        61.29887493609817,
+        -329.42368129233364,
+        152.00787456988724
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.2276745135049 375.50608784022336",
+      "transform_chain": [
+        "1 0 0 1 -628.2276745135049 375.50608784022336",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.2276745135049,
+      "y_pos": 375.50608784022336,
+      "item_rect": [
+        -566.9287995774067,
+        37.057406929359445,
+        -476.21979994361766,
+        46.08240654788972
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e762",
+      "parent_chain": [
+        "u15e762"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.648687092209,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/13/131_00_00_001.eps",
+      "geometric_bounds": [
+        -338.448431048193,
+        61.2993250703755,
+        -329.42393115500454,
+        152.00742443560986
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.402262536332 375.50583797754894",
+      "transform_chain": [
+        "1 0 0 1 -523.402262536332 375.50583797754894",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.402262536332,
+      "y_pos": 375.50583797754894,
+      "item_rect": [
+        -462.10293746595653,
+        37.05740692935592,
+        -371.39483810072215,
+        46.0819068225444
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e799",
+      "parent_chain": [
+        "u15e799"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.5952330328873,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/13/136_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4491310451412,
+        61.29932507037546,
+        -329.42323115805624,
+        152.00742443560983
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -418.577067223832 375.50653797449706",
+      "transform_chain": [
+        "1 0 0 1 -418.577067223832 375.50653797449706",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -418.577067223832,
+      "y_pos": 375.50653797449706,
+      "item_rect": [
+        -357.27774215345653,
+        37.057406929355864,
+        -266.56964278822215,
+        46.083306816440825
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e7d0",
+      "parent_chain": [
+        "u15e7d0"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.7222238183604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/13/135_00_00_001.eps",
+      "geometric_bounds": [
+        -338.6075811717892,
+        61.29887493609811,
+        -329.26478103140835,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -313.7514076525429 375.6649881011449",
+      "transform_chain": [
+        "1 0 0 1 -313.7514076525429 375.6649881011449",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -313.7514076525429,
+      "y_pos": 375.6649881011449,
+      "item_rect": [
+        -252.4525327164448,
+        37.05740692935569,
+        -161.74353308265574,
+        46.40020706973655
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e806",
+      "parent_chain": [
+        "u15e806"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 847.4760545123718,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/13/132_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.298874936098116,
+        -329.4234810207272,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -208.92554095332417 375.5062881118263",
+      "transform_chain": [
+        "1 0 0 1 -208.92554095332417 375.5062881118263",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -208.92554095332417,
+      "y_pos": 375.5062881118263,
+      "item_rect": [
+        -147.62666601722606,
+        37.05740692935592,
+        -56.917666383436995,
+        46.082807091099085
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e83d",
+      "parent_chain": [
+        "u15e83d"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/13/137_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44913104514126,
+        61.29932507037551,
+        -329.4232311580563,
+        152.0074244356099
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.2281235135049 406.0463939315283",
+      "transform_chain": [
+        "1 0 0 1 -628.2281235135049 406.0463939315283",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.2281235135049,
+      "y_pos": 406.0463939315283,
+      "item_rect": [
+        -566.9287984431294,
+        67.59726288638706,
+        -476.220699077895,
+        76.62316277347202
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e877",
+      "parent_chain": [
+        "u15e877"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.7222238183604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/13/133_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.29887493609806,
+        -329.4234810207272,
+        152.00787456988712
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.4024849230508 406.04614406885753",
+      "transform_chain": [
+        "1 0 0 1 -523.4024849230508 406.04614406885753",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.4024849230508,
+      "y_pos": 406.04614406885753,
+      "item_rect": [
+        -462.10360998695273,
+        67.59726288638717,
+        -371.39461035316367,
+        76.62266304813033
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e8af",
+      "parent_chain": [
+        "u15e8af"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/13/134_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.298874936098116,
+        -329.4234810207272,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -418.576618223832 406.04614406885753",
+      "transform_chain": [
+        "1 0 0 1 -418.576618223832 406.04614406885753",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -418.576618223832,
+      "y_pos": 406.04614406885753,
+      "item_rect": [
+        -357.27774328773387,
+        67.59726288638717,
+        -266.5687436539448,
+        76.62266304813033
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e8e7",
+      "parent_chain": [
+        "u15e8e7"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/11/115_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4486809108639,
+        61.298874936098116,
+        -329.42368129233364,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -313.7507362658242 406.0459437972546",
+      "transform_chain": [
+        "1 0 0 1 -313.7507362658242 406.0459437972546",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -313.7507362658242,
+      "y_pos": 406.0459437972546,
+      "item_rect": [
+        -252.45186132972606,
+        67.5972628863907,
+        -161.742861695937,
+        76.62226250492097
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e91f",
+      "parent_chain": [
+        "u15e91f"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.648687092209,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/14/141_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4486809108639,
+        61.29837521075632,
+        -329.42368129233364,
+        152.00837429522898
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -208.92440208418355 406.0459437972546",
+      "transform_chain": [
+        "1 0 0 1 -208.92440208418355 406.0459437972546",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -208.92440208418355,
+      "y_pos": 406.0459437972546,
+      "item_rect": [
+        -147.62602687342724,
+        67.5972628863907,
+        -56.91602778895458,
+        76.62226250492097
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e956",
+      "parent_chain": [
+        "u15e956"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6577071342472,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/16/162_00_00_001.eps",
+      "geometric_bounds": [
+        -338.3981309268857,
+        61.250523648256255,
+        -329.47423127631197,
+        152.05622585772892
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.1793225135049 436.5352802878857",
+      "transform_chain": [
+        "1 0 0 1 -628.1793225135049 436.5352802878857",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.1793225135049,
+      "y_pos": 436.5352802878857,
+      "item_rect": [
+        -566.9287988652486,
+        98.13714936100001,
+        -476.12309665577595,
+        107.06104901157374
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e98c",
+      "parent_chain": [
+        "u15e98c"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 810.3409742172153,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/1/16/163_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4449811313534,
+        61.25052364825626,
+        -329.42738107184414,
+        152.05622585772892
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.2567513312539 436.58213049234985",
+      "transform_chain": [
+        "1 0 0 1 -523.2567513312539 436.58213049234985",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.2567513312539,
+      "y_pos": 436.58213049234985,
+      "item_rect": [
+        -462.00622768299763,
+        98.13714936099643,
+        -371.200525473525,
+        107.15474942050571
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e9c2",
+      "parent_chain": [
+        "u15e9c2"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.8495056479223,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/28/285_00_00_001.eps",
+      "geometric_bounds": [
+        -338.0333810184384,
+        61.29912289142039,
+        -329.8389811847592,
+        152.00762661456494
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -418.382789685746 436.1705303794348",
+      "transform_chain": [
+        "1 0 0 1 -418.382789685746 436.1705303794348",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -418.382789685746,
+      "y_pos": 436.1705303794348,
+      "item_rect": [
+        -357.0836667943256,
+        98.13714936099643,
+        -266.3751630711811,
+        106.33154919467563
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e9f9",
+      "parent_chain": [
+        "u15e9f9"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 743.3017478222246,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/28/286_00_00_001.eps",
+      "geometric_bounds": [
+        -338.0377812717343,
+        61.29932507037547,
+        -329.8345809314633,
+        152.00742443560983
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -313.5576122677773 436.17493063273434",
+      "transform_chain": [
+        "1 0 0 1 -313.5576122677773 436.17493063273434",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -313.5576122677773,
+      "y_pos": 436.17493063273434,
+      "item_rect": [
+        -252.25828719740184,
+        98.13714936100007,
+        -161.55018783216747,
+        106.34034970127107
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ea30",
+      "parent_chain": [
+        "u15ea30"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 744.096711578226,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/238_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4459810588741,
+        61.54932507037546,
+        -329.42638114432333,
+        151.75742443560983
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -208.98244547285532 436.5831304198706",
+      "transform_chain": [
+        "1 0 0 1 -208.98244547285532 436.5831304198706",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -208.98244547285532,
+      "y_pos": 436.5831304198706,
+      "item_rect": [
+        -147.43312040247986,
+        98.13714936099649,
+        -57.22502103724548,
+        107.15674927554727
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ea66",
+      "parent_chain": [
+        "u15ea66"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 813.6409653264564,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/23/239_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44598105887417,
+        61.5493250703754,
+        -329.4263811443234,
+        151.75742443560978
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.4781215135048 467.12298637690185",
+      "transform_chain": [
+        "1 0 0 1 -628.4781215135048 467.12298637690185",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.4781215135048,
+      "y_pos": 467.12298637690185,
+      "item_rect": [
+        -566.9287964431294,
+        128.67700531802768,
+        -476.720697077895,
+        137.69660523257846
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ea9d",
+      "parent_chain": [
+        "u15ea9d"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 813.6409653264564,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/240_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4491310451412,
+        61.29887493609806,
+        -329.42323115805624,
+        152.00787456988712
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.4024849230508 467.12613636316894",
+      "transform_chain": [
+        "1 0 0 1 -523.4024849230508 467.12613636316894",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.4024849230508,
+      "y_pos": 467.12613636316894,
+      "item_rect": [
+        -462.10360998695273,
+        128.67700531802774,
+        -371.39461035316367,
+        137.7029052051127
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ead8",
+      "parent_chain": [
+        "u15ead8"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.7303495522065,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/241_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4491310451412,
+        61.29887493609811,
+        -329.42323115805624,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -418.576618223832 467.12613636316894",
+      "transform_chain": [
+        "1 0 0 1 -418.576618223832 467.12613636316894",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -418.576618223832,
+      "y_pos": 467.12613636316894,
+      "item_rect": [
+        -357.27774328773387,
+        128.67700531802774,
+        -266.5687436539448,
+        137.7029052051127
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15eb20",
+      "parent_chain": [
+        "u15eb20"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.7303495522065,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/26/267_00_00_001.eps",
+      "geometric_bounds": [
+        -338.05338099936495,
+        61.39747341632278,
+        -329.8189812038327,
+        151.90927608966263
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.3262705135048 515.5079131728651",
+      "transform_chain": [
+        "1 0 0 1 -628.3262705135048 515.5079131728651",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.3262705135048,
+      "y_pos": 515.5079131728651,
+      "item_rect": [
+        -566.928797097182,
+        177.45453217350013,
+        -476.4169944238422,
+        185.68893196903235
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15eb87",
+      "parent_chain": [
+        "u15eb87"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 745.3103694266028,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/246_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4435310695553,
+        61.29887493609806,
+        -329.42883113364223,
+        152.00787456988712
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.4024849230508 515.8980632430516",
+      "transform_chain": [
+        "1 0 0 1 -523.4024849230508 515.8980632430516",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.4024849230508,
+      "y_pos": 515.8980632430516,
+      "item_rect": [
+        -462.10360998695273,
+        177.45453217349632,
+        -371.39461035316367,
+        186.4692321094094
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ebbf",
+      "parent_chain": [
+        "u15ebbf"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 817.7144131854584,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/249_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44303086737636,
+        61.29887493609811,
+        -329.4293313358212,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -418.576618223832 515.8975630408764",
+      "transform_chain": [
+        "1 0 0 1 -418.576618223832 515.8975630408764",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -418.576618223832,
+      "y_pos": 515.8975630408764,
+      "item_rect": [
+        -357.27774328773387,
+        177.45453217350007,
+        -266.5687436539448,
+        186.46823170505525
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ebf5",
+      "parent_chain": [
+        "u15ebf5"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 817.6236675069231,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/25/250_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4440312717343,
+        61.29887493609812,
+        -329.4283309314633,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -313.7507362658242 515.8985634452343",
+      "transform_chain": [
+        "1 0 0 1 -313.7507362658242 515.8985634452343",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -313.7507362658242,
+      "y_pos": 515.8985634452343,
+      "item_rect": [
+        -252.45186132972606,
+        177.45453217350007,
+        -161.742861695937,
+        186.47023251377107
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ec2c",
+      "parent_chain": [
+        "u15ec2c"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 817.8051588639937,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/26/268_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.299325070375474,
+        -329.4234810207272,
+        152.00742443560986
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -208.92534908418355 515.9034133559669",
+      "transform_chain": [
+        "1 0 0 1 -208.92534908418355 515.9034133559669",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -208.92534908418355,
+      "y_pos": 515.9034133559669,
+      "item_rect": [
+        -147.6260240138081,
+        177.45453217349655,
+        -56.91792464857369,
+        186.4799323352397
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ec62",
+      "parent_chain": [
+        "u15ec62"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6768946824016,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/247_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44888118247036,
+        61.29887493609817,
+        -329.4234810207272,
+        152.00787456988724
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.2276745135049 546.4432693129982",
+      "transform_chain": [
+        "1 0 0 1 -628.2276745135049 546.4432693129982",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.2276745135049,
+      "y_pos": 546.4432693129982,
+      "item_rect": [
+        -566.9287995774067,
+        207.9943881305278,
+        -476.21979994361766,
+        217.01978829227096
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ec9a",
+      "parent_chain": [
+        "u15ec9a"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.6850199663604,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/26/266_00_00_001.eps",
+      "geometric_bounds": [
+        -338.60808089713095,
+        61.29887493609817,
+        -329.2642813060665,
+        152.00787456988724
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.2276745135049 595.3799348479748",
+      "transform_chain": [
+        "1 0 0 1 -628.2276745135049 595.3799348479748",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.2276745135049,
+      "y_pos": 595.3799348479748,
+      "item_rect": [
+        -566.9287995774067,
+        256.7718539508439,
+        -476.21979994361766,
+        266.11565354190833
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ed00",
+      "parent_chain": [
+        "u15ed00"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 847.5667136840639,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/22/223_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4449811313534,
+        61.299122891420446,
+        -329.42738107184414,
+        152.00762661456497
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -523.402061536332 595.2168350821936",
+      "transform_chain": [
+        "1 0 0 1 -523.402061536332 595.2168350821936",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -523.402061536332,
+      "y_pos": 595.2168350821936,
+      "item_rect": [
+        -462.10293864491155,
+        256.7718539508402,
+        -371.394434921767,
+        265.78945401034946
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ed36",
+      "parent_chain": [
+        "u15ed36"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 817.9730085718256,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/24/248_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4430308673764,
+        61.29932507037546,
+        -329.42933133582125,
+        152.00742443560983
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -418.57688411836324 595.2148848182202",
+      "transform_chain": [
+        "1 0 0 1 -418.57688411836324 595.2148848182202",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -418.57688411836324,
+      "y_pos": 595.2148848182202,
+      "item_rect": [
+        -357.2775590479878,
+        256.77185395084376,
+        -266.5694596827534,
+        265.78555348239894
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ed6d",
+      "parent_chain": [
+        "u15ed6d"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 817.6155527566734,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/2/27/276_00_00_001.eps",
+      "geometric_bounds": [
+        -338.44303086737636,
+        61.299573025697725,
+        -329.4293313358212,
+        152.00717648028757
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -313.7519215470741 595.2148848182202",
+      "transform_chain": [
+        "1 0 0 1 -313.7519215470741 595.2148848182202",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -313.7519215470741,
+      "y_pos": 595.2148848182202,
+      "item_rect": [
+        -252.4523485213764,
+        256.7718539508438,
+        -161.74474506678655,
+        265.785553482399
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15eda7",
+      "parent_chain": [
+        "u15eda7"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 817.6110827671291,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/45/450_00_00_001.eps",
+      "geometric_bounds": [
+        -338.4479313228512,
+        61.298874936098116,
+        -329.42443088034634,
+        152.00787456988718
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -208.9260597521523 595.219785273695",
+      "transform_chain": [
+        "1 0 0 1 -208.9260597521523 595.219785273695",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -208.9260597521523,
+      "y_pos": 595.219785273695,
+      "item_rect": [
+        -147.62718481605418,
+        256.7718539508438,
+        -56.91818518226512,
+        265.7953543933487
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15eddf",
+      "parent_chain": [
+        "u15eddf"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 818.5126983346709,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/4/45/452_00_00_001.eps",
+      "geometric_bounds": [
+        -338.32978108862886,
+        61.29912289142044,
+        -329.5425811145688,
+        152.00762661456497
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -628.2279225135048 625.6414909965002",
+      "transform_chain": [
+        "1 0 0 1 -628.2279225135048 625.6414909965002",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -628.2279225135048,
+      "y_pos": 625.6414909965002,
+      "item_rect": [
+        -566.9287996220844,
+        287.3117099078714,
+        -476.22029589893987,
+        296.09890988193143
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15ee18",
+      "parent_chain": [
+        "u15ee18"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 797.0737615630424,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    },
+    {
+      "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/F/FI/FINE-CODIGOS_00_00_001.eps",
+      "geometric_bounds": [
+        -410.6489858352361,
+        423.77985108752557,
+        -239.1738881789861,
+        619.3697558726819
+      ],
+      "bounds_source": "PathPointArray.Anchor",
+      "item_transform": "1 0 0 1 -676.0632956216626 71.90883229096221",
+      "transform_chain": [
+        "1 0 0 1 -676.0632956216626 71.90883229096221",
+        "1 0 0 1 0 17661.259842493713"
+      ],
+      "x_pos": -676.0632956216626,
+      "y_pos": 71.90883229096221,
+      "item_rect": [
+        -252.28344453413706,
+        -338.7401535442739,
+        -56.6935397489807,
+        -167.26505588802388
+      ],
+      "element_type": "Rectangle",
+      "container_type": "Rectangle",
+      "container_self": "u15e2a0",
+      "parent_chain": [
+        "u15e2a0"
+      ],
+      "from_master": false,
+      "assigned_page": "36",
+      "assigned_page_index": 0,
+      "overlap_area": 33538.79802361133,
+      "overlap_ratio": 1.0,
+      "ambiguous": false
+    }
+  ],
+  "styles": {
+    "paragraph_styles": {
+      "ParagraphStyle/$ID/[No paragraph style]": {
+        "Name": "$ID/[No paragraph style]",
+        "Self": "ParagraphStyle/$ID/[No paragraph style]",
+        "FontStyle": "Regular",
+        "PointSize": "12",
+        "Justification": "LeftAlign",
+        "Leading": "Auto",
+        "TabList": "\n\t\t\t\t",
+        "AppliedFont": "Minion Pro",
+        "RuleAboveColor": "Text Color",
+        "RuleBelowColor": "Text Color",
+        "RuleAboveType": "StrokeStyle/$ID/Solid",
+        "RuleBelowType": "StrokeStyle/$ID/Solid",
+        "BalanceRaggedLines": "NoBalancing",
+        "RuleAboveGapColor": "Swatch/None",
+        "RuleBelowGapColor": "Swatch/None",
+        "UnderlineColor": "Text Color",
+        "UnderlineGapColor": "Swatch/None",
+        "UnderlineType": "StrokeStyle/$ID/Solid",
+        "StrikeThroughColor": "Text Color",
+        "StrikeThroughGapColor": "Swatch/None",
+        "StrikeThroughType": "StrokeStyle/$ID/Solid",
+        "SpanSplitColumnCount": "All",
+        "ParagraphShadingColor": "Color/C=100 M=0 Y=0 K=0",
+        "ParagraphBorderColor": "Color/Black",
+        "ParagraphBorderGapColor": "Swatch/None",
+        "ParagraphBorderType": "StrokeStyle/$ID/Solid",
+        "Mojikumi": "Nothing",
+        "KinsokuSet": "Nothing",
+        "RubyFont": "$ID/",
+        "RubyFontStyle": "Nothing",
+        "RubyFill": "Text Color",
+        "RubyStroke": "Text Color",
+        "KentenFont": "$ID/",
+        "KentenFontStyle": "Nothing",
+        "KentenFillColor": "Text Color",
+        "KentenStrokeColor": "Text Color",
+        "BulletChar": "",
+        "NumberingFormat": "1, 2, 3, 4...",
+        "BulletsFont": "$ID/",
+        "BulletsFontStyle": "Nothing",
+        "AppliedNumberingList": "NumberingList/$ID/[Default]",
+        "NumberingRestartPolicies": "",
+        "BulletsCharacterStyle": "CharacterStyle/$ID/[No character style]",
+        "NumberingCharacterStyle": "CharacterStyle/$ID/[No character style]",
+        "SameParaStyleSpacing": "SetIgnore"
+      },
+      "ParagraphStyle/$ID/NormalParagraphStyle": {
+        "Name": "$ID/NormalParagraphStyle",
+        "Self": "ParagraphStyle/$ID/NormalParagraphStyle",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing"
+      },
+      "ParagraphStyle/Enc_10_der": {
+        "Name": "Enc_10_der",
+        "Self": "ParagraphStyle/Enc_10_der",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Enc_14": {
+        "Name": "Enc_14",
+        "Self": "ParagraphStyle/Enc_14",
+        "PointSize": "14",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Enc_14_gris70": {
+        "Name": "Enc_14_gris70",
+        "Self": "ParagraphStyle/Enc_14_gris70",
+        "PointSize": "14",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Enc_14_MC": {
+        "Name": "Enc_14_MC",
+        "Self": "ParagraphStyle/Enc_14_MC",
+        "PointSize": "14",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Ind_10": {
+        "Name": "Ind_10",
+        "Self": "ParagraphStyle/Ind_10",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Tit _12": {
+        "Name": "Tit _12",
+        "Self": "ParagraphStyle/Tit _12",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Tit_8": {
+        "Name": "Tit_8",
+        "Self": "ParagraphStyle/Tit_8",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt _10_Der": {
+        "Name": "Txt _10_Der",
+        "Self": "ParagraphStyle/Txt _10_Der",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_6_Cen_cota": {
+        "Name": "Txt_6_Cen_cota",
+        "Self": "ParagraphStyle/Txt_6_Cen_cota",
+        "PointSize": "6",
+        "Justification": "CenterAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "7",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_6_Izq": {
+        "Name": "Txt_6_Izq",
+        "Self": "ParagraphStyle/Txt_6_Izq",
+        "PointSize": "6",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "7",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_6_Izq_cota": {
+        "Name": "Txt_6_Izq_cota",
+        "Self": "ParagraphStyle/Txt_6_Izq_cota",
+        "PointSize": "6",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "7",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_6_Leyenda Gráficos": {
+        "Name": "Txt_6_Leyenda Gráficos",
+        "Self": "ParagraphStyle/Txt_6_Leyenda Gráficos",
+        "PointSize": "6",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "7",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Der": {
+        "Name": "Txt_7_Der",
+        "Self": "ParagraphStyle/Txt_7_Der",
+        "PointSize": "7",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Izq": {
+        "Name": "Txt_7_Izq",
+        "Self": "ParagraphStyle/Txt_7_Izq",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Izq_Salto antes": {
+        "Name": "Txt_7_Izq_Salto antes",
+        "Self": "ParagraphStyle/Txt_7_Izq_Salto antes",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Izq_var": {
+        "Name": "Txt_7_Izq_var",
+        "Self": "ParagraphStyle/Txt_7_Izq_var",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_Jus": {
+        "Name": "Txt_7_Jus",
+        "Self": "ParagraphStyle/Txt_7_Jus",
+        "PointSize": "7",
+        "Justification": "LeftJustified",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_matriz_3tab": {
+        "Name": "Txt_7_matriz_3tab",
+        "Self": "ParagraphStyle/Txt_7_matriz_3tab",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_7_tabla_matriz": {
+        "Name": "Txt_7_tabla_matriz",
+        "Self": "ParagraphStyle/Txt_7_tabla_matriz",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_acabados": {
+        "Name": "Txt_8_acabados",
+        "Self": "ParagraphStyle/Txt_8_acabados",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Der": {
+        "Name": "Txt_8_Der",
+        "Self": "ParagraphStyle/Txt_8_Der",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9": {
+        "Name": "Txt_8_Der_tab_0_9",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9_ANTIGUO": {
+        "Name": "Txt_8_Der_tab_0_9_ANTIGUO",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9_ANTIGUO",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9_numerico_Mano": {
+        "Name": "Txt_8_Der_tab_0_9_numerico_Mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9_numerico_Mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9_sin_mano": {
+        "Name": "Txt_8_Der_tab_0_9_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_0_9_sin_mano_ANTIGUO": {
+        "Name": "Txt_8_Der_tab_0_9_sin_mano_ANTIGUO",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_0_9_sin_mano_ANTIGUO",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_3": {
+        "Name": "Txt_8_Der_tab_1_3",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_3",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_3_2medidas_SM": {
+        "Name": "Txt_8_Der_tab_1_3_2medidas_SM",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_3_2medidas_SM",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_3_sin_mano": {
+        "Name": "Txt_8_Der_tab_1_3_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_3_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_5": {
+        "Name": "Txt_8_Der_tab_1_5",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_5",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_5_C": {
+        "Name": "Txt_8_Der_tab_1_5_C",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_5_C",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_5_numerico": {
+        "Name": "Txt_8_Der_tab_1_5_numerico",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_5_numerico",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_5_sin_mano": {
+        "Name": "Txt_8_Der_tab_1_5_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_5_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_9": {
+        "Name": "Txt_8_Der_tab_1_9",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_9",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_9_numerico": {
+        "Name": "Txt_8_Der_tab_1_9_numerico",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_9_numerico",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_9_numerico_series_2_lineas": {
+        "Name": "Txt_8_Der_tab_1_9_numerico_series_2_lineas",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_9_numerico_series_2_lineas",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_1_9_sin_mano": {
+        "Name": "Txt_8_Der_tab_1_9_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_1_9_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_precio": {
+        "Name": "Txt_8_Der_tab_precio",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_precio",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_Precio_medidas": {
+        "Name": "Txt_8_Der_tab_Precio_medidas",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_Precio_medidas_numerico": {
+        "Name": "Txt_8_Der_tab_Precio_medidas_numerico",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_Precio_medidas_numerico",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_precio_numerico": {
+        "Name": "Txt_8_Der_tab_precio_numerico",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_precio_numerico",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_tab_precio_sin_mano": {
+        "Name": "Txt_8_Der_tab_precio_sin_mano",
+        "Self": "ParagraphStyle/Txt_8_Der_tab_precio_sin_mano",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Der_Tiradores": {
+        "Name": "Txt_8_Der_Tiradores",
+        "Self": "ParagraphStyle/Txt_8_Der_Tiradores",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_esp": {
+        "Name": "Txt_8_esp",
+        "Self": "ParagraphStyle/Txt_8_esp",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_espec_tit": {
+        "Name": "Txt_8_espec_tit",
+        "Self": "ParagraphStyle/Txt_8_espec_tit",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t",
+        "SpanSplitColumnCount": "2"
+      },
+      "ParagraphStyle/Txt_8_Izq": {
+        "Name": "Txt_8_Izq",
+        "Self": "ParagraphStyle/Txt_8_Izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_2tab_cod": {
+        "Name": "Txt_8_Izq_2tab_cod",
+        "Self": "ParagraphStyle/Txt_8_Izq_2tab_cod",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_C1_esp": {
+        "Name": "Txt_8_Izq_C1_esp",
+        "Self": "ParagraphStyle/Txt_8_Izq_C1_esp",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_indice": {
+        "Name": "Txt_8_Izq_indice",
+        "Self": "ParagraphStyle/Txt_8_Izq_indice",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_indice_variantes": {
+        "Name": "Txt_8_Izq_indice_variantes",
+        "Self": "ParagraphStyle/Txt_8_Izq_indice_variantes",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_Inf_cab_dib": {
+        "Name": "Txt_8_Izq_Inf_cab_dib",
+        "Self": "ParagraphStyle/Txt_8_Izq_Inf_cab_dib",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_Matriz_series": {
+        "Name": "Txt_8_Izq_Matriz_series",
+        "Self": "ParagraphStyle/Txt_8_Izq_Matriz_series",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Izq_numerico_gris": {
+        "Name": "Txt_8_Izq_numerico_gris",
+        "Self": "ParagraphStyle/Txt_8_Izq_numerico_gris",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_8_Izq_tab_colores": {
+        "Name": "Txt_8_Izq_tab_colores",
+        "Self": "ParagraphStyle/Txt_8_Izq_tab_colores",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_Var": {
+        "Name": "Txt_8_Izq_Var",
+        "Self": "ParagraphStyle/Txt_8_Izq_Var",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_var_incomp": {
+        "Name": "Txt_8_Izq_var_incomp",
+        "Self": "ParagraphStyle/Txt_8_Izq_var_incomp",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "18",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Izq_Vertical": {
+        "Name": "Txt_8_Izq_Vertical",
+        "Self": "ParagraphStyle/Txt_8_Izq_Vertical",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "24",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Jus": {
+        "Name": "Txt_8_Jus",
+        "Self": "ParagraphStyle/Txt_8_Jus",
+        "PointSize": "8",
+        "Justification": "LeftJustified",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Jus_Salto": {
+        "Name": "Txt_8_Jus_Salto",
+        "Self": "ParagraphStyle/Txt_8_Jus_Salto",
+        "PointSize": "8",
+        "Justification": "LeftJustified",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_Listado_Viñeta": {
+        "Name": "Txt_8_Listado_Viñeta",
+        "Self": "ParagraphStyle/Txt_8_Listado_Viñeta",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tabla_contenidos": {
+        "Name": "Txt_8_tabla_contenidos",
+        "Self": "ParagraphStyle/Txt_8_tabla_contenidos",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_acabados_2C": {
+        "Name": "Txt_8_tablas_acabados_2C",
+        "Self": "ParagraphStyle/Txt_8_tablas_acabados_2C",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_asignación_color_5tab": {
+        "Name": "Txt_8_tablas_asignación_color_5tab",
+        "Self": "ParagraphStyle/Txt_8_tablas_asignación_color_5tab",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "11",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_asignación_var_9": {
+        "Name": "Txt_8_tablas_asignación_var_9",
+        "Self": "ParagraphStyle/Txt_8_tablas_asignación_var_9",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_asignación_var_22": {
+        "Name": "Txt_8_tablas_asignación_var_22",
+        "Self": "ParagraphStyle/Txt_8_tablas_asignación_var_22",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_2": {
+        "Name": "Txt_8_tablas_inf_2",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_2",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_2 _izq": {
+        "Name": "Txt_8_tablas_inf_2 _izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_2_Var": {
+        "Name": "Txt_8_tablas_inf_2_Var",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_2_Var",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_3": {
+        "Name": "Txt_8_tablas_inf_3",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_3",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_3_acabados": {
+        "Name": "Txt_8_tablas_inf_3_acabados",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_3_acabados",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_3_C1": {
+        "Name": "Txt_8_tablas_inf_3_C1",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_3_C1",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_3_izq": {
+        "Name": "Txt_8_tablas_inf_3_izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_3_izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_4": {
+        "Name": "Txt_8_tablas_inf_4",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_4",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_4_C1": {
+        "Name": "Txt_8_tablas_inf_4_C1",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_4_C1",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_4_C3": {
+        "Name": "Txt_8_tablas_inf_4_C3",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_4_C3",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_4_izq": {
+        "Name": "Txt_8_tablas_inf_4_izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_4_izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_5_izq": {
+        "Name": "Txt_8_tablas_inf_5_izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_5_izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_5_izq_campanas": {
+        "Name": "Txt_8_tablas_inf_5_izq_campanas",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_5_izq_campanas",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_6_izq": {
+        "Name": "Txt_8_tablas_inf_6_izq",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_6_izq",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_6_max_C1": {
+        "Name": "Txt_8_tablas_inf_6_max_C1",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_6_max_C1",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_8": {
+        "Name": "Txt_8_tablas_inf_8",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_8",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_inf_8_max_C2": {
+        "Name": "Txt_8_tablas_inf_8_max_C2",
+        "Self": "ParagraphStyle/Txt_8_tablas_inf_8_max_C2",
+        "PointSize": "8",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_Plat_2": {
+        "Name": "Txt_8_tablas_Plat_2",
+        "Self": "ParagraphStyle/Txt_8_tablas_Plat_2",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_3": {
+        "Name": "Txt_8_tablas_var_3",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_3",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_4": {
+        "Name": "Txt_8_tablas_var_4",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_4",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_6": {
+        "Name": "Txt_8_tablas_var_6",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_6",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_11": {
+        "Name": "Txt_8_tablas_var_11",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_11",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_8_tablas_var_11_V74": {
+        "Name": "Txt_8_tablas_var_11_V74",
+        "Self": "ParagraphStyle/Txt_8_tablas_var_11_V74",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_acabados_titulo": {
+        "Name": "Txt_9_acabados_titulo",
+        "Self": "ParagraphStyle/Txt_9_acabados_titulo",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_Der": {
+        "Name": "Txt_9_Der",
+        "Self": "ParagraphStyle/Txt_9_Der",
+        "PointSize": "9",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_Izq": {
+        "Name": "Txt_9_Izq",
+        "Self": "ParagraphStyle/Txt_9_Izq",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_Izq_Salto": {
+        "Name": "Txt_9_Izq_Salto",
+        "Self": "ParagraphStyle/Txt_9_Izq_Salto",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_9_Var": {
+        "Name": "Txt_9_Var",
+        "Self": "ParagraphStyle/Txt_9_Var",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_9_Var_Enc": {
+        "Name": "Txt_9_Var_Enc",
+        "Self": "ParagraphStyle/Txt_9_Var_Enc",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_0_9": {
+        "Name": "Txt_10_cab_0_9",
+        "Self": "ParagraphStyle/Txt_10_cab_0_9",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_1_5": {
+        "Name": "Txt_10_cab_1_5",
+        "Self": "ParagraphStyle/Txt_10_cab_1_5",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_1_5_C": {
+        "Name": "Txt_10_cab_1_5_C",
+        "Self": "ParagraphStyle/Txt_10_cab_1_5_C",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_1_9": {
+        "Name": "Txt_10_cab_1_9",
+        "Self": "ParagraphStyle/Txt_10_cab_1_9",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_esp": {
+        "Name": "Txt_10_cab_esp",
+        "Self": "ParagraphStyle/Txt_10_cab_esp",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_Precio_medida": {
+        "Name": "Txt_10_cab_Precio_medida",
+        "Self": "ParagraphStyle/Txt_10_cab_Precio_medida",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_precios2_0_9": {
+        "Name": "Txt_10_cab_precios2_0_9",
+        "Self": "ParagraphStyle/Txt_10_cab_precios2_0_9",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab_precios2_1_9": {
+        "Name": "Txt_10_cab_precios2_1_9",
+        "Self": "ParagraphStyle/Txt_10_cab_precios2_1_9",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_cab2_1_5": {
+        "Name": "Txt_10_cab2_1_5",
+        "Self": "ParagraphStyle/Txt_10_cab2_1_5",
+        "PointSize": "10",
+        "Justification": "RightAlign",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_Izq": {
+        "Name": "Txt_10_Izq",
+        "Self": "ParagraphStyle/Txt_10_Izq",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "12",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_Izq_cab_tab_colores": {
+        "Name": "Txt_10_Izq_cab_tab_colores",
+        "Self": "ParagraphStyle/Txt_10_Izq_cab_tab_colores",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_Izq_indice": {
+        "Name": "Txt_10_Izq_indice",
+        "Self": "ParagraphStyle/Txt_10_Izq_indice",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "AllNestedStyles": "\n\t\t\t\t\t"
+      },
+      "ParagraphStyle/Txt_10_Izq_indice_variantes": {
+        "Name": "Txt_10_Izq_indice_variantes",
+        "Self": "ParagraphStyle/Txt_10_Izq_indice_variantes",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "TabList": "\n\t\t\t\t\t",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Txt_10_Izq_Interlineado_9": {
+        "Name": "Txt_10_Izq_Interlineado_9",
+        "Self": "ParagraphStyle/Txt_10_Izq_Interlineado_9",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "ParagraphStyle/Texto - 7%3aTxt - 7 - Izq": {
+        "Name": "Texto - 7:Txt - 7 - Izq",
+        "Self": "ParagraphStyle/Texto - 7%3aTxt - 7 - Izq",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No paragraph style]",
+        "PreviewColor": "Nothing",
+        "Leading": "9",
+        "AppliedFont": "Univers 47 CondensedLight",
+        "ParagraphShadingColor": "Color/Black"
+      }
+    },
+    "character_styles": {
+      "CharacterStyle/$ID/[No character style]": {
+        "Name": "$ID/[No character style]",
+        "Self": "CharacterStyle/$ID/[No character style]"
+      },
+      "CharacterStyle/Txt_8_negro70": {
+        "Name": "Txt_8_negro70",
+        "Self": "CharacterStyle/Txt_8_negro70",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing"
+      },
+      "CharacterStyle/Txt_10": {
+        "Name": "Txt_10",
+        "Self": "CharacterStyle/Txt_10",
+        "FontStyle": "Regular",
+        "PointSize": "10",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_9": {
+        "Name": "Txt_9",
+        "Self": "CharacterStyle/Txt_9",
+        "FontStyle": "Regular",
+        "PointSize": "9",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_14": {
+        "Name": "Txt_14",
+        "Self": "CharacterStyle/Txt_14",
+        "FontStyle": "Regular",
+        "PointSize": "14",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_12": {
+        "Name": "Txt_12",
+        "Self": "CharacterStyle/Txt_12",
+        "FontStyle": "Regular",
+        "PointSize": "12",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_7": {
+        "Name": "Txt_7",
+        "Self": "CharacterStyle/Txt_7",
+        "FontStyle": "Regular",
+        "PointSize": "7",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_6": {
+        "Name": "Txt_6",
+        "Self": "CharacterStyle/Txt_6",
+        "FontStyle": "Regular",
+        "PointSize": "6",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      },
+      "CharacterStyle/Txt_8": {
+        "Name": "Txt_8",
+        "Self": "CharacterStyle/Txt_8",
+        "FontStyle": "Regular",
+        "PointSize": "8",
+        "BasedOn": "$ID/[No character style]",
+        "PreviewColor": "Nothing",
+        "AppliedFont": "Univers 47 CondensedLight"
+      }
+    }
+  },
+  "global_page_number": 33
+}

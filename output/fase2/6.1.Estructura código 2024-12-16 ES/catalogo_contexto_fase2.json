@@ -1,0 +1,352 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:32.646486",
+    "source_files": [
+      "page_1.json"
+    ],
+    "total_pages_input": 1,
+    "total_info_pages": 1,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "estructura_codigo": 1
+    },
+    "by_page_type": {
+      "other": 1
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "estructura_codigo",
+      "page_type": "other",
+      "titulo": "Estructura del código",
+      "texto_raw": "Estructura del código\nDefinición frentes / utilidades\nDimensiones\nDefinición familias\nDefinición frentes / utilidades\n\n-13\tPara combinar con frentes 1,3 cm\n-18\tPara combinar con frentes 1,8 cm\nC\tCajón\nG\tGaveta\nCI\tCajón interior\nGI\tGaveta interior\n2I\tCajón interior + gaveta interior\nDimensiones\nDefinición familias\n\nL\tLiving\nBC\tBajo cajonero\nB\tBajo de servicio\nBA\tBajo de servicio abatible\nBAH\tBajo de servicio abatible\n\tcon hueco\nBCH\tBajo cajonero con hueco\nBCI\tCajonero con frente inclinado\nBCS\tBajo cajonero suspendido\nBS\tBajo de servicio suspendido\nBAS\tBajo de servicio abatible\n\tsuspendido\nC\tColumna de servicio\nCS\tColumna de servicio suspendido\nCA13\tColumna abierto 1,3 cm\nCA18\tColumna abierto 1,8 cm\nCA13S\tColumna abierto 1,3 cm\n\tsuspendido\nCA18S\tColumna abierto 1,8 cm\n\tsuspendido\n6.3\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Estructura del código",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.45480314540447
+          },
+          {
+            "index": 1,
+            "text": "Definición frentes / utilidades",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 514.4409450469051,
+            "y_pos": -314.5965326654668
+          },
+          {
+            "index": 2,
+            "text": "Dimensiones",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 375.6603608698151,
+            "y_pos": -314.5965326654668
+          },
+          {
+            "index": 3,
+            "text": "Definición familias",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 234.09448818890127,
+            "y_pos": -314.5965326654668
+          },
+          {
+            "index": 4,
+            "text": "Definición frentes / utilidades",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 514.4409450469051,
+            "y_pos": -6.9115808832402195
+          },
+          {
+            "index": 5,
+            "text": "-13\tPara combinar con frentes 1,3 cm -18\tPara combinar con frentes 1,8 cm C\tCajón G\tGaveta CI\tCajón interior GI\tGaveta interior 2I\tCajón interior + gaveta interior",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod",
+            "x_pos": 514.4409450469051,
+            "y_pos": -6.9115808832402195
+          },
+          {
+            "index": 6,
+            "text": "Dimensiones",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 375.6603608698151,
+            "y_pos": -6.9115808832402195
+          },
+          {
+            "index": 7,
+            "text": "Definición familias",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 234.09448818890127,
+            "y_pos": -6.9115808832402195
+          },
+          {
+            "index": 8,
+            "text": "L\tLiving BC\tBajo cajonero B\tBajo de servicio BA\tBajo de servicio abatible BAH\tBajo de servicio abatible \tcon hueco BCH\tBajo cajonero con hueco BCI\tCajonero con frente inclinado BCS\tBajo cajonero suspendido BS\tBajo de servicio suspendido BAS\tBajo de servicio abatible \tsuspendido C\tColumna de servicio CS\tColumna de servicio suspendido CA13\tColumna abierto 1,3 cm CA18\tColumna abierto 1,8 cm CA13S\tColumna abierto 1,3 cm \tsuspendido CA18S\tColumna abierto 1,8 cm \tsuspendido",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod",
+            "x_pos": 234.09448818890127,
+            "y_pos": -6.9115808832402195
+          },
+          {
+            "index": 9,
+            "text": "6.3",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425905
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 5,
+            "columns": [
+              "-13",
+              "Para combinar con frentes 1,3 cm -18",
+              "Para combinar con frentes 1,8 cm C",
+              "Cajón G",
+              "Gaveta CI",
+              "Cajón interior GI",
+              "Gaveta interior 2I",
+              "Cajón interior + gaveta interior"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "L",
+              "Living BC",
+              "Bajo cajonero B",
+              "Bajo de servicio BA",
+              "Bajo de servicio abatible BAH",
+              "Bajo de servicio abatible",
+              "con hueco BCH",
+              "Bajo cajonero con hueco BCI",
+              "Cajonero con frente inclinado BCS",
+              "Bajo cajonero suspendido BS",
+              "Bajo de servicio suspendido BAS",
+              "Bajo de servicio abatible",
+              "suspendido C",
+              "Columna de servicio CS",
+              "Columna de servicio suspendido CA13",
+              "Columna abierto 1,3 cm CA18",
+              "Columna abierto 1,8 cm CA13S",
+              "Columna abierto 1,3 cm",
+              "suspendido CA18S",
+              "Columna abierto 1,8 cm",
+              "suspendido"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP6-EJEMPLO-CODIGO1_ES_00_001.eps",
+            "basename": "CAP6-EJEMPLO-CODIGO1_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -310.17134520687114,
+              531.0709037780762,
+              -245.44664427913676
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP6-EJEMPLO-CODIGO2_ES_00_001.eps",
+            "basename": "CAP6-EJEMPLO-CODIGO2_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -227.0214352337266,
+              531.0709037780762,
+              -146.2421383587266
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP6-EJEMPLO-CODIGO3_ES_00_001.eps",
+            "basename": "CAP6-EJEMPLO-CODIGO3_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "3",
+            "item_rect": [
+              56.69291305541992,
+              -127.81692168392192,
+              547.8619194030762,
+              -58.551220389976606
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": {
+          "familias": [
+            {
+              "codigo": "L",
+              "descripcion": "Living"
+            },
+            {
+              "codigo": "BC",
+              "descripcion": "Bajo cajonero"
+            },
+            {
+              "codigo": "B",
+              "descripcion": "Bajo de servicio"
+            },
+            {
+              "codigo": "BA",
+              "descripcion": "Bajo de servicio abatible"
+            },
+            {
+              "codigo": "BAH",
+              "descripcion": "Bajo de servicio abatible con hueco"
+            },
+            {
+              "codigo": "BCH",
+              "descripcion": "Bajo cajonero con hueco"
+            },
+            {
+              "codigo": "BCI",
+              "descripcion": "Cajonero con frente inclinado"
+            },
+            {
+              "codigo": "BCS",
+              "descripcion": "Bajo cajonero suspendido"
+            },
+            {
+              "codigo": "BS",
+              "descripcion": "Bajo de servicio suspendido"
+            },
+            {
+              "codigo": "BAS",
+              "descripcion": "Bajo de servicio abatible suspendido"
+            },
+            {
+              "codigo": "C",
+              "descripcion": "Columna de servicio"
+            },
+            {
+              "codigo": "CS",
+              "descripcion": "Columna de servicio suspendido"
+            },
+            {
+              "codigo": "CA13",
+              "descripcion": "Columna abierto 1,3 cm"
+            },
+            {
+              "codigo": "CA18",
+              "descripcion": "Columna abierto 1,8 cm"
+            },
+            {
+              "codigo": "CA13S",
+              "descripcion": "Columna abierto 1,3 cm suspendido"
+            },
+            {
+              "codigo": "CA18S",
+              "descripcion": "Columna abierto 1,8 cm suspendido"
+            }
+          ],
+          "dimensiones_nicho": [],
+          "frentes_utilidades": [
+            {
+              "codigo": "C",
+              "descripcion": "Cajón"
+            },
+            {
+              "codigo": "G",
+              "descripcion": "Gaveta"
+            },
+            {
+              "codigo": "CI",
+              "descripcion": "Cajón interior"
+            },
+            {
+              "codigo": "GI",
+              "descripcion": "Gaveta interior"
+            },
+            {
+              "codigo": "2I",
+              "descripcion": "Cajón interior + gaveta interior"
+            }
+          ],
+          "eps_referencias": [
+            {
+              "basename": "CAP6-EJEMPLO-CODIGO1_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP6-EJEMPLO-CODIGO1_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "3",
+              "item_rect": [
+                56.69291305541992,
+                -310.17134520687114,
+                531.0709037780762,
+                -245.44664427913676
+              ]
+            },
+            {
+              "basename": "CAP6-EJEMPLO-CODIGO2_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP6-EJEMPLO-CODIGO2_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "3",
+              "item_rect": [
+                56.69291305541992,
+                -227.0214352337266,
+                531.0709037780762,
+                -146.2421383587266
+              ]
+            },
+            {
+              "basename": "CAP6-EJEMPLO-CODIGO3_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP6-EJEMPLO-CODIGO3_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "3",
+              "item_rect": [
+                56.69291305541992,
+                -127.81692168392192,
+                547.8619194030762,
+                -58.551220389976606
+              ]
+            }
+          ]
+        },
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": true,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "6.1.Estructura código 2024-12-16 ES.idml",
+        "page_number": "6.3",
+        "global_page_number": 1,
+        "spread_index": 16,
+        "page_index": 0
+      }
+    }
+  ]
+}

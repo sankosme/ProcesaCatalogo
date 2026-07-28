@@ -1,0 +1,23 @@
+{
+  "phase": "fase3",
+  "generated_at": "2026-03-04T12:47:25.114779",
+  "input_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase2",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase3",
+  "if_exists_policy": "backup",
+  "stats": {
+    "total_lotes": 32,
+    "total_sections": 200,
+    "total_modules": 2097,
+    "total_configurations": 2195,
+    "total_variantes": 9141,
+    "total_context_entries": 413,
+    "total_semantic_modules": 2097
+  },
+  "files": {
+    "catalog": "catalogo_global.json",
+    "modules_index": "modulos_index.jsonl",
+    "context_index": "contexto_index.jsonl",
+    "semantic_modules": "modulos_semanticos.jsonl",
+    "lookup": "lookup.json"
+  }
+}

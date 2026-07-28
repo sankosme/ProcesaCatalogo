@@ -1,0 +1,17 @@
+{
+  "phase": "fase1",
+  "generated_at": "2026-03-03T11:03:12.010174",
+  "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+  "source_idml_path": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\imdl_modulos\\C3.Variantes 2024-12-18 ES.idml",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1_rebuild\\C3.Variantes 2024-12-18 ES",
+  "legacy_graphics_filter": false,
+  "if_exists_policy": "overwrite",
+  "stats": {
+    "total_pages": 15,
+    "total_files": 1
+  },
+  "files": {
+    "page_mapping": "page_mapping_idml.json",
+    "pages_pattern": "page_<n>.json"
+  }
+}

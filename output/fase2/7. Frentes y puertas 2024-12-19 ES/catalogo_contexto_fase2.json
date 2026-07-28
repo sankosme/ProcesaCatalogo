@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:34.348438",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json",
+      "page_18.json",
+      "page_19.json",
+      "page_20.json",
+      "page_21.json",
+      "page_22.json",
+      "page_23.json",
+      "page_24.json",
+      "page_25.json",
+      "page_26.json",
+      "page_27.json",
+      "page_28.json",
+      "page_29.json",
+      "page_30.json",
+      "page_31.json",
+      "page_32.json",
+      "page_33.json",
+      "page_34.json",
+      "page_35.json",
+      "page_36.json",
+      "page_37.json",
+      "page_38.json",
+      "page_39.json",
+      "page_40.json",
+      "page_41.json"
+    ],
+    "total_pages_input": 41,
+    "total_info_pages": 1,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "funcionamiento": 1
+    },
+    "by_page_type": {
+      "other": 1
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Frentes y puertas",
+      "texto_raw": "Frentes y puertas\n7.2\nFrentes y puertas con herrajes\nSe envían con paragolpes y mecanizados para colocar las bisagras, tiradores o herrajes específicos.\nIncluyen tirador en las plataformas que lo incorporan (A, B y F).\nFrentes\nLos frentes de cajón incluyen las piezas de unión del frente al cajón.\nLos frentes extraíbles para módulo bajo botellero, módulo con mesa extraíble y módulo con carro extraíble no incluyen ningún herraje.\nLos frentes fijos de los bajos portahornos de las plataformas D, E y F, deben pedirse como frentes sin herrajes. Consultar la medida necesaria en págs. 1.7 a 1.9.\nPuertas\nLas puertas de apertura lateral incluyen las bisagras específicas de la plataforma, serie y módulo al que pertenecen así como las tapas y las bases de bisagra.\nLas puertas de apertura abatible, elevable, plegable y basculante incluyen las piezas de unión del frente al herraje.\nLas puertas para columna escamoteable incluyen un tensor.\nEn el caso de puertas con V-62 o de las plataformas D, E y F pertenecientes a módulos de ancho > 70 cm, es necesario indicar “2 puertas” en la columna Observaciones.\nImportante\nPuertas para módulos con cuerpo 092 Grafeno o V-22 (CIC): es necesario indicar el color del cuerpo en la columna CIC1 para que los herrajes se envíen del color correspondiente.\nFrentes sin herrajes\nDisponible para plataforma A.\nSe envían sin tiradores, mecanizados, ni herrajes, excepto las puertas de H222 o H204, que incluyen un tensor.\nNo disponibles frentes sin herrajes de las series Vitrina.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Frentes y puertas",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.4558267674527
+          },
+          {
+            "index": 1,
+            "text": "7.2",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.2522834638009
+          },
+          {
+            "index": 2,
+            "text": "Frentes y puertas con herrajes",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -323.29521377126633
+          },
+          {
+            "index": 3,
+            "text": "Se envían con paragolpes y mecanizados para colocar las bisagras, tiradores o herrajes específicos. Incluyen tirador en las plataformas que lo incorporan (A, B y F).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -323.29521377126633
+          },
+          {
+            "index": 4,
+            "text": "Frentes",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -281.0873966936296
+          },
+          {
+            "index": 5,
+            "text": "Los frentes de cajón incluyen las piezas de unión del frente al cajón. Los frentes extraíbles para módulo bajo botellero, módulo con mesa extraíble y módulo con carro extraíble no incluyen ningún herraje.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -281.0873966936296
+          },
+          {
+            "index": 6,
+            "text": "Los frentes fijos de los bajos portahornos de las plataformas D, E y F, deben pedirse como frentes sin herrajes. Consultar la medida necesaria en págs. 1.7 a 1.9.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -206.92913402342595,
+            "y_pos": -281.0873966936296
+          },
+          {
+            "index": 7,
+            "text": "Puertas",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -220.8795796159929
+          },
+          {
+            "index": 8,
+            "text": "Las puertas de apertura lateral incluyen las bisagras específicas de la plataforma, serie y módulo al que pertenecen así como las tapas y las bases de bisagra. Las puertas de apertura abatible, elevable, plegable y basculante incluyen las piezas de unión del frente al herraje. Las puertas para columna escamoteable incluyen un tensor.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -220.8795796159929
+          },
+          {
+            "index": 9,
+            "text": "En el caso de puertas con V-62 o de las plataformas D, E y F pertenecientes a módulos de ancho > 70 cm, es necesario indicar “2 puertas” en la columna Observaciones.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -206.92913402342595,
+            "y_pos": -220.8795796159929
+          },
+          {
+            "index": 10,
+            "text": "Importante",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -151.6717701677507
+          },
+          {
+            "index": 11,
+            "text": "Puertas para módulos con cuerpo 092 Grafeno o V-22 (CIC): es necesario indicar el color del cuerpo en la columna CIC1 para que los herrajes se envíen del color correspondiente.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -151.6717701677507
+          },
+          {
+            "index": 12,
+            "text": "Frentes sin herrajes",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -521.5748033146288,
+            "y_pos": -109.46396071950852
+          },
+          {
+            "index": 13,
+            "text": "Disponible para plataforma A. Se envían sin tiradores, mecanizados, ni herrajes, excepto las puertas de H222 o H204, que incluyen un tensor.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -416.69291355089456,
+            "y_pos": -109.46396071950852
+          },
+          {
+            "index": 14,
+            "text": "No disponibles frentes sin herrajes de las series Vitrina.",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2 _izq",
+            "x_pos": -206.92913402342595,
+            "y_pos": -109.46396071950852
+          }
+        ],
+        "table_rows": [],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "7. Frentes y puertas 2024-12-19 ES.idml",
+        "page_number": "7.2",
+        "global_page_number": 40,
+        "spread_index": 36,
+        "page_index": 0
+      }
+    }
+  ]
+}

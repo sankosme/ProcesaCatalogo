@@ -1,0 +1,2409 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:31.185254",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json"
+    ],
+    "total_pages_input": 3,
+    "total_info_pages": 3,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "croquis": 1,
+      "estructura_codigo": 1,
+      "limitaciones": 1
+    },
+    "by_page_type": {
+      "other": 3
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "estructura_codigo",
+      "page_type": "other",
+      "titulo": "Estructura del código",
+      "texto_raw": "Estructura del código\nDefinición frentes / utilidades\nDimensiones\nDefinición familias\nDefinición frentes / utilidades\n\nH\tCubrehueco\nES\tEscurreplatos\nV\tPuerta vitrina\nEI\tEstantería interior\nC\tCampana centrada\nL\tCampana lateral\nR3\tRegleta ancho 30 cm\nDimensiones\nDefinición familias\n\nA\tAlto de servicio\nAA\tAlto de servicio abatible\nAP\tAlto de servicio plegable\nAB\tAlto de servicio basculante\nAM\tAlto portamicroondas\nASE\tAlto de servicio sobre encimera\nAE\tAlto de servicio en esquina\nAR\tAlto de servicio en rincón\nAC\tAlto para campana\nACA\tAlto abatible para campana\nACP\tAlto plegable para campana\nACB\tAlto basculante para campana\nAG\tAlto para grupo filtrante\nAGA\tAlto abatible para grupo filtrante\nAGP\tAlto plegable para grupo filtrante\nAGB\tAlto basculante para grupo\n\tfiltrante\nAJ\tFrente de ajuste módulo alto\n\tsobre encimera\nAJU\tFrente de ajuste módulo alto\nZSE13\tZócalo sobre encimera 1,3 cm\nZSE18\tZócalo sobre encimera 1,8 cm\n3.4\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Estructura del código",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.4558267674528
+          },
+          {
+            "index": 1,
+            "text": "Definición frentes / utilidades",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -109.18110203180493,
+            "y_pos": -314.59653266546684
+          },
+          {
+            "index": 2,
+            "text": "Dimensiones",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -247.9616862088949,
+            "y_pos": -314.59653266546684
+          },
+          {
+            "index": 3,
+            "text": "Definición familias",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -389.52755888980874,
+            "y_pos": -314.59653266546684
+          },
+          {
+            "index": 4,
+            "text": "Definición frentes / utilidades",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -109.18110203180493,
+            "y_pos": 40.138101733947224
+          },
+          {
+            "index": 5,
+            "text": "H\tCubrehueco ES\tEscurreplatos V\tPuerta vitrina EI\tEstantería interior C\tCampana centrada L\tCampana lateral R3\tRegleta ancho 30 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod",
+            "x_pos": -109.18110203180493,
+            "y_pos": 40.138101733947224
+          },
+          {
+            "index": 6,
+            "text": "Dimensiones",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -247.9616862088949,
+            "y_pos": 40.138101733947224
+          },
+          {
+            "index": 7,
+            "text": "Definición familias",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -389.52755888980874,
+            "y_pos": 40.138101733947224
+          },
+          {
+            "index": 8,
+            "text": "A\tAlto de servicio AA\tAlto de servicio abatible AP\tAlto de servicio plegable AB\tAlto de servicio basculante AM\tAlto portamicroondas ASE\tAlto de servicio sobre encimera AE\tAlto de servicio en esquina AR\tAlto de servicio en rincón AC\tAlto para campana ACA\tAlto abatible para campana ACP\tAlto plegable para campana ACB\tAlto basculante para campana AG\tAlto para grupo filtrante AGA\tAlto abatible para grupo filtrante AGP\tAlto plegable para grupo filtrante AGB\tAlto basculante para grupo \tfiltrante AJ\tFrente de ajuste módulo alto \tsobre encimera AJU\tFrente de ajuste módulo alto ZSE13\tZócalo sobre encimera 1,3 cm ZSE18\tZócalo sobre encimera 1,8 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod",
+            "x_pos": -389.52755888980874,
+            "y_pos": 40.138101733947224
+          },
+          {
+            "index": 9,
+            "text": "3.4",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.25228346380084
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 5,
+            "columns": [
+              "H",
+              "Cubrehueco ES",
+              "Escurreplatos V",
+              "Puerta vitrina EI",
+              "Estantería interior C",
+              "Campana centrada L",
+              "Campana lateral R3",
+              "Regleta ancho 30 cm"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "A",
+              "Alto de servicio AA",
+              "Alto de servicio abatible AP",
+              "Alto de servicio plegable AB",
+              "Alto de servicio basculante AM",
+              "Alto portamicroondas ASE",
+              "Alto de servicio sobre encimera AE",
+              "Alto de servicio en esquina AR",
+              "Alto de servicio en rincón AC",
+              "Alto para campana ACA",
+              "Alto abatible para campana ACP",
+              "Alto plegable para campana ACB",
+              "Alto basculante para campana AG",
+              "Alto para grupo filtrante AGA",
+              "Alto abatible para grupo filtrante AGP",
+              "Alto plegable para grupo filtrante AGB",
+              "Alto basculante para grupo",
+              "filtrante AJ",
+              "Frente de ajuste módulo alto",
+              "sobre encimera AJU",
+              "Frente de ajuste módulo alto ZSE13",
+              "Zócalo sobre encimera 1,3 cm ZSE18",
+              "Zócalo sobre encimera 1,8 cm"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_2tab_cod"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-ALTOS1_ES_00_001.eps",
+            "basename": "EJEMPLO-ALTOS1_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              -310.17134520687114,
+              -91.86663402328998,
+              -246.236744376793
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-ALTOS2_ES_00_001.eps",
+            "basename": "EJEMPLO-ALTOS2_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              -227.81155059017192,
+              -91.84414256821196,
+              -164.3940510479356
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-ALTOS3_ES_00_001.eps",
+            "basename": "EJEMPLO-ALTOS3_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              -145.96883818782817,
+              -91.55501903305571,
+              -86.97173735775004
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-ALTOS4_ES_00_001.eps",
+            "basename": "EJEMPLO-ALTOS4_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "4",
+            "item_rect": [
+              -566.9291340232901,
+              -68.54653594173442,
+              -91.60732616196196,
+              -11.501537772789106
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": {
+          "familias": [
+            {
+              "codigo": "A",
+              "descripcion": "Alto de servicio"
+            },
+            {
+              "codigo": "AA",
+              "descripcion": "Alto de servicio abatible"
+            },
+            {
+              "codigo": "AP",
+              "descripcion": "Alto de servicio plegable"
+            },
+            {
+              "codigo": "AB",
+              "descripcion": "Alto de servicio basculante"
+            },
+            {
+              "codigo": "AM",
+              "descripcion": "Alto portamicroondas"
+            },
+            {
+              "codigo": "ASE",
+              "descripcion": "Alto de servicio sobre encimera"
+            },
+            {
+              "codigo": "AE",
+              "descripcion": "Alto de servicio en esquina"
+            },
+            {
+              "codigo": "AR",
+              "descripcion": "Alto de servicio en rincón"
+            },
+            {
+              "codigo": "AC",
+              "descripcion": "Alto para campana"
+            },
+            {
+              "codigo": "ACA",
+              "descripcion": "Alto abatible para campana"
+            },
+            {
+              "codigo": "ACP",
+              "descripcion": "Alto plegable para campana"
+            },
+            {
+              "codigo": "ACB",
+              "descripcion": "Alto basculante para campana"
+            },
+            {
+              "codigo": "AG",
+              "descripcion": "Alto para grupo filtrante"
+            },
+            {
+              "codigo": "AGA",
+              "descripcion": "Alto abatible para grupo filtrante"
+            },
+            {
+              "codigo": "AGP",
+              "descripcion": "Alto plegable para grupo filtrante"
+            },
+            {
+              "codigo": "AGB",
+              "descripcion": "Alto basculante para grupo filtrante"
+            },
+            {
+              "codigo": "AJ",
+              "descripcion": "Frente de ajuste módulo alto sobre encimera"
+            },
+            {
+              "codigo": "AJU",
+              "descripcion": "Frente de ajuste módulo alto"
+            },
+            {
+              "codigo": "ZSE13",
+              "descripcion": "Zócalo sobre encimera 1,3 cm"
+            },
+            {
+              "codigo": "ZSE18",
+              "descripcion": "Zócalo sobre encimera 1,8 cm"
+            }
+          ],
+          "dimensiones_nicho": [],
+          "frentes_utilidades": [
+            {
+              "codigo": "H",
+              "descripcion": "Cubrehueco"
+            },
+            {
+              "codigo": "ES",
+              "descripcion": "Escurreplatos"
+            },
+            {
+              "codigo": "V",
+              "descripcion": "Puerta vitrina"
+            },
+            {
+              "codigo": "EI",
+              "descripcion": "Estantería interior"
+            },
+            {
+              "codigo": "C",
+              "descripcion": "Campana centrada"
+            },
+            {
+              "codigo": "L",
+              "descripcion": "Campana lateral"
+            },
+            {
+              "codigo": "R3",
+              "descripcion": "Regleta ancho 30 cm"
+            }
+          ],
+          "eps_referencias": [
+            {
+              "basename": "EJEMPLO-ALTOS1_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-ALTOS1_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "4",
+              "item_rect": [
+                -566.9291340232901,
+                -310.17134520687114,
+                -91.86663402328998,
+                -246.236744376793
+              ]
+            },
+            {
+              "basename": "EJEMPLO-ALTOS2_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-ALTOS2_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "4",
+              "item_rect": [
+                -566.9291340232901,
+                -227.81155059017192,
+                -91.84414256821196,
+                -164.3940510479356
+              ]
+            },
+            {
+              "basename": "EJEMPLO-ALTOS3_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-ALTOS3_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "4",
+              "item_rect": [
+                -566.9291340232901,
+                -145.96883818782817,
+                -91.55501903305571,
+                -86.97173735775004
+              ]
+            },
+            {
+              "basename": "EJEMPLO-ALTOS4_ES_00_001.eps",
+              "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/EJ/EJEMPLO-ALTOS4_ES_00_001.eps",
+              "eps_code": null,
+              "assigned_page": "4",
+              "item_rect": [
+                -566.9291340232901,
+                -68.54653594173442,
+                -91.60732616196196,
+                -11.501537772789106
+              ]
+            }
+          ]
+        },
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": true,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "3.1 Especificaciones 2024-12-13 ES.idml",
+        "page_number": "3.4",
+        "global_page_number": 1,
+        "spread_index": 16,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Módulos en esquina",
+      "texto_raw": "Módulos en rincón\nFrentes de ajuste\nMódulos en esquina\n3.2\nMedidas de puerta\nA\tP\tC\n\n73\t30\t73\n83\t40\t83\n88\t45\t88\n93\t50\t93\nMódulos en rincón a 90º\n2 Puertas de apertura a 155º.\nLa mano del módulo indica la primera puerta en abrir.\nPlataforma A: solo la puerta de medida inferior lleva tirador.\n\t\nMedidas de puerta de grosor 1,3 cm:\n\nAncho módulo\tP1\tP2\n\n68 x 68\t31,1\t32,8\n\n\nMedidas de puerta de grosor 1,8 cm:\n\nAncho módulo\tP1\tP2\n\n68 x 68\t30,7\t32,8\nCaracterísticas\nLos frentes de ajuste se piden con el mismo código de serie frente que el resto de modulación y se rigen por las limitaciones de alto propias de la serie elegida.\n\nAlto mínimo 20 cm.\n\nDisponibles en ancho 15 y 30 cm para ajustar en obra, se componen de las siguientes piezas:\n\n(A) Regleta trasera en Blanco Perla de grosor 1,6 cm.\n(B) Frente acabado 4 lados según serie.\n(C) Regletas traseras en Light Grey de grosor 1,6 cm.\n\nPara modificar el color de las regletas es necesario pedir la V-22 (CIC). Ver pág. VAR.8.\n\n(1) Alto de servicio sobre encimera\n(2) Alto de servicio\n\n\n(3) Excepción:\nLos frentes de ajuste de la serie ACERO no se pueden cortar en obra, por lo que deben pedirse siempre indicando la medida total del hueco (H) en la columna Observaciones.\nAncho frente (B) = ancho hueco (H) - 0,6 cm.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Módulos en rincón",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.40944881909974,
+            "y_pos": -171.09385862395766
+          },
+          {
+            "index": 1,
+            "text": "Frentes de ajuste",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.40944881909974,
+            "y_pos": 69.97674379303453
+          },
+          {
+            "index": 2,
+            "text": "Módulos en esquina",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -422.12598425193806,
+            "y_pos": -368.9768897595782
+          },
+          {
+            "index": 3,
+            "text": "3.2",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.8882677157701
+          },
+          {
+            "index": 4,
+            "text": "Medidas de puerta",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110267781015,
+            "y_pos": -320.69015399157047
+          },
+          {
+            "index": 5,
+            "text": "A\tP\tC  73\t30\t73 83\t40\t83 88\t45\t88 93\t50\t93",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq",
+            "x_pos": -154.48819213263613,
+            "y_pos": -320.69015399157047
+          },
+          {
+            "index": 6,
+            "text": "Módulos en rincón a 90º",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110214189707,
+            "y_pos": -122.77616799108182
+          },
+          {
+            "index": 7,
+            "text": "2 Puertas de apertura a 155º. La mano del módulo indica la primera puerta en abrir. Plataforma A: solo la puerta de medida inferior lleva tirador.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.48818677350533,
+            "y_pos": -122.77616799108182
+          },
+          {
+            "index": 8,
+            "text": "Medidas de puerta de grosor 1,3 cm:  Ancho módulo\tP1\tP2  68 x 68\t31,1\t32,8   Medidas de puerta de grosor 1,8 cm:  Ancho módulo\tP1\tP2  68 x 68\t30,7\t32,8",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq",
+            "x_pos": -154.48818677350533,
+            "y_pos": -122.77616799108182
+          },
+          {
+            "index": 9,
+            "text": "Características",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": -311.8110247761484,
+            "y_pos": 118.29438813053139
+          },
+          {
+            "index": 10,
+            "text": "Los frentes de ajuste se piden con el mismo código de serie frente que el resto de modulación y se rigen por las limitaciones de alto propias de la serie elegida.  Alto mínimo 20 cm.  Disponibles en ancho 15 y 30 cm para ajustar en obra, se componen de las siguientes piezas:  (A) Regleta trasera en Blanco Perla de grosor 1,6 cm. (B) Frente acabado 4 lados según serie. (C) Regletas traseras en Light Grey de grosor 1,6 cm.  Para modificar el color de las regletas es necesario pedir la V-22 (CIC). Ver pág. VAR.8.  (1) Alto de servicio sobre encimera (2) Alto de servicio   (3) Excepción: Los frentes de ajuste de la serie ACERO no se pueden cortar en obra, por lo que deben pedirse siempre indicando la medida total del hueco (H) en la columna Observaciones. Ancho frente (B) = ancho hueco (H) - 0,6 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -154.488190130683,
+            "y_pos": 118.29438813053139
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 5,
+            "columns": [
+              "A",
+              "P",
+              "C  73",
+              "30",
+              "73 83",
+              "40",
+              "83 88",
+              "45",
+              "88 93",
+              "50",
+              "93"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "Medidas de puerta de grosor 1,3 cm:  Ancho módulo",
+              "P1",
+              "P2  68 x 68",
+              "31,1",
+              "32,8   Medidas de puerta de grosor 1,8 cm:  Ancho módulo",
+              "P1",
+              "P2  68 x 68",
+              "30,7",
+              "32,8"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_3_izq"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP3-ESQUINA_00_00_001.eps",
+            "basename": "CAP3-ESQUINA_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP3-ESQUINA",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              -338.7401547161484,
+              -423.2284351707511,
+              -241.11415526546483
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP3-RINCON_00_00_001.eps",
+            "basename": "CAP3-RINCON_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP3-RINCON",
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              -140.82616851009374,
+              -457.8719364524893,
+              -40.273365470542956
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP3-FRENTES%20AJUSTE_00_00_001.eps",
+            "basename": "CAP3-FRENTES%20AJUSTE_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "2",
+            "item_rect": [
+              -566.9291340232901,
+              100.24439074994712,
+              -402.0218311668448,
+              354.1306975126424
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "3.1 Especificaciones 2024-12-13 ES.idml",
+        "page_number": "3.2",
+        "global_page_number": 2,
+        "spread_index": 17,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Zócalo para módulos sobre encimera",
+      "texto_raw": "Zócalo para módulos sobre encimera\n3.3\nCaracterísticas\nSe suministra en barras de alto 6 cm para cortar y ajustar en obra.\nEn acabados madera solo disponible veta horizontal.\nAncho mínimo 30 cm.\nAcabados y limitaciones\nColor principal\tGP\t1,3\t1,8\tA máx.\t\n\nEstratificados unicolor\t\n\n110 Blanco Innsbruck\t1\t•\t•\t275\n113 Gris Bruma\t1\t•\t•\t275\n118 Beige\t1\t•\t•\t275\n122 Blanco Perla\t1\t•\t•\t275\n125 Blanco Seff\t1\t•\t•\t275\n127 Cashmere\t1\t•\t•\t275\n128 Gris Arena\t1\t•\t•\t275\n182 Gris Visón\t2\t•\t•\t275\n188 Gris Antracita\t2\t•\t•\t275\n192 Grafeno\t2\t•\t•\t275\n\n130 Blanco Sapporo Seda\t3\t•\t•\t275\n131 Blanco Perla Seda\t3\t•\t•\t275\n132 Gris Visón Seda\t3\t•\t-\t275\n133 Gris Antracita Seda\t3\t•\t-\t275\n134 Negro Seda\t3\t•\t•\t275\n135 Gris Bruma Seda\t3\t•\t-\t275\n136 Beige Seda\t3\t•\t-\t275\n137 Verde Jade Seda\t3\t•\t-\t275\n\n115 Blanco Ártico Brillo\t3\t•\t•\t275\n\nEstratificados madera\n\n141 Nogal Tierra H\t3\t•\t•\t275\n147 Roble Natural H\t2\t•\t•\t275\n149 Olmo Claro H\t2\t•\t•\t275\n163 Laricio Fumé H\t2*\t•\t•\t275\n179 Roble Kairós H\t2\t•\t•\t275\n\n\t* GP3 en grosor 1,3 cm\nColor principal\tGP\t1,3\t1,8\tA máx.\n\nLaminados madera\n\n239 Roble Claro Sincro H\t3\t•\t•\t275\n241 Roble Café Sincro H\t3\t•\t•\t275\n286 Roble Rústico Sincro H\t3\t•\t•\t275\n\nLaminados pétreos\t\n\n223 Calacatta Oro\t5\t•\t-\t400\n246 Cuarcita Crema\t4\t•\t-\t400\n247 Mármol Emperador\t4\t•\t-\t400\n248 Cuarcita Gris\t5\t•\t-\t400\n249 Mármol Kobe Bronce\t4\t•\t-\t400\n250 Cuarcita Imperial\t4\t•\t-\t400\n266 Mármol Blanco\t5\t•\t-\t400\n267 Ceppo di Gré\t4\t•\t-\t400\n268 Terrazo Gris\t4\t•\t-\t400\n276 Mármol Basalto\t5\t•\t-\t400\n\nChapas\t\t\n\n449 Laricio Natural H\t7\t•\t•\t275\n451 Fresno Olivo H\t6\t•\t•\t275\n453 Roble Rústico H\t6\t•\t•\t275\n455 Roble Fumé H\t8\t•\t•\t275\n457 Nogal Americano H\t7\t•\t•\t275\n\nLacas SM / HG\t6 / 7\t•\t•\t300\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Zócalo para módulos sobre encimera",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.45480314540447
+          },
+          {
+            "index": 1,
+            "text": "3.3",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425905
+          },
+          {
+            "index": 2,
+            "text": "Características",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -323.29521377126633
+          },
+          {
+            "index": 3,
+            "text": "Se suministra en barras de alto 6 cm para cortar y ajustar en obra. En acabados madera solo disponible veta horizontal. Ancho mínimo 30 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": 206.92913352781545,
+            "y_pos": -323.29521377126633
+          },
+          {
+            "index": 4,
+            "text": "Acabados y limitaciones",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408129,
+            "y_pos": -281.0873966936297
+          },
+          {
+            "index": 5,
+            "text": "Color principal\tGP\t1,3\t1,8\tA máx.\t  Estratificados unicolor\t  110 Blanco Innsbruck\t1\t•\t•\t275 113 Gris Bruma\t1\t•\t•\t275 118 Beige\t1\t•\t•\t275 122 Blanco Perla\t1\t•\t•\t275 125 Blanco Seff\t1\t•\t•\t275 127 Cashmere\t1\t•\t•\t275 128 Gris Arena\t1\t•\t•\t275 182 Gris Visón\t2\t•\t•\t275 188 Gris Antracita\t2\t•\t•\t275 192 Grafeno\t2\t•\t•\t275  130 Blanco Sapporo Seda\t3\t•\t•\t275 131 Blanco Perla Seda\t3\t•\t•\t275 132 Gris Visón Seda\t3\t•\t-\t275 133 Gris Antracita Seda\t3\t•\t-\t275 134 Negro Seda\t3\t•\t•\t275 135 Gris Bruma Seda\t3\t•\t-\t275 136 Beige Seda\t3\t•\t-\t275 137 Verde Jade Seda\t3\t•\t-\t275  115 Blanco Ártico Brillo\t3\t•\t•\t275  Estratificados madera  141 Nogal Tierra H\t3\t•\t•\t275 147 Roble Natural H\t2\t•\t•\t275 149 Olmo Claro H\t2\t•\t•\t275 163 Laricio Fumé H\t2*\t•\t•\t275 179 Roble Kairós H\t2\t•\t•\t275  \t* GP3 en grosor 1,3 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C",
+            "x_pos": 137.19685006329394,
+            "y_pos": -264.0869876603239
+          },
+          {
+            "index": 6,
+            "text": "Color principal\tGP\t1,3\t1,8\tA máx.  Laminados madera  239 Roble Claro Sincro H\t3\t•\t•\t275 241 Roble Café Sincro H\t3\t•\t•\t275 286 Roble Rústico Sincro H\t3\t•\t•\t275  Laminados pétreos\t  223 Calacatta Oro\t5\t•\t-\t400 246 Cuarcita Crema\t4\t•\t-\t400 247 Mármol Emperador\t4\t•\t-\t400 248 Cuarcita Gris\t5\t•\t-\t400 249 Mármol Kobe Bronce\t4\t•\t-\t400 250 Cuarcita Imperial\t4\t•\t-\t400 266 Mármol Blanco\t5\t•\t-\t400 267 Ceppo di Gré\t4\t•\t-\t400 268 Terrazo Gris\t4\t•\t-\t400 276 Mármol Basalto\t5\t•\t-\t400  Chapas\t\t  449 Laricio Natural H\t7\t•\t•\t275 451 Fresno Olivo H\t6\t•\t•\t275 453 Roble Rústico H\t6\t•\t•\t275 455 Roble Fumé H\t8\t•\t•\t275 457 Nogal Americano H\t7\t•\t•\t275  Lacas SM / HG\t6 / 7\t•\t•\t300",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C",
+            "x_pos": 399.17535179281913,
+            "y_pos": -264.5696499554062
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 5,
+            "columns": [
+              "Color principal",
+              "GP",
+              "1,3",
+              "1,8",
+              "A máx.",
+              "Estratificados unicolor",
+              "110 Blanco Innsbruck",
+              "1",
+              "•",
+              "•",
+              "275 113 Gris Bruma",
+              "1",
+              "•",
+              "•",
+              "275 118 Beige",
+              "1",
+              "•",
+              "•",
+              "275 122 Blanco Perla",
+              "1",
+              "•",
+              "•",
+              "275 125 Blanco Seff",
+              "1",
+              "•",
+              "•",
+              "275 127 Cashmere",
+              "1",
+              "•",
+              "•",
+              "275 128 Gris Arena",
+              "1",
+              "•",
+              "•",
+              "275 182 Gris Visón",
+              "2",
+              "•",
+              "•",
+              "275 188 Gris Antracita",
+              "2",
+              "•",
+              "•",
+              "275 192 Grafeno",
+              "2",
+              "•",
+              "•",
+              "275  130 Blanco Sapporo Seda",
+              "3",
+              "•",
+              "•",
+              "275 131 Blanco Perla Seda",
+              "3",
+              "•",
+              "•",
+              "275 132 Gris Visón Seda",
+              "3",
+              "•",
+              "-",
+              "275 133 Gris Antracita Seda",
+              "3",
+              "•",
+              "-",
+              "275 134 Negro Seda",
+              "3",
+              "•",
+              "•",
+              "275 135 Gris Bruma Seda",
+              "3",
+              "•",
+              "-",
+              "275 136 Beige Seda",
+              "3",
+              "•",
+              "-",
+              "275 137 Verde Jade Seda",
+              "3",
+              "•",
+              "-",
+              "275  115 Blanco Ártico Brillo",
+              "3",
+              "•",
+              "•",
+              "275  Estratificados madera  141 Nogal Tierra H",
+              "3",
+              "•",
+              "•",
+              "275 147 Roble Natural H",
+              "2",
+              "•",
+              "•",
+              "275 149 Olmo Claro H",
+              "2",
+              "•",
+              "•",
+              "275 163 Laricio Fumé H",
+              "2*",
+              "•",
+              "•",
+              "275 179 Roble Kairós H",
+              "2",
+              "•",
+              "•",
+              "275",
+              "* GP3 en grosor 1,3 cm"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C"
+          },
+          {
+            "index": 6,
+            "columns": [
+              "Color principal",
+              "GP",
+              "1,3",
+              "1,8",
+              "A máx.  Laminados madera  239 Roble Claro Sincro H",
+              "3",
+              "•",
+              "•",
+              "275 241 Roble Café Sincro H",
+              "3",
+              "•",
+              "•",
+              "275 286 Roble Rústico Sincro H",
+              "3",
+              "•",
+              "•",
+              "275  Laminados pétreos",
+              "223 Calacatta Oro",
+              "5",
+              "•",
+              "-",
+              "400 246 Cuarcita Crema",
+              "4",
+              "•",
+              "-",
+              "400 247 Mármol Emperador",
+              "4",
+              "•",
+              "-",
+              "400 248 Cuarcita Gris",
+              "5",
+              "•",
+              "-",
+              "400 249 Mármol Kobe Bronce",
+              "4",
+              "•",
+              "-",
+              "400 250 Cuarcita Imperial",
+              "4",
+              "•",
+              "-",
+              "400 266 Mármol Blanco",
+              "5",
+              "•",
+              "-",
+              "400 267 Ceppo di Gré",
+              "4",
+              "•",
+              "-",
+              "400 268 Terrazo Gris",
+              "4",
+              "•",
+              "-",
+              "400 276 Mármol Basalto",
+              "5",
+              "•",
+              "-",
+              "400  Chapas",
+              "",
+              "449 Laricio Natural H",
+              "7",
+              "•",
+              "•",
+              "275 451 Fresno Olivo H",
+              "6",
+              "•",
+              "•",
+              "275 453 Roble Rústico H",
+              "6",
+              "•",
+              "•",
+              "275 455 Roble Fumé H",
+              "8",
+              "•",
+              "•",
+              "275 457 Nogal Americano H",
+              "7",
+              "•",
+              "•",
+              "275  Lacas SM / HG",
+              "6 / 7",
+              "•",
+              "•",
+              "300"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_acabados_2C"
+          }
+        ],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": {
+          "columns": [
+            "Color principal",
+            "GP",
+            "1,3",
+            "1,8",
+            "A máx."
+          ],
+          "groups": [
+            {
+              "nombre": "Estratificados unicolor",
+              "rows": [
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "110 Blanco Innsbruck",
+                  "codigo_color": "110",
+                  "nombre_color": "Blanco Innsbruck",
+                  "gp": "1",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "113 Gris Bruma",
+                  "codigo_color": "113",
+                  "nombre_color": "Gris Bruma",
+                  "gp": "1",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "118 Beige",
+                  "codigo_color": "118",
+                  "nombre_color": "Beige",
+                  "gp": "1",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "122 Blanco Perla",
+                  "codigo_color": "122",
+                  "nombre_color": "Blanco Perla",
+                  "gp": "1",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "125 Blanco Seff",
+                  "codigo_color": "125",
+                  "nombre_color": "Blanco Seff",
+                  "gp": "1",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "127 Cashmere",
+                  "codigo_color": "127",
+                  "nombre_color": "Cashmere",
+                  "gp": "1",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "128 Gris Arena",
+                  "codigo_color": "128",
+                  "nombre_color": "Gris Arena",
+                  "gp": "1",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "182 Gris Visón",
+                  "codigo_color": "182",
+                  "nombre_color": "Gris Visón",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "188 Gris Antracita",
+                  "codigo_color": "188",
+                  "nombre_color": "Gris Antracita",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "192 Grafeno",
+                  "codigo_color": "192",
+                  "nombre_color": "Grafeno",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "130 Blanco Sapporo Seda",
+                  "codigo_color": "130",
+                  "nombre_color": "Blanco Sapporo Seda",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "131 Blanco Perla Seda",
+                  "codigo_color": "131",
+                  "nombre_color": "Blanco Perla Seda",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "132 Gris Visón Seda",
+                  "codigo_color": "132",
+                  "nombre_color": "Gris Visón Seda",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "133 Gris Antracita Seda",
+                  "codigo_color": "133",
+                  "nombre_color": "Gris Antracita Seda",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "134 Negro Seda",
+                  "codigo_color": "134",
+                  "nombre_color": "Negro Seda",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "135 Gris Bruma Seda",
+                  "codigo_color": "135",
+                  "nombre_color": "Gris Bruma Seda",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "136 Beige Seda",
+                  "codigo_color": "136",
+                  "nombre_color": "Beige Seda",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "137 Verde Jade Seda",
+                  "codigo_color": "137",
+                  "nombre_color": "Verde Jade Seda",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados unicolor",
+                  "label": "115 Blanco Ártico Brillo",
+                  "codigo_color": "115",
+                  "nombre_color": "Blanco Ártico Brillo",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                }
+              ]
+            },
+            {
+              "nombre": "Estratificados madera",
+              "rows": [
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "141 Nogal Tierra H",
+                  "codigo_color": "141",
+                  "nombre_color": "Nogal Tierra H",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "147 Roble Natural H",
+                  "codigo_color": "147",
+                  "nombre_color": "Roble Natural H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "149 Olmo Claro H",
+                  "codigo_color": "149",
+                  "nombre_color": "Olmo Claro H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "163 Laricio Fumé H",
+                  "codigo_color": "163",
+                  "nombre_color": "Laricio Fumé H",
+                  "gp": "2*",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Estratificados madera",
+                  "label": "179 Roble Kairós H",
+                  "codigo_color": "179",
+                  "nombre_color": "Roble Kairós H",
+                  "gp": "2",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                }
+              ]
+            },
+            {
+              "nombre": "Laminados madera",
+              "rows": [
+                {
+                  "grupo": "Laminados madera",
+                  "label": "239 Roble Claro Sincro H",
+                  "codigo_color": "239",
+                  "nombre_color": "Roble Claro Sincro H",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Laminados madera",
+                  "label": "241 Roble Café Sincro H",
+                  "codigo_color": "241",
+                  "nombre_color": "Roble Café Sincro H",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Laminados madera",
+                  "label": "286 Roble Rústico Sincro H",
+                  "codigo_color": "286",
+                  "nombre_color": "Roble Rústico Sincro H",
+                  "gp": "3",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                }
+              ]
+            },
+            {
+              "nombre": "Laminados pétreos",
+              "rows": [
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "223 Calacatta Oro",
+                  "codigo_color": "223",
+                  "nombre_color": "Calacatta Oro",
+                  "gp": "5",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "246 Cuarcita Crema",
+                  "codigo_color": "246",
+                  "nombre_color": "Cuarcita Crema",
+                  "gp": "4",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "247 Mármol Emperador",
+                  "codigo_color": "247",
+                  "nombre_color": "Mármol Emperador",
+                  "gp": "4",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "248 Cuarcita Gris",
+                  "codigo_color": "248",
+                  "nombre_color": "Cuarcita Gris",
+                  "gp": "5",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "249 Mármol Kobe Bronce",
+                  "codigo_color": "249",
+                  "nombre_color": "Mármol Kobe Bronce",
+                  "gp": "4",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "250 Cuarcita Imperial",
+                  "codigo_color": "250",
+                  "nombre_color": "Cuarcita Imperial",
+                  "gp": "4",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "266 Mármol Blanco",
+                  "codigo_color": "266",
+                  "nombre_color": "Mármol Blanco",
+                  "gp": "5",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "267 Ceppo di Gré",
+                  "codigo_color": "267",
+                  "nombre_color": "Ceppo di Gré",
+                  "gp": "4",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "268 Terrazo Gris",
+                  "codigo_color": "268",
+                  "nombre_color": "Terrazo Gris",
+                  "gp": "4",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                },
+                {
+                  "grupo": "Laminados pétreos",
+                  "label": "276 Mármol Basalto",
+                  "codigo_color": "276",
+                  "nombre_color": "Mármol Basalto",
+                  "gp": "5",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "-",
+                    "disponible": false
+                  },
+                  "ancho_max_cm": 400,
+                  "ancho_max_raw": "400"
+                }
+              ]
+            },
+            {
+              "nombre": "Chapas",
+              "rows": [
+                {
+                  "grupo": "Chapas",
+                  "label": "449 Laricio Natural H",
+                  "codigo_color": "449",
+                  "nombre_color": "Laricio Natural H",
+                  "gp": "7",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "451 Fresno Olivo H",
+                  "codigo_color": "451",
+                  "nombre_color": "Fresno Olivo H",
+                  "gp": "6",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "453 Roble Rústico H",
+                  "codigo_color": "453",
+                  "nombre_color": "Roble Rústico H",
+                  "gp": "6",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "455 Roble Fumé H",
+                  "codigo_color": "455",
+                  "nombre_color": "Roble Fumé H",
+                  "gp": "8",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "457 Nogal Americano H",
+                  "codigo_color": "457",
+                  "nombre_color": "Nogal Americano H",
+                  "gp": "7",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 275,
+                  "ancho_max_raw": "275"
+                },
+                {
+                  "grupo": "Chapas",
+                  "label": "Lacas SM / HG",
+                  "codigo_color": null,
+                  "nombre_color": "Lacas SM / HG",
+                  "gp": "6 / 7",
+                  "grosor_1_3": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "grosor_1_8": {
+                    "simbolo": "•",
+                    "disponible": true
+                  },
+                  "ancho_max_cm": 300,
+                  "ancho_max_raw": "300"
+                }
+              ]
+            }
+          ],
+          "rows": [
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "110 Blanco Innsbruck",
+              "codigo_color": "110",
+              "nombre_color": "Blanco Innsbruck",
+              "gp": "1",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "113 Gris Bruma",
+              "codigo_color": "113",
+              "nombre_color": "Gris Bruma",
+              "gp": "1",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "118 Beige",
+              "codigo_color": "118",
+              "nombre_color": "Beige",
+              "gp": "1",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "122 Blanco Perla",
+              "codigo_color": "122",
+              "nombre_color": "Blanco Perla",
+              "gp": "1",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "125 Blanco Seff",
+              "codigo_color": "125",
+              "nombre_color": "Blanco Seff",
+              "gp": "1",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "127 Cashmere",
+              "codigo_color": "127",
+              "nombre_color": "Cashmere",
+              "gp": "1",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "128 Gris Arena",
+              "codigo_color": "128",
+              "nombre_color": "Gris Arena",
+              "gp": "1",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "182 Gris Visón",
+              "codigo_color": "182",
+              "nombre_color": "Gris Visón",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "188 Gris Antracita",
+              "codigo_color": "188",
+              "nombre_color": "Gris Antracita",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "192 Grafeno",
+              "codigo_color": "192",
+              "nombre_color": "Grafeno",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "130 Blanco Sapporo Seda",
+              "codigo_color": "130",
+              "nombre_color": "Blanco Sapporo Seda",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "131 Blanco Perla Seda",
+              "codigo_color": "131",
+              "nombre_color": "Blanco Perla Seda",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "132 Gris Visón Seda",
+              "codigo_color": "132",
+              "nombre_color": "Gris Visón Seda",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "133 Gris Antracita Seda",
+              "codigo_color": "133",
+              "nombre_color": "Gris Antracita Seda",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "134 Negro Seda",
+              "codigo_color": "134",
+              "nombre_color": "Negro Seda",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "135 Gris Bruma Seda",
+              "codigo_color": "135",
+              "nombre_color": "Gris Bruma Seda",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "136 Beige Seda",
+              "codigo_color": "136",
+              "nombre_color": "Beige Seda",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "137 Verde Jade Seda",
+              "codigo_color": "137",
+              "nombre_color": "Verde Jade Seda",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados unicolor",
+              "label": "115 Blanco Ártico Brillo",
+              "codigo_color": "115",
+              "nombre_color": "Blanco Ártico Brillo",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "141 Nogal Tierra H",
+              "codigo_color": "141",
+              "nombre_color": "Nogal Tierra H",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "147 Roble Natural H",
+              "codigo_color": "147",
+              "nombre_color": "Roble Natural H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "149 Olmo Claro H",
+              "codigo_color": "149",
+              "nombre_color": "Olmo Claro H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "163 Laricio Fumé H",
+              "codigo_color": "163",
+              "nombre_color": "Laricio Fumé H",
+              "gp": "2*",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Estratificados madera",
+              "label": "179 Roble Kairós H",
+              "codigo_color": "179",
+              "nombre_color": "Roble Kairós H",
+              "gp": "2",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Laminados madera",
+              "label": "239 Roble Claro Sincro H",
+              "codigo_color": "239",
+              "nombre_color": "Roble Claro Sincro H",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Laminados madera",
+              "label": "241 Roble Café Sincro H",
+              "codigo_color": "241",
+              "nombre_color": "Roble Café Sincro H",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Laminados madera",
+              "label": "286 Roble Rústico Sincro H",
+              "codigo_color": "286",
+              "nombre_color": "Roble Rústico Sincro H",
+              "gp": "3",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "223 Calacatta Oro",
+              "codigo_color": "223",
+              "nombre_color": "Calacatta Oro",
+              "gp": "5",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "246 Cuarcita Crema",
+              "codigo_color": "246",
+              "nombre_color": "Cuarcita Crema",
+              "gp": "4",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "247 Mármol Emperador",
+              "codigo_color": "247",
+              "nombre_color": "Mármol Emperador",
+              "gp": "4",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "248 Cuarcita Gris",
+              "codigo_color": "248",
+              "nombre_color": "Cuarcita Gris",
+              "gp": "5",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "249 Mármol Kobe Bronce",
+              "codigo_color": "249",
+              "nombre_color": "Mármol Kobe Bronce",
+              "gp": "4",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "250 Cuarcita Imperial",
+              "codigo_color": "250",
+              "nombre_color": "Cuarcita Imperial",
+              "gp": "4",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "266 Mármol Blanco",
+              "codigo_color": "266",
+              "nombre_color": "Mármol Blanco",
+              "gp": "5",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "267 Ceppo di Gré",
+              "codigo_color": "267",
+              "nombre_color": "Ceppo di Gré",
+              "gp": "4",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "268 Terrazo Gris",
+              "codigo_color": "268",
+              "nombre_color": "Terrazo Gris",
+              "gp": "4",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Laminados pétreos",
+              "label": "276 Mármol Basalto",
+              "codigo_color": "276",
+              "nombre_color": "Mármol Basalto",
+              "gp": "5",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "-",
+                "disponible": false
+              },
+              "ancho_max_cm": 400,
+              "ancho_max_raw": "400"
+            },
+            {
+              "grupo": "Chapas",
+              "label": "449 Laricio Natural H",
+              "codigo_color": "449",
+              "nombre_color": "Laricio Natural H",
+              "gp": "7",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Chapas",
+              "label": "451 Fresno Olivo H",
+              "codigo_color": "451",
+              "nombre_color": "Fresno Olivo H",
+              "gp": "6",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Chapas",
+              "label": "453 Roble Rústico H",
+              "codigo_color": "453",
+              "nombre_color": "Roble Rústico H",
+              "gp": "6",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Chapas",
+              "label": "455 Roble Fumé H",
+              "codigo_color": "455",
+              "nombre_color": "Roble Fumé H",
+              "gp": "8",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Chapas",
+              "label": "457 Nogal Americano H",
+              "codigo_color": "457",
+              "nombre_color": "Nogal Americano H",
+              "gp": "7",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 275,
+              "ancho_max_raw": "275"
+            },
+            {
+              "grupo": "Chapas",
+              "label": "Lacas SM / HG",
+              "codigo_color": null,
+              "nombre_color": "Lacas SM / HG",
+              "gp": "6 / 7",
+              "grosor_1_3": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "grosor_1_8": {
+                "simbolo": "•",
+                "disponible": true
+              },
+              "ancho_max_cm": 300,
+              "ancho_max_raw": "300"
+            }
+          ],
+          "notes": [
+            "* GP3 en grosor 1,3 cm"
+          ]
+        }
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": true
+      },
+      "source": {
+        "source_idml": "3.1 Especificaciones 2024-12-13 ES.idml",
+        "page_number": "3.3",
+        "global_page_number": 3,
+        "spread_index": 17,
+        "page_index": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "phase": "fase2",
+  "generated_at": "2026-03-03T11:03:28.507179",
+  "input_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1_rebuild\\1.3 Módulos H78 2024-12-13 ES",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase2_rebuild\\1.3 Módulos H78 2024-12-13 ES",
+  "source_idml": "1.3 Módulos H78 2024-12-13 ES.idml",
+  "if_exists_policy": "overwrite",
+  "stats": {
+    "total_modules": 94,
+    "total_configurations": 100,
+    "total_variantes": 494,
+    "total_pages_processed": 18,
+    "warnings_total": 1,
+    "qa_status": "OK"
+  },
+  "files": {
+    "modules": "catalogo_fase2.json",
+    "context": "catalogo_contexto_fase2.json",
+    "qa_report": "fase2_qa_report.json"
+  }
+}

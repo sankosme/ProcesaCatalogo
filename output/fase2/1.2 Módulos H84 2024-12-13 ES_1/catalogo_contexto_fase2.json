@@ -1,0 +1,216 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:28.276133",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json",
+      "page_16.json",
+      "page_17.json",
+      "page_18.json",
+      "page_19.json",
+      "page_20.json",
+      "page_21.json"
+    ],
+    "total_pages_input": 21,
+    "total_info_pages": 1,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "croquis": 1
+    },
+    "by_page_type": {
+      "other": 1
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Alzados plataformas módulos bajos H84",
+      "texto_raw": "Alzados plataformas módulos bajos H84\n1.19\nPlataforma A\nPlataforma B\nPlataforma D\nPlataforma E\nPlataforma F\nF  Frente fijo\nN  Nicho electrodoméstico\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Alzados plataformas módulos bajos H84",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948907,
+            "y_pos": -368.45480314540447
+          },
+          {
+            "index": 1,
+            "text": "1.19",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425905
+          },
+          {
+            "index": 2,
+            "text": "Plataforma A",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": -329.71515433565537
+          },
+          {
+            "index": 3,
+            "text": "Plataforma B",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": -243.87239615694443
+          },
+          {
+            "index": 4,
+            "text": "Plataforma D",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": -158.0296379782335
+          },
+          {
+            "index": 5,
+            "text": "Plataforma E",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": -72.18688018001563
+          },
+          {
+            "index": 6,
+            "text": "Plataforma F",
+            "paragraph_style": "ParagraphStyle/Txt_10_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": 13.654948318397373
+          },
+          {
+            "index": 7,
+            "text": "F  Frente fijo N  Nicho electrodoméstico",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": 102.04724376408137,
+            "y_pos": 99.49869721256243
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PLATA-H84_00_00_001.eps",
+            "basename": "CAP1-PLATA-H84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PLATA-H84",
+            "element_type": "Rectangle",
+            "assigned_page": "19",
+            "item_rect": [
+              161.57479776521382,
+              -338.7401547161484,
+              563.3487845816201,
+              -280.3934559551621
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PLATB-H84_00_00_001.eps",
+            "basename": "CAP1-PLATB-H84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PLATB-H84",
+            "element_type": "Rectangle",
+            "assigned_page": "19",
+            "item_rect": [
+              161.57479776521382,
+              -252.8973965374375,
+              563.3487845816201,
+              -194.55069777645116
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PLATD-H84_00_00_001.eps",
+            "basename": "CAP1-PLATD-H84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PLATD-H84",
+            "element_type": "Rectangle",
+            "assigned_page": "19",
+            "item_rect": [
+              161.57479836579978,
+              -167.05463835872655,
+              563.3493039810342,
+              -108.70793959774022
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PLATE-H84_00_00_001.eps",
+            "basename": "CAP1-PLATE-H84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PLATE-H84",
+            "element_type": "Rectangle",
+            "assigned_page": "19",
+            "item_rect": [
+              161.57480706892466,
+              -81.21187942623135,
+              563.253121277909,
+              -22.866080933799708
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CA/CAP1-PLATF-H84_00_00_001.eps",
+            "basename": "CAP1-PLATF-H84_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CAP1-PLATF-H84",
+            "element_type": "Rectangle",
+            "assigned_page": "19",
+            "item_rect": [
+              161.57480646833886,
+              4.629947212562513,
+              563.252601878495,
+              62.977645424232435
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "1.2 Módulos H84 2024-12-13 ES_1.idml",
+        "page_number": "1.19",
+        "global_page_number": 21,
+        "spread_index": 26,
+        "page_index": 0
+      }
+    }
+  ]
+}

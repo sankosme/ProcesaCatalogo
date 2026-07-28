@@ -1,0 +1,3120 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:35.806682",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json",
+      "page_11.json",
+      "page_12.json",
+      "page_13.json",
+      "page_14.json",
+      "page_15.json"
+    ],
+    "total_pages_input": 15,
+    "total_info_pages": 15,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "croquis": 1,
+      "funcionamiento": 2,
+      "informacion_general": 1,
+      "limitaciones": 7,
+      "otros": 3,
+      "variantes_incompatibles": 1
+    },
+    "by_page_type": {
+      "other": 15
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "Variantes generales",
+      "texto_raw": "Variantes de recortes / ventilación\nVariante\tDescripción\t\tIncremento\nVariantes generales\nVariante\tDescripción\t\tIncremento\nC.84\nPU\tPuertas unidas en módulos columna\t\t+10\n\nEl herraje de unión incluye una arandela que permite mantener la correcta separación entre frentes y su color se asigna en función del acabado del frente. Ver tabla en pág. INF.10.\nRF\tPortafregadero con travesaño de refuerzo\t\n\nAñade un travesaño de tablero marino para instalación de grifo en encimeras de grosor < 2 cm.\n\nAncho hasta\t\n\n60\t+7\n90\t+9\n120\t+12\n25\tRecorte de medida variable\t\t+15\n\nPara módulos altos de extracción. Se realiza un recorte de diámetro 17 cm en piso superior.\nEs necesario indicar marca y referencia del electrodoméstico.\n65\tPortaplaca con ventilación en el frente\t\t0\n\nPlataforma C: se recorta el frente superior 0,5 cm.\n\nApta para frentes sueltos.\n66\tRecorte en costado izquierdo\t\t+4\n\nPara bajos portafregadero, portahorno y portaplaca.\n67\tRecorte en costado derecho\t\t+4\n\nPara bajos portafregadero, portahorno y portaplaca.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes de recortes / ventilación",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.3622045302668,
+            "y_pos": -43.89087468321611
+          },
+          {
+            "index": 1,
+            "text": "Variante\tDescripción\t\tIncremento",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc",
+            "x_pos": -392.3622047244247,
+            "y_pos": 10.780700120697247
+          },
+          {
+            "index": 2,
+            "text": "Variantes generales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.3622047244131,
+            "y_pos": -368.9768897603421
+          },
+          {
+            "index": 3,
+            "text": "Variante\tDescripción\t\tIncremento",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc",
+            "x_pos": -392.36220439399517,
+            "y_pos": -314.71171121328655
+          },
+          {
+            "index": 4,
+            "text": "C.84",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118108425,
+            "y_pos": 322.88826771577004
+          },
+          {
+            "index": 5,
+            "text": "PU\tPuertas unidas en módulos columna\t\t+10",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.81102461550387,
+            "y_pos": -302.2649609295272
+          },
+          {
+            "index": 6,
+            "text": "El herraje de unión incluye una arandela que permite mantener la correcta separación entre frentes y su color se asigna en función del acabado del frente. Ver tabla en pág. INF.10.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102461550387,
+            "y_pos": -302.2649609295272
+          },
+          {
+            "index": 7,
+            "text": "RF\tPortafregadero con travesaño de refuerzo",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.8110247761484,
+            "y_pos": -183.738662406578
+          },
+          {
+            "index": 8,
+            "text": "Añade un travesaño de tablero marino para instalación de grifo en encimeras de grosor < 2 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110247761484,
+            "y_pos": -183.738662406578
+          },
+          {
+            "index": 9,
+            "text": "Ancho hasta\t  60\t+7 90\t+9 120\t+12",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var",
+            "x_pos": -311.8110247761484,
+            "y_pos": -183.738662406578
+          },
+          {
+            "index": 10,
+            "text": "25\tRecorte de medida variable\t\t+15",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.8110252380624,
+            "y_pos": 32.54368622623451
+          },
+          {
+            "index": 11,
+            "text": "Para módulos altos de extracción. Se realiza un recorte de diámetro 17 cm en piso superior. Es necesario indicar marca y referencia del electrodoméstico.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110252380624,
+            "y_pos": 32.54368622623451
+          },
+          {
+            "index": 12,
+            "text": "65\tPortaplaca con ventilación en el frente\t\t0",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.81102305495693,
+            "y_pos": 113.61451752506264
+          },
+          {
+            "index": 13,
+            "text": "Plataforma C: se recorta el frente superior 0,5 cm.  Apta para frentes sueltos.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102305495693,
+            "y_pos": 113.61451752506264
+          },
+          {
+            "index": 14,
+            "text": "66\tRecorte en costado izquierdo\t\t+4",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.811028204371,
+            "y_pos": 194.6891651992437
+          },
+          {
+            "index": 15,
+            "text": "Para bajos portafregadero, portahorno y portaplaca.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.811028204371,
+            "y_pos": 194.6891651992437
+          },
+          {
+            "index": 16,
+            "text": "67\tRecorte en costado derecho\t\t+4",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.81102258181244,
+            "y_pos": 284.9693167405035
+          },
+          {
+            "index": 17,
+            "text": "Para bajos portafregadero, portahorno y portaplaca.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102258181244,
+            "y_pos": 284.9693167405035
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variante",
+              "Descripción",
+              "",
+              "Incremento"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "Variante",
+              "Descripción",
+              "",
+              "Incremento"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "PU",
+              "Puertas unidas en módulos columna",
+              "",
+              "+10"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 7,
+            "columns": [
+              "RF",
+              "Portafregadero con travesaño de refuerzo"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "Ancho hasta",
+              "60",
+              "+7 90",
+              "+9 120",
+              "+12"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var"
+          },
+          {
+            "index": 10,
+            "columns": [
+              "25",
+              "Recorte de medida variable",
+              "",
+              "+15"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 12,
+            "columns": [
+              "65",
+              "Portaplaca con ventilación en el frente",
+              "",
+              "0"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 14,
+            "columns": [
+              "66",
+              "Recorte en costado izquierdo",
+              "",
+              "+4"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 16,
+            "columns": [
+              "67",
+              "Recorte en costado derecho",
+              "",
+              "+4"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-PU_00_00_001.eps",
+            "basename": "VAR-PU_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-PU",
+            "element_type": "Rectangle",
+            "assigned_page": "84",
+            "item_rect": [
+              -566.9291340232901,
+              -320.3149584826145,
+              -426.38802684555577,
+              -220.2138613756809
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-RF-C_00_00_001.eps",
+            "basename": "VAR-RF-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-RF-C",
+            "element_type": "Rectangle",
+            "assigned_page": "84",
+            "item_rect": [
+              -566.9291340232901,
+              -201.78866176532944,
+              -420.95933116684483,
+              -140.68216304706772
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-25-C_00_00_001.eps",
+            "basename": "VAR-25-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-25-C",
+            "element_type": "Rectangle",
+            "assigned_page": "84",
+            "item_rect": [
+              -566.9291340232901,
+              14.493686543996716,
+              -405.22742809067296,
+              77.13928590923109
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-65-C_00_00_001.eps",
+            "basename": "VAR-65-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-65-C",
+            "element_type": "Rectangle",
+            "assigned_page": "84",
+            "item_rect": [
+              -566.92913402329,
+              95.5645176251735,
+              -407.8114277244619,
+              158.2140194257106
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-66-C_00_00_001.eps",
+            "basename": "VAR-66-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-66-C",
+            "element_type": "Rectangle",
+            "assigned_page": "84",
+            "item_rect": [
+              -566.92913402329,
+              176.63916352115632,
+              -384.30413402329003,
+              248.4941668780899
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-67-C_00_00_001.eps",
+            "basename": "VAR-67-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-67-C",
+            "element_type": "Rectangle",
+            "assigned_page": "84",
+            "item_rect": [
+              -566.9291340232901,
+              266.9193148883436,
+              -384.33973277817296,
+              339.1957125934217
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "84",
+        "global_page_number": 1,
+        "spread_index": 16,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Variantes de apertura asistida",
+      "texto_raw": "Variantes de apertura asistida\nVariante\tDescripción\t\tIncremento\nC.85\n62\t(SAA-M) Sistema mecánico de apertura asistida en puerta\t\n\nDisponible para plataforma C.\nPara módulos con puertas de apertura lateral y abatible.\nLa variante se aplica a todas las puertas del módulo. Si se desea únicamente una puerta del columna, se indicará en la columna Observaciones: “V-62 solo en puerta superior o inferior”.\n\nElimina el tirador.\n\nApta para puertas sueltas.\n\nEl incremento es por unidad de puerta.\nApertura lateral\nEl módulo incorpora un expulsor (a) por puerta embutido en el costado o en el piso (puertas unidas se consideran una puerta).\nLa puerta incorpora bisagras específicas sin muelle y sin cierre amortiguado, paragolpes con muelle (b) y una pieza metálica (c).\n\nNo disponible:\nBajos portafregadero de ancho > 70 cm\nColumnas portafrigorífico\nAltos escurreplatos de anchos 80 y 90 cm\nMódulos en rincón\nApertura abatible\nEl módulo incorpora un expulsor (a) embutido en el piso inferior y un herraje abatible específico (no posicionable).\nLa puerta incorpora paragolpes con muelle (b) y una pieza metálica (c).\n\nTipo de apertura\t\n\nLateral\t+7\nAbatible\t+23\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes de apertura asistida",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595783
+          },
+          {
+            "index": 1,
+            "text": "Variante\tDescripción\t\tIncremento",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc",
+            "x_pos": 231.25984284990693,
+            "y_pos": -314.71171121252274
+          },
+          {
+            "index": 2,
+            "text": "C.85",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8882677165334
+          },
+          {
+            "index": 3,
+            "text": "62\t(SAA-M) Sistema mecánico de apertura asistida en puerta",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.8110218162335,
+            "y_pos": -302.2649609295272
+          },
+          {
+            "index": 4,
+            "text": "Disponible para plataforma C. Para módulos con puertas de apertura lateral y abatible. La variante se aplica a todas las puertas del módulo. Si se desea únicamente una puerta del columna, se indicará en la columna Observaciones: “V-62 solo en puerta superior o inferior”.  Elimina el tirador.  Apta para puertas sueltas.  El incremento es por unidad de puerta.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.8110218162335,
+            "y_pos": -302.2649609295272
+          },
+          {
+            "index": 5,
+            "text": "Apertura lateral El módulo incorpora un expulsor (a) por puerta embutido en el costado o en el piso (puertas unidas se consideran una puerta). La puerta incorpora bisagras específicas sin muelle y sin cierre amortiguado, paragolpes con muelle (b) y una pieza metálica (c).  No disponible: Bajos portafregadero de ancho > 70 cm Columnas portafrigorífico Altos escurreplatos de anchos 80 y 90 cm Módulos en rincón",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81102333820616,
+            "y_pos": -169.33618132747642
+          },
+          {
+            "index": 6,
+            "text": "Apertura abatible El módulo incorpora un expulsor (a) embutido en el piso inferior y un herraje abatible específico (no posicionable). La puerta incorpora paragolpes con muelle (b) y una pieza metálica (c).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81102981843077,
+            "y_pos": -55.128431269750365
+          },
+          {
+            "index": 7,
+            "text": "Tipo de apertura\t  Lateral\t+7 Abatible\t+23",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var",
+            "x_pos": 311.8110232916404,
+            "y_pos": 27.480911567267185
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variante",
+              "Descripción",
+              "",
+              "Incremento"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "62",
+              "(SAA-M) Sistema mecánico de apertura asistida en puerta"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 7,
+            "columns": [
+              "Tipo de apertura",
+              "Lateral",
+              "+7 Abatible",
+              "+23"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-62-C_00_00_001.eps",
+            "basename": "VAR-62-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-62-C",
+            "element_type": "Rectangle",
+            "assigned_page": "85",
+            "item_rect": [
+              56.69291305541992,
+              -320.3149603554173,
+              203.53081893920896,
+              -257.67676150287826
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-62-LATERAL_00_00_001.eps",
+            "basename": "VAR-62-LATERAL_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-62-LATERAL",
+            "element_type": "Rectangle",
+            "assigned_page": "85",
+            "item_rect": [
+              56.69291305541992,
+              -187.38617904120878,
+              230.60511398315427,
+              -105.15127761298612
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-62-ABATIBLE_00_00_001.eps",
+            "basename": "VAR-62-ABATIBLE_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-62-ABATIBLE",
+            "element_type": "Rectangle",
+            "assigned_page": "85",
+            "item_rect": [
+              56.69291305541992,
+              -73.17843291439056,
+              132.7398109436035,
+              -8.994335624351493
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "85",
+        "global_page_number": 2,
+        "spread_index": 16,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Variantes de iluminación",
+      "texto_raw": "Variantes de iluminación\nVariante\tDescripción\t\tIncremento\nC.86\nFE\tMódulo alto con foco de luz blanco neutro exterior\t\n\nIncluye foco blanco neutro (4000K) y aro decorativo del color asignado en función del color del cuerpo del módulo.\n\nAncho mínimo módulo 25 cm.\nProfundidad mínima del módulo 20 cm.\n\nPara iluminación blanco cálido (3000K) pedir V-LC.\n\nAncho\tNº focos\t\n\n≤ 60\t1\t+37\n≤ 100\t2\t+73\nVer opciones de instalación y accesorios necesarios en capítulo 10.\n\n* En profundidad inferior a 32 cm se coloca centrado\nLC\tLuz 3000K blanco cálido\t\t0\n\nSustituye la iluminación blanco neutro (4000K) por blanco cálido (3000K).\nLM\tLuz multiblanco\t\t0\n\nSustituye la iluminación blanco neutro (4000 K) por luz multiblanco regulable (2700-5000K).\n\nSe debe pedir el mando a distancia con receptor (código IAMR) para regular la temperatura de color.\nM1\tMódulo con interruptor mecánico a la izquierda\t\t+27\n\nPara módulos altos de servicio.\nIncluye interruptor mecánico de color negro.\nNo disponible:\nCostado visto izquierdo\nM3\tMódulo con interruptor mecánico a la derecha\t\t+27\n\nPara módulos altos de servicio.\nIncluye interruptor mecánico de color negro.\nNo disponible:\nCostado visto derecho\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes de iluminación",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.3622047244131,
+            "y_pos": -368.9768897603423
+          },
+          {
+            "index": 1,
+            "text": "Variante\tDescripción\t\tIncremento",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc",
+            "x_pos": -392.36220439399517,
+            "y_pos": -314.7117112132868
+          },
+          {
+            "index": 2,
+            "text": "C.86",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118108425,
+            "y_pos": 322.8882677157698
+          },
+          {
+            "index": 3,
+            "text": "FE\tMódulo alto con foco de luz blanco neutro exterior",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.81102501931247,
+            "y_pos": -302.26496092952743
+          },
+          {
+            "index": 4,
+            "text": "Incluye foco blanco neutro (4000K) y aro decorativo del color asignado en función del color del cuerpo del módulo.  Ancho mínimo módulo 25 cm. Profundidad mínima del módulo 20 cm.  Para iluminación blanco cálido (3000K) pedir V-LC.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102501931247,
+            "y_pos": -302.26496092952743
+          },
+          {
+            "index": 5,
+            "text": "Ancho\tNº focos\t  ≤ 60\t1\t+37 ≤ 100\t2\t+73",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": -311.81102501931247,
+            "y_pos": -302.26496092952743
+          },
+          {
+            "index": 6,
+            "text": "Ver opciones de instalación y accesorios necesarios en capítulo 10.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102507302336,
+            "y_pos": -160.33615080989853
+          },
+          {
+            "index": 7,
+            "text": "* En profundidad inferior a 32 cm se coloca centrado",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq_var",
+            "x_pos": -311.81102507302336,
+            "y_pos": -160.33615080989853
+          },
+          {
+            "index": 8,
+            "text": "LC\tLuz 3000K blanco cálido\t\t0",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.8110280437265,
+            "y_pos": -1.2951504436875894
+          },
+          {
+            "index": 9,
+            "text": "Sustituye la iluminación blanco neutro (4000K) por blanco cálido (3000K).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110280437265,
+            "y_pos": -1.2951504436875894
+          },
+          {
+            "index": 10,
+            "text": "LM\tLuz multiblanco\t\t0",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.8110280437265,
+            "y_pos": 85.22676117740616
+          },
+          {
+            "index": 11,
+            "text": "Sustituye la iluminación blanco neutro (4000 K) por luz multiblanco regulable (2700-5000K).  Se debe pedir el mando a distancia con receptor (código IAMR) para regular la temperatura de color.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110280437265,
+            "y_pos": 85.22676117740616
+          },
+          {
+            "index": 12,
+            "text": "M1\tMódulo con interruptor mecánico a la izquierda\t\t+27",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.8110236467539,
+            "y_pos": 171.7486727984999
+          },
+          {
+            "index": 13,
+            "text": "Para módulos altos de servicio. Incluye interruptor mecánico de color negro. No disponible: Costado visto izquierdo",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110236467539,
+            "y_pos": 171.7486727984999
+          },
+          {
+            "index": 14,
+            "text": "M3\tMódulo con interruptor mecánico a la derecha\t\t+27",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.811025157496,
+            "y_pos": 252.58503754459366
+          },
+          {
+            "index": 15,
+            "text": "Para módulos altos de servicio. Incluye interruptor mecánico de color negro. No disponible: Costado visto derecho",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.811025157496,
+            "y_pos": 252.58503754459366
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variante",
+              "Descripción",
+              "",
+              "Incremento"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "FE",
+              "Módulo alto con foco de luz blanco neutro exterior"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "Ancho",
+              "Nº focos",
+              "≤ 60",
+              "1",
+              "+37 ≤ 100",
+              "2",
+              "+73"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "LC",
+              "Luz 3000K blanco cálido",
+              "",
+              "0"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 10,
+            "columns": [
+              "LM",
+              "Luz multiblanco",
+              "",
+              "0"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 12,
+            "columns": [
+              "M1",
+              "Módulo con interruptor mecánico a la izquierda",
+              "",
+              "+27"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 14,
+            "columns": [
+              "M3",
+              "Módulo con interruptor mecánico a la derecha",
+              "",
+              "+27"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-FE-C_00_00_001.eps",
+            "basename": "VAR-FE-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-FE-C",
+            "element_type": "Rectangle",
+            "assigned_page": "86",
+            "item_rect": [
+              -566.9291340232901,
+              -320.31496039301544,
+              -416.68152965317296,
+              -257.90275946528106
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/ES/ESPECIF-FOCOS_00_00_001.eps",
+            "basename": "ESPECIF-FOCOS_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "ESPECIF-FOCOS",
+            "element_type": "Rectangle",
+            "assigned_page": "86",
+            "item_rect": [
+              -566.9291340232901,
+              -178.3861482846167,
+              -432.3631397605948,
+              -37.77034933442138
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-LC_00_00_001.eps",
+            "basename": "VAR-LC_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-LC",
+            "element_type": "Rectangle",
+            "assigned_page": "86",
+            "item_rect": [
+              -566.9291340232901,
+              -19.34514973115023,
+              -412.9828297020011,
+              48.751552844533364
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-LM_00_00_001.eps",
+            "basename": "VAR-LM_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-LM",
+            "element_type": "Rectangle",
+            "assigned_page": "86",
+            "item_rect": [
+              -566.9291340232901,
+              67.17676188994352,
+              -412.9828297020011,
+              135.27346446562711
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-M1-C_00_00_001.eps",
+            "basename": "VAR-M1-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-M1-C",
+            "element_type": "Rectangle",
+            "assigned_page": "86",
+            "item_rect": [
+              -566.9291340232901,
+              153.69867306035394,
+              -408.28744090805577,
+              216.10987453740472
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-M3-C_00_00_001.eps",
+            "basename": "VAR-M3-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-M3-C",
+            "element_type": "Rectangle",
+            "assigned_page": "86",
+            "item_rect": [
+              -566.92913402329,
+              234.5350381156518,
+              -398.90813792954,
+              297.10933697429437
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "86",
+        "global_page_number": 3,
+        "spread_index": 17,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "informacion_general",
+      "page_type": "other",
+      "titulo": "Variantes de iluminación",
+      "texto_raw": "Variantes de iluminación\nC.87\n\tEspecificaciones V-M1, V-M3\t\n\nMódulos altos de servicio\n\nLa salida del cable se realiza mediante un mecanizado visto en costado izquierdo / derecho. Para ocultarlo es necesario adosar un módulo o costado decorativo.\nEl interruptor se coloca en el canto inferior del costado.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes de iluminación",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595785
+          },
+          {
+            "index": 1,
+            "text": "C.87",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.88826771653316
+          },
+          {
+            "index": 2,
+            "text": "Especificaciones V-M1, V-M3",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.81102228937806,
+            "y_pos": -302.26496092952743
+          },
+          {
+            "index": 3,
+            "text": "Módulos altos de servicio  La salida del cable se realiza mediante un mecanizado visto en costado izquierdo / derecho. Para ocultarlo es necesario adosar un módulo o costado decorativo. El interruptor se coloca en el canto inferior del costado.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81102228937806,
+            "y_pos": -302.26496092952743
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/E/ES/ESPECIF-M1-M3-ALTOS_00_00_001.eps",
+            "basename": "ESPECIF-M1-M3-ALTOS_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "ESPECIF-M1-M3-ALTOS",
+            "element_type": "Rectangle",
+            "assigned_page": "87",
+            "item_rect": [
+              56.69291305541992,
+              -320.3149583126933,
+              179.00251388549802,
+              -220.78215954560346
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "87",
+        "global_page_number": 4,
+        "spread_index": 17,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Variantes para módulos especiales",
+      "texto_raw": "Variantes para módulos especiales\nVariante\tDescripción\t\tIncremento\nC.88\nRX\tReducción en ancho\t\n\n\tPlataforma\tAncho mín.\n\nMódulos bajos\nTiradores de encastrar, de barra y\tC\t30\ntiradores 215, 221, 236, 289, 291, 293 y 303\nDemás tiradores o sin tirador\tC, S\t20\nBajo en rincón\tC, S\t83 x 83\nPortafregadero con cubo de 15 L (puerta)\tC, S\t45\n\nMódulos columna\nTiradores de encastrar, de barra y\tC\t30\ntiradores 215, 221, 236, 289, 291, 293 y 303\nDemás tiradores o sin tirador\tC, S\t20\n\nMódulos altos\nTiradores de encastrar, de barra y\tC\t30\ntiradores 215, 221, 236, 289, 291, 293 y 303\nDemás tiradores o sin tirador\tC, S\t20\nAltos en rincón\tC, S\t60 x 60\nPuerta abatible\tC, S\t45\n\nFrentes sueltos\nTiradores de encastrar, de barra y\tC\t30\ntiradores 215, 221, 236, 289, 291, 293 y 303\nFrentes con tirador\tS\t30\nPuerta abatible\tC, S\t45\nDemás frentes\tC, S\t20\n\nFrentes de ajuste\tC, S\t6\n\nEstantes\t-\t20\n\nNo disponible:\nCuerpos o frentes de medidas con decimales\nMódulos con cajones y sus frentes correspondientes\nMódulos en esquina y sus frentes correspondientes\nMódulos altos escurreplatos\nMódulos altos en rincón con tirador de encastrar, de barra o tiradores 215, 221, 236, 289, 291, 293 y 303\n\nTipo módulo\t\t\n\nBajos / Altos / Superponibles\t\t+65\nColumnas\t\t+80\nFrentes\t\t+15\nEstantes\t\t+15\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes para módulos especiales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.3622047244131,
+            "y_pos": -368.9768897603423
+          },
+          {
+            "index": 1,
+            "text": "Variante\tDescripción\t\tIncremento",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc",
+            "x_pos": -392.36220439399517,
+            "y_pos": -314.7117112132868
+          },
+          {
+            "index": 2,
+            "text": "C.88",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118108425,
+            "y_pos": 322.8882677157698
+          },
+          {
+            "index": 3,
+            "text": "RX\tReducción en ancho",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.8110246467539,
+            "y_pos": -302.26496092952743
+          },
+          {
+            "index": 4,
+            "text": "Plataforma\tAncho mín.  Módulos bajos Tiradores de encastrar, de barra y\tC\t30 tiradores 215, 221, 236, 289, 291, 293 y 303 Demás tiradores o sin tirador\tC, S\t20 Bajo en rincón\tC, S\t83 x 83 Portafregadero con cubo de 15 L (puerta)\tC, S\t45  Módulos columna Tiradores de encastrar, de barra y\tC\t30 tiradores 215, 221, 236, 289, 291, 293 y 303 Demás tiradores o sin tirador\tC, S\t20  Módulos altos Tiradores de encastrar, de barra y\tC\t30 tiradores 215, 221, 236, 289, 291, 293 y 303 Demás tiradores o sin tirador\tC, S\t20 Altos en rincón\tC, S\t60 x 60 Puerta abatible\tC, S\t45  Frentes sueltos Tiradores de encastrar, de barra y\tC\t30 tiradores 215, 221, 236, 289, 291, 293 y 303 Frentes con tirador\tS\t30 Puerta abatible\tC, S\t45 Demás frentes\tC, S\t20  Frentes de ajuste\tC, S\t6  Estantes\t-\t20",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": -311.8110246467539,
+            "y_pos": -302.26496092952743
+          },
+          {
+            "index": 5,
+            "text": "No disponible: Cuerpos o frentes de medidas con decimales Módulos con cajones y sus frentes correspondientes Módulos en esquina y sus frentes correspondientes Módulos altos escurreplatos Módulos altos en rincón con tirador de encastrar, de barra o tiradores 215, 221, 236, 289, 291, 293 y 303",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110237870696,
+            "y_pos": 10.66368134265798
+          },
+          {
+            "index": 6,
+            "text": "Tipo módulo\t\t  Bajos / Altos / Superponibles\t\t+65 Columnas\t\t+80 Frentes\t\t+15 Estantes\t\t+15",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": -311.8110237870696,
+            "y_pos": 10.66368134265798
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variante",
+              "Descripción",
+              "",
+              "Incremento"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "RX",
+              "Reducción en ancho"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 4,
+            "columns": [
+              "Plataforma",
+              "Ancho mín.  Módulos bajos Tiradores de encastrar, de barra y",
+              "C",
+              "30 tiradores 215, 221, 236, 289, 291, 293 y 303 Demás tiradores o sin tirador",
+              "C, S",
+              "20 Bajo en rincón",
+              "C, S",
+              "83 x 83 Portafregadero con cubo de 15 L (puerta)",
+              "C, S",
+              "45  Módulos columna Tiradores de encastrar, de barra y",
+              "C",
+              "30 tiradores 215, 221, 236, 289, 291, 293 y 303 Demás tiradores o sin tirador",
+              "C, S",
+              "20  Módulos altos Tiradores de encastrar, de barra y",
+              "C",
+              "30 tiradores 215, 221, 236, 289, 291, 293 y 303 Demás tiradores o sin tirador",
+              "C, S",
+              "20 Altos en rincón",
+              "C, S",
+              "60 x 60 Puerta abatible",
+              "C, S",
+              "45  Frentes sueltos Tiradores de encastrar, de barra y",
+              "C",
+              "30 tiradores 215, 221, 236, 289, 291, 293 y 303 Frentes con tirador",
+              "S",
+              "30 Puerta abatible",
+              "C, S",
+              "45 Demás frentes",
+              "C, S",
+              "20  Frentes de ajuste",
+              "C, S",
+              "6  Estantes",
+              "-",
+              "20"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          },
+          {
+            "index": 6,
+            "columns": [
+              "Tipo módulo",
+              "",
+              "Bajos / Altos / Superponibles",
+              "",
+              "+65 Columnas",
+              "",
+              "+80 Frentes",
+              "",
+              "+15 Estantes",
+              "",
+              "+15"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-RX-C_00_00_001.eps",
+            "basename": "VAR-RX-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-RX-C",
+            "element_type": "Rectangle",
+            "assigned_page": "88",
+            "item_rect": [
+              -566.9291340232901,
+              -320.3149608507789,
+              -424.22494090805577,
+              -257.4877590075172
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "88",
+        "global_page_number": 5,
+        "spread_index": 18,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Variantes para módulos especiales",
+      "texto_raw": "Variantes para módulos especiales\nVariante\tDescripción\t\tIncremento\nC.89\nRY\tReducción en alto\t\n\nSe recorta siempre por la parte superior.\nEn los columnas portahorno se reduce el hueco del horno.\n\n\tPlataforma\tH mín.\n\nMódulos bajos\tC, S\t55\n\nMódulos columna\nColumnas H222\tC, S\t204\nColumnas H204\tC, S\t174\nColumnas portahornos sobre lavavajillas\tC, S\t120\nColumnas de servicio sobre lavavajillas\tC, S\t90\nPortahornos H150\tC, S\t144\nColumnas portafrigoríficos, portaprovisiones y portaútiles H150\tC, S\t120\n\nMódulos altos\tC, S\t55\n\nFrentes con herrajes\tC, S\t55\n\nNo disponible:\nCuerpos o frentes de medidas con decimales\nMódulos con cajones y sus frentes correspondientes\nMódulos con puertas abatibles (excepto columnas portahorno) y sus frentes correspondientes.\nMódulos altos portamicroondas\n\nTipo módulo\t\t\n\nBajos / Columnas / Altos\t\t+50\nFrentes\t\t+15\nRZ\tReducción en profundidad\t\n\n\tPlataforma\tPr mín.\n\nMódulos bajos\nApertura lateral *\tC, S\t18\nBajos en esquina\tC, S\t24\n\nMódulos columna\nSuperponibles\tC, S\t35\nApertura lateral\tC, S\t20\nColumnas Pr 60 con puertas abatibles\tC, S\t35\n\nMódulos altos\nApertura lateral *\tC, S\t18\nAltos en esquina\tC,S\t24\nAltos en rincón\tC, S\t30\nApertura abatible\tC, S\t25\n\nMódulos con V-FE\tC, S\t20\n\nFrentes de ajuste\tC, S\t15\n\n* Estantes en posición fija en profundidad inferior a 20 cm\n\nNo disponible:\nCuerpos de medidas con decimales\nMódulos con cajones\nBajos portafregadero con cubo de 15 L\nAltos escurreplatos, portamicroondas y de extracción\n\nTipo módulo\t\t\n\nBajos / Altos / Superponibles\t\t+60\nColumnas\t\t+75\nFrentes de ajuste\t\t0\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes para módulos especiales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595785
+          },
+          {
+            "index": 1,
+            "text": "Variante\tDescripción\t\tIncremento",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc",
+            "x_pos": 231.25984284990693,
+            "y_pos": -314.71171121252297
+          },
+          {
+            "index": 2,
+            "text": "C.89",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.88826771653316
+          },
+          {
+            "index": 3,
+            "text": "RY\tReducción en alto",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.81102168195616,
+            "y_pos": -302.2649608454337
+          },
+          {
+            "index": 4,
+            "text": "Se recorta siempre por la parte superior. En los columnas portahorno se reduce el hueco del horno.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81102168195616,
+            "y_pos": -302.2649608454337
+          },
+          {
+            "index": 5,
+            "text": "Plataforma\tH mín.  Módulos bajos\tC, S\t55  Módulos columna Columnas H222\tC, S\t204 Columnas H204\tC, S\t174 Columnas portahornos sobre lavavajillas\tC, S\t120 Columnas de servicio sobre lavavajillas\tC, S\t90 Portahornos H150\tC, S\t144 Columnas portafrigoríficos, portaprovisiones y portaútiles H150\tC, S\t120  Módulos altos\tC, S\t55  Frentes con herrajes\tC, S\t55",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": 311.81102168195616,
+            "y_pos": -302.2649608454337
+          },
+          {
+            "index": 6,
+            "text": "No disponible: Cuerpos o frentes de medidas con decimales Módulos con cajones y sus frentes correspondientes Módulos con puertas abatibles (excepto columnas portahorno) y sus frentes correspondientes. Módulos altos portamicroondas",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.8110232916404,
+            "y_pos": -106.33613555187327
+          },
+          {
+            "index": 7,
+            "text": "Tipo módulo\t\t  Bajos / Columnas / Altos\t\t+50 Frentes\t\t+15",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": 311.8110232916404,
+            "y_pos": -106.33613555187327
+          },
+          {
+            "index": 8,
+            "text": "RZ\tReducción en profundidad",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.81101985187803,
+            "y_pos": 16.87159760318741
+          },
+          {
+            "index": 9,
+            "text": "Plataforma\tPr mín.  Módulos bajos Apertura lateral *\tC, S\t18 Bajos en esquina\tC, S\t24  Módulos columna Superponibles\tC, S\t35 Apertura lateral\tC, S\t20 Columnas Pr 60 con puertas abatibles\tC, S\t35  Módulos altos Apertura lateral *\tC, S\t18 Altos en esquina\tC,S\t24 Altos en rincón\tC, S\t30 Apertura abatible\tC, S\t25  Módulos con V-FE\tC, S\t20  Frentes de ajuste\tC, S\t15",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": 311.81101985187803,
+            "y_pos": 16.87159760318741
+          },
+          {
+            "index": 10,
+            "text": "* Estantes en posición fija en profundidad inferior a 20 cm",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq_var",
+            "x_pos": 311.81101985187803,
+            "y_pos": 16.87159760318741
+          },
+          {
+            "index": 11,
+            "text": "No disponible: Cuerpos de medidas con decimales Módulos con cajones Bajos portafregadero con cubo de 15 L Altos escurreplatos, portamicroondas y de extracción",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.8110232916404,
+            "y_pos": 248.8002475047674
+          },
+          {
+            "index": 12,
+            "text": "Tipo módulo\t\t  Bajos / Altos / Superponibles\t\t+60 Columnas\t\t+75 Frentes de ajuste\t\t0",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": 311.8110232916404,
+            "y_pos": 248.8002475047674
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variante",
+              "Descripción",
+              "",
+              "Incremento"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "RY",
+              "Reducción en alto"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "Plataforma",
+              "H mín.  Módulos bajos",
+              "C, S",
+              "55  Módulos columna Columnas H222",
+              "C, S",
+              "204 Columnas H204",
+              "C, S",
+              "174 Columnas portahornos sobre lavavajillas",
+              "C, S",
+              "120 Columnas de servicio sobre lavavajillas",
+              "C, S",
+              "90 Portahornos H150",
+              "C, S",
+              "144 Columnas portafrigoríficos, portaprovisiones y portaútiles H150",
+              "C, S",
+              "120  Módulos altos",
+              "C, S",
+              "55  Frentes con herrajes",
+              "C, S",
+              "55"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          },
+          {
+            "index": 7,
+            "columns": [
+              "Tipo módulo",
+              "",
+              "Bajos / Columnas / Altos",
+              "",
+              "+50 Frentes",
+              "",
+              "+15"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "RZ",
+              "Reducción en profundidad"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "Plataforma",
+              "Pr mín.  Módulos bajos Apertura lateral *",
+              "C, S",
+              "18 Bajos en esquina",
+              "C, S",
+              "24  Módulos columna Superponibles",
+              "C, S",
+              "35 Apertura lateral",
+              "C, S",
+              "20 Columnas Pr 60 con puertas abatibles",
+              "C, S",
+              "35  Módulos altos Apertura lateral *",
+              "C, S",
+              "18 Altos en esquina",
+              "C,S",
+              "24 Altos en rincón",
+              "C, S",
+              "30 Apertura abatible",
+              "C, S",
+              "25  Módulos con V-FE",
+              "C, S",
+              "20  Frentes de ajuste",
+              "C, S",
+              "15"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          },
+          {
+            "index": 12,
+            "columns": [
+              "Tipo módulo",
+              "",
+              "Bajos / Altos / Superponibles",
+              "",
+              "+60 Columnas",
+              "",
+              "+75 Frentes de ajuste",
+              "",
+              "0"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-RY-C_00_00_001.eps",
+            "basename": "VAR-RY-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-RY-C",
+            "element_type": "Rectangle",
+            "assigned_page": "89",
+            "item_rect": [
+              56.69291305541992,
+              -320.31496092952716,
+              203.34241867065427,
+              -257.45746276058185
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-RZ-C_00_00_001.eps",
+            "basename": "VAR-RZ-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-RZ-C",
+            "element_type": "Rectangle",
+            "assigned_page": "89",
+            "item_rect": [
+              56.69291305541992,
+              -1.178402205149041,
+              202.34821701049802,
+              61.0130994122826
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "89",
+        "global_page_number": 6,
+        "spread_index": 18,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "croquis",
+      "page_type": "other",
+      "titulo": "Variantes para módulos especiales",
+      "texto_raw": "Variantes para módulos especiales\nVariante\tDescripción\t\tIncremento\nC.90\nCC\tCajeado centrado\t\n\nSe realiza un cajeado de dimensiones variables en todo el alto del módulo.\nSe deben indicar los valores X (Ancho cajeado) e Y (Pr cajeado) y adjuntar croquis.\n\n\t\t\tCajeado mín.\tY máx.\tX máx.\n\nBajos en rincón *\t\t\t10 x 10\tA/2 - 15\tB/2 - 15\nAltos en rincón **\t\t\t6 x 6\tA/2 - 15\tB/2 - 15\nMódulos altos **\t\t\t6 x 6\tA - 40\tPr - 10,5\n\n(1) Bajos en rincón\n(2) Altos\n(3) Altos en rincón\n\n* El estante se recorta cuando la diferencia (Z) entre la profundidad del estante y la profundidad del cajeado sea mayor de 10 cm\n** El estante se recorta cuando la diferencia (Z) entre la profundidad del estante y la profundidad del cajeado sea mayor de 8 cm\nNo disponible:\nBajos y columnas, excepto módulos en rincón\nAltos escurreplatos, portamicroondas y de extracción\n\nTipo módulo\t\t\n\nBajos / Altos\t\t+100\nColumnas\t\t+150\nCI\tCajeado izquierdo\t\n\nSe realiza un cajeado de dimensiones variables en todo el alto del módulo.\nSe deben indicar los valores X (Ancho cajeado) e Y (Pr cajeado) y adjuntar croquis.\n\nEl piso no incluye pata en el lado del cajeado si la diferencia entre la profundidad del módulo y la profundidad del cajeado es inferior a 17 cm.\n\n\t\t\tCajeado mín.\tY máx.\tX máx.\n\nMódulos bajos *\t\t\t10 x 10\tA - 15\tPr - 10,5\n\nMódulos columna\nApertura lateral *\t\t\t10 x 10\tA - 15\tPr - 10,5\nCon puerta abatible ***\t\t\t10 x 10\tA - 15\tPr - 28\n\nMódulos altos\nApertura lateral **\t\t\t10 x 6\tPr - 18\tA - 15\nApertura abatible\t\t\t10 x 6\tA - 30\tPr - 25\n\n* El estante se recorta cuando la diferencia (Z) entre la profundidad del estante y la profundidad del cajeado sea mayor de 10 cm\n** El estante se recorta cuando la diferencia (Z) entre la profundidad del estante y la profundidad del cajeado sea mayor de 8 cm\nNo disponible:\nMódulos con cajones\nBajos portafregadero con cubo de 15 L\nMódulos en rincón\nColumnas portafrigorífico y portahorno\nAltos escurreplatos, portamicroondas y de extracción\n\nTipo módulo\t\t\n\nBajos / Altos\t\t+100\nColumnas\t\t+150\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes para módulos especiales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.3622047244131,
+            "y_pos": -368.97688976034186
+          },
+          {
+            "index": 1,
+            "text": "Variante\tDescripción\t\tIncremento",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc",
+            "x_pos": -392.36220439399517,
+            "y_pos": -314.7117112132863
+          },
+          {
+            "index": 2,
+            "text": "C.90",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118108425,
+            "y_pos": 322.88826771577027
+          },
+          {
+            "index": 3,
+            "text": "CC\tCajeado centrado",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.81102854616785,
+            "y_pos": -302.2649597985581
+          },
+          {
+            "index": 4,
+            "text": "Se realiza un cajeado de dimensiones variables en todo el alto del módulo. Se deben indicar los valores X (Ancho cajeado) e Y (Pr cajeado) y adjuntar croquis.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102854616785,
+            "y_pos": -302.2649597985581
+          },
+          {
+            "index": 5,
+            "text": "Cajeado mín.\tY máx.\tX máx.  Bajos en rincón *\t\t\t10 x 10\tA/2 - 15\tB/2 - 15 Altos en rincón **\t\t\t6 x 6\tA/2 - 15\tB/2 - 15 Módulos altos **\t\t\t6 x 6\tA - 40\tPr - 10,5  (1) Bajos en rincón (2) Altos (3) Altos en rincón",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_6",
+            "x_pos": -311.81102854616785,
+            "y_pos": -302.2649597985581
+          },
+          {
+            "index": 6,
+            "text": "* El estante se recorta cuando la diferencia (Z) entre la profundidad del estante y la profundidad del cajeado sea mayor de 10 cm ** El estante se recorta cuando la diferencia (Z) entre la profundidad del estante y la profundidad del cajeado sea mayor de 8 cm",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq_var",
+            "x_pos": -311.81102854616785,
+            "y_pos": -302.2649597985581
+          },
+          {
+            "index": 7,
+            "text": "No disponible: Bajos y columnas, excepto módulos en rincón Altos escurreplatos, portamicroondas y de extracción",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102854616785,
+            "y_pos": -115.33628813900054
+          },
+          {
+            "index": 8,
+            "text": "Tipo módulo\t\t  Bajos / Altos\t\t+100 Columnas\t\t+150",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": -311.81102854616785,
+            "y_pos": -115.33628813900054
+          },
+          {
+            "index": 9,
+            "text": "CI\tCajeado izquierdo",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.81102652175383,
+            "y_pos": -19.434491875707465
+          },
+          {
+            "index": 10,
+            "text": "Se realiza un cajeado de dimensiones variables en todo el alto del módulo. Se deben indicar los valores X (Ancho cajeado) e Y (Pr cajeado) y adjuntar croquis.  El piso no incluye pata en el lado del cajeado si la diferencia entre la profundidad del módulo y la profundidad del cajeado es inferior a 17 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102652175383,
+            "y_pos": -19.434491875707465
+          },
+          {
+            "index": 11,
+            "text": "Cajeado mín.\tY máx.\tX máx.  Módulos bajos *\t\t\t10 x 10\tA - 15\tPr - 10,5  Módulos columna Apertura lateral *\t\t\t10 x 10\tA - 15\tPr - 10,5 Con puerta abatible ***\t\t\t10 x 10\tA - 15\tPr - 28  Módulos altos Apertura lateral **\t\t\t10 x 6\tPr - 18\tA - 15 Apertura abatible\t\t\t10 x 6\tA - 30\tPr - 25",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_6",
+            "x_pos": -311.81102652175383,
+            "y_pos": -19.434491875707465
+          },
+          {
+            "index": 12,
+            "text": "* El estante se recorta cuando la diferencia (Z) entre la profundidad del estante y la profundidad del cajeado sea mayor de 10 cm ** El estante se recorta cuando la diferencia (Z) entre la profundidad del estante y la profundidad del cajeado sea mayor de 8 cm",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq_var",
+            "x_pos": -311.81102652175383,
+            "y_pos": -19.434491875707465
+          },
+          {
+            "index": 13,
+            "text": "No disponible: Módulos con cajones Bajos portafregadero con cubo de 15 L Módulos en rincón Columnas portafrigorífico y portahorno Altos escurreplatos, portamicroondas y de extracción",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110237870696,
+            "y_pos": 212.49409516101736
+          },
+          {
+            "index": 14,
+            "text": "Tipo módulo\t\t  Bajos / Altos\t\t+100 Columnas\t\t+150",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": -311.8110237870696,
+            "y_pos": 212.49409516101736
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variante",
+              "Descripción",
+              "",
+              "Incremento"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "CC",
+              "Cajeado centrado"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "Cajeado mín.",
+              "Y máx.",
+              "X máx.  Bajos en rincón *",
+              "",
+              "",
+              "10 x 10",
+              "A/2 - 15",
+              "B/2 - 15 Altos en rincón **",
+              "",
+              "",
+              "6 x 6",
+              "A/2 - 15",
+              "B/2 - 15 Módulos altos **",
+              "",
+              "",
+              "6 x 6",
+              "A - 40",
+              "Pr - 10,5  (1) Bajos en rincón (2) Altos (3) Altos en rincón"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_6"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "Tipo módulo",
+              "",
+              "Bajos / Altos",
+              "",
+              "+100 Columnas",
+              "",
+              "+150"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "CI",
+              "Cajeado izquierdo"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 11,
+            "columns": [
+              "Cajeado mín.",
+              "Y máx.",
+              "X máx.  Módulos bajos *",
+              "",
+              "",
+              "10 x 10",
+              "A - 15",
+              "Pr - 10,5  Módulos columna Apertura lateral *",
+              "",
+              "",
+              "10 x 10",
+              "A - 15",
+              "Pr - 10,5 Con puerta abatible ***",
+              "",
+              "",
+              "10 x 10",
+              "A - 15",
+              "Pr - 28  Módulos altos Apertura lateral **",
+              "",
+              "",
+              "10 x 6",
+              "Pr - 18",
+              "A - 15 Apertura abatible",
+              "",
+              "",
+              "10 x 6",
+              "A - 30",
+              "Pr - 25"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_6"
+          },
+          {
+            "index": 14,
+            "columns": [
+              "Tipo módulo",
+              "",
+              "Bajos / Altos",
+              "",
+              "+100 Columnas",
+              "",
+              "+150"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-CC-C_ES_00_001.eps",
+            "basename": "VAR-CC-C_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "90",
+            "item_rect": [
+              -566.92913402329,
+              -320.31496092952625,
+              -384.3973347068837,
+              -154.49896666683094
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-CC-C-NO-DISP_ES_00_001.eps",
+            "basename": "VAR-CC-C-NO-DISP_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "90",
+            "item_rect": [
+              -566.92913402329,
+              -133.38628746210787,
+              -482.6473347068838,
+              -55.90968681513522
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-CI-C_ES_00_001.eps",
+            "basename": "VAR-CI-C_ES_00_001.eps",
+            "is_eps": true,
+            "eps_code": null,
+            "element_type": "Rectangle",
+            "assigned_page": "90",
+            "item_rect": [
+              -566.9291340232901,
+              -37.48449370540607,
+              -398.53353465805577,
+              116.32220795475018
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": true,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "90",
+        "global_page_number": 7,
+        "spread_index": 19,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Variantes para módulos especiales",
+      "texto_raw": "Variantes para módulos especiales\nC.91\nCD\tCajeado derecho\t\n\nMismas características, limitaciones e incrementos que la V-CI (cajeado izquierdo).\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes para módulos especiales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.97688975957806
+          },
+          {
+            "index": 1,
+            "text": "C.91",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8882677165336
+          },
+          {
+            "index": 2,
+            "text": "CD\tCajeado derecho",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.81102199445615,
+            "y_pos": -302.264960929527
+          },
+          {
+            "index": 3,
+            "text": "Mismas características, limitaciones e incrementos que la V-CI (cajeado izquierdo).",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81102199445615,
+            "y_pos": -302.264960929527
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 2,
+            "columns": [
+              "CD",
+              "Cajeado derecho"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-CD-C_00_00_001.eps",
+            "basename": "VAR-CD-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-CD-C",
+            "element_type": "Rectangle",
+            "assigned_page": "91",
+            "item_rect": [
+              56.69291305541992,
+              -320.3149601610814,
+              202.0553092956543,
+              -257.9838596972142
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "91",
+        "global_page_number": 8,
+        "spread_index": 19,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "variantes_incompatibles",
+      "page_type": "other",
+      "titulo": "Variantes incompatibles",
+      "texto_raw": "Variantes incompatibles\nC.92\nVariante\tVariantes incompatibles\n17\t24\n24\t17\n58\t62\n62\t58\n69\tCD, CI\nCD\t69\nCI\t69\nLC\tLM\nLM\tLC\nM1\tM3\nM3\tM1\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes incompatibles",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.9291338584185,
+            "y_pos": -368.45582676745255
+          },
+          {
+            "index": 1,
+            "text": "C.92",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.90551181084254,
+            "y_pos": 322.25228346380106
+          },
+          {
+            "index": 2,
+            "text": "Variante\tVariantes incompatibles 17\t24 24\t17 58\t62 62\t58 69\tCD, CI CD\t69 CI\t69 LC\tLM LM\tLC M1\tM3 M3\tM1",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_var_incomp",
+            "x_pos": -446.45669291325,
+            "y_pos": -334.2276547161475
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 2,
+            "columns": [
+              "Variante",
+              "Variantes incompatibles 17",
+              "24 24",
+              "17 58",
+              "62 62",
+              "58 69",
+              "CD, CI CD",
+              "69 CI",
+              "69 LC",
+              "LM LM",
+              "LC M1",
+              "M3 M3",
+              "M1"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_var_incomp"
+          }
+        ],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": {
+          "columns": [
+            "Variante",
+            "Variantes incompatibles"
+          ],
+          "pairs_raw": [
+            {
+              "variante": "17",
+              "incompatibles": [
+                "24"
+              ]
+            },
+            {
+              "variante": "24",
+              "incompatibles": [
+                "17"
+              ]
+            },
+            {
+              "variante": "58",
+              "incompatibles": [
+                "62"
+              ]
+            },
+            {
+              "variante": "62",
+              "incompatibles": [
+                "58"
+              ]
+            },
+            {
+              "variante": "69",
+              "incompatibles": [
+                "CD",
+                "CI"
+              ]
+            },
+            {
+              "variante": "CD",
+              "incompatibles": [
+                "69"
+              ]
+            },
+            {
+              "variante": "CI",
+              "incompatibles": [
+                "69"
+              ]
+            },
+            {
+              "variante": "LC",
+              "incompatibles": [
+                "LM"
+              ]
+            },
+            {
+              "variante": "LM",
+              "incompatibles": [
+                "LC"
+              ]
+            },
+            {
+              "variante": "M1",
+              "incompatibles": [
+                "M3"
+              ]
+            },
+            {
+              "variante": "M3",
+              "incompatibles": [
+                "M1"
+              ]
+            }
+          ],
+          "map": {
+            "17": [
+              "24"
+            ],
+            "24": [
+              "17"
+            ],
+            "58": [
+              "62"
+            ],
+            "62": [
+              "58"
+            ],
+            "69": [
+              "CD",
+              "CI"
+            ],
+            "CD": [
+              "69"
+            ],
+            "CI": [
+              "69"
+            ],
+            "LC": [
+              "LM"
+            ],
+            "LM": [
+              "LC"
+            ],
+            "M1": [
+              "M3"
+            ],
+            "M3": [
+              "M1"
+            ]
+          },
+          "rows": [
+            {
+              "variante": "17",
+              "incompatibles": [
+                "24"
+              ]
+            },
+            {
+              "variante": "24",
+              "incompatibles": [
+                "17"
+              ]
+            },
+            {
+              "variante": "58",
+              "incompatibles": [
+                "62"
+              ]
+            },
+            {
+              "variante": "62",
+              "incompatibles": [
+                "58"
+              ]
+            },
+            {
+              "variante": "69",
+              "incompatibles": [
+                "CD",
+                "CI"
+              ]
+            },
+            {
+              "variante": "CD",
+              "incompatibles": [
+                "69"
+              ]
+            },
+            {
+              "variante": "CI",
+              "incompatibles": [
+                "69"
+              ]
+            },
+            {
+              "variante": "LC",
+              "incompatibles": [
+                "LM"
+              ]
+            },
+            {
+              "variante": "LM",
+              "incompatibles": [
+                "LC"
+              ]
+            },
+            {
+              "variante": "M1",
+              "incompatibles": [
+                "M3"
+              ]
+            },
+            {
+              "variante": "M3",
+              "incompatibles": [
+                "M1"
+              ]
+            }
+          ]
+        },
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": true,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "92",
+        "global_page_number": 9,
+        "spread_index": 20,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "funcionamiento",
+      "page_type": "other",
+      "titulo": "C.93",
+      "texto_raw": "C.93\n\nEsta publicación es propiedad exclusiva de Santos Cocina y Baño S.L.U. y su reproducción total o parcial está totalmente prohibida y queda amparada bajo la legislación vigente. El uso, copia, reproducción o venta de esta publicación, sólo podrá realizarse con autorización expresa y por escrito del titular.\n\nEl presente catálogo no constituye en ningún caso, una oferta contractual. Santos no se hace responsable de eventuales errores tipográficos, cromáticos o de imprenta, especialmente cuando afecten a la reproducción de los colores de los modelos.\n\nDurante su vigencia, Santos se reserva la posibilidad de realizar cambios en las características y especificaciones técnicas de los productos, en su diseño, así como en las recomendaciones técnicas y de diseño reflejadas en este documento. Dichas modificaciones, que responderán a circunstancias de mercado que así lo requieran o aconsejen, podrán ser realizadas sin previo aviso, si bien se procurará ponerlas en conocimiento del usuario cuando sea necesario o conveniente.\n\nSantos se reserva la posibilidad de cancelar algún artículo sin necesidad de previo aviso, y debido a circunstancias de mercado que así lo requieran o aconsejen. No obstante, se procurará poner esta circunstancia de manifiesto al usuario del documento cuando sea necesario o conveniente.\nLos precios facilitados a través de este documento y/o sus anexos son orientativos. Santos se reserva la posibilidad de modificar los precios de los artículos reflejados en este documento durante su vigencia, sin necesidad de previo aviso y en función de circunstancias de mercado que así lo obliguen o aconsejen. En cualquier caso, estos cambios se pondrán de manifiesto al usuario de este documento cuando sea necesario o aconsejable para el desarrollo de su actividad.\n\nLas sucesivas versiones de este documento invalidan las anteriores. Santos procurará poner de forma inmediata las nuevas ediciones a disposición de sus usuarios.\n\nEn caso de duda o de divergencia entre las diferentes versiones idiomáticas de este documento, prevalecerá la española, que constituirá la de referencia.\n\n\n\n© Santos Cocina y Baño S.L.U.\nCamporrapado s/n\nBoqueixón - A Coruña\nImpreso en España\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "C.93",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425916
+          },
+          {
+            "index": 1,
+            "text": "Esta publicación es propiedad exclusiva de Santos Cocina y Baño S.L.U. y su reproducción total o parcial está totalmente prohibida y queda amparada bajo la legislación vigente. El uso, copia, reproducción o venta de esta publicación, sólo podrá realizarse con autorización expresa y por escrito del titular.  El presente catálogo no constituye en ningún caso, una oferta contractual. Santos no se hace responsable de eventuales errores tipográficos, cromáticos o de imprenta, especialmente cuando afecten a la reproducción de los colores de los modelos.  Durante su vigencia, Santos se reserva la posibilidad de realizar cambios en las características y especificaciones técnicas de los productos, en su diseño, así como en las recomendaciones técnicas y de diseño reflejadas en este documento. Dichas modificaciones, que responderán a circunstancias de mercado que así lo requieran o aconsejen, podrán ser realizadas sin previo aviso, si bien se procurará ponerlas en conocimiento del usuario cuando sea necesario o conveniente.  Santos se reserva la posibilidad de cancelar algún artículo sin necesidad de previo aviso, y debido a circunstancias de mercado que así lo requieran o aconsejen. No obstante, se procurará poner esta circunstancia de manifiesto al usuario del documento cuando sea necesario o conveniente. Los precios facilitados a través de este documento y/o sus anexos son orientativos. Santos se reserva la posibilidad de modificar los precios de los artículos reflejados en este documento durante su vigencia, sin necesidad de previo aviso y en función de circunstancias de mercado que así lo obliguen o aconsejen. En cualquier caso, estos cambios se pondrán de manifiesto al usuario de este documento cuando sea necesario o aconsejable para el desarrollo de su actividad.  Las sucesivas versiones de este documento invalidan las anteriores. Santos procurará poner de forma inmediata las nuevas ediciones a disposición de sus usuarios.  En caso de duda o de divergencia entre las diferentes versiones idiomáticas de este documento, prevalecerá la española, que constituirá la de referencia.    © Santos Cocina y Baño S.L.U. Camporrapado s/n Boqueixón - A Coruña Impreso en España",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81102045002257,
+            "y_pos": -320.69015471614716
+          }
+        ],
+        "table_rows": [],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/C/CE/CERTIFICACIONES-2022_00_00_001.eps",
+            "basename": "CERTIFICACIONES-2022_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "CERTIFICACIONES-2022",
+            "element_type": "Rectangle",
+            "assigned_page": "93",
+            "item_rect": [
+              56.69291305541992,
+              -338.7401525214319,
+              197.07381820678708,
+              -233.3597509101038
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "93",
+        "global_page_number": 10,
+        "spread_index": 20,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "otros",
+      "page_type": "other",
+      "titulo": "C.94",
+      "texto_raw": "C.94\n2025\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "C.94",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118106615,
+            "y_pos": 322.88744094259056
+          },
+          {
+            "index": 1,
+            "text": "2025",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": -60.37795275590554,
+            "y_pos": 322.8882677157697
+          }
+        ],
+        "table_rows": [],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "94",
+        "global_page_number": 11,
+        "spread_index": 21,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "otros",
+      "page_type": "other",
+      "titulo": "C.95",
+      "texto_raw": "C.95\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "C.95",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.8874409425916
+          }
+        ],
+        "table_rows": [],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "95",
+        "global_page_number": 12,
+        "spread_index": 21,
+        "page_index": 1
+      }
+    },
+    {
+      "tipo": "otros",
+      "page_type": "other",
+      "titulo": "C.96",
+      "texto_raw": "C.96\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "C.96",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118106615,
+            "y_pos": 322.88744094259056
+          }
+        ],
+        "table_rows": [],
+        "graphics": [],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": false,
+        "has_graphics": false,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "96",
+        "global_page_number": 13,
+        "spread_index": 22,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Variantes generales",
+      "texto_raw": "Variantes generales\nVariante\tDescripción\t\tIncremento\nC.82\n01\tPata retranqueada costado izquierdo\t\n\nIncluye 2 perfiles metálicos para apoyo del costado.\nNo modifica la posición del mecanizado de las patas en el piso.\n\nNo disponible:\nMódulos de ancho < 30 cm\n\nAncho hasta\t\n\n60\t+26\n90\t+35\n120\t+44\n03\tPata retranqueada costado derecho\t\n\nIncluye 2 perfiles metálicos para apoyo del costado.\nNo modifica la posición del mecanizado de las patas en el piso.\n\nNo disponible:\nMódulos de ancho < 30 cm\n\nAncho hasta\t\n\n60\t+26\n90\t+35\n120\t+44\n05\tCostados prolongados +5 cm\t\t+20\n\nPara módulos bajos y columnas de profundidad 60 cm.\n17\tTirador en posición lateral vertical\t\t0\n\nDisponible para plataforma C.\nPara módulos de apertura lateral.\nEl tirador se coloca en posición vertical derecha o izquierda en función de la mano del módulo.\nApta para puertas sueltas.\n\nNo disponible:\nTiradores 240, 265, 294, 297, 304, 319 y 359\n24\tTirador en posición lateral horizontal\t\t0\n\nDisponible para plataforma C.\nPara módulos de apertura lateral.\nEl tirador se coloca en posición horizontal derecha o izquierda en función de la mano del módulo.\nApta para puertas sueltas.\n\nNo disponible:\nTiradores 294, 297 y 304\n41\tBisagras de 107º / 155º con cierre amortiguado\t\n\nSustituye las bisagras sin cierre amortiguado por bisagras con cierre amortiguado.\n\nAlto puerta\tTipo bisagra\t\n\n< 90\t107º\t+3\n\t155º\t+4\n≤ 144\t107º\t+5\n\t155º\t+6\n≤ 150\t107º\t+7\n\t155º\t+8\nPuertas unidas\t107º\t+9\n\t155º\t+11\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes generales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -392.3622047244131,
+            "y_pos": -368.97688976034203
+          },
+          {
+            "index": 1,
+            "text": "Variante\tDescripción\t\tIncremento",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc",
+            "x_pos": -392.36220439399517,
+            "y_pos": -314.7117112132865
+          },
+          {
+            "index": 2,
+            "text": "C.82",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118108425,
+            "y_pos": 322.8882677157701
+          },
+          {
+            "index": 3,
+            "text": "01\tPata retranqueada costado izquierdo",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.81102576687107,
+            "y_pos": -302.26496092952715
+          },
+          {
+            "index": 4,
+            "text": "Incluye 2 perfiles metálicos para apoyo del costado. No modifica la posición del mecanizado de las patas en el piso.  No disponible: Módulos de ancho < 30 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102576687107,
+            "y_pos": -302.26496092952715
+          },
+          {
+            "index": 5,
+            "text": "Ancho hasta\t  60\t+26 90\t+35 120\t+44",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var",
+            "x_pos": -311.81102576687107,
+            "y_pos": -302.26496092952715
+          },
+          {
+            "index": 6,
+            "text": "03\tPata retranqueada costado derecho",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.81102449929296,
+            "y_pos": -169.3361812922114
+          },
+          {
+            "index": 7,
+            "text": "Incluye 2 perfiles metálicos para apoyo del costado. No modifica la posición del mecanizado de las patas en el piso.  No disponible: Módulos de ancho < 30 cm",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102449929296,
+            "y_pos": -169.3361812922114
+          },
+          {
+            "index": 8,
+            "text": "Ancho hasta\t  60\t+26 90\t+35 120\t+44",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var",
+            "x_pos": -311.81102449929296,
+            "y_pos": -169.3361812922114
+          },
+          {
+            "index": 9,
+            "text": "05\tCostados prolongados +5 cm\t\t+20",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.81102282497653,
+            "y_pos": -36.40742461360918
+          },
+          {
+            "index": 10,
+            "text": "Para módulos bajos y columnas de profundidad 60 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.81102282497653,
+            "y_pos": -36.40742461360918
+          },
+          {
+            "index": 11,
+            "text": "17\tTirador en posición lateral vertical\t\t0",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.8110228786874,
+            "y_pos": 44.748277590479006
+          },
+          {
+            "index": 12,
+            "text": "Disponible para plataforma C. Para módulos de apertura lateral. El tirador se coloca en posición vertical derecha o izquierda en función de la mano del módulo. Apta para puertas sueltas.  No disponible: Tiradores 240, 265, 294, 297, 304, 319 y 359",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110228786874,
+            "y_pos": 44.748277590479006
+          },
+          {
+            "index": 13,
+            "text": "24\tTirador en posición lateral horizontal\t\t0",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.8110228786874,
+            "y_pos": 150.67701904555702
+          },
+          {
+            "index": 14,
+            "text": "Disponible para plataforma C. Para módulos de apertura lateral. El tirador se coloca en posición horizontal derecha o izquierda en función de la mano del módulo. Apta para puertas sueltas.  No disponible: Tiradores 294, 297 y 304",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110228786874,
+            "y_pos": 150.67701904555702
+          },
+          {
+            "index": 15,
+            "text": "41\tBisagras de 107º / 155º con cierre amortiguado",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": -311.8110237405038,
+            "y_pos": 256.60572846256264
+          },
+          {
+            "index": 16,
+            "text": "Sustituye las bisagras sin cierre amortiguado por bisagras con cierre amortiguado.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": -311.8110237405038,
+            "y_pos": 256.60572846256264
+          },
+          {
+            "index": 17,
+            "text": "Alto puerta\tTipo bisagra\t  < 90\t107º\t+3 \t155º\t+4 ≤ 144\t107º\t+5 \t155º\t+6 ≤ 150\t107º\t+7 \t155º\t+8 Puertas unidas\t107º\t+9 \t155º\t+11",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3",
+            "x_pos": -311.8110237405038,
+            "y_pos": 256.60572846256264
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variante",
+              "Descripción",
+              "",
+              "Incremento"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "01",
+              "Pata retranqueada costado izquierdo"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "Ancho hasta",
+              "60",
+              "+26 90",
+              "+35 120",
+              "+44"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var"
+          },
+          {
+            "index": 6,
+            "columns": [
+              "03",
+              "Pata retranqueada costado derecho"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 8,
+            "columns": [
+              "Ancho hasta",
+              "60",
+              "+26 90",
+              "+35 120",
+              "+44"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "05",
+              "Costados prolongados +5 cm",
+              "",
+              "+20"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 11,
+            "columns": [
+              "17",
+              "Tirador en posición lateral vertical",
+              "",
+              "0"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 13,
+            "columns": [
+              "24",
+              "Tirador en posición lateral horizontal",
+              "",
+              "0"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 15,
+            "columns": [
+              "41",
+              "Bisagras de 107º / 155º con cierre amortiguado"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 17,
+            "columns": [
+              "Alto puerta",
+              "Tipo bisagra",
+              "< 90",
+              "107º",
+              "+3",
+              "155º",
+              "+4 ≤ 144",
+              "107º",
+              "+5",
+              "155º",
+              "+6 ≤ 150",
+              "107º",
+              "+7",
+              "155º",
+              "+8 Puertas unidas",
+              "107º",
+              "+9",
+              "155º",
+              "+11"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_var_3"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-01-C_00_00_001.eps",
+            "basename": "VAR-01-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-01-C",
+            "element_type": "Rectangle",
+            "assigned_page": "82",
+            "item_rect": [
+              -566.9291340232901,
+              -320.31496030146246,
+              -415.9623371482901,
+              -257.67325955683356
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-03-C_00_00_001.eps",
+            "basename": "VAR-03-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-03-C",
+            "element_type": "Rectangle",
+            "assigned_page": "82",
+            "item_rect": [
+              -566.9291340232901,
+              -187.38618132747655,
+              -407.5638386131339,
+              -124.75628325618749
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-05-C_00_00_001.eps",
+            "basename": "VAR-05-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-05-C",
+            "element_type": "Rectangle",
+            "assigned_page": "82",
+            "item_rect": [
+              -566.9291340232901,
+              -54.45742424701888,
+              -405.9994312645011,
+              8.273075020559247
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-17-C_00_00_001.eps",
+            "basename": "VAR-17-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-17-C",
+            "element_type": "Rectangle",
+            "assigned_page": "82",
+            "item_rect": [
+              -566.9291340232901,
+              26.698276069984388,
+              -423.8685413719229,
+              89.29307511173243
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-24-C_00_00_001.eps",
+            "basename": "VAR-24-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-24-C",
+            "element_type": "Rectangle",
+            "assigned_page": "82",
+            "item_rect": [
+              -566.9291340232901,
+              132.6270175250624,
+              -423.8685413719229,
+              195.22181656681045
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-41-C_00_00_001.eps",
+            "basename": "VAR-41-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-41-C",
+            "element_type": "Rectangle",
+            "assigned_page": "82",
+            "item_rect": [
+              -566.92913402329,
+              238.55573072441632,
+              -405.5794330955556,
+              338.2169322014671
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "82",
+        "global_page_number": 14,
+        "spread_index": 23,
+        "page_index": 0
+      }
+    },
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Variantes generales",
+      "texto_raw": "Variantes generales\nVariante\tDescripción\t\tIncremento\nC.83\n58\tBisagras de 155º\t\t+5\n\nPara módulos de apertura lateral\nEl incremento es por unidad de bisagra.\n\nNo disponible:\nPortafregadero con cubo de 15 L\nMódulos portafrigoríficos\nSerie C910 VITRINA ALUM-09\n61\tPuerta o frente sin taladros para tirador\t\t0\n\nDisponible para plataforma C.\n\nNo disponible:\nSerie C910 VITRINA ALUM-09\nTiradores de encastrar\n63\tPuertas unidas con tirador en ambas puertas\t\n\nPara columnas de puertas unidas de la plataforma C y frentes para lavavajillas compuestos de dos frentes unidos de las plataformas C y S.\n\nSegundo tirador\t\n\n240 Efecto Inox\t+14\n250 Efecto Inox\t+20\n251 Blanco / Efecto Inox\t+18\n252 Negro / Efecto Inox\t+18\n265 Aluminio\t+8\n319 Lacado blanco\t+12\n359 Lacado negro\t+12\nDemás tiradores\tVer incrementos\n\tpágs. 11.29 a 11.32\n69\tProtector de acero inox en piso inferior\t\n\nPara bajos y columnas de apertura lateral de profundidad 60 cm.\n\nNo disponible:\nMódulos en esquina y rincón\nMódulos portafrigoríficos\n\nAncho hasta\t\n\n60\t+27\n90\t+37\n120\t+48\n75\tAbatible con limitador de apertura a 75º\t\t+2\n\nPara módulos de H < 36 cm.\nEl incremento es por unidad de frente.\n96\tMódulo desmontado\t\t+7\n\nIncluye bote de cola para su montaje.\nLos módulos bajos y columnas incorporan sistema de montaje por excéntricas. Los columnas portaútiles incluyen tapas para las excéntricas.\n98\tFrente de ajuste a 90º en dos piezas\t\t0\n\nPara módulos en esquina y frentes de ajuste a 90º.\nSe envía el frente en dos piezas de 15 cm.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Variantes generales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": 231.25984251948893,
+            "y_pos": -368.9768897595782
+          },
+          {
+            "index": 1,
+            "text": "Variante\tDescripción\t\tIncremento",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc",
+            "x_pos": 231.25984284990693,
+            "y_pos": -314.7117112125227
+          },
+          {
+            "index": 2,
+            "text": "C.83",
+            "paragraph_style": "ParagraphStyle/Txt_7_Der",
+            "x_pos": 577.4173228346003,
+            "y_pos": 322.88826771653345
+          },
+          {
+            "index": 3,
+            "text": "58\tBisagras de 155º\t\t+5",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.81101979816714,
+            "y_pos": -302.26496092952715
+          },
+          {
+            "index": 4,
+            "text": "Para módulos de apertura lateral El incremento es por unidad de bisagra.  No disponible: Portafregadero con cubo de 15 L Módulos portafrigoríficos Serie C910 VITRINA ALUM-09",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81101979816714,
+            "y_pos": -302.26496092952715
+          },
+          {
+            "index": 5,
+            "text": "61\tPuerta o frente sin taladros para tirador\t\t0",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.81102161506163,
+            "y_pos": -205.33613555110918
+          },
+          {
+            "index": 6,
+            "text": "Disponible para plataforma C.  No disponible: Serie C910 VITRINA ALUM-09 Tiradores de encastrar",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81102161506163,
+            "y_pos": -205.33613555110918
+          },
+          {
+            "index": 7,
+            "text": "63\tPuertas unidas con tirador en ambas puertas",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.8110258184308,
+            "y_pos": -124.27323722067831
+          },
+          {
+            "index": 8,
+            "text": "Para columnas de puertas unidas de la plataforma C y frentes para lavavajillas compuestos de dos frentes unidos de las plataformas C y S.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.8110258184308,
+            "y_pos": -124.27323722067831
+          },
+          {
+            "index": 9,
+            "text": "Segundo tirador\t  240 Efecto Inox\t+14 250 Efecto Inox\t+20 251 Blanco / Efecto Inox\t+18 252 Negro / Efecto Inox\t+18 265 Aluminio\t+8 319 Lacado blanco\t+12 359 Lacado negro\t+12 Demás tiradores\tVer incrementos \tpágs. 11.29 a 11.32",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var",
+            "x_pos": 311.8110258184308,
+            "y_pos": -124.27323722067831
+          },
+          {
+            "index": 10,
+            "text": "69\tProtector de acero inox en piso inferior",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.8110187400616,
+            "y_pos": 35.655533150062695
+          },
+          {
+            "index": 11,
+            "text": "Para bajos y columnas de apertura lateral de profundidad 60 cm.  No disponible: Módulos en esquina y rincón Módulos portafrigoríficos",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.8110187400616,
+            "y_pos": 35.655533150062695
+          },
+          {
+            "index": 12,
+            "text": "Ancho hasta\t  60\t+27 90\t+37 120\t+48",
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var",
+            "x_pos": 311.8110187400616,
+            "y_pos": 35.655533150062695
+          },
+          {
+            "index": 13,
+            "text": "75\tAbatible con limitador de apertura a 75º\t\t+2",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.8110212312726,
+            "y_pos": 168.5843051227189
+          },
+          {
+            "index": 14,
+            "text": "Para módulos de H < 36 cm. El incremento es por unidad de frente.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.8110212312726,
+            "y_pos": 168.5843051227189
+          },
+          {
+            "index": 15,
+            "text": "96\tMódulo desmontado\t\t+7",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.81102053058896,
+            "y_pos": 226.37770111881264
+          },
+          {
+            "index": 16,
+            "text": "Incluye bote de cola para su montaje. Los módulos bajos y columnas incorporan sistema de montaje por excéntricas. Los columnas portaútiles incluyen tapas para las excéntricas.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81102053058896,
+            "y_pos": 226.37770111881264
+          },
+          {
+            "index": 17,
+            "text": "98\tFrente de ajuste a 90º en dos piezas\t\t0",
+            "paragraph_style": "ParagraphStyle/Txt_9_Var",
+            "x_pos": 311.81102130256164,
+            "y_pos": 307.7638705524064
+          },
+          {
+            "index": 18,
+            "text": "Para módulos en esquina y frentes de ajuste a 90º. Se envía el frente en dos piezas de 15 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_Var",
+            "x_pos": 311.81102130256164,
+            "y_pos": 307.7638705524064
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variante",
+              "Descripción",
+              "",
+              "Incremento"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var_Enc"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "58",
+              "Bisagras de 155º",
+              "",
+              "+5"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 5,
+            "columns": [
+              "61",
+              "Puerta o frente sin taladros para tirador",
+              "",
+              "0"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 7,
+            "columns": [
+              "63",
+              "Puertas unidas con tirador en ambas puertas"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 9,
+            "columns": [
+              "Segundo tirador",
+              "240 Efecto Inox",
+              "+14 250 Efecto Inox",
+              "+20 251 Blanco / Efecto Inox",
+              "+18 252 Negro / Efecto Inox",
+              "+18 265 Aluminio",
+              "+8 319 Lacado blanco",
+              "+12 359 Lacado negro",
+              "+12 Demás tiradores",
+              "Ver incrementos",
+              "págs. 11.29 a 11.32"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var"
+          },
+          {
+            "index": 10,
+            "columns": [
+              "69",
+              "Protector de acero inox en piso inferior"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 12,
+            "columns": [
+              "Ancho hasta",
+              "60",
+              "+27 90",
+              "+37 120",
+              "+48"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_tablas_inf_2_Var"
+          },
+          {
+            "index": 13,
+            "columns": [
+              "75",
+              "Abatible con limitador de apertura a 75º",
+              "",
+              "+2"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 15,
+            "columns": [
+              "96",
+              "Módulo desmontado",
+              "",
+              "+7"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          },
+          {
+            "index": 17,
+            "columns": [
+              "98",
+              "Frente de ajuste a 90º en dos piezas",
+              "",
+              "0"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_9_Var"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-58-C_00_00_001.eps",
+            "basename": "VAR-58-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-58-C",
+            "element_type": "Rectangle",
+            "assigned_page": "83",
+            "item_rect": [
+              56.69291305541992,
+              -320.31496087214094,
+              224.66660690307614,
+              -257.3100589861546
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-61-C_00_00_001.eps",
+            "basename": "VAR-61-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-61-C",
+            "element_type": "Rectangle",
+            "assigned_page": "83",
+            "item_rect": [
+              56.69291305541992,
+              -223.3861351143284,
+              204.25060653686523,
+              -160.74843598713113
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-63-C_00_00_001.eps",
+            "basename": "VAR-63-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-63-C",
+            "element_type": "Rectangle",
+            "assigned_page": "83",
+            "item_rect": [
+              56.69291305541992,
+              -142.32323882259374,
+              184.42731094360354,
+              -30.869541618003893
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-69-C_00_00_001.eps",
+            "basename": "VAR-69-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-69-C",
+            "element_type": "Rectangle",
+            "assigned_page": "83",
+            "item_rect": [
+              56.69291305541992,
+              17.60553324199458,
+              216.62951278686523,
+              79.33503305888911
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-75-C_00_00_001.eps",
+            "basename": "VAR-75-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-75-C",
+            "element_type": "Rectangle",
+            "assigned_page": "83",
+            "item_rect": [
+              56.69291305541992,
+              150.53430592571056,
+              232.3404197692871,
+              189.90250432048595
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-96-C_00_00_001.eps",
+            "basename": "VAR-96-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-96-C",
+            "element_type": "Rectangle",
+            "assigned_page": "83",
+            "item_rect": [
+              56.69291305541992,
+              208.3277018516137,
+              199.9556083679199,
+              271.28870038676996
+            ]
+          },
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/V/VA/VAR-98-C_00_00_001.eps",
+            "basename": "VAR-98-C_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "VAR-98-C",
+            "element_type": "Rectangle",
+            "assigned_page": "83",
+            "item_rect": [
+              56.69291305541992,
+              289.7138712150172,
+              228.7877159118652,
+              352.3301698905543
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "C3.Variantes 2024-12-18 ES.idml",
+        "page_number": "83",
+        "global_page_number": 15,
+        "spread_index": 23,
+        "page_index": 1
+      }
+    }
+  ]
+}

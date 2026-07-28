@@ -1,0 +1,147 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-03T11:03:31.546371",
+    "source_files": [
+      "page_1.json",
+      "page_2.json",
+      "page_3.json",
+      "page_4.json",
+      "page_5.json",
+      "page_6.json",
+      "page_7.json",
+      "page_8.json",
+      "page_9.json",
+      "page_10.json"
+    ],
+    "total_pages_input": 10,
+    "total_info_pages": 1,
+    "catalog_info_version": "1.0.0"
+  },
+  "summary": {
+    "by_tipo": {
+      "limitaciones": 1
+    },
+    "by_page_type": {
+      "other": 1
+    }
+  },
+  "catalog_info": [
+    {
+      "tipo": "limitaciones",
+      "page_type": "other",
+      "titulo": "Módulos altos especiales",
+      "texto_raw": "Módulos altos especiales\nVariación\tIncremento\tNormas\tNo disponible\t\n3.48\nVariación nicho\t0\nmicroondas\nVariación del nicho en alto para ajustarlo al electrodoméstico elegido. Para ello se puede variar la medida del frente (medida estándar) y ajustar con la rejilla suministrada por defecto.\n\nSolo para microondas con cuerpo de ancho máximo 52,7 cm.\n",
+      "items": {
+        "text_lines": [
+          {
+            "index": 0,
+            "text": "Módulos altos especiales",
+            "paragraph_style": "ParagraphStyle/Enc_14",
+            "x_pos": -411.1417322834345,
+            "y_pos": -368.9768897595792
+          },
+          {
+            "index": 1,
+            "text": "Variación\tIncremento\tNormas\tNo disponible",
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp",
+            "x_pos": -392.3622047244246,
+            "y_pos": -314.3048031454048
+          },
+          {
+            "index": 2,
+            "text": "3.48",
+            "paragraph_style": "ParagraphStyle/Txt_7_Izq",
+            "x_pos": -479.9055118106615,
+            "y_pos": 322.88744094259056
+          },
+          {
+            "index": 3,
+            "text": "Variación nicho\t0 microondas",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp",
+            "x_pos": -452.4803114535895,
+            "y_pos": -292.6649709084598
+          },
+          {
+            "index": 4,
+            "text": "Variación del nicho en alto para ajustarlo al electrodoméstico elegido. Para ello se puede variar la medida del frente (medida estándar) y ajustar con la rejilla suministrada por defecto.  Solo para microondas con cuerpo de ancho máximo 52,7 cm.",
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq",
+            "x_pos": -325.9842484615539,
+            "y_pos": -292.6649709184033
+          }
+        ],
+        "table_rows": [
+          {
+            "index": 1,
+            "columns": [
+              "Variación",
+              "Incremento",
+              "Normas",
+              "No disponible"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_10_cab_esp"
+          },
+          {
+            "index": 3,
+            "columns": [
+              "Variación nicho",
+              "0 microondas"
+            ],
+            "paragraph_style": "ParagraphStyle/Txt_8_Izq_C1_esp"
+          }
+        ],
+        "graphics": [
+          {
+            "link_uri": "file://SANTOSNAS/Producto/MAQUETACION_FURNIPRINT/Pictures/SANTOS/EPS/R/RV/RVHM_00_00_001.eps",
+            "basename": "RVHM_00_00_001.eps",
+            "is_eps": true,
+            "eps_code": "RVHM",
+            "element_type": "Rectangle",
+            "assigned_page": "48",
+            "item_rect": [
+              -566.929131430839,
+              -283.6399682117381,
+              -527.6742295448527,
+              -238.02856760749006
+            ]
+          }
+        ],
+        "croquis_refs": [],
+        "compatibilidad_tiradores": null,
+        "series_colores": null,
+        "matriz_series_plataforma": null,
+        "equivalencia_colores": null,
+        "pagina_blanca": null,
+        "ficha_plataforma": null,
+        "estructura_codigo": null,
+        "utilidades": null,
+        "modulos_especiales": null,
+        "variantes_incompatibles": null,
+        "acabados_limitaciones": null
+      },
+      "hints": {
+        "has_tables": true,
+        "has_graphics": true,
+        "has_croquis_like_graphics": false,
+        "is_croquis_page": false,
+        "is_compatibilidad_tiradores": false,
+        "is_series_colores": false,
+        "is_matriz_series_plataforma": false,
+        "is_equivalencia_colores": false,
+        "is_pagina_blanca": false,
+        "is_ficha_plataforma": false,
+        "is_estructura_codigo": false,
+        "is_utilidades": false,
+        "is_modulos_especiales": false,
+        "is_variantes_incompatibles": false,
+        "has_acabados_limitaciones_table": false
+      },
+      "source": {
+        "source_idml": "3.3 Módulos de extracción 2024-12-13 ES.idml",
+        "page_number": "3.48",
+        "global_page_number": 9,
+        "spread_index": 20,
+        "page_index": 0
+      }
+    }
+  ]
+}

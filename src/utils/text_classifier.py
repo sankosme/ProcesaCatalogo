@@ -145,12 +145,20 @@ def is_frente_puerta(text: str) -> bool:
     Returns:
         True si es frente/puerta
     """
-    # Patrones de códigos compactos
-    if re.search(r'\b[A-Z]{1,3}\.{2,}\d{2}[A-Z]*\b', text, re.IGNORECASE):
+    # Patrones de códigos compactos (PB..84, FCZ..26, etc.)
+    if re.search(r'\b[A-Z]{1,4}\.{2,}\d{1,3}[A-Z0-9-]*\b', text):
         return True
-    
-    # Inicio con "Puerta" o "Frente" seguido de código
-    if re.match(r'^(puerta|frente)\s+[A-Z]', text, re.IGNORECASE):
+
+    # Inicio con "Puerta/Frente" + sufijo con pinta de código.
+    # Evita falsos positivos tipo "frente inclinado".
+    match = re.match(r'^(puerta|frente)\s+(.+)$', text, re.IGNORECASE)
+    if match:
+        suffix = match.group(2).strip()
+        if '..' in suffix or re.search(r'\d', suffix) or suffix == suffix.upper():
+            return True
+
+    # Casos abreviados sin prefijo (ej: PB..84)
+    if re.match(r'^(PB|FG|FF|FC|PBR)[A-Z0-9.\-]*\d', text):
         return True
     
     return False
@@ -287,6 +295,7 @@ def is_componente(text: str) -> bool:
             r'\bbandeja(s)?\b',
             r'\bnicho(s)?\b',
             r'\brejilla(s)?\b',
+            r'\bprotector(es)?\b',
             r'\bcubo(s)?\b',
             r'\bsaco(s)?\b',
             r'\bherraje(s)?\b',
@@ -364,10 +373,12 @@ def is_observacion(text: str) -> bool:
     
     observacion_patterns = [
         r'^para combinar',
+        r'^ver\b',
         r'^ver capítulo',
         r'^ver capitulo',
         r'\bincluye\b',
         r'\bindicar\b',
+        r'^regletas?\s+canteadas?\b',
     ]
     
     for pattern in observacion_patterns:
@@ -417,7 +428,7 @@ def classify_line_with_rule(line: str) -> Dict[str, Any]:
             'score_confianza': 1.0
         }
 
-    normalized = normalize_text(line).lower()
+    normalized = normalize_text(line)
 
     if is_frente_puerta(normalized):
         return {
@@ -560,10 +571,13 @@ def is_strong_new_block_start(line: str) -> bool:
 
     stripped = line.strip()
 
+    # "Puerta/Frente" solo corta bloque si realmente es código de frente.
+    if re.match(r'^(Puerta|Frente)\s+', stripped, re.IGNORECASE):
+        return is_frente_puerta(stripped)
+
     strong_patterns = [
         r'^\d+\s+',
         r'^(Bajo|Alto|Columna|Módulo|Modulo|Living|Armario)\b',
-        r'^(Puerta|Frente)\b',
         r'^(Ancho|Alto)\b',
         r'^(Desmontado|Montado)\b'
     ]

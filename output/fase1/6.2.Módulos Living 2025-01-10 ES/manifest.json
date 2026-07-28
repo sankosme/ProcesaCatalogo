@@ -1,0 +1,17 @@
+{
+  "phase": "fase1",
+  "generated_at": "2026-03-03T11:03:10.873021",
+  "source_idml": "6.2.Módulos Living 2025-01-10 ES.idml",
+  "source_idml_path": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\imdl_modulos\\6.2.Módulos Living 2025-01-10 ES.idml",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1_rebuild\\6.2.Módulos Living 2025-01-10 ES",
+  "legacy_graphics_filter": false,
+  "if_exists_policy": "overwrite",
+  "stats": {
+    "total_pages": 73,
+    "total_files": 1
+  },
+  "files": {
+    "page_mapping": "page_mapping_idml.json",
+    "pages_pattern": "page_<n>.json"
+  }
+}

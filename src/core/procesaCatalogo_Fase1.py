@@ -25,7 +25,12 @@ AMBIGUOUS_MIN_RATIO = 0.20
 OVERLAP_TIE_RATIO_DELTA = 0.10
 
 
-def extract_idml_catalog(idml_dir: Path, output_dir: Path) -> Dict[str, Any]:
+def extract_idml_catalog(
+    idml_dir: Path,
+    output_dir: Path,
+    legacy_graphics_filter: bool = False,
+    idml_files: Optional[List[Path]] = None
+) -> Dict[str, Any]:
     """
     Extrae contenido RAW de archivos IDML y genera JSONs por página.
     
@@ -50,18 +55,24 @@ def extract_idml_catalog(idml_dir: Path, output_dir: Path) -> Dict[str, Any]:
     total_files = 0
     
     # Procesar cada archivo IDML
-    idml_files = sorted(idml_dir.glob('*.idml'))
+    if idml_files is None:
+        idml_files = sorted(idml_dir.glob('*.idml'))
+    else:
+        idml_files = sorted(Path(p) for p in idml_files if Path(p).suffix.lower() == '.idml')
     
     if not idml_files:
-        print(f"⚠️  No se encontraron archivos .idml en {idml_dir}")
+        print(f"WARNING: No se encontraron archivos .idml en {idml_dir}")
         return {'total_pages': 0, 'total_files': 0}
     
     for idml_file in idml_files:
-        print(f"\n📄 Procesando: {idml_file.name}")
+        print(f"\nProcesando: {idml_file.name}")
         total_files += 1
         
         try:
-            pages = process_idml_file(idml_file)
+            pages = process_idml_file(
+                idml_file,
+                legacy_graphics_filter=legacy_graphics_filter
+            )
             
             # Guardar cada página
             for page_data in pages:
@@ -80,10 +91,10 @@ def extract_idml_catalog(idml_dir: Path, output_dir: Path) -> Dict[str, Any]:
                     'output_file': f"page_{page_num}.json"
                 })
             
-            print(f"   ✓ Extraídas {len(pages)} páginas")
+            print(f"   OK: Extraidas {len(pages)} paginas")
             
         except Exception as e:
-            print(f"   ✗ Error procesando {idml_file.name}: {e}")
+            print(f"   ERROR procesando {idml_file.name}: {e}")
             import traceback
             traceback.print_exc()
             continue
@@ -99,12 +110,15 @@ def extract_idml_catalog(idml_dir: Path, output_dir: Path) -> Dict[str, Any]:
     with open(mapping_file, 'w', encoding='utf-8') as f:
         json.dump(mapping_data, f, ensure_ascii=False, indent=2)
     
-    print(f"\n✓ Mapeo global guardado: {mapping_file}")
+    print(f"\nOK: Mapeo global guardado: {mapping_file}")
     
     return {'total_pages': len(all_pages), 'total_files': total_files}
 
 
-def process_idml_file(idml_path: Path) -> List[Dict[str, Any]]:
+def process_idml_file(
+    idml_path: Path,
+    legacy_graphics_filter: bool = False
+) -> List[Dict[str, Any]]:
     """
     Procesa un archivo IDML y extrae datos RAW de todas sus páginas.
     
@@ -133,6 +147,11 @@ def process_idml_file(idml_path: Path) -> List[Dict[str, Any]]:
             spread_xml = spread_info['xml']
             is_master = spread_info.get('is_master', False)
 
+            # No materializar MasterSpreads como paginas del catalogo.
+            # Se preserva su deteccion en extract_spreads para trazabilidad.
+            if is_master:
+                continue
+
             page_contexts = []
             for page_idx, page_elem in enumerate(spread_xml.findall('.//Page')):
                 page_rect = compute_page_rect_in_spread(page_elem)
@@ -150,7 +169,8 @@ def process_idml_file(idml_path: Path) -> List[Dict[str, Any]]:
                 spread_xml=spread_xml,
                 stories_data=stories_data,
                 page_contexts=page_contexts,
-                is_master_spread=is_master
+                is_master_spread=is_master,
+                legacy_graphics_filter=legacy_graphics_filter
             )
 
             for page_ctx in page_contexts:
@@ -181,13 +201,17 @@ def extract_spreads(idml_zip: ZipFile) -> List[Dict[str, Any]]:
     spreads = []
     
     for filename in idml_zip.namelist():
-        # Incluir tanto Spreads regulares como MasterSpreads
+        # Incluir spreads regulares y masters en ambas rutas posibles.
         if (filename.startswith('Spreads/Spread_') or 
-            filename.startswith('Spreads/MasterSpread_')) and filename.endswith('.xml'):
+            filename.startswith('Spreads/MasterSpread_') or
+            filename.startswith('MasterSpreads/MasterSpread_')) and filename.endswith('.xml'):
             with idml_zip.open(filename) as f:
                 xml_content = f.read()
                 xml_tree = etree.fromstring(xml_content)
-                is_master = filename.startswith('Spreads/MasterSpread_')
+                is_master = (
+                    filename.startswith('Spreads/MasterSpread_') or
+                    filename.startswith('MasterSpreads/MasterSpread_')
+                )
                 spreads.append({
                     'filename': filename,
                     'xml': xml_tree,
@@ -245,7 +269,7 @@ def extract_styles(idml_zip: ZipFile) -> Dict[str, Any]:
                     styles['character_styles'][style_name] = extract_style_properties(cstyle)
     
     except Exception as e:
-        print(f"   ⚠️  Error extrayendo estilos: {e}")
+        print(f"   WARNING: Error extrayendo estilos: {e}")
     
     return styles
 
@@ -324,7 +348,8 @@ def extract_and_assign_spread_items(
     spread_xml: etree.Element,
     stories_data: Dict[str, Any],
     page_contexts: List[Dict[str, Any]],
-    is_master_spread: bool = False
+    is_master_spread: bool = False,
+    legacy_graphics_filter: bool = False
 ) -> Dict[str, Dict[int, List[Dict[str, Any]]]]:
     """
     Extrae items una sola vez por spread y los reparte a páginas por intersección.
@@ -446,13 +471,14 @@ def extract_and_assign_spread_items(
         elem_summary = ', '.join([f"{k}: {v}" for k, v in elements_found.items() if v > 0])
         print(f"      Found {links_found_total} Links in [{elem_summary}]")
 
-    # Mantener filtrado semántico de EPS por página
-    for page_ctx in page_contexts:
-        page_idx = page_ctx['page_index']
-        graphics_by_page[page_idx] = filter_graphics_by_text_context(
-            graphics_by_page.get(page_idx, []),
-            textframes_by_page.get(page_idx, [])
-        )
+    # Solo aplicar filtrado semantico en modo legacy.
+    if legacy_graphics_filter:
+        for page_ctx in page_contexts:
+            page_idx = page_ctx['page_index']
+            graphics_by_page[page_idx] = filter_graphics_by_text_context(
+                graphics_by_page.get(page_idx, []),
+                textframes_by_page.get(page_idx, [])
+            )
 
     return {
         'textframes_by_page': textframes_by_page,

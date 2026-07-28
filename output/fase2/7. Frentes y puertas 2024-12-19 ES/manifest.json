@@ -1,0 +1,21 @@
+{
+  "phase": "fase2",
+  "generated_at": "2026-03-03T11:03:34.358438",
+  "input_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase1_rebuild\\7. Frentes y puertas 2024-12-19 ES",
+  "output_dir": "C:\\Users\\mlago\\Dropbox\\Programacion\\procesaCatalogo\\output\\fase2_rebuild\\7. Frentes y puertas 2024-12-19 ES",
+  "source_idml": "7. Frentes y puertas 2024-12-19 ES.idml",
+  "if_exists_policy": "overwrite",
+  "stats": {
+    "total_modules": 269,
+    "total_configurations": 269,
+    "total_variantes": 1349,
+    "total_pages_processed": 41,
+    "warnings_total": 1,
+    "qa_status": "OK"
+  },
+  "files": {
+    "modules": "catalogo_fase2.json",
+    "context": "catalogo_contexto_fase2.json",
+    "qa_report": "fase2_qa_report.json"
+  }
+}
