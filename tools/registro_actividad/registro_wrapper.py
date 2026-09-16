@@ -1,7 +1,7 @@
 """
 Wrapper JSON para el registro de actividad tecnica.
 
-La fuente es SQLite local en ~/.codex/data/registro-actividad/registro.sqlite3.
+La fuente es SQLite sincronizada en Programacion/Data/registro-actividad/registro.sqlite3.
 Expone consulta y altas locales estructuradas para el orquestador empresa_llm.
 """
 
@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sqlite3
 import subprocess
@@ -22,7 +23,10 @@ from typing import Any, Dict, Iterable, List, Optional
 
 DOMAIN = "registro"
 SOURCE_NAME = "registro_actividad"
-DEFAULT_DB_PATH = Path.home() / ".codex" / "data" / "registro-actividad" / "registro.sqlite3"
+PROGRAMACION_ROOT = Path(
+    os.environ.get("PROGRAMACION_ROOT", r"D:\resilio\dropbox\Programacion")
+).expanduser()
+DEFAULT_DB_PATH = PROGRAMACION_ROOT / "Data" / "registro-actividad" / "registro.sqlite3"
 
 MAX_LIMIT = 100
 MAX_SCAN_ROWS = 5000
@@ -155,7 +159,7 @@ def _connect_writable(db_path: Path) -> sqlite3.Connection:
     conn = sqlite3.connect(str(db_path), timeout=30)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA busy_timeout=30000;")
-    conn.execute("PRAGMA journal_mode=WAL;")
+    conn.execute("PRAGMA journal_mode=DELETE;")
     _ensure_schema(conn)
     return conn
 

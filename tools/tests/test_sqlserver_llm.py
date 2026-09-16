@@ -216,6 +216,10 @@ def test_sqlserver_query_serializes_rows_and_truncation(monkeypatch, tmp_path: P
     assert calls["rollback"] is True
     assert calls["close"] is True
     assert calls["connect_kwargs"]["server"] == "prod-server"  # type: ignore[index]
+    assert calls["connect_kwargs"]["uid"] == "reader"  # type: ignore[index]
+    assert calls["connect_kwargs"]["pwd"] == "secret"  # type: ignore[index]
+    assert "user" not in calls["connect_kwargs"]  # type: ignore[operator]
+    assert "password" not in calls["connect_kwargs"]  # type: ignore[operator]
 
 
 def test_sqlserver_describe_uses_metadata_query(monkeypatch, tmp_path: Path) -> None:

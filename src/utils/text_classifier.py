@@ -299,6 +299,7 @@ def is_componente(text: str) -> bool:
             r'\bcubo(s)?\b',
             r'\bsaco(s)?\b',
             r'\bherraje(s)?\b',
+            r'\bencimera(s)?\b',
             r'\bentrante(s)?\b',
             r'\bgiratori[oa](s)?\b',
         ]

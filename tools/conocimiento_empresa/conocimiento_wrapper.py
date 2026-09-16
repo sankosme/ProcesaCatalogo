@@ -2,7 +2,7 @@
 Wrapper JSON para consultas sobre conocimiento general de empresa.
 
 V1 es local y sin indice persistente:
-- recorre ~/.codex/conocimiento_empresa bajo demanda
+- recorre Programacion/Data/conocimiento_empresa bajo demanda
 - excluye catalogo por defecto porque tiene wrapper propio
 - excluye indices y plantillas por defecto para devolver registros reales
 - limita tamano de ficheros, previews y contenido devuelto
@@ -23,7 +23,10 @@ from typing import Any, Dict, Iterable, List, Optional
 
 DOMAIN = "conocimiento"
 SOURCE_NAME = "conocimiento_empresa"
-DEFAULT_ROOT = Path.home() / ".codex" / "conocimiento_empresa"
+PROGRAMACION_ROOT = Path(
+    os.environ.get("PROGRAMACION_ROOT", r"D:\resilio\dropbox\Programacion")
+).expanduser()
+DEFAULT_ROOT = PROGRAMACION_ROOT / "Data" / "conocimiento_empresa"
 
 SUPPORTED_EXTENSIONS = {".md", ".txt", ".json", ".yaml", ".yml", ".csv", ".log"}
 EXCLUDED_DIRS = {".git", "__pycache__", ".venv", "venv", "env", "node_modules"}
@@ -54,6 +57,19 @@ SENSITIVE_PART_NAMES = {
 
 MAX_FILE_BYTES = 512 * 1024
 MAX_FILES_SCAN = 2000
+COMPACT_FIELDS = (
+    "id",
+    "source",
+    "path",
+    "title",
+    "updated_at",
+    "category",
+    "kind",
+    "status",
+    "knowledge_date",
+    "summary",
+    "matched_section",
+)
 PREVIEW_CHARS = 400
 GET_CONTENT_CHARS = 20000
 
@@ -483,6 +499,7 @@ def _file_item(
     warnings: List[str],
     include_content: bool = False,
     match_text: Optional[str] = None,
+    compact: bool = False,
 ) -> Dict[str, Any]:
     stat = path.stat()
     text_limit = GET_CONTENT_CHARS if include_content else PREVIEW_CHARS * 4
@@ -523,6 +540,8 @@ def _file_item(
         item["content"] = text[:GET_CONTENT_CHARS]
         if len(text) > GET_CONTENT_CHARS:
             _add_warning(warnings, "content_truncated")
+    if compact:
+        return {field: item.get(field) for field in COMPACT_FIELDS}
     return item
 
 
@@ -594,6 +613,7 @@ def run_latest(args: argparse.Namespace) -> Dict[str, Any]:
             "include_catalogo": bool(args.include_catalogo),
             "include_index": bool(args.include_index),
             "include_templates": bool(args.include_templates),
+            "compact": bool(args.compact),
         },
     )
     files = sorted(
@@ -607,7 +627,10 @@ def run_latest(args: argparse.Namespace) -> Dict[str, Any]:
         key=_knowledge_sort_key,
         reverse=True,
     )
-    results = [_file_item(path, root, response["warnings"]) for path in files[:limit]]
+    results = [
+        _file_item(path, root, response["warnings"], compact=args.compact)
+        for path in files[:limit]
+    ]
     return _finalize(response, results)
 
 
@@ -625,6 +648,7 @@ def run_search(args: argparse.Namespace) -> Dict[str, Any]:
             "include_catalogo": bool(args.include_catalogo),
             "include_index": bool(args.include_index),
             "include_templates": bool(args.include_templates),
+            "compact": bool(args.compact),
         },
     )
     if not normalized_query:
@@ -649,7 +673,13 @@ def run_search(args: argparse.Namespace) -> Dict[str, Any]:
         matched.append((_match_score(path, root, text, query_text), _knowledge_sort_key(path), path))
     matched.sort(key=lambda item: (item[0], item[1]), reverse=True)
     results = [
-        _file_item(path, root, response["warnings"], match_text=query_text)
+        _file_item(
+            path,
+            root,
+            response["warnings"],
+            match_text=query_text,
+            compact=args.compact,
+        )
         for _, _, path in matched[:limit]
     ]
     return _finalize(response, results)
@@ -902,12 +932,14 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     latest = subparsers.add_parser("latest", help="Ultimos registros de conocimiento por fecha interna")
     _add_common_args(latest)
     latest.add_argument("--limit", type=int, default=5)
+    latest.add_argument("--compact", action="store_true", help="Devuelve solo campos de identificacion y resumen")
     latest.set_defaults(func=run_latest)
 
     search = subparsers.add_parser("search", help="Busqueda textual simple sobre registros de conocimiento")
     _add_common_args(search)
     search.add_argument("--text", required=True)
     search.add_argument("--limit", type=int, default=10)
+    search.add_argument("--compact", action="store_true", help="Devuelve solo campos de identificacion y resumen")
     search.set_defaults(func=run_search)
 
     get = subparsers.add_parser("get", help="Recupera un apunte por id o path")

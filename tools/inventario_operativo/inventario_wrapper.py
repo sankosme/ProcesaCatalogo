@@ -1,7 +1,7 @@
 """
 Wrapper JSON para inventario operativo interno.
 
-La fuente es SQLite local en ~/.codex/data/inventario-operativo/inventario.sqlite3.
+La fuente es SQLite sincronizada en Programacion/Data/inventario-operativo/inventario.sqlite3.
 La v1 esta pensada para altas manuales validadas y consulta estructurada; no hace
 descubrimiento automatico de servicios, hosts ni repositorios.
 """
@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sqlite3
 import sys
@@ -21,7 +22,10 @@ from typing import Any, Dict, List, Optional
 
 DOMAIN = "inventario-operativo"
 SOURCE_NAME = "inventario_operativo"
-DEFAULT_DB_PATH = Path.home() / ".codex" / "data" / "inventario-operativo" / "inventario.sqlite3"
+PROGRAMACION_ROOT = Path(
+    os.environ.get("PROGRAMACION_ROOT", r"D:\resilio\dropbox\Programacion")
+).expanduser()
+DEFAULT_DB_PATH = PROGRAMACION_ROOT / "Data" / "inventario-operativo" / "inventario.sqlite3"
 
 MAX_LIMIT = 100
 MAX_SCAN_ROWS = 5000
@@ -158,8 +162,10 @@ def _connect_readonly(db_path: Path, warnings: List[str]) -> Optional[sqlite3.Co
 
 def _connect_writable(db_path: Path) -> sqlite3.Connection:
     db_path.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(db_path)
+    conn = sqlite3.connect(db_path, timeout=30)
     conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA busy_timeout=30000;")
+    conn.execute("PRAGMA journal_mode=DELETE;")
     _ensure_schema(conn)
     return conn
 

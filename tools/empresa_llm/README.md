@@ -16,7 +16,9 @@ Dominios iniciales:
 - `catalogo`: catalogo tecnico normalizado. Usa `tools\catalogo_llm\catalogo_wrapper.py`.
 - `conocimiento`: conocimiento general de empresa. Usa `tools\conocimiento_empresa\conocimiento_wrapper.py`.
 - `inventario-operativo`: inventario de servicios, APIs, scripts, apps y jobs internos. Usa `tools\inventario_operativo\inventario_wrapper.py`.
+- `personal`: informacion personal generica y persistente. Usa `tools\personal_llm\personal_wrapper.py`.
 - `registro`: historial tecnico de actividad Codex. Usa `tools\registro_actividad\registro_wrapper.py`.
+- `sesiones`: conversaciones historicas de Codex. Usa `VisorCodex\sessions_wrapper.py`.
 - `sqlserver`: consultas SQL Server de solo lectura. Usa `tools\sqlserver_llm\sqlserver_wrapper.py`.
 
 ## Ejemplos
@@ -39,11 +41,20 @@ python tools\empresa_llm\empresa_cli.py registro search --text "Gestion_Montaje"
 python tools\empresa_llm\empresa_cli.py registro search --text "montaje" --project webInterna --result warning --limit 5 --compact
 python tools\empresa_llm\empresa_cli.py registro get --id "<id>"
 
+python tools\empresa_llm\empresa_cli.py sesiones info
+python tools\empresa_llm\empresa_cli.py sesiones search --text "decision sobre montaje" --limit 5 --compact
+python tools\empresa_llm\empresa_cli.py sesiones get --id "<session_id>" --turn 3 --compact
+
 python tools\empresa_llm\empresa_cli.py inventario-operativo info
 python tools\empresa_llm\empresa_cli.py inventario-operativo add --name youtube-audio-api --kind api --host nas --location "/volume1/docker/youtube-audio-api" --entrypoint "docker compose service youtube_audio_api" --status activo --evidence "docker compose revisado"
 python tools\empresa_llm\empresa_cli.py inventario-operativo latest --host nas --limit 10
 python tools\empresa_llm\empresa_cli.py inventario-operativo search --text "youtube audio" --kind api --limit 5
 python tools\empresa_llm\empresa_cli.py inventario-operativo get --id "nas-api-youtube-audio-api"
+
+python tools\empresa_llm\empresa_cli.py personal info
+python tools\empresa_llm\empresa_cli.py personal latest --category recetas --limit 5
+python tools\empresa_llm\empresa_cli.py personal search --text "papilla pollo" --limit 5
+python tools\empresa_llm\empresa_cli.py personal get --id "<id>"
 
 python tools\empresa_llm\empresa_cli.py sqlserver info
 python tools\empresa_llm\empresa_cli.py sqlserver query --target general --sql "select top 10 * from dbo.RegistroMueblesPrensas"
@@ -63,15 +74,82 @@ Busqueda multidominio:
 python tools\empresa_llm\empresa_cli.py search --text "orden salida" --domains conocimiento,catalogo --limit 10
 python tools\empresa_llm\empresa_cli.py search --text "montaje" --domains registro,conocimiento --limit 10
 python tools\empresa_llm\empresa_cli.py search --text "youtube" --domains inventario-operativo,conocimiento --host nas --limit 10
+python tools\empresa_llm\empresa_cli.py search --text "papilla pollo" --domains personal --limit 5
 ```
 
 En v1, `--limit` en busqueda multidominio se aplica por dominio.
 
-Para tests o diagnostico, `search` acepta `--root` para `conocimiento`, `--registro-db-path` para `registro` y `--inventario-db-path` para `inventario-operativo`. Para acotar `registro`, el agregado acepta `--project`, `--category`, `--result`, `--tag`, `--pending`, `--since`, `--until` y `--compact`. Para acotar `inventario-operativo`, acepta `--kind`, `--host`, `--status`, `--tag` y `--compact`.
+Para tests o diagnostico, `search` acepta `--root` para `conocimiento`, `--registro-db-path` para `registro`, `--inventario-db-path` para `inventario-operativo` y `--personal-db-path` para `personal`. Para acotar `registro`, el agregado acepta `--project`, `--category`, `--result`, `--tag`, `--pending`, `--since`, `--until` y `--compact`. Para acotar `inventario-operativo`, acepta `--kind`, `--host`, `--status`, `--tag` y `--compact`. Para `personal`, acepta `--category`, `--tag`, `--status`, `--since`, `--until` y `--compact`.
+
+## Contexto transversal
+
+`context` construye un paquete JSON de contexto operativo para que lo consuma
+posteriormente un LLM u otra herramienta. No responde la pregunta recibida, no usa
+ningun LLM, no consulta SQL, no lee codigo automaticamente y no escribe en ninguna
+fuente.
+
+La V1 busca el texto original en `inventario-operativo`, `conocimiento` y `registro`,
+extrae como maximo cinco anchors desde campos estructurados y ejecuta una unica
+expansion con esos anchors. Los resultados de la expansion no producen nuevos
+anchors, por lo que la profundidad siempre es uno y el resultado es determinista para
+el mismo input y las mismas fuentes.
+
+```powershell
+python tools\empresa_llm\empresa_cli.py context --text "santoscli2" --limit 5
+python tools\empresa_llm\empresa_cli.py context --text "webInterna ApiTotales" --limit 5 --output rich-inline
+```
+
+Contrato reducido:
+
+```json
+{
+  "ok": true,
+  "command": "context",
+  "domain": "multi",
+  "query": {"text": "webInterna", "limit": 5},
+  "source_order": ["inventario-operativo", "conocimiento", "registro"],
+  "sources_used": ["inventario_operativo"],
+  "count": 1,
+  "results": [
+    {
+      "domain": "inventario-operativo",
+      "stage": "seed",
+      "matched_anchors": ["ApiTotales"],
+      "record": {"id": "asset-1"}
+    }
+  ],
+  "warnings": [],
+  "context": {
+    "anchors": [
+      {
+        "value": "ApiTotales",
+        "kind": "asset",
+        "priority": 100,
+        "origin_domain": "inventario-operativo",
+        "origin_id": "asset-1"
+      }
+    ],
+    "relations": [
+      {
+        "source": "ApiTotales",
+        "relation": "runs_on",
+        "target": "servidor02",
+        "evidence_domain": "inventario-operativo",
+        "evidence_id": "asset-1"
+      }
+    ]
+  }
+}
+```
+
+`--limit` se aplica por dominio en la busqueda inicial y vale 5 por defecto. El
+limite de expansion es interno y fijo. `context` no acepta dominios configurables,
+profundidad, SQL, ficheros ni busqueda semantica en esta V1.
 
 ## Contrato JSON comun
 
-Todas las respuestas del orquestador incluyen:
+Las respuestas enrutadas correctamente por el orquestador incluyen las claves comunes
+y diagnostico de ejecucion:
 
 ```json
 {
@@ -83,11 +161,25 @@ Todas las respuestas del orquestador incluyen:
   "sources_used": [],
   "count": 0,
   "results": [],
-  "warnings": []
+  "warnings": [],
+  "execution": {
+    "duration_ms": 12,
+    "orchestrator_duration_ms": 12,
+    "returned_count": 0,
+    "total_count": 0,
+    "output_bytes": 320,
+    "truncated": false
+  }
 }
 ```
 
-El dominio `archivos` conserva esas claves y anade diagnostico de ejecucion:
+Los campos propios de `execution` que aporte un wrapper se conservan. El orquestador
+anade sus metricas comunes sin sustituirlos. Para `search`, `latest` y `context`, la
+respuesta JSON tiene un presupuesto de 128 KiB. Si se supera, se conservan resultados
+completos hasta el limite y se anade un warning `response_truncated`; debe repetirse la
+consulta con `--compact`, menor `--limit` o filtros mas concretos.
+
+El dominio `archivos`, por ejemplo, conserva ademas el target y la herramienta usada:
 
 ```json
 {
@@ -133,6 +225,12 @@ Comandos:
 - `search --text "..." --limit 10`: busqueda textual simple sobre registros de conocimiento, ordenada por relevancia ligera y fecha interna.
 - `get --id "ruta/relativa.txt"` o `get --path "ruta\relativa.txt"`: recupera un apunte.
 - `add`: registra una nueva entrada estructurada de conocimiento.
+
+`latest` y `search` aceptan `--compact`. Este modo devuelve solo identificacion,
+clasificacion y resumen; omite `preview`, listas de detalle y `record`. Para consumo
+desde un LLM debe usarse en descubrimientos amplios, especialmente con
+`--include-index` o `--include-templates`. El detalle completo se recupera despues con
+`get`.
 
 Ejemplo de alta:
 
@@ -186,7 +284,7 @@ Se pueden incluir explicitamente con:
 Ruta base por defecto:
 
 ```text
-C:\Users\mlago\.codex\conocimiento_empresa
+D:\resilio\dropbox\Programacion\Data\conocimiento_empresa
 ```
 
 Cada resultado de conocimiento incluye:
@@ -304,7 +402,9 @@ de auditoria no instala Everything automaticamente ni sustituye un triage forens
 - `catalogo` responde sobre catalogo tecnico: modulos, referencias, componentes, variantes y contexto de catalogo. Mantiene su contrato y comandos propios.
 - `conocimiento` responde sobre apuntes generales internos: sistemas, procesos, decisiones, incidencias y convenciones.
 - `inventario-operativo` responde sobre ubicacion y operativa basica de servicios, APIs, scripts, apps y jobs internos.
+- `personal` responde sobre recetas, compras, mantenimientos, decisiones y otras notas personales persistentes.
 - `registro` responde sobre actividad tecnica historica registrada desde Codex: cambios, validaciones, bloqueos, proyectos, tags, ficheros, SQL y pendientes.
+- `sesiones` recupera evidencia literal de conversaciones historicas de Codex. No representa conocimiento vigente y no participa todavia en `search` multidominio ni en `context`.
 - `sqlserver` ejecuta consultas SQL Server de solo lectura contra un target explicito (`general` o `semanal`). No participa en busqueda multidominio porque puede tocar datos reales.
 - `archivos` localiza rutas y contenido de forma acotada. No participa en busqueda multidominio porque exige raices autorizadas y una operacion explicita.
 
@@ -315,6 +415,62 @@ Por defecto, `conocimiento` excluye `conocimiento_empresa\catalogo` para evitar 
 `registro add` es escritura controlada local para actividad tecnica. No sincroniza con servicios externos y no expone campos legacy de integraciones antiguas.
 
 `inventario-operativo` permite altas manuales validadas mediante `add`. La v1 no descubre automaticamente servicios en NAS, hosts, Docker ni repositorios.
+
+## Wrapper de sesiones
+
+Punto de entrada directo:
+
+```powershell
+python ..\VisorCodex\sessions_wrapper.py <comando> [opciones]
+```
+
+Expone `info`, `search` y `get` en modo de solo lectura. Trabaja sobre el manifiesto
+de VisorCodex y normaliza cada rollout bajo demanda; no usa SQLite ni mantiene un
+indice adicional. `search` consulta mensajes reales, respuestas visibles e
+interacciones, excluyendo contexto inyectado y acciones salvo `--include-actions`.
+`get` acepta un `session_id` completo o un prefijo unico y permite acotar con
+`--turn <numero|turn_id>`. Para consumo desde un LLM se recomienda `--compact`:
+en `search` elimina campos duplicados y rutas repetidas; en `get` devuelve mensajes
+e interacciones con metadatos minimos. Las acciones de un turno compacto solo se
+incluyen con `--include-actions`. Sin `--compact` se conserva la salida completa.
+
+El wrapper avisa con `manifest_stale:age_hours=<n>` cuando el manifiesto fue generado
+hace mas de 24 horas. `info` incluye `manifest_age_seconds` y
+`latest_session_started_at`; el aviso indica que las sesiones mas recientes pueden no
+estar indexadas, pero no regenera el manifiesto automaticamente.
+
+Los resultados de este dominio son evidencia historica de apoyo: pueden contener
+hipotesis o decisiones obsoletas y deben contrastarse con el codigo o conocimiento
+vigente.
+
+Este dominio es local: necesita las rutas de `.codex-accounts` presentes en el PC.
+El `programacion-mcp` remoto no puede consumirlo mientras los rollouts no esten
+disponibles en su host.
+
+## Wrapper personal
+
+Punto de entrada directo:
+
+```powershell
+python tools\personal_llm\personal_wrapper.py <comando> [opciones]
+```
+
+La fuente canonica es `Programacion/Data/personal/personal.sqlite3`. La raiz se toma
+de `PROGRAMACION_ROOT` o se deriva de la ubicacion del wrapper. El volumen
+sincronizado `Programacion` es la unica fuente de verdad.
+
+Expone `info`, `add`, `latest`, `search` y `get`. El alta admite categoria y estado
+abiertos, titulo, texto libre, un objeto `data_json`, tags, origen y timestamp ISO.
+Las consultas permiten salida compacta y filtros por categoria, tag, estado y fechas.
+
+En produccion el unico escritor es `programacion-mcp` mediante `personal_add`. Las
+copias sincronizadas del PC y otros equipos se usan en lectura. El wrapper conserva
+`add` para la implementacion MCP, tests y mantenimiento controlado, pero no debe
+usarse para escribir simultaneamente desde otro equipo. SQLite usa journal `DELETE`,
+no WAL, para no sincronizar ficheros `-wal` y `-shm`.
+
+No se permiten secretos, credenciales ni numeros completos de tarjeta. `data_json`
+debe ser siempre un objeto JSON.
 
 ## Wrapper de SQL Server
 
@@ -426,7 +582,7 @@ Filtros utiles para `latest` y `search`:
 Ruta base por defecto:
 
 ```text
-C:\Users\mlago\.codex\data\inventario-operativo\inventario.sqlite3
+D:\resilio\dropbox\Programacion\Data\inventario-operativo\inventario.sqlite3
 ```
 
 Cada resultado de inventario incluye:
@@ -514,7 +670,7 @@ Estos filtros estan pensados sobre todo como API interna para el LLM. El usuario
 Ruta base por defecto:
 
 ```text
-C:\Users\mlago\.codex\data\registro-actividad\registro.sqlite3
+D:\resilio\dropbox\Programacion\Data\registro-actividad\registro.sqlite3
 ```
 
 Cada resultado de registro incluye:

@@ -95,6 +95,25 @@ def test_conocimiento_info_and_latest(tmp_path: Path) -> None:
     assert latest["results"][0]["id"] != "INDICE.txt"
     assert latest["results"][0]["summary"]
 
+    compact = _run(
+        [
+            sys.executable,
+            str(CONOCIMIENTO_WRAPPER),
+            "latest",
+            "--root",
+            str(tmp_path),
+            "--limit",
+            "2",
+            "--compact",
+        ]
+    )
+    assert compact["query"]["compact"] is True
+    assert compact["count"] == 2
+    assert "summary" in compact["results"][0]
+    assert "record" not in compact["results"][0]
+    assert "key_points" not in compact["results"][0]
+    assert "evidence" not in compact["results"][0]
+
 
 def test_conocimiento_search_get_and_catalogo_exclusion(tmp_path: Path) -> None:
     _build_kb(tmp_path)
@@ -406,6 +425,24 @@ def test_empresa_cli_routes_conocimiento_and_unknown_domain(tmp_path: Path) -> N
     assert routed["domain"] == "conocimiento"
     assert routed["count"] == 2
     assert all(result["id"] != "INDICE.txt" for result in routed["results"])
+    assert routed["execution"]["returned_count"] == 2
+    assert routed["execution"]["output_bytes"] > 0
+
+    compact = _run(
+        [
+            sys.executable,
+            str(EMPRESA_CLI),
+            "conocimiento",
+            "latest",
+            "--root",
+            str(tmp_path),
+            "--limit",
+            "2",
+            "--compact",
+        ]
+    )
+    assert compact["query"]["compact"] is True
+    assert "record" not in compact["results"][0]
 
     completed = subprocess.run(
         [sys.executable, str(EMPRESA_CLI), "noexiste", "search"],
@@ -582,12 +619,15 @@ def test_empresa_cli_aggregate_search(tmp_path: Path) -> None:
             "3",
             "--root",
             str(tmp_path),
+            "--compact",
         ]
     )
     assert payload["ok"] is True
     assert payload["domain"] == "multi"
     assert payload["count"] == 1
     assert payload["results"][0]["domain"] == "conocimiento"
+    assert "key_points" not in payload["results"][0]["record"]
+    assert "record" not in payload["results"][0]["record"]
 
 
 def test_empresa_cli_routes_conocimiento_add(tmp_path: Path) -> None:

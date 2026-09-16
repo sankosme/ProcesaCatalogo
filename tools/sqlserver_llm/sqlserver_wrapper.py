@@ -377,8 +377,8 @@ def _connect(config: Dict[str, str]) -> Any:
         autocommit=False,
         server=config["server"],
         database=config["database"],
-        user=config["user"],
-        password=config["password"],
+        uid=config["user"],
+        pwd=config["password"],
         encrypt=config["encrypt"],
         trust_server_certificate=config["trust_server_certificate"],
     )

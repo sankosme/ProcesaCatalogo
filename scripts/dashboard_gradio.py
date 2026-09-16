@@ -9,7 +9,6 @@ Uso:
 from __future__ import annotations
 
 import argparse
-import ast
 import base64
 import html
 import hashlib
@@ -55,9 +54,18 @@ PRENSAS_HEADERS = [
 ]
 BARCODE_CLI_PROJECT = Path(__file__).resolve().parent / "apisantos_barcode_cli" / "ApiSantosBarcodeCli.csproj"
 SQLCMD_SEPARATOR = "\x1f"
+SQLSERVER_ENV_PATH = Path(__file__).resolve().parents[1] / "tools" / "sqlserver_llm" / ".env"
+SQL_TARGET_PREFIXES = {
+    "mcp_sqlserver": "SQLSERVER_PRODUCCION",
+    "mcp_sqlserverPruebas": "SQLSERVER_PRUEBAS",
+}
 PRICE_GROUPS = [str(i) for i in range(1, 10)]
 TRACKING_REFERENCE_RE = re.compile(r"^\s*(\d{2})\s*-\s*(\d+)\s*-\s*(\d+)\s*-\s*(\d+)\s*$")
-TRACKING_REFERENCE_HINT = "Usa el formato YY-ref1-ref2-linea, por ejemplo 26-11-415-2."
+TRACKING_REFERENCE_SHORT_RE = re.compile(r"^\s*(\d+)\s*(?:-\s*|\s+)(\d+)\s*$")
+TRACKING_REFERENCE_HINT = (
+    "Usa YY-ref1-ref2-linea, por ejemplo 26-11-415-2. "
+    "Despues puedes usar ref2-linea o ref2 linea."
+)
 TRACKING_HEAD_JS = """
 <script>
 (() => {
@@ -81,6 +89,98 @@ TRACKING_HEAD_JS = """
   function photoLoadButton() {
     return document.querySelector("#tracking-photo-load-trigger, #tracking-photo-load-trigger button");
   }
+
+  function referencePhotoLoadButton() {
+    return document.querySelector("#tracking-reference-photo-load-trigger, #tracking-reference-photo-load-trigger button");
+  }
+
+  function photoModal() {
+    return document.getElementById("tracking-photo-modal");
+  }
+
+  function photoZoomScale(modal) {
+    const value = Number.parseFloat((modal && modal.dataset.zoomScale) || "1");
+    return Number.isFinite(value) ? value : 1;
+  }
+
+  function applyPhotoZoom(modal, scale, offsetX, offsetY) {
+    const image = modal && modal.querySelector("#tracking-photo-modal-image");
+    const viewport = modal && modal.querySelector(".tracking-photo-modal-body");
+    if (!image || !viewport) {
+      return;
+    }
+
+    const nextScale = Math.min(4, Math.max(1, scale));
+    const scaledWidth = image.offsetWidth * nextScale;
+    const scaledHeight = image.offsetHeight * nextScale;
+    const maxOffsetX = Math.max(0, (scaledWidth - viewport.clientWidth) / 2);
+    const maxOffsetY = Math.max(0, (scaledHeight - viewport.clientHeight) / 2);
+    const nextOffsetX = nextScale === 1 ? 0 : Math.min(maxOffsetX, Math.max(-maxOffsetX, offsetX));
+    const nextOffsetY = nextScale === 1 ? 0 : Math.min(maxOffsetY, Math.max(-maxOffsetY, offsetY));
+
+    modal.dataset.zoomScale = String(nextScale);
+    modal.dataset.zoomX = String(nextOffsetX);
+    modal.dataset.zoomY = String(nextOffsetY);
+    image.style.transform = `translate(${nextOffsetX}px, ${nextOffsetY}px) scale(${nextScale})`;
+    viewport.classList.toggle("is-zoomed", nextScale > 1);
+
+    const percentage = modal.querySelector(".tracking-photo-zoom-value");
+    if (percentage) {
+      percentage.textContent = `${Math.round(nextScale * 100)}%`;
+    }
+    const zoomOut = modal.querySelector("[data-zoom-action='out']");
+    const zoomIn = modal.querySelector("[data-zoom-action='in']");
+    if (zoomOut) {
+      zoomOut.disabled = nextScale <= 1;
+    }
+    if (zoomIn) {
+      zoomIn.disabled = nextScale >= 4;
+    }
+  }
+
+  window.__trackingResetPhotoZoom = function () {
+    const modal = photoModal();
+    applyPhotoZoom(modal, 1, 0, 0);
+    return false;
+  };
+
+  window.__trackingAdjustPhotoZoom = function (delta, clientX, clientY) {
+    const modal = photoModal();
+    const viewport = modal && modal.querySelector(".tracking-photo-modal-body");
+    if (!modal || !viewport) {
+      return false;
+    }
+
+    const previousScale = photoZoomScale(modal);
+    const nextScale = Math.min(4, Math.max(1, previousScale + Number(delta || 0)));
+    const viewportRect = viewport.getBoundingClientRect();
+    const focalX = Number.isFinite(clientX) ? clientX : viewportRect.left + viewportRect.width / 2;
+    const focalY = Number.isFinite(clientY) ? clientY : viewportRect.top + viewportRect.height / 2;
+    const currentX = Number.parseFloat(modal.dataset.zoomX || "0") || 0;
+    const currentY = Number.parseFloat(modal.dataset.zoomY || "0") || 0;
+    const nextX = currentX + (focalX - viewportRect.left - viewportRect.width / 2 - currentX)
+      * (1 - nextScale / previousScale);
+    const nextY = currentY + (focalY - viewportRect.top - viewportRect.height / 2 - currentY)
+      * (1 - nextScale / previousScale);
+    applyPhotoZoom(modal, nextScale, nextX, nextY);
+    return false;
+  };
+
+  window.__trackingSelectPhoto = function (button, url, label) {
+    const modal = photoModal();
+    const image = modal && modal.querySelector("#tracking-photo-modal-image");
+    if (!modal || !image) {
+      return false;
+    }
+    image.src = url;
+    image.alt = label;
+    modal.querySelectorAll(".tracking-photo-thumb").forEach((node) => node.classList.remove("active"));
+    if (button) {
+      button.classList.add("active");
+    }
+    window.__trackingResetPhotoZoom();
+    return false;
+  };
 
   function setControlValue(node, value) {
     if (!node) {
@@ -132,11 +232,144 @@ TRACKING_HEAD_JS = """
   };
 
   window.__trackingLoadPhotoModal = function () {
+    if (window.__trackingOpenPhotoModal()) {
+      return false;
+    }
     const button = photoLoadButton();
     if (!button || button.disabled) {
       return false;
     }
     button.click();
+    return false;
+  };
+
+  window.__trackingLoadReferencePhotoModal = function () {
+    if (window.__trackingOpenPhotoModal()) {
+      return false;
+    }
+    const button = referencePhotoLoadButton();
+    if (!button || button.disabled) {
+      return false;
+    }
+    button.click();
+    return false;
+  };
+
+  window.__trackingClosePhotoModal = function () {
+    const modal = photoModal();
+    if (modal) {
+      window.__trackingResetPhotoZoom();
+      modal.classList.remove("open");
+    }
+    return false;
+  };
+
+  window.__trackingOpenPhotoModal = function () {
+    const modal = photoModal();
+    if (!modal || modal.dataset.loaded !== "true") {
+      return false;
+    }
+    modal.classList.add("open");
+    return true;
+  };
+
+  const referenceCollator = new Intl.Collator("es", { numeric: true, sensitivity: "base" });
+
+  window.__trackingSortReferenceTable = function (button, columnIndex, sortType) {
+    const table = button && button.closest("table");
+    const tbody = table && table.tBodies ? table.tBodies[0] : null;
+    if (!table || !tbody) {
+      return false;
+    }
+
+    const currentDirection = button.dataset.sortDirection || "";
+    const direction = currentDirection === "asc" ? "desc" : "asc";
+    table.querySelectorAll(".tracking-reference-sort").forEach((node) => {
+      node.dataset.sortDirection = "";
+      node.closest("th").setAttribute("aria-sort", "none");
+    });
+    button.dataset.sortDirection = direction;
+    button.closest("th").setAttribute("aria-sort", direction === "asc" ? "ascending" : "descending");
+
+    const rows = Array.from(tbody.rows).map((row, originalIndex) => ({ row, originalIndex }));
+    rows.sort((left, right) => {
+      const leftCell = left.row.cells[columnIndex];
+      const rightCell = right.row.cells[columnIndex];
+      const leftValue = String((leftCell && leftCell.dataset.sortValue) || "").trim();
+      const rightValue = String((rightCell && rightCell.dataset.sortValue) || "").trim();
+      const leftEmpty = leftValue === "";
+      const rightEmpty = rightValue === "";
+
+      if (leftEmpty !== rightEmpty) {
+        return leftEmpty ? 1 : -1;
+      }
+
+      let comparison = 0;
+      if (!leftEmpty) {
+        if (sortType === "number") {
+          const leftNumber = Number(leftValue.replace(",", "."));
+          const rightNumber = Number(rightValue.replace(",", "."));
+          comparison = Number.isNaN(leftNumber) || Number.isNaN(rightNumber)
+            ? referenceCollator.compare(leftValue, rightValue)
+            : leftNumber - rightNumber;
+        } else {
+          comparison = referenceCollator.compare(leftValue, rightValue);
+        }
+      }
+
+      if (comparison === 0) {
+        return left.originalIndex - right.originalIndex;
+      }
+      return direction === "asc" ? comparison : -comparison;
+    });
+    rows.forEach(({ row }) => tbody.appendChild(row));
+    return false;
+  };
+
+  function normalizeReferenceFilterText(value) {
+    return String(value || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLocaleLowerCase("es");
+  }
+
+  window.__trackingFilterReferenceRows = function (input) {
+    const modal = input && input.closest(".tracking-reference-modal");
+    if (!modal) {
+      return false;
+    }
+
+    const normalizedQuery = normalizeReferenceFilterText(input.value).trim();
+    const terms = normalizedQuery ? normalizedQuery.split(/\\s+/) : [];
+
+    modal.querySelectorAll(".tracking-reference-section").forEach((section) => {
+      const rows = Array.from(section.querySelectorAll(".tracking-reference-table tbody tr"));
+      let visibleCount = 0;
+      let pendingCount = 0;
+
+      rows.forEach((row) => {
+        const rowText = normalizeReferenceFilterText(row.textContent);
+        const visible = terms.every((term) => rowText.includes(term));
+        row.hidden = !visible;
+        if (visible) {
+          visibleCount += 1;
+          if (row.classList.contains("pending-internal")) {
+            pendingCount += 1;
+          }
+        }
+      });
+
+      const counter = section.querySelector(".tracking-reference-section-counter");
+      if (!counter) {
+        return;
+      }
+      const totalCount = Number.parseInt(counter.dataset.totalCount || String(rows.length), 10);
+      const countText = terms.length
+        ? `${visibleCount} de ${totalCount} etiqueta(s)`
+        : `${totalCount} etiqueta(s)`;
+      counter.textContent = pendingCount ? `${countText} · ${pendingCount} PI pendiente(s)` : countText;
+      counter.classList.toggle("has-warning", pendingCount > 0);
+    });
     return false;
   };
 
@@ -162,6 +395,70 @@ TRACKING_HEAD_JS = """
     }
     window.__trackingOpenReferenceModal();
   });
+
+  document.addEventListener("input", (event) => {
+    const input = event.target.closest && event.target.closest(".tracking-reference-filter-input");
+    if (input) {
+      window.__trackingFilterReferenceRows(input);
+    }
+  });
+
+  document.addEventListener("wheel", (event) => {
+    const viewport = event.target.closest && event.target.closest(".tracking-photo-modal-body");
+    const modal = viewport && viewport.closest(".tracking-photo-modal.open");
+    if (!modal || event.target.closest(".tracking-photo-zoom-controls")) {
+      return;
+    }
+    event.preventDefault();
+    window.__trackingAdjustPhotoZoom(event.deltaY < 0 ? 0.25 : -0.25, event.clientX, event.clientY);
+  }, { passive: false });
+
+  let photoDrag = null;
+  document.addEventListener("pointerdown", (event) => {
+    const image = event.target.closest && event.target.closest("#tracking-photo-modal-image");
+    const modal = image && image.closest(".tracking-photo-modal.open");
+    if (!modal || photoZoomScale(modal) <= 1 || (event.pointerType === "mouse" && event.button !== 0)) {
+      return;
+    }
+    event.preventDefault();
+    photoDrag = {
+      modal,
+      image,
+      pointerId: event.pointerId,
+      startClientX: event.clientX,
+      startClientY: event.clientY,
+      startOffsetX: Number.parseFloat(modal.dataset.zoomX || "0") || 0,
+      startOffsetY: Number.parseFloat(modal.dataset.zoomY || "0") || 0,
+    };
+    image.setPointerCapture(event.pointerId);
+    modal.querySelector(".tracking-photo-modal-body").classList.add("is-dragging");
+  });
+
+  document.addEventListener("pointermove", (event) => {
+    if (!photoDrag || photoDrag.pointerId !== event.pointerId) {
+      return;
+    }
+    applyPhotoZoom(
+      photoDrag.modal,
+      photoZoomScale(photoDrag.modal),
+      photoDrag.startOffsetX + event.clientX - photoDrag.startClientX,
+      photoDrag.startOffsetY + event.clientY - photoDrag.startClientY,
+    );
+  });
+
+  function stopPhotoDrag(event) {
+    if (!photoDrag || photoDrag.pointerId !== event.pointerId) {
+      return;
+    }
+    const viewport = photoDrag.modal.querySelector(".tracking-photo-modal-body");
+    if (viewport) {
+      viewport.classList.remove("is-dragging");
+    }
+    photoDrag = null;
+  }
+
+  document.addEventListener("pointerup", stopPhotoDrag);
+  document.addEventListener("pointercancel", stopPhotoDrag);
 })();
 </script>
 """
@@ -199,6 +496,10 @@ CSS = """
   --warning-soft-strong: #ffefad;
   --warning-line: #e3b100;
   --warning-ink: #7a5b00;
+  --desmontado-soft: #e8f4f2;
+  --desmontado-soft-strong: #dceeea;
+  --desmontado-pending-soft: #f2efcf;
+  --desmontado-pending-soft-strong: #e9e4b7;
 }
 
 .gradio-container {
@@ -277,7 +578,9 @@ CSS = """
 }
 
 #tracking-photo-load-trigger,
-#tracking-photo-load-trigger button {
+#tracking-photo-load-trigger button,
+#tracking-reference-photo-load-trigger,
+#tracking-reference-photo-load-trigger button {
   display: none !important;
 }
 
@@ -856,6 +1159,27 @@ CSS = """
   background: linear-gradient(180deg, #fff4cc 0%, #ffe792 100%);
 }
 
+.tracking-reference-context {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  margin-top: 4px;
+  padding: 3px 10px;
+  border: 1px solid #cad7e2;
+  border-radius: 999px;
+  background: #f4f8fb;
+  color: #60758a;
+  font-family: "IBM Plex Mono", "Cascadia Mono", monospace;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.tracking-reference-context.active {
+  border-color: #9fc5be;
+  background: var(--desmontado-soft);
+  color: #245a52;
+}
+
 .tracking-action-pill {
   border-color: #b8c9d8;
   color: #274156;
@@ -908,7 +1232,7 @@ CSS = """
   justify-content: center;
   background: rgba(15, 23, 42, 0.7);
   padding: 24px;
-  z-index: 10000;
+  z-index: 10040;
 }
 
 .tracking-photo-modal.open {
@@ -917,7 +1241,10 @@ CSS = """
 
 .tracking-photo-modal-panel {
   position: relative;
+  display: flex;
+  flex-direction: column;
   width: min(92vw, 1180px);
+  height: 90vh;
   max-height: 90vh;
   border-radius: 16px;
   overflow: hidden;
@@ -930,6 +1257,7 @@ CSS = """
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex: 0 0 auto;
   gap: 12px;
   padding: 12px 16px;
   background: #dbe8f3;
@@ -964,28 +1292,94 @@ CSS = """
 }
 
 .tracking-photo-modal-body {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 280px;
-  max-height: calc(90vh - 62px);
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
   padding: 16px;
   background: linear-gradient(180deg, #fbfdff 0%, #eef4f9 100%);
 }
 
 .tracking-photo-modal-body img {
+  display: block;
   max-width: 100%;
-  max-height: calc(90vh - 94px);
+  max-height: 100%;
   object-fit: contain;
   border-radius: 10px;
   background: #ffffff;
+  cursor: zoom-in;
+  user-select: none;
+  touch-action: none;
+  transform-origin: center center;
+  transition: transform 120ms ease-out;
+  will-change: transform;
+}
+
+.tracking-photo-modal-body.is-zoomed img {
+  cursor: grab;
+}
+
+.tracking-photo-modal-body.is-dragging img {
+  cursor: grabbing;
+  transition: none;
+}
+
+.tracking-photo-zoom-controls {
+  position: absolute;
+  top: 26px;
+  right: 26px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.86);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.22);
+  z-index: 2;
+}
+
+.tracking-photo-zoom-controls button {
+  min-width: 34px;
+  height: 32px;
+  padding: 0 9px;
+  border: 1px solid #64748b;
+  border-radius: 7px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.tracking-photo-zoom-controls button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.tracking-photo-zoom-controls .tracking-photo-zoom-reset {
+  font-size: 12px;
+}
+
+.tracking-photo-zoom-value {
+  min-width: 52px;
+  color: #f8fafc;
+  font-family: "IBM Plex Mono", "Cascadia Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
 }
 
 .tracking-photo-modal-thumbs {
   display: flex;
+  flex: 0 0 auto;
   gap: 10px;
   padding: 12px 16px 16px 16px;
   overflow-x: auto;
+  overflow-y: hidden;
   background: #101820;
 }
 
@@ -1032,7 +1426,7 @@ CSS = """
 
 .tracking-reference-modal-panel {
   position: relative;
-  width: min(96vw, 1580px);
+  width: min(98vw, 1900px);
   max-height: calc(100dvh - 32px);
   min-height: min(720px, calc(100dvh - 32px));
   margin: 0 auto;
@@ -1054,6 +1448,13 @@ CSS = """
   padding: 14px 18px;
   background: linear-gradient(180deg, #eef5fb 0%, #dde8f2 100%);
   border-bottom: 1px solid #bfd1e0;
+}
+
+.tracking-reference-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
 }
 
 .tracking-reference-modal-head strong {
@@ -1106,6 +1507,43 @@ CSS = """
     linear-gradient(135deg, rgba(232, 245, 243, 0.75) 0%, transparent 36%),
     linear-gradient(180deg, #ffffff 0%, #f8fbfd 100%);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.tracking-reference-filter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid #d7e2eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.tracking-reference-filter > span {
+  flex: 0 0 auto;
+  color: #355166;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.tracking-reference-filter-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 36px;
+  padding: 6px 10px;
+  border: 1px solid #9db3c8;
+  border-radius: 9px;
+  background: #f8fbfd;
+  color: #10293f;
+  font-family: "IBM Plex Mono", "Cascadia Mono", monospace;
+  font-size: 13px;
+  outline: none;
+}
+
+.tracking-reference-filter-input:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
 }
 
 .tracking-reference-summary-main {
@@ -1282,8 +1720,45 @@ CSS = """
   color: #4b6278;
 }
 
+.tracking-reference-sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  text-transform: inherit;
+  cursor: pointer;
+}
+
+.tracking-reference-sort::after {
+  content: "↕";
+  color: #8aa0b3;
+  font-size: 11px;
+}
+
+.tracking-reference-sort[data-sort-direction="asc"]::after {
+  content: "↑";
+  color: #0f766e;
+}
+
+.tracking-reference-sort[data-sort-direction="desc"]::after {
+  content: "↓";
+  color: #0f766e;
+}
+
 .tracking-reference-table tbody tr.pending-internal > td {
   background: var(--warning-soft);
+}
+
+.tracking-reference-table tbody tr[hidden] {
+  display: none;
 }
 
 .tracking-reference-table tbody tr.pending-internal:hover > td {
@@ -1294,9 +1769,31 @@ CSS = """
   box-shadow: inset 4px 0 0 var(--warning-line);
 }
 
+.tracking-reference-table tbody tr.desmontado > td {
+  background: var(--desmontado-soft);
+}
+
+.tracking-reference-table tbody tr.desmontado:hover > td {
+  background: var(--desmontado-soft-strong);
+}
+
+.tracking-reference-table tbody tr.pending-internal.desmontado > td {
+  background: var(--desmontado-pending-soft);
+}
+
+.tracking-reference-table tbody tr.pending-internal.desmontado:hover > td {
+  background: var(--desmontado-pending-soft-strong);
+}
+
 .tracking-reference-table td.description-cell,
 .tracking-reference-table th.description-cell {
   min-width: 320px;
+  white-space: normal;
+}
+
+.tracking-reference-table td.observations-cell,
+.tracking-reference-table th.observations-cell {
+  min-width: 340px;
   white-space: normal;
 }
 
@@ -1438,6 +1935,11 @@ CSS = """
     grid-template-columns: 1fr;
     gap: 10px;
   }
+  .tracking-reference-filter {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 6px;
+  }
   .tracking-reference-section.doors .tracking-reference-table-wrap {
     max-height: min(22dvh, 220px);
   }
@@ -1512,6 +2014,8 @@ CSS = """
 EPS_PREVIEW_DIR = Path("output/.cache/eps_previews")
 MONTAJE_PHOTO_CACHE_DIR = Path("output/.cache/montaje_photos")
 FOTOS_MONTAJE_ROOT = Path(r"\\172.16.11.11\web\fotos_montaje")
+CROQUIS_RESOLVER = Path.home() / ".codex" / "skills" / "fotos-fabrica-croquis" / "scripts" / "resolve_fotos.ps1"
+CROQUIS_RESOLVER_TIMEOUT_SECONDS = 15
 
 
 def _read_json(path: Path) -> Dict[str, Any]:
@@ -1700,48 +2204,41 @@ def load_data(root_dir: str) -> Tuple[Dict[str, Any], Any, Any, List[List[Any]],
 
 @lru_cache(maxsize=1)
 def _load_mcp_sql_targets() -> Dict[str, Dict[str, str]]:
-    config_path = Path.home() / ".codex" / "config.toml"
-    if not config_path.exists():
-        return {}
+    env_values: Dict[str, str] = {}
+    if SQLSERVER_ENV_PATH.exists():
+        raw_lines = SQLSERVER_ENV_PATH.read_text(encoding="utf-8").splitlines()
+    else:
+        raw_lines = []
 
-    targets: Dict[str, Dict[str, str]] = {}
-    current: Optional[str] = None
-
-    for raw_line in config_path.read_text(encoding="utf-8").splitlines():
+    for raw_line in raw_lines:
         line = raw_line.strip()
-        if not line or line.startswith("#"):
+        if not line or line.startswith("#") or "=" not in line:
             continue
-        if line.startswith("[mcp_servers.") and line.endswith("]"):
-            current = line[len("[mcp_servers.") : -1]
-            continue
-        if current and line.startswith("args ="):
-            try:
-                args = ast.literal_eval(line.split("=", 1)[1].strip())
-            except Exception:
-                continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        value = value.strip()
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in {"'", '"'}:
+            value = value[1:-1]
+        if key:
+            env_values[key] = value
 
-            cfg: Dict[str, str] = {}
-            value_flags = {"--server", "--database", "--user", "--password"}
-            idx = 0
-            while idx < len(args):
-                item = str(args[idx])
-                if item in value_flags and idx + 1 < len(args):
-                    cfg[item[2:]] = str(args[idx + 1])
-                    idx += 2
-                    continue
-                idx += 1
-
-            if cfg:
-                targets[current] = cfg
-
-    return targets
+    return {
+        alias: {
+            key.lower(): os.environ.get(f"{prefix}_{key}", env_values.get(f"{prefix}_{key}", ""))
+            for key in ("SERVER", "DATABASE", "USER", "PASSWORD")
+        }
+        for alias, prefix in SQL_TARGET_PREFIXES.items()
+    }
 
 
 def _sql_target(alias: str) -> Dict[str, str]:
     targets = _load_mcp_sql_targets()
     cfg = targets.get(alias, {})
     if not cfg:
-        raise RuntimeError(f"No encontre configuracion MCP para {alias}.")
+        raise RuntimeError(f"No encontre configuracion SQL para {alias}.")
+    missing = [key for key in ("server", "database", "user", "password") if not cfg.get(key)]
+    if missing:
+        raise RuntimeError(f"Configuracion SQL incompleta para {alias}: {', '.join(missing)}.")
     return cfg
 
 
@@ -1865,13 +2362,11 @@ def _run_sql_query(alias: str, query: str, columns: List[str]) -> List[Dict[str,
     cmd = [
         "sqlcmd",
         "-S",
-        cfg.get("server", ""),
+        cfg["server"],
         "-U",
-        cfg.get("user", ""),
-        "-P",
-        cfg.get("password", ""),
+        cfg["user"],
         "-d",
-        cfg.get("database", "Totales"),
+        cfg["database"],
         "-Q",
         "SET NOCOUNT ON; " + query,
         "-W",
@@ -1882,8 +2377,11 @@ def _run_sql_query(alias: str, query: str, columns: List[str]) -> List[Dict[str,
         "-s",
         SQLCMD_SEPARATOR,
     ]
+    sqlcmd_env = os.environ.copy()
+    sqlcmd_env["SQLCMDPASSWORD"] = cfg["password"]
     result = subprocess.run(
         cmd,
+        env=sqlcmd_env,
         capture_output=True,
         text=True,
         encoding="utf-8",
@@ -2000,7 +2498,7 @@ def _summary_cards_html(items: List[Tuple[str, str]], compact: bool = False) -> 
 
 def _empty_photo_modal_html() -> str:
     return """
-<div id="tracking-photo-modal" class="tracking-photo-modal" onclick="if (event.target === this) { this.classList.remove('open'); }">
+<div id="tracking-photo-modal" class="tracking-photo-modal" data-loaded="false" onclick="if (event.target === this) { return window.__trackingClosePhotoModal(); }">
   <div class="tracking-photo-modal-panel">
     <div class="tracking-photo-modal-head">
       <div>
@@ -2010,13 +2508,19 @@ def _empty_photo_modal_html() -> str:
       <button
         type="button"
         class="tracking-photo-modal-close"
-        onclick="document.getElementById('tracking-photo-modal').classList.remove('open');"
+        onclick="return window.__trackingClosePhotoModal();"
       >
         ×
       </button>
     </div>
     <div class="tracking-photo-modal-body">
-      <img id="tracking-photo-modal-image" src="" alt="Visual ampliado" />
+      <img id="tracking-photo-modal-image" src="" alt="Visual ampliado" draggable="false" />
+      <div class="tracking-photo-zoom-controls" aria-label="Controles de zoom" onclick="event.stopPropagation();">
+        <button type="button" data-zoom-action="out" aria-label="Alejar" disabled onclick="return window.__trackingAdjustPhotoZoom(-0.25);">−</button>
+        <output class="tracking-photo-zoom-value" aria-live="polite">100%</output>
+        <button type="button" data-zoom-action="in" aria-label="Acercar" onclick="return window.__trackingAdjustPhotoZoom(0.25);">+</button>
+        <button type="button" class="tracking-photo-zoom-reset" onclick="return window.__trackingResetPhotoZoom();">Ajustar</button>
+      </div>
     </div>
     <div class="tracking-photo-modal-thumbs"></div>
   </div>
@@ -2053,7 +2557,33 @@ def _js_string_literal(value: str) -> str:
     return html.escape(json.dumps(str(value)), quote=True)
 
 
-def _parse_tracking_input(value: Any) -> Dict[str, Any]:
+def _normalized_reference_context(value: Any) -> Dict[str, int]:
+    if not isinstance(value, dict):
+        return {}
+    try:
+        year = int(value["year"])
+        ref1 = int(value["ref1"])
+    except (KeyError, TypeError, ValueError):
+        return {}
+    return {"year": year, "ref1": ref1}
+
+
+def _reference_context_html(value: Any) -> str:
+    context = _normalized_reference_context(value)
+    if not context:
+        return (
+            "<div class='tracking-reference-context'>"
+            "Contexto: introduce una referencia completa"
+            "</div>"
+        )
+    return (
+        "<div class='tracking-reference-context active'>"
+        f"Contexto: año {context['year']:02d} · semana {context['ref1']}"
+        "</div>"
+    )
+
+
+def _parse_tracking_input(value: Any, reference_context: Any = None) -> Dict[str, Any]:
     text = str(value or "").strip()
     if not text:
         return {"kind": "barcode", "value": ""}
@@ -2069,10 +2599,34 @@ def _parse_tracking_input(value: Any) -> Dict[str, Any]:
             "ref1": ref1,
             "ref2": ref2,
             "linea": linea,
+            "reference_context": {"year": year, "ref1": ref1},
         }
 
-    if "-" in compact and re.fullmatch(r"[0-9\-\s]+", compact):
-        return {"kind": "invalid", "value": compact}
+    short_match = TRACKING_REFERENCE_SHORT_RE.match(compact)
+    if short_match:
+        context = _normalized_reference_context(reference_context)
+        if not context:
+            return {
+                "kind": "invalid",
+                "value": compact,
+                "hint": "Introduce primero una referencia completa para fijar año y semana.",
+            }
+        ref2, linea = [int(part) for part in short_match.groups()]
+        year = context["year"]
+        ref1 = context["ref1"]
+        return {
+            "kind": "reference",
+            "value": f"{year:02d}-{ref1}-{ref2}-{linea}",
+            "year": year,
+            "ref1": ref1,
+            "ref2": ref2,
+            "linea": linea,
+            "reference_context": context,
+            "abbreviated": True,
+        }
+
+    if re.fullmatch(r"[0-9\-\s]+", compact) and ("-" in compact or " " in compact):
+        return {"kind": "invalid", "value": compact, "hint": TRACKING_REFERENCE_HINT}
 
     return {"kind": "barcode", "value": text}
 
@@ -2109,6 +2663,7 @@ SELECT
     CAST(cict AS varchar(20)) AS cit,
     CAST(cv AS varchar(20)) AS cv,
     ISNULL(LTRIM(RTRIM(Taladros)), '') AS taladros,
+    ISNULL(LTRIM(RTRIM(Observaciones)), '') AS observaciones,
     CAST(mano AS varchar(20)) AS mano,
     ISNULL(LTRIM(RTRIM(variante)), '') AS variante,
     CAST(modulo AS varchar(20)) AS modulo,
@@ -2152,6 +2707,7 @@ ORDER BY
             "cit",
             "cv",
             "taladros",
+            "observaciones",
             "mano",
             "variante",
             "modulo",
@@ -2206,6 +2762,9 @@ ORDER BY orden;
         ],
     )
 
+    desmontados = _query_reference_desmontados(year, ref1, ref2, linea) if pieces else []
+    _apply_desmontado_info(pieces, desmontados)
+
     pending_internal = _query_pending_internal_orders(
         [row.get("etiqueta", "") for row in pieces] + [row.get("etiqueta", "") for row in doors]
     )
@@ -2219,6 +2778,10 @@ ORDER BY orden;
         pedido = _query_piece_order(decoded)
     except Exception:
         pedido = None
+    try:
+        etiquetas_row = _query_etiquetas_row(decoded)
+    except Exception:
+        etiquetas_row = None
 
     summary_source = pieces[0] if pieces else doors[0] if doors else {}
     summary = {
@@ -2242,9 +2805,55 @@ ORDER BY orden;
         "summary": summary,
         "doors": doors,
         "pieces": pieces,
+        "photo_context": {
+            **decoded,
+            "_pedido": pedido or {},
+            "_etiquetas": etiquetas_row or {},
+        },
     }
     payload["html"] = _render_reference_modal_html(payload, open_modal=False)
     return payload
+
+
+def _query_reference_desmontados(year: int, ref1: int, ref2: int, linea: int) -> List[Dict[str, str]]:
+    sql = f"""
+SELECT
+    LTRIM(RTRIM(etiqueta)) AS etiqueta,
+    ISNULL(NULLIF(LTRIM(RTRIM(TipoPiezas)), ''), '') AS tipo_piezas
+FROM dbo.piezas_led_p9
+WHERE año = {year}
+  AND ref1 = {ref1}
+  AND ref2 = {ref2}
+  AND linea = {linea}
+  AND NULLIF(LTRIM(RTRIM(etiqueta)), '') IS NOT NULL
+ORDER BY etiqueta, codigo;
+"""
+    return _run_sql_query(
+        "mcp_sqlserver",
+        sql,
+        ["etiqueta", "tipo_piezas"],
+    )
+
+
+def _apply_desmontado_info(rows: List[Dict[str, str]], desmontados: List[Dict[str, str]]) -> None:
+    tipos_por_etiqueta: Dict[str, Dict[str, str]] = {}
+    for desmontado in desmontados:
+        etiqueta = str(desmontado.get("etiqueta") or "").strip()
+        if not etiqueta:
+            continue
+        tipo = str(desmontado.get("tipo_piezas") or "").strip() or "SIN"
+        tipos_por_etiqueta.setdefault(etiqueta, {}).setdefault(tipo.casefold(), tipo)
+
+    for row in rows:
+        etiqueta = str(row.get("etiqueta") or "").strip()
+        tipos = tipos_por_etiqueta.get(etiqueta)
+        if not tipos:
+            row["tipo_piezas_p9"] = "SIN"
+            row["es_desmontado"] = ""
+            continue
+        valores = sorted(tipos.values(), key=lambda value: (value.casefold() == "sin", value.casefold()))
+        row["tipo_piezas_p9"] = " · ".join(valores)
+        row["es_desmontado"] = "1"
 
 
 def _query_pending_internal_orders(labels: List[str]) -> Dict[str, Dict[str, str]]:
@@ -2308,6 +2917,10 @@ def _row_has_pending_internal_order(row: Dict[str, str]) -> bool:
     return str(row.get("pedido_interno_pendiente") or "").strip() not in {"", "0", "false", "False"}
 
 
+def _row_is_desmontado(row: Dict[str, str]) -> bool:
+    return str(row.get("es_desmontado") or "").strip() not in {"", "0", "false", "False"}
+
+
 def _reference_section_counter(rows: List[Dict[str, str]]) -> Tuple[str, bool]:
     pending_count = sum(1 for row in rows if _row_has_pending_internal_order(row))
     text = f"{len(rows)} etiqueta(s)"
@@ -2316,9 +2929,18 @@ def _reference_section_counter(rows: List[Dict[str, str]]) -> Tuple[str, bool]:
     return text, pending_count > 0
 
 
+def _reference_photo_count(payload: Dict[str, Any]) -> int:
+    photo_context = payload.get("photo_context") if isinstance(payload, dict) else None
+    etiquetas = photo_context.get("_etiquetas") if isinstance(photo_context, dict) else None
+    try:
+        return max(0, int((etiquetas or {}).get("foto") or 0)) if isinstance(etiquetas, dict) else 0
+    except (TypeError, ValueError):
+        return 0
+
+
 def _render_reference_table_html(
     rows: List[Dict[str, str]],
-    columns: List[Tuple[str, str, str]],
+    columns: List[Tuple[str, str, str, str]],
     empty_note: str,
     *,
     blank_zero: bool = False,
@@ -2327,9 +2949,14 @@ def _render_reference_table_html(
         return f"<div class='tracking-reference-empty'>{html.escape(empty_note)}</div>"
 
     parts = ["<div class='tracking-reference-table-wrap'><table class='tracking-reference-table'><thead><tr>"]
-    for _, label, cell_class in columns:
+    for column_index, (_, label, cell_class, sort_type) in enumerate(columns):
         class_attr = f" class='{cell_class}'" if cell_class else ""
-        parts.append(f"<th{class_attr}>{html.escape(label)}</th>")
+        parts.append(
+            f"<th{class_attr} aria-sort='none'>"
+            f"<button type='button' class='tracking-reference-sort' data-sort-direction='' "
+            f"onclick=\"return window.__trackingSortReferenceTable(this, {column_index}, '{sort_type}');\">"
+            f"{html.escape(label)}</button></th>"
+        )
     parts.append("</tr></thead><tbody>")
 
     for row in rows:
@@ -2342,12 +2969,16 @@ def _render_reference_table_html(
             if pending_since:
                 title_text += f" desde {pending_since}"
             title_attr = f" title='{html.escape(title_text, quote=True)}'"
+        if _row_is_desmontado(row):
+            row_classes.append("desmontado")
         class_attr = f" class='{' '.join(row_classes)}'" if row_classes else ""
         parts.append(f"<tr{class_attr}{title_attr}>")
-        for key, _, cell_class in columns:
+        for key, _, cell_class, _ in columns:
             class_attr = f" class='{cell_class}'" if cell_class else ""
+            raw_value = str(row.get(key, "") or "").strip()
             if key == "etiqueta":
                 value_html = _render_reference_barcode_link(row.get(key))
+                sort_value = raw_value
             else:
                 value = row.get(key, "")
                 if key == "variante":
@@ -2356,7 +2987,10 @@ def _render_reference_table_html(
                 if blank_zero and text_value in {"0", "0.0", "0,0"}:
                     text_value = ""
                 value_html = html.escape(text_value)
-            parts.append(f"<td{class_attr}>{value_html}</td>")
+                sort_value = text_value if text_value != "-" else ""
+            parts.append(
+                f"<td{class_attr} data-sort-value='{html.escape(sort_value, quote=True)}'>{value_html}</td>"
+            )
         parts.append("</tr>")
     parts.append("</tbody></table></div>")
     return "".join(parts)
@@ -2384,36 +3018,48 @@ def _render_reference_modal_html(payload: Dict[str, Any], open_modal: bool = Fal
     visible_summary_items = [(label, value) for label, value in summary_items if _has_real_value(value)]
 
     door_columns = [
-        ("etiqueta", "Cbarras", "barcode-cell"),
-        ("cantidad", "Cant.", ""),
-        ("codal", "Codal", ""),
-        ("manoal", "Mano", ""),
-        ("codal3", "Codal3", ""),
-        ("m1", "M1", ""),
-        ("m2", "M2", ""),
-        ("serie", "Serie", ""),
-        ("colorp", "Color P.", ""),
-        ("colora", "Color A.", ""),
-        ("tirador", "Tirador", ""),
-        ("descripcion", "Descripcion", "description-cell"),
+        ("etiqueta", "Cbarras", "barcode-cell", "number"),
+        ("cantidad", "Cant.", "", "number"),
+        ("codal", "Codal", "", "text"),
+        ("manoal", "Mano", "", "text"),
+        ("codal3", "Codal3", "", "text"),
+        ("m1", "M1", "", "number"),
+        ("m2", "M2", "", "number"),
+        ("serie", "Serie", "", "text"),
+        ("colorp", "Color P.", "", "number"),
+        ("colora", "Color A.", "", "number"),
+        ("tirador", "Tirador", "", "number"),
+        ("descripcion", "Descripcion", "description-cell", "text"),
     ]
     piece_columns = [
-        ("etiqueta", "Cbarras", "barcode-cell"),
-        ("cantidad", "Cant.", ""),
-        ("cod2", "Cod.2", ""),
-        ("m1", "M1", ""),
-        ("m2", "M2", ""),
-        ("codpie", "Cod.Pieza", ""),
-        ("descripcion", "Descripcion", "description-cell"),
-        ("colorp", "Color P.", ""),
-        ("colora", "Color A.", ""),
-        ("colorc", "C.Canto", ""),
-        ("cic", "CIC", ""),
-        ("cit", "CIT", ""),
-        ("cv", "C.V.", ""),
-        ("taladros", "Taladros", ""),
+        ("etiqueta", "Cbarras", "barcode-cell", "number"),
+        ("cantidad", "Cant.", "", "number"),
+        ("cod2", "Cod.2", "", "text"),
+        ("m1", "M1", "", "number"),
+        ("m2", "M2", "", "number"),
+        ("codpie", "Cod.Pieza", "", "text"),
+        ("descripcion", "Descripcion", "description-cell", "text"),
+        ("tipo_piezas_p9", "Desmontado", "", "text"),
+        ("colorp", "Color P.", "", "number"),
+        ("colora", "Color A.", "", "number"),
+        ("colorc", "C.Canto", "", "number"),
+        ("cic", "CIC", "", "number"),
+        ("cit", "CIT", "", "number"),
+        ("cv", "C.V.", "", "number"),
+        ("taladros", "Taladros", "", "text"),
+        ("observaciones", "Observaciones", "observations-cell", "text"),
     ]
 
+    photo_count = _reference_photo_count(payload)
+    photo_action_html = (
+        _tracking_visual_action_html(
+            "Fotos",
+            photo_count,
+            onclick="return window.__trackingLoadReferencePhotoModal();",
+        )
+        if photo_count > 0
+        else ""
+    )
     modal_class = "tracking-reference-modal open" if open_modal else "tracking-reference-modal"
     parts = [
         f"<div id='tracking-reference-modal' class='{modal_class}' "
@@ -2424,8 +3070,11 @@ def _render_reference_modal_html(payload: Dict[str, Any], open_modal: bool = Fal
         "<strong>Desglose por referencia</strong>",
         f"<p>{html.escape(summary.get('subtitle') or 'Selecciona una etiqueta para lanzar la busqueda automatica.')}</p>",
         "</div>",
+        "<div class='tracking-reference-modal-actions'>",
+        photo_action_html,
         "<button type='button' class='tracking-reference-modal-close' "
         "onclick='return window.__trackingCloseReferenceModal();'>×</button>",
+        "</div>",
         "</div>",
         "<div class='tracking-reference-modal-body'>",
         "<div class='tracking-reference-summary'>",
@@ -2448,19 +3097,31 @@ def _render_reference_modal_html(payload: Dict[str, Any], open_modal: bool = Fal
         parts.append("</div>")
     parts.append("</div>")
 
+    parts.extend(
+        [
+            "<label class='tracking-reference-filter'>",
+            "<span>Filtrar desglose</span>",
+            "<input type='search' class='tracking-reference-filter-input' "
+            "placeholder='Ej.: traseras 510' autocomplete='off' "
+            "aria-label='Filtrar desglose por cualquier columna'>",
+            "</label>",
+        ]
+    )
+
     doors = payload.get("doors") or []
     pieces = payload.get("pieces") or []
     doors_counter_text, doors_has_pending = _reference_section_counter(doors)
     pieces_counter_text, pieces_has_pending = _reference_section_counter(pieces)
-    doors_counter_class = " class='has-warning'" if doors_has_pending else ""
-    pieces_counter_class = " class='has-warning'" if pieces_has_pending else ""
+    doors_counter_class = " has-warning" if doors_has_pending else ""
+    pieces_counter_class = " has-warning" if pieces_has_pending else ""
     parts.extend(
         [
             "<div class='tracking-reference-sections'>",
             "<section class='tracking-reference-section doors'>",
             "<div class='tracking-reference-section-head'>",
             "<h4>Frentes / puertas</h4>",
-            f"<span{doors_counter_class}>{html.escape(doors_counter_text)}</span>",
+            f"<span class='tracking-reference-section-counter{doors_counter_class}' "
+            f"data-total-count='{len(doors)}'>{html.escape(doors_counter_text)}</span>",
             "</div>",
             _render_reference_table_html(
                 doors,
@@ -2471,7 +3132,8 @@ def _render_reference_modal_html(payload: Dict[str, Any], open_modal: bool = Fal
             "<section class='tracking-reference-section pieces'>",
             "<div class='tracking-reference-section-head'>",
             "<h4>Piezas</h4>",
-            f"<span{pieces_counter_class}>{html.escape(pieces_counter_text)}</span>",
+            f"<span class='tracking-reference-section-counter{pieces_counter_class}' "
+            f"data-total-count='{len(pieces)}'>{html.escape(pieces_counter_text)}</span>",
             "</div>",
             _render_reference_table_html(
                 pieces,
@@ -2524,14 +3186,19 @@ def _reference_payload_from_decoded(decoded: Dict[str, Any]) -> Dict[str, Any]:
     return payload
 
 
-def _tracking_visual_action_html(label: str, count: int) -> str:
+def _tracking_visual_action_html(
+    label: str,
+    count: int,
+    *,
+    onclick: str = "return window.__trackingLoadPhotoModal();",
+) -> str:
     if count <= 0:
         return ""
     return f"""
 <button
   type="button"
   class="tracking-photo-trigger"
-  onclick="return window.__trackingLoadPhotoModal();"
+  onclick="{html.escape(onclick, quote=True)}"
 >
   <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M8.5 5.5 10 4h4l1.5 1.5H19A2 2 0 0 1 21 7.5v9A2 2 0 0 1 19 18.5H5A2 2 0 0 1 3 16.5v-9A2 2 0 0 1 5 5.5h3.5Z" stroke="currentColor" stroke-width="1.6"/>
@@ -2729,8 +3396,8 @@ def _tracking_photo_modal_html(title: str, subtitle: str, items: List[Tuple[str,
     first_label, first_url = items[0]
     modal_class = "tracking-photo-modal open" if open_modal else "tracking-photo-modal"
     parts = [
-        f"<div id='tracking-photo-modal' class='{modal_class}' "
-        "onclick=\"if (event.target === this) { this.classList.remove('open'); }\">",
+        f"<div id='tracking-photo-modal' class='{modal_class}' data-loaded='true' "
+        "onclick=\"if (event.target === this) { return window.__trackingClosePhotoModal(); }\">",
         "<div class='tracking-photo-modal-panel'>",
         "<div class='tracking-photo-modal-head'>",
         "<div>",
@@ -2738,24 +3405,27 @@ def _tracking_photo_modal_html(title: str, subtitle: str, items: List[Tuple[str,
         f"<p id='tracking-photo-modal-subtitle'>{html.escape(subtitle)}</p>",
         "</div>",
         "<button type='button' class='tracking-photo-modal-close' "
-        "onclick=\"document.getElementById('tracking-photo-modal').classList.remove('open');\">×</button>",
+        "onclick=\"return window.__trackingClosePhotoModal();\">×</button>",
         "</div>",
         "<div class='tracking-photo-modal-body'>",
-        f"<img id='tracking-photo-modal-image' src='{html.escape(first_url, quote=True)}' alt='{html.escape(first_label, quote=True)}' />",
+        f"<img id='tracking-photo-modal-image' src='{html.escape(first_url, quote=True)}' "
+        f"alt='{html.escape(first_label, quote=True)}' draggable='false' />",
+        "<div class='tracking-photo-zoom-controls' aria-label='Controles de zoom' "
+        "onclick='event.stopPropagation();'>",
+        "<button type='button' data-zoom-action='out' aria-label='Alejar' disabled "
+        "onclick='return window.__trackingAdjustPhotoZoom(-0.25);'>−</button>",
+        "<output class='tracking-photo-zoom-value' aria-live='polite'>100%</output>",
+        "<button type='button' data-zoom-action='in' aria-label='Acercar' "
+        "onclick='return window.__trackingAdjustPhotoZoom(0.25);'>+</button>",
+        "<button type='button' class='tracking-photo-zoom-reset' "
+        "onclick='return window.__trackingResetPhotoZoom();'>Ajustar</button>",
+        "</div>",
         "</div>",
         "<div class='tracking-photo-modal-thumbs'>",
     ]
     for idx, (label, url) in enumerate(items):
         active_class = " active" if idx == 0 else ""
-        onclick = (
-            "var modal=document.getElementById('tracking-photo-modal');"
-            "var img=document.getElementById('tracking-photo-modal-image');"
-            f"img.src={_js_string_literal(url)};"
-            f"img.alt={_js_string_literal(label)};"
-            "modal.querySelectorAll('.tracking-photo-thumb').forEach(function(node){node.classList.remove('active');});"
-            "event.currentTarget.classList.add('active');"
-            "return false;"
-        )
+        onclick = f"return window.__trackingSelectPhoto(this, {_js_string_literal(url)}, {_js_string_literal(label)});"
         parts.append(
             f"<button type='button' class='tracking-photo-thumb{active_class}' onclick=\"{onclick}\">"
             f"<img src='{html.escape(url, quote=True)}' alt='{html.escape(label, quote=True)}' />"
@@ -2930,6 +3600,119 @@ def _pil_image_data_uri(image: Image.Image) -> str:
     return f"data:image/png;base64,{payload}"
 
 
+def _png_file_data_uri(path: Path) -> str:
+    payload = base64.b64encode(path.read_bytes()).decode("ascii")
+    return f"data:image/png;base64,{payload}"
+
+
+def _croquis_module(decoded: Dict[str, Any]) -> str:
+    pedido = decoded.get("_pedido") if isinstance(decoded, dict) else None
+    module = str((pedido or {}).get("modulo") or "").strip() if isinstance(pedido, dict) else ""
+    return module if re.fullmatch(r"\d+", module) else ""
+
+
+def _croquis_result_note(module: str, messages: List[str]) -> str:
+    clean_messages = [str(message or "").strip() for message in messages if str(message or "").strip()]
+    if not clean_messages:
+        return ""
+    return f"Croquis modulo {module}: " + " ".join(clean_messages)
+
+
+def _resolve_croquis_paths(module: str) -> Tuple[List[Path], str]:
+    if not module:
+        return [], ""
+    if not CROQUIS_RESOLVER.is_file():
+        return [], _croquis_result_note(module, ["resolver no disponible."])
+
+    cmd = [
+        "pwsh.exe",
+        "-NoProfile",
+        "-File",
+        str(CROQUIS_RESOLVER),
+        "-Source",
+        "croquis",
+        "-Module",
+        module,
+    ]
+    try:
+        result = subprocess.run(
+            cmd,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            timeout=CROQUIS_RESOLVER_TIMEOUT_SECONDS,
+            check=False,
+        )
+    except subprocess.TimeoutExpired:
+        return [], _croquis_result_note(module, ["el resolver supero el tiempo de espera."])
+    except OSError as exc:
+        return [], _croquis_result_note(module, [f"no se pudo ejecutar el resolver ({exc})."])
+
+    raw_output = str(result.stdout or "").strip()
+    if result.returncode != 0:
+        detail = str(result.stderr or raw_output or f"salida {result.returncode}").strip()
+        return [], _croquis_result_note(module, [f"fallo el resolver ({detail})."])
+
+    try:
+        payload = json.loads(raw_output)
+    except (TypeError, json.JSONDecodeError):
+        return [], _croquis_result_note(module, ["el resolver no devolvio JSON valido."])
+
+    required_fields = {"ok", "source", "query", "searched_directories", "count", "paths", "warnings", "error"}
+    if not isinstance(payload, dict) or not required_fields.issubset(payload):
+        return [], _croquis_result_note(module, ["respuesta JSON incompleta."])
+
+    query = payload.get("query") if isinstance(payload.get("query"), dict) else {}
+    searched_directories = payload.get("searched_directories")
+    raw_warnings = payload.get("warnings")
+    if not isinstance(searched_directories, list) or not isinstance(raw_warnings, list):
+        return [], _croquis_result_note(module, ["respuesta JSON con trazabilidad no valida."])
+    warnings = [str(item).strip() for item in raw_warnings if str(item).strip()]
+    if payload.get("source") != "croquis" or str(query.get("module") or "").strip() != module:
+        return [], _croquis_result_note(module, warnings + ["la respuesta no corresponde a la consulta solicitada."])
+    if payload.get("ok") is not True:
+        error = str(payload.get("error") or "consulta no disponible").strip()
+        return [], _croquis_result_note(module, warnings + [error])
+
+    try:
+        count = int(payload.get("count"))
+    except (TypeError, ValueError):
+        return [], _croquis_result_note(module, warnings + ["recuento no valido."])
+
+    raw_paths = payload.get("paths")
+    if not isinstance(raw_paths, list) or count != len(raw_paths):
+        return [], _croquis_result_note(module, warnings + ["el recuento no coincide con las rutas devueltas."])
+    if count == 0:
+        return [], _croquis_result_note(module, warnings + ["sin coincidencias."])
+    if count > 10:
+        return [], _croquis_result_note(module, warnings + ["se supero el limite de 10 imagenes."])
+
+    paths: List[Path] = []
+    for raw_path in raw_paths:
+        path = Path(str(raw_path or "").strip())
+        try:
+            if path.suffix.lower() != ".png" or not path.is_file():
+                return [], _croquis_result_note(module, warnings + ["alguna ruta PNG no es accesible."])
+        except OSError:
+            return [], _croquis_result_note(module, warnings + ["alguna ruta PNG no es accesible."])
+        paths.append(path)
+
+    return paths, _croquis_result_note(module, warnings)
+
+
+def _croquis_gallery_items(decoded: Dict[str, Any]) -> Tuple[List[Tuple[str, str]], str]:
+    module = _croquis_module(decoded)
+    paths, note = _resolve_croquis_paths(module)
+    items: List[Tuple[str, str]] = []
+    for idx, path in enumerate(paths, start=1):
+        try:
+            items.append((f"Croquis {idx}", _png_file_data_uri(path)))
+        except OSError as exc:
+            return [], _croquis_result_note(module, [f"no se pudo leer el PNG ({exc})."])
+    return items, note
+
+
 def _expected_montaje_photo_lookup(decoded: Dict[str, Any]) -> Tuple[Optional[str], Optional[str], int]:
     ref = decoded.get("referencia") or {}
     año = str(ref.get("Año") or decoded.get("año") or "").strip()
@@ -3046,29 +3829,61 @@ def load_piece_photo_ui(data_state: Dict[str, Any], decoded: Dict[str, Any]) -> 
     if foto_count not in {"0"}:
         source_photos = _find_montaje_photo_paths(decoded)
         photos = _cache_montaje_photo_paths(decoded, source_photos) if source_photos else _cached_montaje_photo_paths(decoded)
-    if not photos:
-        pedido = decoded.get("_pedido") if isinstance(decoded, dict) else None
-        eps_status_html, eps_image = _build_piece_eps_preview(data_state, pedido) if isinstance(pedido, dict) else (
-            "<div class='viewer-status'><p>Sin visual disponible.</p></div>",
-            None,
-        )
-        if not eps_image:
-            return action_bar_html, _empty_photo_modal_html()
-        eps_title = "Dibujo EPS"
-        eps_subtitle = re.sub(r"<[^>]+>", "", eps_status_html).strip() or "Sin foto real. Mostrando EPS del catalogo."
-        if foto_count not in {"", "0"}:
-            eps_subtitle += f" SQL indica {foto_count} foto(s), pero no estan accesibles desde el dashboard."
-        eps_items = [("EPS", _pil_image_data_uri(eps_image))]
+    croquis_items, croquis_note = _croquis_gallery_items(decoded)
+
+    if photos:
+        photo_items = [(f"Foto {idx}", _gradio_file_url(str(path))) for idx, path in enumerate(photos, start=1)]
+        gallery_items = photo_items + croquis_items
+        title = "Fotos montaje y croquis" if croquis_items else "Fotos montaje"
+        subtitle = f"{len(photo_items)} foto(s) · {_piece_reference_text(decoded)}"
+        if croquis_items:
+            subtitle += f" · {len(croquis_items)} croquis"
+        if croquis_note:
+            subtitle += f" · {croquis_note}"
         return (
             action_bar_html,
-            _tracking_photo_modal_html(eps_title, eps_subtitle, eps_items, open_modal=True),
+            _tracking_photo_modal_html(title, subtitle, gallery_items, open_modal=True),
         )
 
-    photo_items = [(f"Foto {idx}", _gradio_file_url(str(path))) for idx, path in enumerate(photos, start=1)]
+    pedido = decoded.get("_pedido") if isinstance(decoded, dict) else None
+    eps_status_html, eps_image = _build_piece_eps_preview(data_state, pedido) if isinstance(pedido, dict) else (
+        "<div class='viewer-status'><p>Sin visual disponible.</p></div>",
+        None,
+    )
+    eps_items = [("EPS", _pil_image_data_uri(eps_image))] if eps_image else []
+    gallery_items = eps_items + croquis_items
+    if not gallery_items:
+        return action_bar_html, _empty_photo_modal_html()
+
+    if eps_items and croquis_items:
+        title = "Dibujo EPS y croquis"
+    elif croquis_items:
+        title = "Croquis del mueble"
+    else:
+        title = "Dibujo EPS"
+
+    if eps_items:
+        subtitle = re.sub(r"<[^>]+>", "", eps_status_html).strip() or "Sin foto real. Mostrando EPS del catalogo."
+        if foto_count not in {"", "0"}:
+            subtitle += f" SQL indica {foto_count} foto(s), pero no estan accesibles desde el dashboard."
+    else:
+        subtitle = f"{len(croquis_items)} croquis · {_piece_reference_text(decoded)}"
+    if croquis_items and eps_items:
+        subtitle += f" · {len(croquis_items)} croquis"
+    if croquis_note:
+        subtitle += f" · {croquis_note}"
     return (
         action_bar_html,
-        _tracking_photo_modal_html("Fotos montaje", f"{len(photo_items)} foto(s) · {_piece_reference_text(decoded)}", photo_items, open_modal=True),
+        _tracking_photo_modal_html(title, subtitle, gallery_items, open_modal=True),
     )
+
+
+def load_reference_photo_ui(data_state: Dict[str, Any], payload: Dict[str, Any]) -> str:
+    photo_context = payload.get("photo_context") if isinstance(payload, dict) else None
+    if not isinstance(photo_context, dict) or not photo_context:
+        return _empty_photo_modal_html()
+    _, modal_html = load_piece_photo_ui(data_state, photo_context)
+    return modal_html
 
 
 def _tracking_card_classes(
@@ -3762,12 +4577,16 @@ def search_piece_tracking(
 def handle_tracking_search(
     data_state: Dict[str, Any],
     reference_state: Dict[str, Any],
+    reference_context: Dict[str, Any],
     tracking_input: str,
-) -> Tuple[Any, Any, Any, Any, Any, Any, Any, str, Dict[str, Any], Dict[str, Any]]:
+) -> Tuple[Any, ...]:
     current_reference_state = reference_state if isinstance(reference_state, dict) else {}
     current_modal_html = _render_reference_modal_html(current_reference_state, open_modal=False)
     current_button_state = _reference_reopen_button_update(current_reference_state)
-    parsed = _parse_tracking_input(tracking_input)
+    current_context = _normalized_reference_context(reference_context)
+    parsed = _parse_tracking_input(tracking_input, current_context)
+    next_context = _normalized_reference_context(parsed.get("reference_context")) or current_context
+    context_html = _reference_context_html(next_context)
 
     if parsed.get("kind") == "reference":
         try:
@@ -3793,6 +4612,8 @@ def handle_tracking_search(
                 current_modal_html,
                 current_reference_state,
                 current_button_state,
+                next_context,
+                context_html,
             )
 
         if not payload.get("pieces") and not payload.get("doors"):
@@ -3811,6 +4632,8 @@ def handle_tracking_search(
                 current_modal_html,
                 current_reference_state,
                 current_button_state,
+                next_context,
+                context_html,
             )
 
         return (
@@ -3828,6 +4651,8 @@ def handle_tracking_search(
             _render_reference_modal_html(payload, open_modal=True),
             payload,
             _reference_reopen_button_update(payload),
+            next_context,
+            context_html,
         )
 
     if parsed.get("kind") == "invalid":
@@ -3835,7 +4660,7 @@ def handle_tracking_search(
             _tracking_status_html(
                 "Referencia invalida",
                 str(parsed.get("value") or "").strip(),
-                TRACKING_REFERENCE_HINT,
+                str(parsed.get("hint") or TRACKING_REFERENCE_HINT),
             ),
             gr.skip(),
             gr.skip(),
@@ -3846,6 +4671,8 @@ def handle_tracking_search(
             current_modal_html,
             current_reference_state,
             current_button_state,
+            next_context,
+            context_html,
         )
 
     (
@@ -3874,6 +4701,8 @@ def handle_tracking_search(
         reference_modal_html,
         reference_payload,
         _reference_reopen_button_update(reference_payload),
+        next_context,
+        context_html,
     )
 
 
@@ -4354,6 +5183,7 @@ def build_dashboard(default_root: str) -> gr.Blocks:
         filtered_state = gr.State([])
         photo_context_state = gr.State({})
         reference_modal_state = gr.State({})
+        reference_context_state = gr.State({})
 
         with gr.Tabs(elem_classes=["app-wrap", "tabs-shell"]):
             with gr.Tab("Tracking pieza"):
@@ -4372,9 +5202,10 @@ def build_dashboard(default_root: str) -> gr.Blocks:
                         with gr.Column(scale=8):
                             pieza_box = gr.Textbox(
                                 label="Etiqueta / codigo de barras",
-                                placeholder="Ejemplo: 60710000101 o 26-11-415-2",
+                                placeholder="Ejemplo: 60710000101, 26-11-415-2 o 500-7",
                                 elem_id="tracking-piece-input",
                             )
+                            reference_context_html = gr.HTML(_reference_context_html({}))
                         with gr.Column(scale=1, min_width=170):
                             buscar_pieza_btn = gr.Button(
                                 "Buscar pieza",
@@ -4390,6 +5221,11 @@ def build_dashboard(default_root: str) -> gr.Blocks:
                                 "Cargar fotos",
                                 visible=True,
                                 elem_id="tracking-photo-load-trigger",
+                            )
+                            load_reference_photo_btn = gr.Button(
+                                "Cargar fotos del desglose",
+                                visible=True,
+                                elem_id="tracking-reference-photo-load-trigger",
                             )
                     tracking_topbar = gr.HTML("")
 
@@ -4558,7 +5394,7 @@ def build_dashboard(default_root: str) -> gr.Blocks:
 
         buscar_pieza_evt = buscar_pieza_btn.click(
             fn=handle_tracking_search,
-            inputs=[data_state, reference_modal_state, pieza_box],
+            inputs=[data_state, reference_modal_state, reference_context_state, pieza_box],
             outputs=[
                 tracking_topbar,
                 pedido_head,
@@ -4570,6 +5406,8 @@ def build_dashboard(default_root: str) -> gr.Blocks:
                 reference_modal_html,
                 reference_modal_state,
                 reopen_reference_btn,
+                reference_context_state,
+                reference_context_html,
             ],
         )
         buscar_pieza_evt.then(
@@ -4579,7 +5417,7 @@ def build_dashboard(default_root: str) -> gr.Blocks:
         )
         pieza_box_evt = pieza_box.submit(
             fn=handle_tracking_search,
-            inputs=[data_state, reference_modal_state, pieza_box],
+            inputs=[data_state, reference_modal_state, reference_context_state, pieza_box],
             outputs=[
                 tracking_topbar,
                 pedido_head,
@@ -4591,6 +5429,8 @@ def build_dashboard(default_root: str) -> gr.Blocks:
                 reference_modal_html,
                 reference_modal_state,
                 reopen_reference_btn,
+                reference_context_state,
+                reference_context_html,
             ],
         )
         pieza_box_evt.then(
@@ -4602,6 +5442,11 @@ def build_dashboard(default_root: str) -> gr.Blocks:
             fn=load_piece_photo_ui,
             inputs=[data_state, photo_context_state],
             outputs=[pedido_photo_action, photo_modal_html],
+        )
+        load_reference_photo_btn.click(
+            fn=load_reference_photo_ui,
+            inputs=[data_state, reference_modal_state],
+            outputs=[photo_modal_html],
         )
         reopen_reference_btn.click(
             fn=_reopen_last_reference_modal,

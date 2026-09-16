@@ -1,0 +1,9 @@
+{
+  "apiUrl": "https://cloudgz.gravityzone.bitdefender.com/api",
+  "timeoutSeconds": 30,
+  "maxRetries": 3,
+  "maxPages": 20,
+  "perPage": 100,
+  "requestsPerSecond": 8,
+  "maxTaskProbes": 100
+}

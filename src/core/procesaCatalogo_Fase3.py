@@ -18,6 +18,8 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
+from utils import text_classifier
+
 
 PHASE3_VERSION = "1.0.0"
 
@@ -403,10 +405,28 @@ def _extract_height_family(text: str) -> Optional[str]:
 
 def _build_config_semantic_view(config: Dict[str, Any]) -> Dict[str, Any]:
     texto_clasificado = config.get("texto_clasificado", {}) or {}
+    contexto_clasificado = text_classifier.classify_lines(
+        _as_clean_list(config.get("contexto_compartido"))
+    )
     variantes = config.get("variantes", []) or []
     front_lines = _as_clean_list(texto_clasificado.get("frente_puerta"))
     if not front_lines:
         front_lines = _as_clean_list(config.get("frente"))
+
+    component_lines = (
+        _as_clean_list(config.get("componentes"))
+        or _as_clean_list(texto_clasificado.get("componentes"))
+    )
+    component_lines.extend(_as_clean_list(contexto_clasificado.get("componentes")))
+
+    limitaciones = _as_clean_list(texto_clasificado.get("restricciones"))
+    limitaciones.extend(_as_clean_list(contexto_clasificado.get("restricciones")))
+
+    montaje = _as_clean_list(texto_clasificado.get("montaje"))
+    montaje.extend(_as_clean_list(contexto_clasificado.get("montaje")))
+
+    observaciones = _as_clean_list(texto_clasificado.get("observaciones"))
+    observaciones.extend(_as_clean_list(contexto_clasificado.get("observaciones")))
 
     dimensions = []
     for variante in variantes:
@@ -420,15 +440,15 @@ def _build_config_semantic_view(config: Dict[str, Any]) -> Dict[str, Any]:
     return {
         "config_index": config.get("config_index"),
         "descripcion_base": _as_clean_list(texto_clasificado.get("descripcion_base")),
-        "componentes": _as_clean_list(config.get("componentes")) or _as_clean_list(texto_clasificado.get("componentes")),
+        "componentes": _list_to_sorted_unique(component_lines),
         "frentes": _list_to_sorted_unique(front_lines),
         "mano_aplicable": bool(config.get("mano_aplicable")),
         "dimension_type": config.get("dimension_type"),
         "variant_count": len(variantes),
         "dimensions": _list_to_sorted_unique(dimensions),
-        "limitaciones": _as_clean_list(texto_clasificado.get("restricciones")),
-        "montaje": _as_clean_list(texto_clasificado.get("montaje")),
-        "observaciones": _as_clean_list(texto_clasificado.get("observaciones")),
+        "limitaciones": _list_to_sorted_unique(limitaciones),
+        "montaje": _list_to_sorted_unique(montaje),
+        "observaciones": _list_to_sorted_unique(observaciones),
     }
 
 

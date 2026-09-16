@@ -2,8 +2,8 @@
 Wrapper JSON para consultas del catalogo tecnico.
 
 V1 es local y sin SQL:
-- consulta primero la KB normalizada en ~/.codex/conocimiento_empresa/catalogo/datos
-- baja a output/fase3 solo cuando no hay resultado local
+- consulta primero la KB normalizada en Programacion/Data/conocimiento_empresa/catalogo/datos
+- baja a procesaCatalogo/output/fase3 solo cuando no hay resultado local
 - devuelve JSON estable para consumo por LLMs externos
 """
 
@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -22,8 +23,11 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-DEFAULT_KB_ROOT = Path.home() / ".codex" / "conocimiento_empresa" / "catalogo" / "datos"
-DEFAULT_FASE3_ROOT = Path("output/fase3")
+PROGRAMACION_ROOT = Path(
+    os.environ.get("PROGRAMACION_ROOT", r"D:\resilio\dropbox\Programacion")
+).expanduser()
+DEFAULT_KB_ROOT = PROGRAMACION_ROOT / "Data" / "conocimiento_empresa" / "catalogo" / "datos"
+DEFAULT_FASE3_ROOT = PROGRAMACION_ROOT / "procesaCatalogo" / "output" / "fase3"
 
 DATASET_FILES = {
     "modulos": "modulos.jsonl",

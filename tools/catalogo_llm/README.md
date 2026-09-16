@@ -28,8 +28,8 @@ La salida siempre es JSON. El consumidor debe leer `ok`, `domain`, `count`, `res
 
 Orden de consulta:
 
-1. `C:\Users\mlago\.codex\conocimiento_empresa\catalogo\datos`
-2. `output/fase3`
+1. `D:\resilio\dropbox\Programacion\Data\conocimiento_empresa\catalogo\datos`
+2. `D:\resilio\dropbox\Programacion\procesaCatalogo\output\fase3`
 
 La KB normalizada es la fuente por defecto porque esta preparada para consulta y no expone precios ni grupos de precio. Fase3 se usa como fallback cuando no hay resultados en la KB.
 
@@ -159,6 +159,28 @@ python tools\catalogo_llm\catalogo_wrapper.py topic --name series --text "plataf
 python tools\catalogo_llm\catalogo_wrapper.py topic --name variantes --text V-62 --limit 5
 python tools\catalogo_llm\catalogo_wrapper.py topic --name limitaciones --text portafregadero --limit 10
 ```
+
+## Evidencia visual del CT25
+
+Cuando una consulta necesite contrastar visualmente el catalogo, la etiqueta guardada
+en `page_numbers` se puede resolver contra el PDF local del CT25:
+
+```powershell
+python tools\catalogo_llm\catalogo_pdf_resolver.py --page-label "4.23"
+```
+
+El PDF por defecto es `C:\Catalogo\CT25_completo_matrices con codigo.pdf`. Se puede
+indicar otra ubicacion con `--pdf-path` y un directorio de render alternativo con
+`--output-dir`.
+
+El resolver usa la etiqueta interna exacta del PDF, no un desplazamiento numerico.
+Solo genera un PNG cuando encuentra una pagina unica y devuelve siempre JSON con
+`ok`, `domain`, `command`, `query`, `sources_used`, `count`, `results`, `paths`,
+`warnings` y `error`.
+
+Esta evidencia pertenece exclusivamente al CT25. Si el dato consultado procede de
+`col26`, `C2` u otra revision, la pagina sirve como comparacion historica y no como
+validacion de esa revision.
 
 ## Instrucciones recomendadas para el LLM
 
